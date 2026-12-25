@@ -1,0 +1,24 @@
+name: Problem with the app
+description: Installing, updating or removing the translation does not work
+labels: [app]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in Arabic or English.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you pressed and what the app showed. A screenshot helps. Hide your Windows user name if a folder path shows it.
+    validations:
+      required: true
+  - type: dropdown
+    id: start
+    attributes:
+      label: How do you start the game?
+      options: [Normally from Steam, With the desktop shortcut, From Steam with the copied launch line, It does not start]
+  - type: input
+    id: version
+    attributes:
+      label: Translation version
+      placeholder: "Example: 1.0"

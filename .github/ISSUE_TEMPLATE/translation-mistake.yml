@@ -1,0 +1,25 @@
+name: Translation mistake
+description: Wrong meaning, wrong gender, a typo, or text that is still in English
+labels: [translation]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in Arabic or English.
+  - type: textarea
+    id: text
+    attributes:
+      label: The text and what is wrong with it
+      description: Drag a screenshot in here if you have one. It is the fastest way to find the line.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the game?
+      placeholder: "Example: Canto 7, stage 7-12, or an Identity's skill description"
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Your suggested correction (optional)

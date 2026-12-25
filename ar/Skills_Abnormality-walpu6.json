@@ -1,0 +1,756 @@
+{
+  "dataList": [
+    {
+      "id": 122301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻖﺪﺘﻣ ﺱﺄﻳ</nobr>",
+          "desc": "ﻦﻣ +4 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Sinking]\n[ColdBlackTear] ﻖﻟ [WinDuel]\nﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ ﺭﺪﻘﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺎﺣ ﻉﻮﻣ</nobr>",
+          "desc": "ﻦﻣ +4 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Sinking]\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\n[ColdBlackTear] ﻖﻟ [WinDuel]\nﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ ﺭﺪﻘﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺴﺋﺎﻴﻟﺍ ﻉﻮﻣﻟﺍ ﺮﻬﻧ</nobr>",
+          "desc": "4 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking] ﻦﻣ\n(2 ﻰﺼﻗﺃ\nﻦﻣ +1 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[ColdBlackTear]\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻﻭ ،%80 ﺔﺒﺴﻨﺑ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[ColdBlackTear] ﻦﻣ 1 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[ColdBlackTear] ﻦﻣ 1 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[ColdBlackTear] ﻦﻣ 1 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[ColdBlackTear] ﻦﻣ 1 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[ColdBlackTear] ﻦﻣ 1 ﻖﻟ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺎﺒ ﺪﻗﻭ ،ﻙﺮﺘﺸ ﻥﺰ</nobr>",
+          "desc": "ﻦﻣ 1 ﻖﻟ [WhenUse]\n[ColdBlackTear]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\n1 ﻖﻟﻓ ،[ColdBlackTear] ﻦﻣ +3\n[Vulnerable] ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻑﻮﺟﻷﺍ ﺱﺄﻴﻟﺍ ﻦﻣ ﻒﻴﻨﻋ ﻞﻴﺳ</nobr>",
+          "desc": "ﺭﺪﻗ ﺮﺒﻛﺃ ﺕﺍﺫ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[ColdBlackTear] ﻦﻣ\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،[ColdBlackTear] ﻦﻣ +5\n5+ ﺔﻠﻤﻟﺍ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ ﺍﺮﺿ ﻖﻟ\nﻰﻠﻋ ﻢﻛﺍﺮﺘﻟﺍ [ColdBlackTear])\nﻝﺯﺃ ﺛ ،ﻯﻮﺼﻟﺍ ﻪﺘﺻ ﻦﻣ %(6 × ﻑﺪﻬﻟﺍ\nﻑﺪﻬﻟﺍ ﻦﻋ [ColdBlackTear] ﻛ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻕﺮﺘﺧﺍﻭ ﻕﻣ :ﺭﺍﺮﺳﻷﺍ</nobr>",
+          "desc": "ﻡﺪﺨﺘﺴﻳ ﺎﻣﺪﻨﻋ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻡﺪﺨﺘﺴ\n،[TabExplain]ﺓﺪﺒﻋ ﺎﻧﺎﻛﺭﺃ ﺪﻌﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻚﻠﻤﺗ ﻻ ﺎﻣﺪﻨﻋﻭ\n[CollapsedPride]\nﻂﻘﻓ ﺎﻧﺎﻛﺭﻷﺍ ﺓﺪﺒﻋ ﻰﻠﻋ ﻡﻮﺠﻬﻟﺍ ﺮﺗ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[ColdBlackTear]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[ColdBlackTear]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[ColdBlackTear]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[ColdBlackTear]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\n[ColdBlackTear]) ﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ\nﻪﺘﺻ ﻦﻣ %(6 × ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻢﻛﺍﺮﺘﻟﺍ\n[ColdBlackTear] ﻛ ﻝﺯﺃ ﺛ ،ﻯﻮﺼﻟﺍ\n(ﺕﺎﻣﻭﺎﻘﻟﺍ ﻞﻫﺎﺠﺘﻳ) ﻑﺪﻬﻟﺍ ﻦﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺖﻫﺎﺑ ﻥﺎﻤﻳﺇ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻚﻨﻣ ﺎﻳﺮﺒﻛ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻲﻬﺘﻨﻳ ﻻ ﺱﺄﻳ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻉﻮﻣﻟﺎﺑ ﺤ ﻴﺳ</nobr>",
+          "desc": "ﻦﻣ 6 ﻜﻟ 5+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[ColdBlackTear]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟﻓ ،[Sinking] ﻦﻣ +6\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking])\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122405,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻰﺳﻷﺎﺑ ﻊﺒﺸ ﻒﻴﺳ</nobr>",
+          "desc": "ﻦﻣ 6 ﻜﻟ 3+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdBlackTear] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺓﻗ) ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\nﺭﺮﺿ ﻖﻟﻓ ،[ColdBlackTear]\nﻯﺮﺧﺃ ﺓﻣ ﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺖﻫﺎﺑ ﻥﺎﻤﻳﺇ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122502,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻚﻨﻣ ﺎﻳﺮﺒﻛ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122503,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻲﻬﺘﻨﻳ ﻻ ﺱﺄﻳ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122504,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻉﻮﻣﻟﺎﺑ ﺤ ﻴﺳ</nobr>",
+          "desc": "ﻦﻣ 6 ﻜﻟ 5+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[ColdBlackTear]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟﻓ ،[Sinking] ﻦﻣ +6\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking])\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122505,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻰﺳﻷﺎﺑ ﻊﺒﺸ ﻒﻴﺳ</nobr>",
+          "desc": "ﻦﻣ 6 ﻜﻟ 3+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdBlackTear] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺓﻗ) ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\nﺭﺮﺿ ﻖﻟﻓ ،[ColdBlackTear]\nﻯﺮﺧﺃ ﺓﻣ ﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺖﻫﺎﺑ ﻥﺎﻤﻳﺇ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻚﻨﻣ ﺎﻳﺮﺒﻛ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122603,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻲﻬﺘﻨﻳ ﻻ ﺱﺄﻳ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻉﻮﻣﻟﺎﺑ ﺤ ﻴﺳ</nobr>",
+          "desc": "ﻦﻣ 6 ﻜﻟ 5+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[ColdBlackTear]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟﻓ ،[Sinking] ﻦﻣ +6\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking])\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122605,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻰﺳﻷﺎﺑ ﻊﺒﺸ ﻒﻴﺳ</nobr>",
+          "desc": "ﻦﻣ 6 ﻜﻟ 3+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdBlackTear] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺓﻗ) ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\nﺭﺮﺿ ﻖﻟﻓ ،[ColdBlackTear]\nﻯﺮﺧﺃ ﺓﻣ ﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺖﻫﺎﺑ ﻥﺎﻤﻳﺇ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻚﻨﻣ ﺎﻳﺮﺒﻛ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻲﻬﺘﻨﻳ ﻻ ﺱﺄﻳ</nobr>",
+          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻉﻮﻣﻟﺎﺑ ﺤ ﻴﺳ</nobr>",
+          "desc": "ﻦﻣ 6 ﻜﻟ 5+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[ColdBlackTear]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟﻓ ،[Sinking] ﻦﻣ +6\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking])\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 122705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻰﺳﻷﺎﺑ ﻊﺒﺸ ﻒﻴﺳ</nobr>",
+          "desc": "ﻦﻣ 6 ﻜﻟ 3+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdBlackTear] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺓﻗ) ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\nﺭﺮﺿ ﻖﻟﻓ ،[ColdBlackTear]\nﻯﺮﺧﺃ ﺓﻣ ﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

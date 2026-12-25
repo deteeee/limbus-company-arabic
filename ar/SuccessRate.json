@@ -1,0 +1,52 @@
+{
+  "dataList": [
+    {
+      "id": "very-high",
+      "content": "ﻦﻤﻴﻬ"
+    },
+    {
+      "id": "high",
+      "content": "ﺢﺮ"
+    },
+    {
+      "id": "normal",
+      "content": "ﻝﺩﺎﻌﺘﻣ"
+    },
+    {
+      "id": "low",
+      "content": "ﺮﻌﺘﻣ"
+    },
+    {
+      "id": "very-low",
+      "content": "<nobr>ﻪﻨﻣ ﺱﻭﺆﻴﻣ</nobr>"
+    },
+    {
+      "id": "impossible",
+      "content": "<nobr>ﺭﺎﻴﺘﺧﻼﻟ ﻞﺑﺎﻗ ﺮﻴﻏ</nobr>"
+    },
+    {
+      "id": "event-very-high",
+      "content": "<nobr>ﺍﺟ ﺎﻋ</nobr>"
+    },
+    {
+      "id": "event-high",
+      "content": "ﺎﻋ"
+    },
+    {
+      "id": "event-normal",
+      "content": "ﻱﺩﺎﻋ"
+    },
+    {
+      "id": "event-low",
+      "content": "ﺾﻔﺨﻨﻣ"
+    },
+    {
+      "id": "event-very-low",
+      "content": "<nobr>ﺪﺟ ﺾﻔﺨﻨﻣ</nobr>"
+    },
+    {
+      "id": "event-impossible",
+      "content": "<nobr>ﺭﺎﻴﺘﺧﻼﻟ ﻞﺑﺎﻗ ﺮﻴﻏ</nobr>"
+    }
+  ]
+}

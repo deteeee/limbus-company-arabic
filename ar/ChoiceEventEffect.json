@@ -1,0 +1,468 @@
+{
+  "dataList": [
+    {
+      "id": "Empty",
+      "content": ""
+    },
+    {
+      "id": "Nothing",
+      "content": "<color=#ebcaa2>.ﺀﻲﺷ ﺙﺪﺤﻳ ﻢﻟ</color>"
+    },
+    {
+      "id": "LevelupPersonality",
+      "content": "<color=#ebcaa2>!ﺐﻧﺬﻟﺍ ﺓﻗ ﺰﻳﺰﻌﺗ :ﺙﺪﺤﻟﺍ</color>"
+    },
+    {
+      "id": "GetEgogift",
+      "content": "<color=#ebcaa2>!ﺔﺋﺍﻮﺸﻋ E.G.O ﺔﺪﻫ :ﺙﺪﺤﻟﺍ</color>"
+    },
+    {
+      "id": "GetCharacter",
+      "content": "<color=#ebcaa2>!ﺐﻧﺬ ﺪﻴﻨﺠﺗ :ﺙﺪﺤﻟﺍ</color>"
+    },
+    {
+      "id": "LevelupPersonalityOnWinBattle",
+      "content": "<color=#ebcaa2>!ﺐﻧﺬ ﺪﻴﻨﺠﺘﻟ ﺔﻣﺩﺎﻘﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ</color>"
+    },
+    {
+      "id": "GetConfirmedEgogiftOnWinBattle",
+      "content": "<color=#ebcaa2>{reward} ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻣﺩﺎﻘﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ</color>\n<color=#ebcaa2>!E.G.O ﺎﻳﺍﺪﻫ ﻦﻣ</color>"
+    },
+    {
+      "id": "StartBattle",
+      "content": "<color=#ff0000>!ﺔﻟﺎﺘﻗ ﺔﻬﺟﺍﻮ</color>"
+    },
+    {
+      "id": "StartBattle_Normal",
+      "content": "<color=#ff0000>!ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ</color>"
+    },
+    {
+      "id": "StartBattle_Danger",
+      "content": "<color=#ff0000>!ﺓﺮﻴﻄﺧ ﺔﻬﺟﺍﻮ</color>"
+    },
+    {
+      "id": "StartBattle_Abnormality",
+      "content": "<color=#ff0000>!ﺓﺰﻛﺮﻣ ﺔﻬﺟﺍﻮ</color>"
+    },
+    {
+      "id": "StartBattle_FloorBoss",
+      "content": "<color=#ff0000>!ﻖﺑﺎﻄﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ</color>"
+    },
+    {
+      "id": "RecoverHpOnly",
+      "content": "<color=#00ff9c>ﻦﻣ {amount}</color> <color=#ebcaa2>ﺩﺎﻌﺘﺳﺍ</color> <color=#ebcaa2>{targets} {conditions}</color>\n<color=#00ff9c>.ﺔﺼﻟﺍ ﻁﺎﻘﻧ</color>"
+    },
+    {
+      "id": "RecoverMpOnly",
+      "content": "<color=#80c9ff>ﻦﻣ {amount}</color> <color=#ebcaa2>ﺩﺎﻌﺘﺳﺍ</color> <color=#ebcaa2>{targets} {conditions}</color>\n<color=#80c9ff>.ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ</color>"
+    },
+    {
+      "id": "RecoverHpOnlyUntilMax",
+      "content": "<color=#00ff9c>ﻁﺎﻘﻧ ﻞﻣﺎﻛ</color> <color=#ebcaa2>ﺩﺎﻌﺘﺳﺍ</color> <color=#ebcaa2>{targets} {conditions}</color>\n<color=#00ff9c>.ﺔﺼﻟﺍ</color>"
+    },
+    {
+      "id": "RecoverMpOnlyUntilMax",
+      "content": "<color=#80c9ff>ﻁﺎﻘﻧ ﻞﻣﺎﻛ</color> <color=#ebcaa2>ﺩﺎﻌﺘﺳﺍ</color> <color=#ebcaa2>{targets} {conditions}</color>\n<color=#80c9ff>.ﻞﻘﻌﻟﺍ</color>"
+    },
+    {
+      "id": "LoseHpOnly",
+      "content": "<color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻘﻠﺗ</color> <color=#ebcaa2>{targets} {conditions}</color>\n<color=#e30000>!ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ {amount}</color>"
+    },
+    {
+      "id": "LoseMpOnly",
+      "content": "<color=#fe4b48>ﻁﺎﻘﻧ ﻦﻣ {amount}</color> <color=#ebcaa2>ﺮﺴﺧ</color> <color=#ebcaa2>{targets} {conditions}</color>\n<color=#fe4b48>!ﻞﻘﻌﻟﺍ</color>"
+    },
+    {
+      "id": "RecoverHpMpSameAmount",
+      "content": "<color=#00ff9c>ﻦﻣ {amount}</color> <color=#ebcaa2>ﺩﺎﻌﺘﺳﺍ</color> <color=#ebcaa2>{targets} {conditions}</color>\n<color=#80c9ff>.ﻞﻘﻌﻟﺍ</color>ﻭ <color=#00ff9c>ﺔﺼﻟﺍ ﻁﺎﻘﻧ</color>"
+    },
+    {
+      "id": "RecoverHpMpDifferentAmount",
+      "content": "<color=#00ff9c>ﻦﻣ {hpAmount}</color> <color=#ebcaa2>ﺩﺎﻌﺘﺳﺍ</color> <color=#ebcaa2>{targets} {conditions}</color>\n<color=#80c9ff>.ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ {mpAmount}</color>ﻭ <color=#00ff9c>ﺔﺼﻟﺍ ﻁﺎﻘﻧ</color>"
+    },
+    {
+      "id": "LoseHpMpSameAmount",
+      "content": "<color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻘﻠﺗ</color> <color=#ebcaa2>{targets} {conditions}</color>\n<color=#fe4b48>!ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ</color>ﻭ <color=#e30000>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ {amount}</color>"
+    },
+    {
+      "id": "LoseHpMpDifferentAmount",
+      "content": "<color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻘﻠﺗ</color> <color=#ebcaa2>{targets} {conditions}</color>\n<color=#fe4b48>ﻁﺎﻘﻧ ﻦﻣ {mpAmount}</color>ﻭ <color=#e30000>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ {hpAmount}</color>\n<color=#fe4b48>!ﻞﻘﻌﻟﺍ</color>"
+    },
+    {
+      "id": "GetConfirmedEgogift",
+      "content": "<color=#ebcaa2>!E.G.O ﺎﻳﺍﺪﻫ ﻦﻣ {reward} ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺗ</color>"
+    },
+    {
+      "id": "GetConfirmedStackableEgogift",
+      "content": "<color=#ebcaa2>{reward} ﻦﻣ {stack} ﻰﻠﻋ ﺖﻠﺼﺣ</color>\n<color=#ebcaa2>!(E.G.O ﺔﺪﻫ)</color>"
+    },
+    {
+      "id": "LoseConfirmedStackableEgogift",
+      "content": "<color=#ebcaa2>!(E.G.O ﺔﺪﻫ) {reward} ﻦﻣ {stack} ﺪﻘ</color>"
+    },
+    {
+      "id": "GetBuff_OnStageStart",
+      "content": "<color=#ebcaa2>ﺔﻬﺟﺍﻮﻟﺍ {target} {conditional} ﻞﺧﺪﻴﺳ</color>\n<color=#ebcaa2>.{stack} {buffName} ﻊﻣ ﺔﻴﻟﺎﺘﻟﺍ ﺔﻟﺎﺘﻘﻟﺍ</color>"
+    },
+    {
+      "id": "UnlockHiddenRoute",
+      "content": "<color=#ebcaa2>!ﺔﻄﻳﺮﺨﻟﺍ ﻰﻠﻋ ﺪﻳﺪﺟ ﺭﺎﺴﻣ ﻙﺎﻨﻫ</color>"
+    },
+    {
+      "id": "ReduceEnemyWave",
+      "content": "<color=#ebcaa2>ﻲﻓ {waveNum} ﺭﺍﺪﻘﻤﺑ ﺀﺍﺪﻋﻷﺍ ﺕﺎﺟﻮﻣ ﺩﺪﻋ ﺾﻔﺨﻧﺍ</color>\n<color=#ebcaa2>ﺔﻴﻟﺎﺘﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ</color>"
+    },
+    {
+      "id": "DestroyEgogift",
+      "content": "<color=#e30000>!ﺕﺮ</color> <color=#ebcaa2>(E.G.O ﺔﺪﻫ) {reward}</color>"
+    },
+    {
+      "id": "Choice_90103301",
+      "content": "<color=#ebcaa2>ﺔﻛﺮﻌﻤﻟﺍ ﻩﺬﻬﻟ</color> <color=#f8c200>1+ ﺔﻋﺮﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901001",
+      "content": "ﻻ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻰﻠﺘﻳ <color=#ebcaa2>،ﻝﺎﺘﻘﻟﺍ ﺔﻠﺣﺮﻣ ﺔﻳﺍﺪﺑ ﻲﻓ</color>\n<color=#e30000>ﻦﻣ 5 ﻩﺭﺪﻗ</color> <color=#ebcaa2>ﺍﺮﺿ</color> <color=#a0392b>ﺐﻀﻐﻟﺍ ﺔﻠﺼﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> ﻥﻮﻜﻠﻤﻳ\n<color=#e30000>ﺐﻀﻐﻟﺍ ﺭﺮﺿ</color>"
+    },
+    {
+      "id": "Choice_901007",
+      "content": "<color=#80c9ff>ﻦﻣ 10</color>ﻭ <color=#00ff9c>ﺔﺼﻟﺍ ﻦﻣ 10</color> </color>ﺪﻌﺘﺳﺍ</color=#ebcaa2> <color=#ebcaa2>،ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ</color>\n(ﺭﺍﻭﺩﺃ 3 ﻰﻟﺇ ﻞﺼﺗ ﺓﻟ) <color=#80c9ff>ﻞﻘﻌﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901009",
+      "content": "<color=#ebcaa2>ﺔﻠﺣﺮﻣ ﺔﻳﺍﺪﺑ ﻲﻓ </color> <color=#e30000>1- :ﺓﺭﺎﻬﻤﻠﻟ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ</color>\n<color=#ebcaa2>.ﻝﺎﺘﻘﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901010",
+      "content": "<color=#ebcaa2>ﺕﺍﺪﺣﻮﻟﺍ ﺢﺮﺘﺗ</color> <color=#ebcaa2>،ﺔﻴﻟﺎﺘﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ</color>\n<color=#bb521f>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺔﻔﻴﻠﺤﻟﺍ</color>\n<color=#ebcaa2>.</color> <color=#bb521f>ﺓﻮﻬﺸﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901019",
+      "content": "<color=#ebcaa2>.ﻝﺎﺘﻘﻟﺍ ﺔﻠﺣﺮﻣ ﺔﻳﺍﺪﺑ ﻲﻓ </color> <color=#e30000>2- :ﺔﻋﺮﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90103402",
+      "content": "<color=#ebcaa2>ﺔﻛﺮﻌﻤﻟﺍ ﻩﺬﻬﻟ </color> <color=#f8c200> 2+ ﺔﻋﺮﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_1030301",
+      "content": "<color=#ebcaa2>ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﺗ ،ﺔﻴﻟﺎﺘﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ</color>\n<color=#f8c200>.ﻡﻮﺠﻬﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 3</color> <color=#ebcaa2>ﻰﻠﻋ</color> <color=#ebcaa2>ﺔﻔﻴﻠﺤﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_1030501",
+      "content": "<color=#ff0000>!ﺔﻟﺎﺘﻗ ﺔﻬﺟﺍﻮ</color>\n<color=#e30000>ﺓﻗ ﺽﺎﻔﺨﻧﺍ ﻦﻣ 5</color> <color=#ebcaa2>ـﺑ ﻥﻭﺮﺄﺘﻳ</color> <color=#ebcaa2>ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ</color>\n<color=#e30000>!ﻡﻮﺠﻬﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_1031001",
+      "content": "<color=#ebcaa2>ﻲﻓ</color> <color=#e30000>ﺭﺮﻀﻟﺍ ﺽﺎﻔﺨﻧﺍ ﻦﻣ 3</color> <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>ﺭﺎﺘﺨﻟﺍ ﺐﻧﺬﻟﺍ</color>\n<color=#ebcaa2>.ﻦﻴﺘﻣﺩﺎﻘﻟﺍ ﻦﻴﺘﻛﺮﻌﻤﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90100201",
+      "content": "<color=#e30000>ﺭﺮﺿ ﻦﻣ 12</color> <color=#ebcaa2>ﺭﺎﺒﺘﺧﻻﺍ ﻲﻓ ﻖﻔﺧﺃ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ ﻰﻠﺘﻳ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ 8</color> <color=#ebcaa2>ﻭ</color> <color=#e30000>ﺔﺼﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90100502",
+      "content": "<color=#e30000>ﺭﺮﺿ ﻦﻣ 15</color> <color=#ebcaa2>ﺭﺎﺒﺘﺧﻻﺍ ﻲﻓ ﻖﻔﺧﺃ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ ﻰﻠﺘﻳ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ 12</color> <color=#ebcaa2>ﻭ</color> <color=#e30000>ﺔﺼﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90101001",
+      "content": "<color=#bb521f>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 10</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#bb521f>ﺓﻮﻬﺸﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90101101",
+      "content": "<color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﻳ ﺭﺎﺒﺘﺧﻻﺍ ﻲﻓ ﻞﺸﻓ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 15</color>"
+    },
+    {
+      "id": "Choice_90101701",
+      "content": "<color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﻳ ﺭﺎﺒﺘﺧﻻﺍ ﻲﻓ ﺢﺠﻧ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 5</color>"
+    },
+    {
+      "id": "Choice_90101702",
+      "content": "<color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﻳ ﺭﺎﺒﺘﺧﻻﺍ ﻲﻓ ﻞﺸﻓ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 25</color>"
+    },
+    {
+      "id": "Choice_90101801",
+      "content": "<color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﻳ ﺭﺎﺒﺘﺧﻻﺍ ﻲﻓ ﻞﺸﻓ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 12</color>"
+    },
+    {
+      "id": "Choice_90101901",
+      "content": "<color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﻳ ﺭﺎﺒﺘﺧﻻﺍ ﻲﻓ ﻞﺸﻓ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 10</color>"
+    },
+    {
+      "id": "Choice_90102001",
+      "content": "<color=#61822b>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 5</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#61822b>ﺔﻫﺍﺮﺸﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90102002",
+      "content": "<color=#61822b>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 10</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#61822b>ﺔﻫﺍﺮﺸﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90102201",
+      "content": "<color=#306471>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 13</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#306471>ﺔﺑﺂﻜﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90103302",
+      "content": "<color=#7d4e94>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#fe4b48>15</color> <color=#ebcaa2>ﻭ</color> <color=#e30000>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 15</color> <color=#fe4b48>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#7d4e94>ﺪﺴﺤﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ</color>"
+    },
+    {
+      "id": "Choice_90100101",
+      "content": "<color=#a0392b>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 16</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#a0392b>ﺐﻀﻐﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901004",
+      "content": "<color=#a0392b>ﺐﻀﻐﻟﺍ ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#f8c200>.ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 15</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color>"
+    },
+    {
+      "id": "Choice_90100701",
+      "content": "<color=#bb521f>ﺓﻮﻬﺸﻟﺍ ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#80c9ff>.ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ</color> </color>ﺪﻴﻌﺘﺴﺗ</color=#ebcaa2>"
+    },
+    {
+      "id": "Choice_901008",
+      "content": "<color=#bb521f>ﺓﻮﻬﺸﻟﺍ ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#f8c200>.ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 10</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color>"
+    },
+    {
+      "id": "Choice_90100901",
+      "content": "<color=#bb521f>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 20</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#bb521f>ﺓﻮﻬﺸﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901014",
+      "content": "<color=#e48801>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 20</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#e48801>ﻞﺴﻜﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90101401",
+      "content": "<color=#e48801>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#fe4b48>12</color> <color=#ebcaa2>ﻭ</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 12</color> <color=#fe4b48>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#e48801>ﻞﺴﻜﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ</color>"
+    },
+    {
+      "id": "Choice_90101601",
+      "content": "<color=#61822b>ﺔﻫﺍﺮﺸﻟﺍ ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#80c9ff>.ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ</color> </color>ﺪﻴﻌﺘﺴﺗ</color=#ebcaa2>"
+    },
+    {
+      "id": "Choice_901018",
+      "content": "<color=#a0392b>ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﺓﺪﺣﺍﻭ ﺔﺋﺍﻮﺸﻋ ﺔﻮ</color>\n<color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 10</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#a0392b>ﺐﻀﻐﻟﺍ ﻖﻓﺍﻮﺗ</color>\n<color=#ebcaa2>!</color>"
+    },
+    {
+      "id": "Choice_901021",
+      "content": "<color=#306471>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 10</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#306471>ﺔﺑﺂﻜﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901023",
+      "content": "<color=#306471>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 9</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#306471>ﺔﺑﺂﻜﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90102301",
+      "content": "<color=#306471>ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﺓﺪﺣﺍﻭ ﺔﺋﺍﻮﺸﻋ ﺔﻮ</color>\n<color=#fe4b48>ﻁﺎﻘﻧ ﻦﻣ 10</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#306471>ﺔﺑﺂﻜﻟﺍ ﻖﻓﺍﻮﺗ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901024",
+      "content": "<color=#306471>ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍﻭ ﻞﻘﻋ ﻰﻧﺩﺃ ﺕﺍﺫ ﺔﻮﻟﺍ</color>\n<color=#f8c200>.ﺎﻬﺘﺻ ﻁﺎﻘﻧ</color> </color>ﻞﻣﺎﻛ ﺪﻴﻌﺘﺴﺗ</color=#ebcaa2> <color=#306471>ﺔﺑﺂﻜﻟﺍ ﻖﻓﺍﻮﺗ</color>"
+    },
+    {
+      "id": "Choice_901025",
+      "content": "<color=#306471>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 20</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#306471>ﺔﺑﺂﻜﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90102501",
+      "content": "<color=#306471>ﺔﺑﺂﻜﻟﺍ ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#f8c200>.ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 20</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color>"
+    },
+    {
+      "id": "Choice_901026",
+      "content": "<color=#185188>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 10</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#185188>ﺀﺎﻳﺮﺒﻜﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90102601",
+      "content": "<color=#185188>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#f8c200>.ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 10</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color> <color=#185188>ﺀﺎﻳﺮﺒﻜﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901027",
+      "content": "<color=#185188>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 25</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#185188>ﺀﺎﻳﺮﺒﻜﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90102701",
+      "content": "<color=#185188>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 25</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#185188>ﺀﺎﻳﺮﺒﻜﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901028",
+      "content": "<color=#185188>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 5</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#185188>ﺀﺎﻳﺮﺒﻜﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90102801",
+      "content": "<color=#185188>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#f8c200>.ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 15</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color> <color=#185188>ﺀﺎﻳﺮﺒﻜﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901032",
+      "content": "<color=#7d4e94>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 20</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#7d4e94>ﺪﺴﺤﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_901034",
+      "content": "<color=#7d4e94>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#fe4b48>15</color> <color=#ebcaa2>ﻭ</color> <color=#e30000>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 15</color> <color=#fe4b48>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#7d4e94>ﺪﺴﺤﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﻁﺎﻘﻧ ﻦﻣ</color>"
+    },
+    {
+      "id": "Choice_901035",
+      "content": "<color=#7d4e94>ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 12</color> <color=#ebcaa2>ﻩﺭﺪﻗ ﺍﺮﺿ ﻰﻠﺘﺗ</color> <color=#7d4e94>ﺪﺴﺤﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_90103501",
+      "content": "<color=#7d4e94>ﺪﺴﺤﻟﺍ ﻖﻓﺍﻮﺗ ﻦﻣ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ</color> <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#f8c200>.ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ 15</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color>"
+    },
+    {
+      "id": "Choice_1040301",
+      "content": "<color=#ebcaa2>ﺭﻭﺩ ﺓﻟ</color> <color=#e30000>ﻕﻤﺘﻟﺍ ﻦﻣ 10</color> <color=#ebcaa2>ﻪﻳﺪﻟ</color> <color=#ebcaa2>ﺭﺎﺘﺨﻟﺍ ﺐﻧﺬﻟﺍ</color>\n<color=#ebcaa2>.ﺔﻣﺩﺎﻘﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺪﺣﺍﻭ</color>"
+    },
+    {
+      "id": "MirrorDungeonAcquireCost",
+      "content": "<color=#ebcaa2>ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ {amount} ﺏﺎﺴﺘﻛﺍ</color>"
+    },
+    {
+      "id": "MirrorDungeonLossCost",
+      "content": "<color=#ebcaa2>ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ {amount} ﺓﺭﺎﺴﺧ</color>"
+    },
+    {
+      "id": "Choice_90104001",
+      "content": "<color=#ebcaa2>ﻦﻣ</color> <color=#f8c200>E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 2+</color> <color=#ebcaa2>ـﺑ ﺔﻴﻟﺎﺘﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﺃﺪﺑﺍ</color>\n<color=#ebcaa2>ﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "Choice_9010400101",
+      "content": "<color=#f8c200>ﺓﺭﺎﻬﻤﻠﻟ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ</color> <color=#ebcaa2>ﻥﻮﻜﻠﺘﻤﻳ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>\n<color=#ebcaa2>ﺔﻣﺩﺎﻘﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ</color> <color=#f8c200>2+</color>"
+    },
+    {
+      "id": "Choice_90104002",
+      "content": "<color=#ebcaa2>ﻲﻓ</color> <color=#f8c200>1+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ</color> <color=#ebcaa2>ﻥﻮﻜﻠﺘﻤﻳ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>\n<color=#ebcaa2>ﺔﻣﺩﺎﻘﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ</color>"
+    },
+    {
+      "id": "ChangeEventIllust",
+      "content": ""
+    },
+    {
+      "id": "Choice_90105801",
+      "content": ".ﻦﻴﻳﻮﺘﺴﻣ ﻰﻠﻋ ﻞﺼﺤﺗ ﺓﺭﻮﺸﻨﻟﺍ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ"
+    },
+    {
+      "id": "Choice_90106802",
+      "content": ".ﺕﺎﻳﻮﺘﺴ 3 ﻰﻠﻋ ﻞﺼﺤﺗ ﺓﺭﻮﺸﻨﻟﺍ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ"
+    },
+    {
+      "id": "Choice_90107402",
+      "content": ".ﻦﻴﻳﻮﺘﺴﻣ ﻰﻠﻋ ﻞﺼﺤﺗ ﺓﺭﻮﺸﻨﻟﺍ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ"
+    },
+    {
+      "id": "Choice_90109101",
+      "content": ".ﻦﻴﻳﻮﺘﺴﻣ ﻰﻠﻋ ﻞﺼﺤﺗ ﺓﺭﻮﺸﻨﻟﺍ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ"
+    },
+    {
+      "id": "Choice_90200502",
+      "content": "<color=#e30000>ﺭﺮﺿ ﻦﻣ 15</color> <color=#ebcaa2>ﺭﺎﺒﺘﺧﻻﺍ ﻲﻓ ﻖﻔﺧﺃ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ ﻰﻠﺘﻳ</color>\n<color=#ebcaa2>!</color> <color=#fe4b48>ﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ 12</color> <color=#ebcaa2>ﻭ</color> <color=#e30000>ﺔﺼﻟﺍ</color>"
+    },
+    {
+      "id": "Choice_LoseBattle",
+      "content": "<color=#ff0000>ﺔﻤﻳﺰﻬﻟﺍ ﺪﻨﻋ ﺕﺂﻓﺎﻜ ﻻ</color>"
+    },
+    {
+      "id": "Choice_EGO901001",
+      "content": "ﻢﻠﺣ“ :E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺓﺪﻘ ﺓﺮﻫﺯ“ﻭ ”ﺓﺮﻳﺸﻟﺍ ﺔﺷﺍﺮﻔﻟﺍ"
+    },
+    {
+      "id": "Choice_EGO901002",
+      "content": "E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺔﺒﻫﺮﻟﺍ“ﻭ ”ﻑﺍﺮﺤﻧﻻﺍ“"
+    },
+    {
+      "id": "Choice_EGO901009",
+      "content": "ﺐﻏﺯ“ :E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺐﺋﺍﺫ ﻦﻴﻓﺍﺭﺎﺑ“ﻭ ”ﻱﺭﺎﻧ"
+    },
+    {
+      "id": "Choice_EGO901010",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺔﻤﻈﻌﻟﺍ“ﻭ ”ﺔﻴﻣﺍﺩ ﺓﺍﺩﺃ“"
+    },
+    {
+      "id": "Choice_EGO901011",
+      "content": "ﺮﻄﻣ“ :E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺔﻗﻤ ﺔﻈﻣ“ﻭ ”ﺲﻤﺸﻣ"
+    },
+    {
+      "id": "Choice_EGO901013",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n.”ﺔﻤﻳﺪﻗ ﺔﺒﺸﺧ ﺔﻴﻣ“ﻭ ”ﺬﻳﻭﺎﻌﺘﻟﺍ ﺔﻣﺰ“"
+    },
+    {
+      "id": "Choice_EGO901014",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n.”ﺕﻮﺒﻜﻤﻟﺍ ﺐﻀﻐﻟﺍ ﻢﻟﺃ“ﻭ ”ﺔﺋﺪﺻ ﺔﺭﺎﻛﺬﺗ ﺔﻠﻤ“"
+    },
+    {
+      "id": "Choice_EGO901016",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺔﻀﻣﺎﺤﻟﺍ ﺮﻤﺨﻟﺍ ﺔﺤﺋﺍﺭ“ﻭ ”ﺀﺍﺮﻀﺨﻟﺍ ﺡﻭﺮﻟﺍ“"
+    },
+    {
+      "id": "Choice_EGO901018",
+      "content": "ﺝﺎﺗ“ E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺔﺣﺍﺮﺘﺳﺍ“ﻭ ”ﺩﻭﺭﻮﻟﺍ"
+    },
+    {
+      "id": "Choice_EGO901019",
+      "content": "ﻞﺣﻭ“ :E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﻱﻮﻴﺤﻟﺍ ﻟﺍ ﺓﺭﻭﺭﺎﻗ“ﻭ ”ﺝﺰﻟ"
+    },
+    {
+      "id": "Choice_EGO901020",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺔﻜﺑﺎﺸﺘ ﺔﻣﺰ“ﻭ ”ﺾﻴﺑﻷﺍ ﻦﻄﻘﻟﺍ“"
+    },
+    {
+      "id": "Choice_EGO901021",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺔﻳﺭﻭﺪﻟﺍ ﺡﺎﺒﺼﻣ“ﻭ ”ﺀﺎﻗﺭﺰﻟﺍ ﻮﺒﻳﺯ ﺔﻋﻭ“"
+    },
+    {
+      "id": "Choice_EGO901024",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺎﺳ ﺪﻠﺟ“ﻭ ”ﺔﺒﺋﺍﺫ ﺔﻠﻘ“"
+    },
+    {
+      "id": "Choice_EGO901031",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n.”ﺔﻋﺎﺴﻟﺍ ﺾﺑﺎﻧ“ﻭ ”ﻲﺴﻜﻴﻧ ﻑﺍﺮﺤﻧﺍ“"
+    },
+    {
+      "id": "Choice_EGO901033",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n.”ﻑﻮﺸﻜﻣ ﻥﺎﻔﺟﺭ ﻞﻳﺰﻣ“ﻭ ”ﺔﺳﺎﻴﻗ ﺔﻳﺭﺎﻄﺑ“"
+    },
+    {
+      "id": "Choice_EGO901034",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”UPS ﻡﺎﻈﻧ“ﻭ ”ﺔﻘﻴﻗﺩ ﺔﻘﻄﻨﻣ ﺓﺮﺋﺍﺩ“"
+    },
+    {
+      "id": "Choice_EGO901056",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺔﻳﺩﻣﺰﻟﺍ ﺩﺎﻤﻏﻷﺍ“ﻭ ”ﻕﺍﺭﻭﻷﺍ ﻲﻋﺎﺑﺭ ﻢﻴﺳﺮﺑ“"
+    },
+    {
+      "id": "Choice_EGO901059",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺔﻘﻴﺘﻌﻟﺍ ﺓﺮﺠﺸﻟﺍ ﻙ“ﻭ ”ﺀﺎﺘﺸﻟﺍ ﻒﺼﺘﻨ ﺱﻮﺑﺎﻛ“"
+    },
+    {
+      "id": "Choice_EGO901073",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺖﻨﺳﺭﻮﻠﻔﻟﺍ ﺡﺎﺒﺼﻣ“ﻭ ”ﻦﻴﻓﺭﻭﺪﻧﻹﺍ ﺓﻋ“"
+    },
+    {
+      "id": "Choice_EGO971029",
+      "content": ":E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\nﺰﺟﺎﺣ ﺔﻳﺭﺎﻄﺑ“ﻭ ”E ﺯﺍﺮﻄﻟﺍ ﻦﻣ ﺩﺎﻌﺑﻷﺍ ﺮﺠﻨﺧ“\n”ﺔﻟﻮﻤﺤﻣ"
+    },
+    {
+      "id": "GetImmediateConfirmedEgogifts",
+      "content": "<color=#ebcaa2>!E.G.O ﺎﻳﺍﺪﻫ ﻦﻣ {reward} ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺗ</color>"
+    },
+    {
+      "id": "Choice_EGO901101",
+      "content": "E.G.O ﺔﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺮﺼﻣ ﻝﻮﺒﻴﻠﻴﺗ“"
+    },
+    {
+      "id": "Choice_EGO901104",
+      "content": "ﺲﻴﻛ“ E.G.O ﺔﺪﻬﺑ ﺯﻮﻔﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﻕﻤ ﻡﺩ"
+    },
+    {
+      "id": "Choice_EGO971054",
+      "content": "ﻥﺍﺰﺧ“ E.G.O ﺔﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ\n”ﺾﺨﻀﺨﻳ ﺩﻮﻗﻭ"
+    },
+    {
+      "id": "LoseMpOnlyUntilMin",
+      "content": "<color=#fe4b48>ـﻟ ﻰﻧﺩﻷﺍ ﺤﻟﺍ ﻰﻟﺇ (SP) ﻞﻘﻌﻟﺍ</color> <color=#ebcaa2>ﺾﻔﺧﺍ</color>\n<color=#ebcaa2>{conditions}{targets}</color>"
+    },
+    {
+      "id": "ReviveOutOfBattleAndRecoverHpAll",
+      "content": "ﺐﻧﺬ ﻛ <color=#ebcaa2>ﻒﺷﺍ</color>ﻭ ﻰﺗﻮﻤﻟﺍ ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ ﺣﺃ\n<color=#00ff9c>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻰﺼﻗﺃ ﻰﺣ</color> ﺎﻧ"
+    },
+    {
+      "id": "RecoverRatioHpOnly",
+      "content": "<color=#00ff9c>ﻦﻣ %{amount}</color> <color=#ebcaa2>ﺩﺎﻌﺘﺳﺍ</color> <color=#ebcaa2>{targets} {conditions}</color>\n<color=#00ff9c>.ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻰﺼﻗﺃ</color>"
+    }
+  ]
+}

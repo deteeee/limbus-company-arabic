@@ -1,0 +1,556 @@
+{
+  "dataList": [
+    {
+      "id": 9011001,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻒﻴﻨﻋ ﻊﻄﻗ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011002,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺰﺮﻣ ﺔﺑﺮﺿ</nobr>",
+          "desc": "ﻦﻣ +7 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [SlashDamageUp]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "،[Laceration] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n%50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011003,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻲﺳﺪﻋ ﺮﺛﺎﻨﺗ</nobr>",
+          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [SlashResultUp]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "،[Laceration] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "،[Laceration] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "،[Laceration] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n%40+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011004,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺔﻏﻭﺍﺮ",
+          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedEvade]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [SlashDamageUp]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺤﺳﺎﻛ ﺔﺑﺮﺿ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺷ",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "،[Laceration] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺎﺣ ﻊﻄﻗ</nobr>",
+          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [SlashDamageUp]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "،[Laceration] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "،[Laceration] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "،[Laceration] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺔﻏﻭﺍﺮ",
+          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedEvade]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [SlashDamageUp]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻄﺑﺎﻫ ﺔﺑﺮﺿ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺱﻮﻜﻌﻣ ﻊﻄﻗ</nobr>",
+          "desc": "[Paralysis] ﻦﻣ 1 ﻖﻟ [WinDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺰﺮﻣ ﺔﺑﺮﺿ</nobr>",
+          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Protection]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻉﺎﻓﺩ",
+          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Protection]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺬﻓﺎﻧ ﻊﻄﻗ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺎﺣ ﺔﺑﺮﺿ</nobr>",
+          "desc": "ﻦﻣ +7 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Protection]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺰﺮﻣ ﺔﺑﺮﺿ</nobr>",
+          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Protection]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Protection]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻉﺎﻓﺩ",
+          "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Protection]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9101301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻈﻟﺍ ﺔﺑﺎﺤﺳ</nobr>",
+          "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،[Laceration]\n%10+ ﺔﺒﺴﻨﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 1+ﻭ [Laceration]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 1+ﻭ [Laceration]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9101302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻒﻴﻈﻨﺘﻟﺍ",
+          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻓ [SlashTakeDamageUp]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻓ [SlashTakeDamageUp]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9101303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻲﺳﺪﻋ ﻊﻄﻗ</nobr>",
+          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 8 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9101304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻊﻃﺎﻗ ﺣ</nobr>",
+          "desc": "ﻦﻣ 2 ﺢﻨﻣﺍ [StartBattle]\nﻦﻤﺑ ،ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺠﻟ [SlashDamageUp]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻢﻬﻴﻓ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[SlashResultUp]",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9101305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺀﺎﻤﺴﻟﺍ ﻲﻠﺠ ﺔﺑﺮﺿ</nobr>",
+          "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [StartBattle]\nﻥﺯﻭ ،[Laceration] ﻦﻣ +10 ﻲﺴﻴﺋﺮﻟﺍ\n1+ ﻡﻮﺠﻬﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻧﺎﻛ ﺍﺫﺇ [StartBattle]\nﺍﺬﻫ ﻲﻓ ﺔﻣﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ +5 ﻡﺪﺨﺘﺴﺘﺳ\n5+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،ﺭﻭﺪﻟﺍ\n10 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ [WinDuel]\nﻞﻘﻌﻟﺍ ﻦﻣ\nﻦﻣ +7 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،[Laceration]\n%30+ ﺔﺒﺴﻨﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ +7 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،[Laceration]\n%50+ ﺔﺒﺴﻨﺑ"
+                },
+                {
+                  "desc": "ﻦﻣ 10+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9101306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻔﻠﺨﻟﺍ ﺔﻗﺯﻷﺍ ﻦﻴﻧﺍﻮﻗ</nobr>",
+          "desc": "ﺓﺪﺣﺍﻭ ﺔﻓﺎﺿﺇ ﺔﻠﻤ ﻒﺿﺃ [WhenUse]\nﺤﺑ) ﺓﺎﻴﺤﻟﺍ ﺪﻴﻗ ﻰﻠﻋ ﺮﺧﺁ ﻒﻴﻠﺣ ﻜﻟ\n(3 ﻰﺼﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "20 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ [EnemyKill]\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

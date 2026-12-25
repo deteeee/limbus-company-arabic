@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": 40000201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺮﻐﺜﻟﺍ ﺔﻨﻌﻃ</nobr>",
+          "desc": "+3 ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺓﻘﻟﺍ ،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﺍﻮﻧﺃ\n1+ ﺔﺳﺎﺳﻷﺍ\nﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]\nﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnDirectAttack]\n[Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺔﺟﺮﺤﻟﺍ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40000202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻦﻴﻠﺼﻨﻟﺎﺑ ﻝﺍﺪﺒﺘﺳﻻﺍ ﺔﻨﻌﻃ</nobr>",
+          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Protection]\n+3 ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﺍﻮﻧﺃ\n1+ ﺔﻠﻤﻟﺍ\nﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺔﺟﺮﺤﻟﺍ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 50%+"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40000203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺪﻧﺎﺴﻣ ﺔﺑﺮﺿ</nobr>",
+          "desc": "+3 ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﺍﻮﻧﺃ\n1+ ﺔﻠﻤﻟﺍ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]\nﺓﺷ ﻦﻣ 6 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "2 ﻖﻟ [CriticalOnSucceedAttack]\n[Burst] ﻦﻣ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<nobr>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﺿ 100%+</nobr>"
+                },
+                {
+                  "desc": "5 ﻖﻟ [CriticalOnSucceedAttack]\n[Burst] ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40000204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻉﺎﻓﺩ",
+          "desc": "[CanDuelGuard]\nﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ 1 ﻝﺃ [StartBattle]\nﺔﻘﻄﻤﻟﺍ ﺔﻟﺍﺯﻺﻟ ﺔﻠﺑﺎﻘﻟﺍ ﺔﺒﻠﺴﻟﺍ\nﺎﺋﺍﻮﺸﻋ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\nﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺪﻌﺘﺳﺍ [StartBattle]\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[ProtectStance]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

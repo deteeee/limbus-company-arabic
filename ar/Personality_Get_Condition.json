@@ -1,0 +1,1508 @@
+{
+  "dataList": [
+    {
+      "id": "10102_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ 6"
+    },
+    {
+      "id": "10102_getCondition_gacksung",
+      "content": "ﻲﻳ 6 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻎﻧﺎﺳ"
+    },
+    {
+      "id": "10103_getCondition_normal",
+      "content": "ﻎﻧﺎﺳ ﻲﻳ ﻮﺴﻟﺎﺳ ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10103_getCondition_gacksung",
+      "content": "ﻰﺣ ﻎﻧﺎﺳ ﻲﻳ ﻮﺴﻟﺎﺳ ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10202_getCondition_normal",
+      "content": "ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺖﺳﻭﺎﻓ L2"
+    },
+    {
+      "id": "10202_getCondition_gacksung",
+      "content": "ﺖﺳﻭﺎﻓ L2 ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10203_getCondition_normal",
+      "content": "ﺖﺳﻭﺎﻓ ﻲﻣﻮﺗﻮﺑﻮﻟ ﺔﻛﺮﺷ ﺔﻘﺑ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10203_getCondition_gacksung",
+      "content": "ﻰﺣ ﺖﺳﻭﺎﻓ ﻲﻣﻮﺗﻮﺑﻮﻟ ﺔﻛﺮﺷ ﺔﻘﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10302_getCondition_normal",
+      "content": "L3 ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ"
+    },
+    {
+      "id": "10302_getCondition_gacksung",
+      "content": "ﻥﻭﺩ L3 ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻲﺗﻮﺨﻴﻛ"
+    },
+    {
+      "id": "10303_getCondition_normal",
+      "content": "ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻲﺷ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ 5 ﻲﺑﻮﻨﺠﻟﺍ"
+    },
+    {
+      "id": "10303_getCondition_gacksung",
+      "content": "5 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻲﺷ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ"
+    },
+    {
+      "id": "10402_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺷﻮﻳﺭ 6"
+    },
+    {
+      "id": "10402_getCondition_gacksung",
+      "content": "6 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺷﻮﻳﺭ"
+    },
+    {
+      "id": "10403_getCondition_normal",
+      "content": "ﺓﺮﻴﺸﻋ ﻮﺷﺎﻛﺍﻭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺷﻮﻳﺭ ﻮﻣﻮﻛﻭﺭﻮﻛ"
+    },
+    {
+      "id": "10403_getCondition_gacksung",
+      "content": "ﻮﺷﻮﻳﺭ ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ ﻮﺷﺎﻛﺍﻭ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10502_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺳﺮﻴﻣ 6"
+    },
+    {
+      "id": "10502_getCondition_gacksung",
+      "content": "6 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺳﺮﻴﻣ"
+    },
+    {
+      "id": "10503_getCondition_normal",
+      "content": "ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺳﺮﻴﻣ L2"
+    },
+    {
+      "id": "10503_getCondition_gacksung",
+      "content": "ﻮﺳﺮﻴﻣ L2 ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10602_getCondition_normal",
+      "content": "ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ ﻮﺷﺎﻛﺍﻭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10602_getCondition_gacksung",
+      "content": "ﻮﻟ ﻎﻧﻮﻫ ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ ﻮﺷﺎﻛﺍﻭ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10603_getCondition_normal",
+      "content": "ﻎﻧﺎﺘﻐﻨﻴﺗ ﺔﺑﺎﺼﻋ ﻢﻴﻋﺯ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10603_getCondition_gacksung",
+      "content": "ﻮﻟ ﻎﻧﻮﻫ ﻎﻧﺎﺘﻐﻨﻴﺗ ﺔﺑﺎﺼﻋ ﻢﻴﻋﺯ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10702_getCondition_normal",
+      "content": "5 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻲﺷ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10702_getCondition_gacksung",
+      "content": "5 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻲﺷ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10703_getCondition_normal",
+      "content": "R ﺔﻛﺮﺸﻟ ﻊﺑﺍﺮﻟﺍ ﻊﻴﻄﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ ﺐﻧﺭﻷﺍ"
+    },
+    {
+      "id": "10703_getCondition_gacksung",
+      "content": "ﺐﻧﺭﻷﺍ R ﺔﻛﺮﺸﻟ ﻊﺑﺍﺮﻟﺍ ﻊﻴﻄﻘﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10802_getCondition_normal",
+      "content": "R ﺔﻛﺮﺸﻟ ﻊﺑﺍﺮﻟﺍ ﻊﻴﻄﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻞﻴﻋﺎﻤﺳﺇ ﺔﺮﻟﺍ"
+    },
+    {
+      "id": "10802_getCondition_gacksung",
+      "content": "ﺔﺮﻟﺍ R ﺔﻛﺮﺸﻟ ﻊﺑﺍﺮﻟﺍ ﻊﻴﻄﻘﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10803_getCondition_normal",
+      "content": "5 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻲﺷ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10803_getCondition_gacksung",
+      "content": "5 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻲﺷ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10804_getCondition_normal",
+      "content": "ﻞﻴﻋﺎﻤﺳﺇ ﺮﻳﺪﻟﺍ ﺪﻋﺎﺴ LCCB ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10804_getCondition_gacksung",
+      "content": "ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ ﺮﻳﺪﻟﺍ ﺪﻋﺎﺴ LCCB ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10902_getCondition_normal",
+      "content": "ﺓﺮﻴﺸﻋ ﻮﺷﺎﻛﺍﻭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ ﻮﻣﻮﻛﻭﺭﻮﻛ"
+    },
+    {
+      "id": "10902_getCondition_gacksung",
+      "content": "ﻥﻮﻳﺩﻭﺭ ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ ﻮﺷﺎﻛﺍﻭ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10903_getCondition_normal",
+      "content": "ﺎﻳﺩﻭﺭ ﺮﻳﺪﻟﺍ ﺪﻋﺎﺴ LCCB ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10903_getCondition_gacksung",
+      "content": "ﻰﺣ ﺎﻳﺩﻭﺭ ﺮﻳﺪﻟﺍ ﺪﻋﺎﺴ LCCB ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11002_getCondition_normal",
+      "content": "ﺮﻴﻠﻜﻨﺳ ﻮﺴﻟﺎﺳ ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11002_getCondition_gacksung",
+      "content": "ﻰﺣ ﺮﻴﻠﻜﻨﺳ ﻮﺴﻟﺎﺳ ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11003_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﻴﻠﻜﻨﺳ 6"
+    },
+    {
+      "id": "11003_getCondition_gacksung",
+      "content": "6 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺮﻴﻠﻜﻨﺳ"
+    },
+    {
+      "id": "11004_getCondition_normal",
+      "content": "ﺱﻮﻟ ﻱﺩ ﻲﻔﻴﺧ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﻴﻠﻜﻨﺳ ﺲﻴﺸﺗﺎﻳﺭﺎﻣ"
+    },
+    {
+      "id": "11004_getCondition_gacksung",
+      "content": "ﺮﻴﻠﻜﻨﺳ ﺲﻴﺸﺗﺎﻳﺭﺎﻣ ﺱﻮﻟ ﻱﺩ ﻲﻔﻴﺧ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "11102_getCondition_normal",
+      "content": "ﺲﻴﺗﻭﺃ ﻮﺴﻟﺎﺳ ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11102_getCondition_gacksung",
+      "content": "ﻰﺣ ﺲﻴﺗﻭﺃ ﻮﺴﻟﺎﺳ ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11103_getCondition_normal",
+      "content": "ﺮﻳﺪﻟﺍ G ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺲﻴﺗﻭﺃ ﻰﻠﻋﻷﺍ"
+    },
+    {
+      "id": "11103_getCondition_gacksung",
+      "content": "ﺲﻴﺗﻭﺃ ﻰﻠﻋﻷﺍ ﺮﻳﺪﻟﺍ G ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "11202_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻮﻐﻳﺮﻏ 6"
+    },
+    {
+      "id": "11202_getCondition_gacksung",
+      "content": "6 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺭﻮﻐﻳﺮﻏ"
+    },
+    {
+      "id": "11203_getCondition_normal",
+      "content": "ﺮﻳﺪﻟﺍ G ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻮﻐﻳﺮﻏ ﻒﻳﺮﻌﻟﺍ"
+    },
+    {
+      "id": "11203_getCondition_gacksung",
+      "content": "ﺭﻮﻐﻳﺮﻏ ﻒﻳﺮﻌﻟﺍ ﺮﻳﺪﻟﺍ G ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10504_getCondition_normal",
+      "content": "<nobr>ﻮﺳﺮﻴﻣ ﺮﻣﺎﻬﺳﻭﺮﻏ N ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+    },
+    {
+      "id": "10504_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﺳﺮﻴﻣ ﺮﻣﺎﻬﺳﻭﺮﻏ N ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10904_getCondition_normal",
+      "content": "ﻥﻮﻳﺩﻭﺭ ﺮﻣﺎﻬﻠﺘﻴﻣ N ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10904_getCondition_gacksung",
+      "content": "ﻰﺣ ﻥﻮﻳﺩﻭﺭ ﺮﻣﺎﻬﻠﺘﻴﻣ N ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10204_getCondition_normal",
+      "content": "<nobr>ﻚﻤ ﻲﺘﻟﺍ ،ﺖﺳﻭﺎﻓ ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+    },
+    {
+      "id": "10204_getCondition_gacksung",
+      "content": "ﻰﺣ ،ﻚﻤ ﻲﺘﻟﺍ ،ﺖﺳﻭﺎﻓ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10704_getCondition_normal",
+      "content": "ﻒﻴﻠﻜﺜﻴﻫ ﺮﻣﺎﻬﻨﻳﻼﻛ N ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10704_getCondition_gacksung",
+      "content": "ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ ﺮﻣﺎﻬﻨﻳﻼﻛ N ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11104_getCondition_normal",
+      "content": "ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺲﻴﺗﻭﺃ 6 ﻲﺑﻮﻨﺠﻟﺍ"
+    },
+    {
+      "id": "11104_getCondition_gacksung",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺲﻴﺗﻭﺃ 6"
+    },
+    {
+      "id": "10604_getCondition_normal",
+      "content": "5 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10604_getCondition_gacksung",
+      "content": "5 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10404_getCondition_normal",
+      "content": "ﻮﺷﻮﻳﺭ ﺓﺎﻬﻄﻟﺍ ﺲﻴﺋﺭ .R.B ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10404_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﺷﻮﻳﺭ ﺓﺎﻬﻄﻟﺍ ﺲﻴﺋﺭ .R.B ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11204_getCondition_normal",
+      "content": "ﺲﻴﺋﺭ ﺪﻋﺎﺴ .R.B ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻮﻐﻳﺮﻏ ﺓﺎﻬﻄﻟﺍ"
+    },
+    {
+      "id": "11204_getCondition_gacksung",
+      "content": "ﺭﻮﻐﻳﺮﻏ ﺓﺎﻬﻄﻟﺍ ﺲﻴﺋﺭ ﺪﻋﺎﺴ .R.B ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10304_getCondition_normal",
+      "content": "ﺮﻣﺎﻬﻠﺘﻴﻣ N ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ"
+    },
+    {
+      "id": "10304_getCondition_gacksung",
+      "content": "ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﺮﻣﺎﻬﻠﺘﻴﻣ N ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "11005_getCondition_normal",
+      "content": "<nobr>ﻚﻤﺳ ﻱﺬﻟﺍ ،ﺮﻴﻠﻜﻨﺳ ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+    },
+    {
+      "id": "11005_getCondition_gacksung",
+      "content": "ﻰﺣ ،ﻚﻤﺳ ﻱﺬﻟﺍ ،ﺮﻴﻠﻜﻨﺳ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10905_getCondition_normal",
+      "content": "ﺮﻧﺎﺒﺳﺯﻭﺭ ﺔﺷﺭﻭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ ﻞﻤﻟﺍ"
+    },
+    {
+      "id": "10905_getCondition_gacksung",
+      "content": "ﻥﻮﻳﺩﻭﺭ ﻞﻤﻟﺍ ﺮﻧﺎﺒﺳﺯﻭﺭ ﺔﺷﺭﻭ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10505_getCondition_normal",
+      "content": "ﺮﻧﺎﺒﺳﺯﻭﺭ ﺔﺷﺭﻭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺳﺮﻴﻣ ﺢﺼ"
+    },
+    {
+      "id": "10505_getCondition_gacksung",
+      "content": "ﻮﺳﺮﻴﻣ ﺢﺼ ﺮﻧﺎﺒﺳﺯﻭﺭ ﺔﺷﺭﻭ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10705_getCondition_normal",
+      "content": "ﺲﻤﺸﻣ ﺮﻄﻣ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10705_getCondition_gacksung",
+      "content": "ﺲﻤﺸﻣ ﺮﻄﻣ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "11205_getCondition_normal",
+      "content": "ﺮﻧﺎﺒﺳﺯﻭﺭ ﺔﺷﺭﻭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻮﻐﻳﺮﻏ ﺢﺼ"
+    },
+    {
+      "id": "11205_getCondition_gacksung",
+      "content": "ﺭﻮﻐﻳﺮﻏ ﺢﺼ ﺮﻧﺎﺒﺳﺯﻭﺭ ﺔﺷﺭﻭ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10104_getCondition_normal",
+      "content": "ﺓﺮﻴﺠﺷ::ﺮﺰﻟﺍ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ ﻞﺑﺍﻮﺘﻟﺍ"
+    },
+    {
+      "id": "10104_getCondition_gacksung",
+      "content": "ﻞﺑﺍﻮﺘﻟﺍ ﺓﺮﻴﺠﺷ::ﺮﺰﻟﺍ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻎﻧﺎﺳ ﻲﻳ"
+    },
+    {
+      "id": "10805_getCondition_normal",
+      "content": "ﺝﻤﺘﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10805_getCondition_gacksung",
+      "content": "ﺝﻤﺘﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10605_getCondition_normal",
+      "content": "ﻦﻣ ﻝﺎﺼﺌﺘﺳﺍ ﻒﻮ K ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ 3 ﺔﺌﻔﻟﺍ"
+    },
+    {
+      "id": "10605_getCondition_gacksung",
+      "content": "ﺔﺌﻔﻟﺍ ﻦﻣ ﻝﺎﺼﺌﺘﺳﺍ ﻒﻮ K ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﻟ ﻎﻧﻮﻫ 3"
+    },
+    {
+      "id": "11006_getCondition_normal",
+      "content": "ﺔﻗﺭﻮﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﻴﻠﻜﻨﺳ ﺀﺍﺮﻤﺤﻟﺍ"
+    },
+    {
+      "id": "11006_getCondition_gacksung",
+      "content": "ﺔﻗﺭﻮﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺮﻴﻠﻜﻨﺳ ﺀﺍﺮﻤﺤﻟﺍ"
+    },
+    {
+      "id": "10806_getCondition_normal",
+      "content": "4 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10806_getCondition_gacksung",
+      "content": "4 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10506_getCondition_normal",
+      "content": "R ﺔﻛﺮﺸﻟ ﻊﺑﺍﺮﻟﺍ ﻊﻴﻄﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺳﺮﻴﻣ ﻥﺮﻘﻟﺍ ﺪﻴﺣﻭ"
+    },
+    {
+      "id": "10506_getCondition_gacksung",
+      "content": "ﺪﻴﺣﻭ R ﺔﻛﺮﺸﻟ ﻊﺑﺍﺮﻟﺍ ﻊﻴﻄﻘﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺳﺮﻴﻣ ﻥﺮﻘﻟﺍ"
+    },
+    {
+      "id": "10906_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ 5"
+    },
+    {
+      "id": "10906_getCondition_gacksung",
+      "content": "5 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻥﻮﻳﺩﻭﺭ"
+    },
+    {
+      "id": "10305_getCondition_normal",
+      "content": "ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ 5 ﻲﺑﻮﻨﺠﻟﺍ"
+    },
+    {
+      "id": "10305_getCondition_gacksung",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ 5"
+    },
+    {
+      "id": "10807_getCondition_normal",
+      "content": "ﺢﺼ ﺏﺭﺍﻮﻘﻠﻟ ﺭﻻﻮﻣ ﺔﺷﺭﻭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10807_getCondition_gacksung",
+      "content": "ﺢﺼ ﺏﺭﺍﻮﻘﻠﻟ ﺭﻻﻮﻣ ﺔﺷﺭﻭ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "11007_getCondition_normal",
+      "content": "ﺏﺭﺍﻮﻘﻠﻟ ﺭﻻﻮﻣ ﺔﺷﺭﻭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﻴﻠﻜﻨﺳ ﺢﺼ"
+    },
+    {
+      "id": "11007_getCondition_gacksung",
+      "content": "ﺢﺼ ﺏﺭﺍﻮﻘﻠﻟ ﺭﻻﻮﻣ ﺔﺷﺭﻭ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺮﻴﻠﻜﻨﺳ"
+    },
+    {
+      "id": "11206_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻮﻐﻳﺮﻏ 4"
+    },
+    {
+      "id": "11206_getCondition_gacksung",
+      "content": "4 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺭﻮﻐﻳﺮﻏ"
+    },
+    {
+      "id": "10205_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺖﺳﻭﺎﻓ 4"
+    },
+    {
+      "id": "10205_getCondition_gacksung",
+      "content": "4 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺖﺳﻭﺎﻓ"
+    },
+    {
+      "id": "10405_getCondition_normal",
+      "content": "ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺷﻮﻳﺭ L3"
+    },
+    {
+      "id": "10405_getCondition_gacksung",
+      "content": "ﻮﺷﻮﻳﺭ L3 ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10606_getCondition_normal",
+      "content": "L2 ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10606_getCondition_gacksung",
+      "content": "ﻮﻟ ﻎﻧﻮﻫ L2 ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10206_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺖﺳﻭﺎﻓ 4"
+    },
+    {
+      "id": "10206_getCondition_gacksung",
+      "content": "4 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺖﺳﻭﺎﻓ"
+    },
+    {
+      "id": "10706_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ 4"
+    },
+    {
+      "id": "10706_getCondition_gacksung",
+      "content": "4 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10105_getCondition_normal",
+      "content": "ﻎﻧﺎﺳ ﻲﻳ ﺢﺼ ﺭﻻﻮﻣ ﺐﺘﻜﻣ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10105_getCondition_gacksung",
+      "content": "ﻰﺣ ﻎﻧﺎﺳ ﻲﻳ ﺢﺼ ﺭﻻﻮﻣ ﺐﺘﻜﻣ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11105_getCondition_normal",
+      "content": "ﺲﻴﺗﻭﺃ ﺢﺼ ﺭﻻﻮﻣ ﺐﺘﻜﻣ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11105_getCondition_gacksung",
+      "content": "ﻰﺣ ﺲﻴﺗﻭﺃ ﺢﺼ ﺭﻻﻮﻣ ﺐﺘﻜﻣ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10907_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻲﺸﺘﻳﺩ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ 4"
+    },
+    {
+      "id": "10907_getCondition_gacksung",
+      "content": "4 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻲﺸﺘﻳﺩ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻥﻮﻳﺩﻭﺭ"
+    },
+    {
+      "id": "10207_getCondition_normal",
+      "content": "ﻡﺪﻨﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﺖﺳﻭﺎﻓ"
+    },
+    {
+      "id": "10207_getCondition_gacksung",
+      "content": "ﺖﺳﻭﺎﻓ ﻡﺪﻨﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10607_getCondition_normal",
+      "content": "ﻮﻟ ﻎﻧﻮﻫ ﺢﻠﺼ ﻙﻮﻫ ﺐﺘﻜﻣ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10607_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﻟ ﻎﻧﻮﻫ ﺢﺼ ﻙﻮﻫ ﺐﺘﻜﻣ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10106_getCondition_normal",
+      "content": "L3 ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ"
+    },
+    {
+      "id": "10106_getCondition_gacksung",
+      "content": "ﻎﻧﺎﺳ ﻲﻳ L3 ﻒﻴﻈﻨﺗ ﻞﻴﻤﻋ W ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "11207_getCondition_normal",
+      "content": "ﺪﻋﺎﺴﻟﺍ ﻙﻮﻬﻨﻳﻮﺗ ﺔﻨﺻﺍﺮﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻮﻐﻳﺮﻏ ﻝﻷﺍ"
+    },
+    {
+      "id": "11207_getCondition_gacksung",
+      "content": "ﻝﻷﺍ ﺪﻋﺎﺴﻟﺍ ﻙﻮﻬﻨﻳﻮﺗ ﺔﻨﺻﺍﺮﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺭﻮﻐﻳﺮﻏ"
+    },
+    {
+      "id": "10406_getCondition_normal",
+      "content": "ﻮﺷﻮﻳﺭ ﺮﻳﺪﻟﺍ ﺪﻋﺎﺴ LCCB ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10406_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﺷﻮﻳﺭ ﺮﻳﺪﻟﺍ ﺪﻋﺎﺴ LCCB ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10306_getCondition_normal",
+      "content": "ﻯﺮﻐﺼﻟﺍ ﺖﺧﺍ ﻰﻄﺳﻮﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ"
+    },
+    {
+      "id": "10306_getCondition_gacksung",
+      "content": "ﻥﻭﺩ ﻯﺮﻐﺼﻟﺍ ﺖﺧﺍ ﻰﻄﺳﻮﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻲﺗﻮﺨﻴﻛ"
+    },
+    {
+      "id": "10507_getCondition_normal",
+      "content": "ﻮﺳﺮﻴﻣ ﺮﻐﺻﻷﺍ ﺥﻷﺍ ﻰﻄﺳﻮﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10507_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﺳﺮﻴﻣ ﺮﻐﺻﻷﺍ ﺥﻷﺍ ﻰﻄﺳﻮﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10707_getCondition_normal",
+      "content": "ﺔﺑﺮﺤﻟﺍ ﻲﻣﺍﺭ ﺩﻭﻮﻜﻴﺑ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10707_getCondition_gacksung",
+      "content": "ﻒﻴﻠﻜﺜﻴﻫ ﺔﺑﺮﺤﻟﺍ ﻲﻣﺍﺭ ﺩﻭﻮﻜﻴﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10107_getCondition_normal",
+      "content": "ﻝﻷﺍ ﺪﻋﺎﺴﻟﺍ ﺩﻭﻮﻜﻴﺑ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ"
+    },
+    {
+      "id": "10107_getCondition_gacksung",
+      "content": "ﻎﻧﺎﺳ ﻲﻳ ﻝﻷﺍ ﺪﻋﺎﺴﻟﺍ ﺩﻭﻮﻜﻴﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "11008_getCondition_normal",
+      "content": "ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﻴﻠﻜﻨﺳ 4 ﻲﺑﻮﻨﺠﻟﺍ"
+    },
+    {
+      "id": "11008_getCondition_gacksung",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺮﻴﻠﻜﻨﺳ 4"
+    },
+    {
+      "id": "11106_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺲﻴﺗﻭﺃ 4"
+    },
+    {
+      "id": "11106_getCondition_gacksung",
+      "content": "4 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺲﻴﺗﻭﺃ"
+    },
+    {
+      "id": "11107_getCondition_normal",
+      "content": "ﺔﺻﺎﺻﺮﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﺲﻴﺗﻭﺃ ﺔﺮﺤﺴﻟﺍ"
+    },
+    {
+      "id": "11107_getCondition_gacksung",
+      "content": "ﺔﺻﺎﺻﺮﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺲﻴﺗﻭﺃ ﺔﺮﺤﺴﻟﺍ"
+    },
+    {
+      "id": "10307_getCondition_normal",
+      "content": "ﺱﻮﻧﺎﻔﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ"
+    },
+    {
+      "id": "10307_getCondition_gacksung",
+      "content": "ﻥﻭﺩ ﺱﻮﻧﺎﻔﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻲﺗﻮﺨﻴﻛ"
+    },
+    {
+      "id": "10608_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻲﺸﺘﻳﺩ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ 4"
+    },
+    {
+      "id": "10608_getCondition_gacksung",
+      "content": "4 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻲﺸﺘﻳﺩ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10108_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻲﺸﺘﻳﺩ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ 4"
+    },
+    {
+      "id": "10108_getCondition_gacksung",
+      "content": "4 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻲﺸﺘﻳﺩ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻎﻧﺎﺳ ﻲﻳ"
+    },
+    {
+      "id": "10808_getCondition_normal",
+      "content": "ﻞﻴﻋﺎﻤﺳﺇ ﻥﺎﻄﺒﻟﺍ ﺩﻭﻮﻜﻴﺑ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10808_getCondition_gacksung",
+      "content": "ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ ﻥﺎﻄﺒﻟﺍ ﺩﻭﻮﻜﻴﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10508_getCondition_normal",
+      "content": "ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺳﺮﻴﻣ ﻢﻌﻟﺍ"
+    },
+    {
+      "id": "10508_getCondition_gacksung",
+      "content": "ﻮﺳﺮﻴﻣ ﻢﻌﻟﺍ ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10208_getCondition_normal",
+      "content": "ﺖﺳﻭﺎﻓ ﻮﺴﻟﺎﺳ ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10208_getCondition_gacksung",
+      "content": "ﻰﺣ ﺖﺳﻭﺎﻓ ﻮﺴﻟﺎﺳ ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11208_getCondition_normal",
+      "content": "ﺓﺮﻴﺸﻋ ﺪﺋﺎﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻮﻐﻳﺮﻏ ﻮﻣﻮﻛﻭﺭﻮﻛ"
+    },
+    {
+      "id": "11208_getCondition_gacksung",
+      "content": "ﺭﻮﻐﻳﺮﻏ ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ ﺪﺋﺎﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10308_getCondition_normal",
+      "content": "ﻮﺴﻟﺎﺳ ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ"
+    },
+    {
+      "id": "10308_getCondition_gacksung",
+      "content": "ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﻮﺴﻟﺎﺳ ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10908_getCondition_normal",
+      "content": "4 ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻮﻴﻟ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ ﻲﺑﻮﻨﺠﻟﺍ"
+    },
+    {
+      "id": "10908_getCondition_gacksung",
+      "content": "4 ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻮﻴﻟ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻥﻮﻳﺩﻭﺭ ﻲﺑﻮﻨﺠﻟﺍ"
+    },
+    {
+      "id": "10407_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺷﻮﻳﺭ 4"
+    },
+    {
+      "id": "10407_getCondition_gacksung",
+      "content": "4 ﻲﺑﻮﻨﺠﻟﺍ ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺷﻮﻳﺭ"
+    },
+    {
+      "id": "10708_getCondition_normal",
+      "content": "3 ﻢﺴﻘﻟﺍ ﻲﻓﻭﺃ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ ﻲﺑﻮﻨﺠﻟﺍ"
+    },
+    {
+      "id": "10708_getCondition_gacksung",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ 3 ﻢﺴﻘﻟﺍ ﻲﻓﻭﺃ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "11108_getCondition_normal",
+      "content": "ﺕﺎﻌﻔﺗﺮ ﻡﺪﺧ ﺮﻴﺒﻛ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺲﻴﺗﻭﺃ ﻎﻨﻳﺭﺫﻭ"
+    },
+    {
+      "id": "11108_getCondition_gacksung",
+      "content": "ﺲﻴﺗﻭﺃ ﻎﻨﻳﺭﺫﻭ ﺕﺎﻌﻔﺗﺮ ﻡﺪﺧ ﺮﻴﺒﻛ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10509_getCondition_normal",
+      "content": "ﻮﺳﺮﻴﻣ ﺔﺘﻴﻤﻟﺍ ﺐﻧﺍﺭﻷﺍ ﻢﻴﻋﺯ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10509_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﺳﺮﻴﻣ ﺔﺘﻴﻤﻟﺍ ﺐﻧﺍﺭﻷﺍ ﻢﻴﻋﺯ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11209_getCondition_normal",
+      "content": "ﺭﻮﻐﻳﺮﻏ ﺭﺎﻏﺩﺇ ﺔﻠﺋﺎﻋ ﺚﻳﺭﻭ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11209_getCondition_gacksung",
+      "content": "ﻰﺣ ﺭﻮﻐﻳﺮﻏ ﺭﺎﻏﺩﺇ ﺔﻠﺋﺎﻋ ﺚﻳﺭﻭ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10209_getCondition_normal",
+      "content": "ﺖﺳﻭﺎﻓ ﻎﻨﻳﺭﺫﻭ ﺕﺎﻌﻔﺗﺮ ﻡﺩﺎﺧ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10209_getCondition_gacksung",
+      "content": "ﻰﺣ ﺖﺳﻭﺎﻓ ﻎﻨﻳﺭﺫﻭ ﺕﺎﻌﻔﺗﺮ ﻡﺩﺎﺧ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10408_getCondition_normal",
+      "content": "ﺔﻠﺋﺎﻋ ﻡﺪﺧ ﺮﻴﺒﻛ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺷﻮﻳﺭ ﺭﺎﻏﺩﺇ"
+    },
+    {
+      "id": "10408_getCondition_gacksung",
+      "content": "ﻮﺷﻮﻳﺭ ﺭﺎﻏﺩﺇ ﺔﻠﺋﺎﻋ ﻡﺪﺧ ﺮﻴﺒﻛ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10809_getCondition_normal",
+      "content": "ﻞﻴﻋﺎﻤﺳﺇ ﺭﺎﻏﺩﺇ ﺔﻠﺋﺎﻋ ﻡﺩﺎﺧ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10809_getCondition_gacksung",
+      "content": "ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ ﺭﺎﻏﺩﺇ ﺔﻠﺋﺎﻋ ﻡﺩﺎﺧ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11009_getCondition_normal",
+      "content": "ﺮﻴﻠﻜﻨﺳ ﺮﺠﻔﻟﺍ ﺐﺘﻜﻣ ﺢﺼ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11009_getCondition_gacksung",
+      "content": "ﻰﺣ ﺮﻴﻠﻜﻨﺳ ﺮﺠﻔﻟﺍ ﺐﺘﻜﻣ ﺢﺼ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10109_getCondition_normal",
+      "content": "ﺔﻄﻴﻘﻨﺘﻟﺍ ﺐﻟﺎﻃ ﺮﺼﻨﺒﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ"
+    },
+    {
+      "id": "10109_getCondition_gacksung",
+      "content": "ﻎﻧﺎﺳ ﻲﻳ ﺔﻄﻴﻘﻨﺘﻟﺍ ﺐﻟﺎﻃ ﺮﺼﻨﺒﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "11109_getCondition_normal",
+      "content": "ﺐﻟﺎﻃ ﺮﺼﻨﺒﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺲﻴﺗﻭﺃ ﺔﻄﻴﻘﻨﺘﻟﺍ"
+    },
+    {
+      "id": "11109_getCondition_gacksung",
+      "content": "ﺲﻴﺗﻭﺃ ﺔﻄﻴﻘﻨﺘﻟﺍ ﺐﻟﺎﻃ ﺮﺼﻨﺒﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10609_getCondition_normal",
+      "content": "20 ﺔﻘﻄﻨﻤﻟﺍ ﻲﻔﻳﺩﻭﺭﻮﻳ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10609_getCondition_gacksung",
+      "content": "ﻮﻟ ﻎﻧﻮﻫ 20 ﺔﻘﻄﻨﻤﻟﺍ ﻲﻔﻳﺩﻭﺭﻮﻳ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10409_getCondition_normal",
+      "content": "ﻮﺷﻮﻳﺭ 20 ﺔﻘﻄﻨﻤﻟﺍ ﻲﻔﻳﺩﻭﺭﻮﻳ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10409_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﺷﻮﻳﺭ 20 ﺔﻘﻄﻨﻤﻟﺍ ﻲﻔﻳﺩﻭﺭﻮﻳ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10309_getCondition_normal",
+      "content": "ﻦﻣ ﻞﻴﺼﺤﺘﻟﺍ ﻒﻮ T ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ 3 ﺔﺌﻔﻟﺍ"
+    },
+    {
+      "id": "10309_getCondition_gacksung",
+      "content": "ﺔﺌﻔﻟﺍ ﻦﻣ ﻞﻴﺼﺤﺘﻟﺍ ﻒﻮ T ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ 3"
+    },
+    {
+      "id": "10909_getCondition_normal",
+      "content": "ﻦﻣ ﻞﻴﺼﺤﺘﻟﺍ ﻒﻮ T ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ 2 ﺔﺌﻔﻟﺍ"
+    },
+    {
+      "id": "10909_getCondition_gacksung",
+      "content": "ﺔﺌﻔﻟﺍ ﻦﻣ ﻞﻴﺼﺤﺘﻟﺍ ﻒﻮ T ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻥﻮﻳﺩﻭﺭ 2"
+    },
+    {
+      "id": "10510_getCondition_normal",
+      "content": "4 ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻲﺸﺘﻳﺩ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺳﺮﻴﻣ ﻲﺑﻮﻨﺠﻟﺍ"
+    },
+    {
+      "id": "10510_getCondition_gacksung",
+      "content": "4 ﻢﺴﻘﻟﺍ ﺮﻳﺪ ﻲﺸﺘﻳﺩ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺳﺮﻴﻣ ﻲﺑﻮﻨﺠﻟﺍ"
+    },
+    {
+      "id": "11110_getCondition_normal",
+      "content": "ﺔﻛﺮﺷ ﻲﻓ L3 ﻒﻴﻈﻨﺘﻟﺍ ﺪﺋﺎﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺲﻴﺗﻭﺃ W"
+    },
+    {
+      "id": "11110_getCondition_gacksung",
+      "content": "ﺲﻴﺗﻭﺃ L3 ﻒﻴﻈﻨﺘﻟﺍ ﺪﺋﺎﻗ W ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10210_getCondition_normal",
+      "content": "ﻲﺘﻟﻮﻣ ﺐﺘﻜﻣ ﻞﻤ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺖﺳﻭﺎﻓ ﻙﺍﺮﻛ"
+    },
+    {
+      "id": "10210_getCondition_gacksung",
+      "content": "ﺖﺳﻭﺎﻓ ﻙﺍﺮﻛ ﻲﺘﻟﻮﻣ ﺐﺘﻜﻣ ﻞﻤ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10709_getCondition_normal",
+      "content": "ﻙﺍﺮﻛ ﻲﺘﻟﻮﻣ ﺐﺘﻜﻣ ﺢﺼ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10709_getCondition_gacksung",
+      "content": "ﻙﺍﺮﻛ ﻲﺘﻟﻮﻣ ﺐﺘﻜﻣ ﺢﺼ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10710_getCondition_normal",
+      "content": "<nobr>ﻒﻴﻠﻜﺜﻴﻫ ﺢﻣﺎﺠﻟﺍ ﺪﻴﺼﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+    },
+    {
+      "id": "10710_getCondition_gacksung",
+      "content": "ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ ﺢﻣﺎﺠﻟﺍ ﺪﻴﺼﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10110_getCondition_normal",
+      "content": "ﺀﺎﺛﺮﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ ﺐﻴﻬﻤﻟﺍ"
+    },
+    {
+      "id": "10110_getCondition_gacksung",
+      "content": "ﺐﻴﻬﻤﻟﺍ ﺀﺎﺛﺮﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻎﻧﺎﺳ ﻲﻳ"
+    },
+    {
+      "id": "10410_getCondition_normal",
+      "content": "ﻥﻮﻴﻌﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺷﻮﻳﺭ ﻡﺪﻨﻟﺍﻭ ﺀﺍﺮﻤﺤﻟﺍ"
+    },
+    {
+      "id": "10410_getCondition_gacksung",
+      "content": "ﻥﻮﻴﻌﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺷﻮﻳﺭ ﻡﺪﻨﻟﺍﻭ ﺀﺍﺮﻤﺤﻟﺍ"
+    },
+    {
+      "id": "10910_getCondition_normal",
+      "content": "3 ﻢﺴﻘﻟﺍ ﺕﺎﻴﻔﻳﺩ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ ﻲﻟﺎﻤﺸﻟﺍ"
+    },
+    {
+      "id": "10910_getCondition_gacksung",
+      "content": "ﻲﻟﺎﻤﺸﻟﺍ 3 ﻢﺴﻘﻟﺍ ﺕﺎﻴﻔﻳﺩ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻥﻮﻳﺩﻭﺭ"
+    },
+    {
+      "id": "10810_getCondition_normal",
+      "content": "3 ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻞﻴﻋﺎﻤﺳﺇ ﻲﺑﺮﻐﻟﺍ"
+    },
+    {
+      "id": "10810_getCondition_gacksung",
+      "content": "ﻲﺑﺮﻐﻟﺍ 3 ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10511_getCondition_normal",
+      "content": "3 ﻢﺴﻘﻟﺍ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺳﺮﻴﻣ ﻲﺑﺮﻐﻟﺍ"
+    },
+    {
+      "id": "10511_getCondition_gacksung",
+      "content": "ﻲﺑﺮﻐﻟﺍ 3 ﻢﺴﻘﻟﺍ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺳﺮﻴﻣ"
+    },
+    {
+      "id": "11010_getCondition_normal",
+      "content": "3 ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﻴﻠﻜﻨﺳ ﻲﺑﺮﻐﻟﺍ"
+    },
+    {
+      "id": "11010_getCondition_gacksung",
+      "content": "ﻲﺑﺮﻐﻟﺍ 3 ﻢﺴﻘﻟﺍ ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺮﻴﻠﻜﻨﺳ"
+    },
+    {
+      "id": "11111_getCondition_normal",
+      "content": "ﺲﻴﺗﻭﺃ ﺪﻧﻻﺎﺸﻧﺎﻣﻻ ﻕﺣ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11111_getCondition_gacksung",
+      "content": "ﻰﺣ ﺲﻴﺗﻭﺃ ﺪﻧﻻﺎﺸﻧﺎﻣﻻ ﻕﺣ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10610_getCondition_normal",
+      "content": "ﺢﺼ ﺏﺎﻴﻧﻷﺍ ﺪﻴﺻ ﺐﺘﻜﻣ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10610_getCondition_gacksung",
+      "content": "ﻎﻧﻮﻫ ﺢﺼ ﺏﺎﻴﻧﻷﺍ ﺪﻴﺻ ﺐﺘﻜﻣ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﻟ"
+    },
+    {
+      "id": "11210_getCondition_normal",
+      "content": "ﺭﻮﻐﻳﺮﻏ ﺪﻧﻻﺎﺸﻧﺎﻣﻻ ﻦﻫﺎﻛ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11210_getCondition_gacksung",
+      "content": "ﻰﺣ ﺭﻮﻐﻳﺮﻏ ﺪﻧﻻﺎﺸﻧﺎﻣﻻ ﻦﻫﺎﻛ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10911_getCondition_normal",
+      "content": "ﻥﻮﻳﺩﻭﺭ ﺪﻧﻻﺎﺸﻧﺎﻣﻻ ﺓﺮﻴﻣﺃ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10911_getCondition_gacksung",
+      "content": "ﻰﺣ ﻥﻮﻳﺩﻭﺭ ﺪﻧﻻﺎﺸﻧﺎﻣﻻ ﺓﺮﻴﻣﺃ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11011_getCondition_normal",
+      "content": "3 ﻢﺴﻘﻟﺍ ﺕﺎﻴﻔﻳﺩ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﻴﻠﻜﻨﺳ ﻲﻟﺎﻤﺸﻟﺍ"
+    },
+    {
+      "id": "11011_getCondition_gacksung",
+      "content": "ﻲﻟﺎﻤﺸﻟﺍ 3 ﻢﺴﻘﻟﺍ ﺕﺎﻴﻔﻳﺩ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺮﻴﻠﻜﻨﺳ"
+    },
+    {
+      "id": "10310_getCondition_normal",
+      "content": "ﺪﻧﻻﺎﺸﻧﺎﻣﻻ ﺮﻳﺪ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ"
+    },
+    {
+      "id": "10310_getCondition_gacksung",
+      "content": "ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﺪﻧﻻﺎﺸﻧﺎﻣﻻ ﺮﻳﺪ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10611_getCondition_normal",
+      "content": "ﺔﻳﺎﻬﻨﻟﺍ ﺔﻄﻘ ﺐﺘﻜﻣ ﻞﻤ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10611_getCondition_gacksung",
+      "content": "ﻎﻧﻮﻫ ﺔﻳﺎﻬﻨﻟﺍ ﺔﻄﻘ ﺐﺘﻜﻣ ﻞﻤ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﻟ"
+    },
+    {
+      "id": "10711_getCondition_normal",
+      "content": "ﺔﻳﺎﻬﻨﻟﺍ ﺔﻄﻘ ﺐﺘﻜﻣ ﺢﺼ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10711_getCondition_gacksung",
+      "content": "ﺔﻳﺎﻬﻨﻟﺍ ﺔﻄﻘ ﺐﺘﻜﻣ ﺢﺼ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10211_getCondition_normal",
+      "content": "ﺓﺮﻫﺯ ﺔﻤﺠﻧ::E.G.O LCE ﻰﻠﻋ ﻞﺼﺣﺍ\nﺖﺳﻭﺎﻓ ﻒﻐﺸﻟﺍ"
+    },
+    {
+      "id": "10211_getCondition_gacksung",
+      "content": "ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻤﺠﻧ::E.G.O LCE ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺖﺳﻭﺎﻓ"
+    },
+    {
+      "id": "10111_getCondition_normal",
+      "content": "ﺱﻮﻧﺎﻔﻟﺍ::E.G.O LCE ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ"
+    },
+    {
+      "id": "10111_getCondition_gacksung",
+      "content": "ﻎﻧﺎﺳ ﻲﻳ ﺱﻮﻧﺎﻔﻟﺍ::E.G.O LCE ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10811_getCondition_normal",
+      "content": "ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ ﺪﺋﺎﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10811_getCondition_gacksung",
+      "content": "ﻞﻴﻋﺎﻤﺳﺇ ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ ﺪﺋﺎﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10712_getCondition_normal",
+      "content": "ﻮﺷﺎﻛﺍﻭ ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10712_getCondition_gacksung",
+      "content": "ﻒﻴﻠﻜﺜﻴﻫ ﻮﺷﺎﻛﺍﻭ ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10112_getCondition_normal",
+      "content": "ﻲﺑﻮﻨﺠﻟﺍ 3 ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ"
+    },
+    {
+      "id": "10112_getCondition_gacksung",
+      "content": "ﻲﻳ ﻲﺑﻮﻨﺠﻟﺍ 3 ﻢﺴﻘﻟﺍ ﻮﻴﻟ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻎﻧﺎﺳ"
+    },
+    {
+      "id": "10311_getCondition_normal",
+      "content": "ﻲﻗﺮﺸﻟﺍ 3 ﻢﺴﻘﻟﺍ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ"
+    },
+    {
+      "id": "10311_getCondition_gacksung",
+      "content": "ﻥﻭﺩ ﻲﻗﺮﺸﻟﺍ 3 ﻢﺴﻘﻟﺍ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻲﺗﻮﺨﻴﻛ"
+    },
+    {
+      "id": "11211_getCondition_normal",
+      "content": "ﺭﺎﻨﻟﺍ ﺔﻀﺒﻗ ﺐﺘﻜﻣ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻮﻐﻳﺮﻏ ﺎﻧ"
+    },
+    {
+      "id": "11211_getCondition_gacksung",
+      "content": "ﺭﻮﻐﻳﺮﻏ ﺎﻧ ﺭﺎﻨﻟﺍ ﺔﻀﺒﻗ ﺐﺘﻜﻣ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "11112_getCondition_normal",
+      "content": "ﺲﻴﺗﻭﺃ ﻭﺎﻣ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11112_getCondition_gacksung",
+      "content": "ﻰﺣ ﺲﻴﺗﻭﺃ ﻭﺎﻣ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10411_getCondition_normal",
+      "content": "ﻮﺷﻮﻳﺭ ﻭﺎﻣ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10411_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﺷﻮﻳﺭ ﻭﺎﻣ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11012_getCondition_normal",
+      "content": "ﺮﻴﻠﻜﻨﺳ ﺮﻐﺻﻷﺍ ﺥﻷﺍ ﻰﻄﺳﻮﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11012_getCondition_gacksung",
+      "content": "ﻰﺣ ﺮﻴﻠﻜﻨﺳ ﺮﻐﺻﻷﺍ ﺥﻷﺍ ﻰﻄﺳﻮﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10612_getCondition_normal",
+      "content": "R ﺔﻛﺮﺸﻟ ﻊﺑﺍﺮﻟﺍ ﻊﻴﻄﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ ﺔﺮﻟﺍ"
+    },
+    {
+      "id": "10612_getCondition_gacksung",
+      "content": "ﺔﺮﻟﺍ R ﺔﻛﺮﺸﻟ ﻊﺑﺍﺮﻟﺍ ﻊﻴﻄﻘﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "11212_getCondition_normal",
+      "content": "ﺭﻮﻐﻳﺮﻏ ﻲﺳ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11212_getCondition_gacksung",
+      "content": "ﻰﺣ ﺭﻮﻐﻳﺮﻏ ﻲﺳ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10912_getCondition_normal",
+      "content": "ﻥﻮﻳﺩﻭﺭ ﻲﺳ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10912_getCondition_gacksung",
+      "content": "ﻰﺣ ﻥﻮﻳﺩﻭﺭ ﻲﺳ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10212_getCondition_normal",
+      "content": "ﻉﺮﻓ ﺱﻤﺘﻣ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺖﺳﻭﺎﻓ ﻭﺎﻣ"
+    },
+    {
+      "id": "10212_getCondition_gacksung",
+      "content": "ﻭﺎﻣ ﻉﺮﻓ ﺱﻤﺘﻣ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺖﺳﻭﺎﻓ"
+    },
+    {
+      "id": "10812_getCondition_normal",
+      "content": "ﺔﻠﺋﺎﻌﻟﺍ ﺔﻣﺎﻋﺰﻟ ﺔﺤﺮ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10812_getCondition_gacksung",
+      "content": "ﻞﻴﻋﺎﻤﺳﺇ ﺔﻠﺋﺎﻌﻟﺍ ﺔﻣﺎﻋﺰﻟ ﺔﺤﺮ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10512_getCondition_normal",
+      "content": "IIII ﻮﺑﺎﻛ ﻡﺎﻬﺑﻹﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺳﺮﻴﻣ ﻲﻗﺮﺸﻟﺍ"
+    },
+    {
+      "id": "10512_getCondition_gacksung",
+      "content": "ﻲﻗﺮﺸﻟﺍ IIII ﻮﺑﺎﻛ ﻡﺎﻬﺑﻹﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺳﺮﻴﻣ"
+    },
+    {
+      "id": "11013_getCondition_normal",
+      "content": "II ﻮﺗﺍﺪﻟﻮﺳ ﻡﺎﻬﺑﻹﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﻴﻠﻜﻨﺳ ﻲﻗﺮﺸﻟﺍ"
+    },
+    {
+      "id": "11013_getCondition_gacksung",
+      "content": "ﻲﻗﺮﺸﻟﺍ II ﻮﺗﺍﺪﻟﻮﺳ ﻡﺎﻬﺑﻹﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺮﻴﻠﻜﻨﺳ"
+    },
+    {
+      "id": "10113_getCondition_normal",
+      "content": "ﺔﺻﺎﺻﺮﻟﺍ::N ﺔﻛﺮﺷ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ ﺔﻣﻭﺆﺸﻤﻟﺍ"
+    },
+    {
+      "id": "10113_getCondition_gacksung",
+      "content": "ﺔﺻﺎﺻﺮﻟﺍ::N ﺔﻛﺮﺷ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻎﻧﺎﺳ ﻲﻳ ﺔﻣﻭﺆﺸﻤﻟﺍ"
+    },
+    {
+      "id": "10312_getCondition_normal",
+      "content": "ﻟﺍ ﻢﺳﺎﺑ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﺔﻫﺍﺮﻜﻟﺍﻭ"
+    },
+    {
+      "id": "10312_getCondition_gacksung",
+      "content": "ﻟﺍ ﻢﺳﺎﺑ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﺔﻫﺍﺮﻜﻟﺍﻭ"
+    },
+    {
+      "id": "10913_getCondition_normal",
+      "content": "ﻒﻴﺴﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ ﻉﻮﻣﻟﺎﺑ ﺫﻮﺤﺸﻤﻟﺍ"
+    },
+    {
+      "id": "10913_getCondition_gacksung",
+      "content": "ﺫﻮﺤﺸﻤﻟﺍ ﻒﻴﺴﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻥﻮﻳﺩﻭﺭ ﻉﻮﻣﻟﺎﺑ"
+    },
+    {
+      "id": "11113_getCondition_normal",
+      "content": "ﺔﺌﻔﻟﺍ ﻦﻣ VDCU ﻒﻮ T ﺔﻛﺮﺷ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺲﻴﺗﻭﺃ 3"
+    },
+    {
+      "id": "11113_getCondition_gacksung",
+      "content": "3 ﺔﺌﻔﻟﺍ ﻦﻣ VDCU ﻒﻮ T ﺔﻛﺮﺷ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺲﻴﺗﻭﺃ"
+    },
+    {
+      "id": "10613_getCondition_normal",
+      "content": "<nobr>ﻮﻟ ﻎﻧﻮﻫ ﻥﺍﻮﻴﻐﻧﻮﻫ ﺪﺳ ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+    },
+    {
+      "id": "10613_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﻟ ﻎﻧﻮﻫ ﻥﺍﻮﻴﻐﻧﻮﻫ ﺪﺳ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10114_getCondition_normal",
+      "content": "ﻭﻭ ﻉﺮﻓ ﺱﻤﺘﻣ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ"
+    },
+    {
+      "id": "10114_getCondition_gacksung",
+      "content": "ﻲﻳ ﻭﻭ ﻉﺮﻓ ﺱﻤﺘﻣ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻎﻧﺎﺳ"
+    },
+    {
+      "id": "11014_getCondition_normal",
+      "content": "ﺮﻴﻠﻜﻨﺳ ﻮﻳ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11014_getCondition_gacksung",
+      "content": "ﻰﺣ ﺮﻴﻠﻜﻨﺳ ﻮﻳ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10412_getCondition_normal",
+      "content": "ﺀﺍﺭﺩﺯﻻﺍ::N ﺔﻛﺮﺷ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺷﻮﻳﺭ ﺔﺒﻫﺮﻟﺍﻭ"
+    },
+    {
+      "id": "10412_getCondition_gacksung",
+      "content": "ﺀﺍﺭﺩﺯﻻﺍ::N ﺔﻛﺮﺷ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺷﻮﻳﺭ ﺔﺒﻫﺮﻟﺍﻭ"
+    },
+    {
+      "id": "10213_getCondition_normal",
+      "content": "3 ﻢﺴﻘﻟﺍ ﻲﺷ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺖﺳﻭﺎﻓ ﻲﻗﺮﺸﻟﺍ"
+    },
+    {
+      "id": "10213_getCondition_gacksung",
+      "content": "ﺖﺳﻭﺎﻓ ﻲﻗﺮﺸﻟﺍ 3 ﻢﺴﻘﻟﺍ ﻲﺷ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10513_getCondition_normal",
+      "content": "ﻮﺳﺮﻴﻣ ﺪﻧﻻﺎﺸﻧﺎﻣﻻ ﺮﻴﻣﺃ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10513_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﺳﺮﻴﻣ ﺪﻧﻻﺎﺸﻧﺎﻣﻻ ﺮﻴﻣﺃ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10713_getCondition_normal",
+      "content": "ﻲﻓ L4 - CCA ﻒﻴﻈﻨﺘﻟﺍ ﻞﻴﻤﻋ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ W ﺔﻛﺮﺷ"
+    },
+    {
+      "id": "10713_getCondition_gacksung",
+      "content": "ﺔﻛﺮﺷ ﻲﻓ L4 - CCA ﻒﻴﻈﻨﺘﻟﺍ ﻞﻴﻤﻋ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ W"
+    },
+    {
+      "id": "10813_getCondition_normal",
+      "content": "ﻞﻴﻋﺎﻤﺳﺇ ﻎﻧﻮﻴﺟ ﺐﺘﻜﻣ ﻞﻤ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10813_getCondition_gacksung",
+      "content": "ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ ﻎﻧﻮﻴﺟ ﺐﺘﻜﻣ ﻞﻤ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11213_getCondition_normal",
+      "content": "ﺯﺭﺎﺨﻤﻟﺍ ﻮﻧﺎﺘﻴﺑﺎﻛ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻮﻐﻳﺮﻏ ﺔﻠﻴﻠﻟﺍ"
+    },
+    {
+      "id": "11213_getCondition_gacksung",
+      "content": "ﺔﻠﻴﻠﻟﺍ ﺯﺭﺎﺨﻤﻟﺍ ﻮﻧﺎﺘﻴﺑﺎﻛ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺭﻮﻐﻳﺮﻏ"
+    },
+    {
+      "id": "10313_getCondition_normal",
+      "content": "ﻱﻭ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ"
+    },
+    {
+      "id": "10313_getCondition_gacksung",
+      "content": "ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﻱﻭ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10714_getCondition_normal",
+      "content": "ﻊﻴﻄﻗ ﻲﻓ ﻱﻭ ﻉﺮﻓ ﺱﻤﺘﻣ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ ﻮﺸﻴﻫ"
+    },
+    {
+      "id": "10714_getCondition_gacksung",
+      "content": "ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻲﻓ ﻱﻭ ﻉﺮﻓ ﺱﻤﺘﻣ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10413_getCondition_normal",
+      "content": "ﻢﺋﺎﻬﻟﺍ ﻞﺼﻨﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺷﻮﻳﺭ ﻥﺍﻮﻴﻐﻧﻮﻬﻟ"
+    },
+    {
+      "id": "10413_getCondition_gacksung",
+      "content": "ﻮﺷﻮﻳﺭ ﻥﺍﻮﻴﻐﻧﻮﻬﻟ ﻢﺋﺎﻬﻟﺍ ﻞﺼﻨﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10914_getCondition_normal",
+      "content": "R ﺔﻛﺮﺸﻟ ﻊﺑﺍﺮﻟﺍ ﻊﻴﻄﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ ﺔﺮﻟﺍ"
+    },
+    {
+      "id": "10914_getCondition_gacksung",
+      "content": "ﺔﺮﻟﺍ R ﺔﻛﺮﺸﻟ ﻊﺑﺍﺮﻟﺍ ﻊﻴﻄﻘﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻥﻮﻳﺩﻭﺭ"
+    },
+    {
+      "id": "10214_getCondition_normal",
+      "content": "ﺔﺻﺎﺼﻗ】 :ﺔﺑﺎﺒﺴﻟﺍ ﺪﻳﺮ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺖﺳﻭﺎﻓ 【ﻕﺭﻮﻟﺍ"
+    },
+    {
+      "id": "10214_getCondition_gacksung",
+      "content": "【ﻕﺭﻮﻟﺍ ﺔﺻﺎﺼﻗ】 :ﺔﺑﺎﺒﺴﻟﺍ ﺪﻳﺮ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺖﺳﻭﺎﻓ"
+    },
+    {
+      "id": "11114_getCondition_normal",
+      "content": "ﺪﺋﺎﻗ LCA ﺕﺎﺟﻭﺃ ﺔﻌﻴﻠﻃ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺲﻴﺗﻭﺃ 3 ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "11114_getCondition_gacksung",
+      "content": "3 ﻖﻳﺮﻔﻟﺍ ﺪﺋﺎﻗ LCA ﺕﺎﺟﻭﺃ ﺔﻌﻴﻠﻃ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺲﻴﺗﻭﺃ"
+    },
+    {
+      "id": "10314_getCondition_normal",
+      "content": "E.G.O - ﺔﺑﺎﺒﺴﻟﺍ ﻞﻴﻛﻭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﺾﻳﻮﻔﺘﻟﺍ::ﺮﺰﻟﺍ"
+    },
+    {
+      "id": "10314_getCondition_gacksung",
+      "content": "E.G.O - ﺔﺑﺎﺒﺴﻟﺍ ﻞﻴﻛﻭ ﻂﺑﺭﺍ\nﻰﺣ ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﺾﻳﻮﻔﺘﻟﺍ::ﺮﺰﻟﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10814_getCondition_normal",
+      "content": "ﺔﺑﺪﺘ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻞﻴﻋﺎﻤﺳﺇ ﻰﻄﺳﻮﻟﺍ"
+    },
+    {
+      "id": "10814_getCondition_gacksung",
+      "content": "ﻰﻄﺳﻮﻟﺍ ﺔﺑﺪﺘ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "11015_getCondition_normal",
+      "content": "ﺏﺪﺘﻣ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﻴﻠﻜﻨﺳ ﺮﺼﻨﺨﻟﺍ"
+    },
+    {
+      "id": "11015_getCondition_gacksung",
+      "content": "ﺮﺼﻨﺨﻟﺍ ﺏﺪﺘﻣ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺮﻴﻠﻜﻨﺳ"
+    },
+    {
+      "id": "11214_getCondition_normal",
+      "content": "ﺡﺎﺒﺼﻤﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻮﻐﻳﺮﻏ"
+    },
+    {
+      "id": "11214_getCondition_gacksung",
+      "content": "ﺡﺎﺒﺼﻤﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺭﻮﻐﻳﺮﻏ"
+    },
+    {
+      "id": "10115_getCondition_normal",
+      "content": "ﻦﺿﺎﺤﻟﺍ ﺏﻷﺍ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ ﺔﺑﺎﺒﺴﻠﻟ"
+    },
+    {
+      "id": "10115_getCondition_gacksung",
+      "content": "ﻦﺿﺎﺤﻟﺍ ﺏﻷﺍ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻎﻧﺎﺳ ﻲﻳ ﺔﺑﺎﺒﺴﻠﻟ"
+    },
+    {
+      "id": "10414_getCondition_normal",
+      "content": "ﺮﻴﺒﻌﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺷﻮﻳﺭ ﺔﻟﺰﻟﺍﻭ ﺖﻓﺎﺨﻟﺍ"
+    },
+    {
+      "id": "10414_getCondition_gacksung",
+      "content": "ﺖﻓﺎﺨﻟﺍ ﺮﻴﺒﻌﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺷﻮﻳﺭ ﺔﻟﺰﻟﺍﻭ"
+    },
+    {
+      "id": "10514_getCondition_normal",
+      "content": "ﺭﻮﺑﺪﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺳﺮﻴﻣ 【ﺮﻳﻮﺤﺘﻟﺍ】"
+    },
+    {
+      "id": "10514_getCondition_gacksung",
+      "content": "ﺭﻮﺑﺪﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺳﺮﻴﻣ 【ﺮﻳﻮﺤﺘﻟﺍ】"
+    },
+    {
+      "id": "11215_getCondition_normal",
+      "content": "ﺭﻮﻐﻳﺮﻏ E.G.O LCE::AEDD ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11215_getCondition_gacksung",
+      "content": "ﻰﺣ ﺭﻮﻐﻳﺮﻏ E.G.O LCE::AEDD ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10614_getCondition_normal",
+      "content": "ﻦﺿﺎﺤﻟﺍ ﺏﻷﺍ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ ﺮﺼﻨﺒﻠﻟ"
+    },
+    {
+      "id": "10614_getCondition_gacksung",
+      "content": "ﻦﺿﺎﺤﻟﺍ ﺏﻷﺍ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﻟ ﻎﻧﻮﻫ ﺮﺼﻨﺒﻠﻟ"
+    },
+    {
+      "id": "10215_getCondition_normal",
+      "content": "ﺏﺪﺘﻣ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺖﺳﻭﺎﻓ ﺮﺼﻨﺒﻟﺍ"
+    },
+    {
+      "id": "10215_getCondition_gacksung",
+      "content": "ﺮﺼﻨﺒﻟﺍ ﺏﺪﺘﻣ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺖﺳﻭﺎﻓ"
+    },
+    {
+      "id": "10915_getCondition_normal",
+      "content": "ﺪﺷﺮ ﺮﺼﻨﺒﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ ﺔﺸﺣﻮﻟﺍ"
+    },
+    {
+      "id": "10915_getCondition_gacksung",
+      "content": "ﻥﻮﻳﺩﻭﺭ ﺔﺸﺣﻮﻟﺍ ﺪﺷﺮ ﺮﺼﻨﺒﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10515_getCondition_normal",
+      "content": "ﻮﺳﺮﻴﻣ ﺔﺸﺣﻮﻟﺍ ﺐﻟﺎﻃ ﺮﺼﻨﺒﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10515_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﺳﺮﻴﻣ ﺔﺸﺣﻮﻟﺍ ﺐﻟﺎﻃ ﺮﺼﻨﺒﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10715_getCondition_normal",
+      "content": "ﺮﺒﻛﻷﺍ ﺥﻷﺍ ﻰﻄﺳﻮﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10715_getCondition_gacksung",
+      "content": "ﻒﻴﻠﻜﺜﻴﻫ ﺮﺒﻛﻷﺍ ﺥﻷﺍ ﻰﻄﺳﻮﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10415_getCondition_normal",
+      "content": "<nobr>ﻮﺷﻮﻳﺭ ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻞﺼﻧ ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+    },
+    {
+      "id": "10415_getCondition_gacksung",
+      "content": "ﻰﺣ ﻮﺷﻮﻳﺭ ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻞﺼﻧ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11115_getCondition_normal",
+      "content": "ﻦﺿﺎﺤﻟﺍ ﺏﻷﺍ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺲﻴﺗﻭﺃ ﻰﻄﺳﻮﻠﻟ"
+    },
+    {
+      "id": "11115_getCondition_gacksung",
+      "content": "ﻦﺿﺎﺤﻟﺍ ﺏﻷﺍ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺲﻴﺗﻭﺃ ﻰﻄﺳﻮﻠﻟ"
+    },
+    {
+      "id": "10815_getCondition_normal",
+      "content": "ﻞﻴﻋﺎﻤﺳﺇ LCE ﻲﻓ OSIR ﻖﻳﺮﻓ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10815_getCondition_gacksung",
+      "content": "ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ LCE ﻲﻓ OSIR ﻖﻳﺮﻓ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10615_getCondition_normal",
+      "content": "S ﺔﻛﺮﺷ ﻲﻓ ﻥﻮﻮﻧﻮﺸﺗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10615_getCondition_gacksung",
+      "content": "ﻮﻟ ﻎﻧﻮﻫ S ﺔﻛﺮﺷ ﻲﻓ ﻥﻮﻮﻧﻮﺸﺗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10716_getCondition_normal",
+      "content": "ﺏﺪﺘﻣ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ ﻡﺎﻬﺑﻹﺍ"
+    },
+    {
+      "id": "10716_getCondition_gacksung",
+      "content": "ﻡﺎﻬﺑﻹﺍ ﺏﺪﺘﻣ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ"
+    },
+    {
+      "id": "10916_getCondition_normal",
+      "content": "ﻦﺿﺎﺤﻟﺍ ﺏﻷﺍ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ ﻡﺎﻬﺑﻺﻟ"
+    },
+    {
+      "id": "10916_getCondition_gacksung",
+      "content": "ﻦﺿﺎﺤﻟﺍ ﺏﻷﺍ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻥﻮﻳﺩﻭﺭ ﻡﺎﻬﺑﻺﻟ"
+    },
+    {
+      "id": "10216_getCondition_normal",
+      "content": "ﺖﺳﻭﺎﻓ ﺮﺠﻔﻟﺍ ﺐﺘﻜﻣ ﺢﺼ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "10216_getCondition_gacksung",
+      "content": "ﻰﺣ ﺖﺳﻭﺎﻓ ﺮﺠﻔﻟﺍ ﺐﺘﻜﻣ ﺢﺼ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11216_getCondition_normal",
+      "content": "ﺭﻮﻐﻳﺮﻏ ﺮﺠﻔﻟﺍ ﺐﺘﻜﻣ ﻞﻤ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11216_getCondition_gacksung",
+      "content": "ﻰﺣ ﺭﻮﻐﻳﺮﻏ ﺮﺠﻔﻟﺍ ﺐﺘﻜﻣ ﻞﻤ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10116_getCondition_normal",
+      "content": "ﻕﻤ::E.G.O LCE ﻰﻠﻋ ﻞﺼﺣﺍ\nﻎﻧﺎﺳ ﻲﻳ ﺩﺎﻌﺑﻷﺍ"
+    },
+    {
+      "id": "10116_getCondition_gacksung",
+      "content": "ﻲﻳ ﺩﺎﻌﺑﻷﺍ ﻕﻤ::E.G.O LCE ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻎﻧﺎﺳ"
+    },
+    {
+      "id": "10616_getCondition_normal",
+      "content": "ﻲﻗﺮﺸﻟﺍ 3 ﻢﺴﻘﻟﺍ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10616_getCondition_gacksung",
+      "content": "ﻲﻗﺮﺸﻟﺍ 3 ﻢﺴﻘﻟﺍ ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10416_getCondition_normal",
+      "content": "ﺔﻋﺎﻗ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺷﻮﻳﺭ ﺭﺍﻮﻧ ﻮﻟ ﺔﻳﺬﺣﺃ"
+    },
+    {
+      "id": "10416_getCondition_gacksung",
+      "content": "ﺔﻳﺬﺣﺃ ﺔﻋﺎﻗ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺷﻮﻳﺭ ﺭﺍﻮﻧ ﻮﻟ"
+    },
+    {
+      "id": "10816_getCondition_normal",
+      "content": "ﻭﺩ ﻚﻴﺗﻮﺑ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻞﻴﻋﺎﻤﺳﺇ ﺝﻭﺭ"
+    },
+    {
+      "id": "10816_getCondition_gacksung",
+      "content": "ﺝﻭﺭ ﻭﺩ ﻚﻴﺗﻮﺑ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10917_getCondition_normal",
+      "content": "ﺮﺠﺘﻣ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻳﺩﻭﺭ ﺕﻼﻳﺪﻌﺘﻟﺍ"
+    },
+    {
+      "id": "10917_getCondition_gacksung",
+      "content": "ﺮﺠﺘﻣ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻥﻮﻳﺩﻭﺭ ﺕﻼﻳﺪﻌﺘﻟﺍ"
+    },
+    {
+      "id": "10315_getCondition_normal",
+      "content": "ﺮﻳﺪ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﺭﺍﻮﻧ ﻮﻟ ﺔﻣﻼﻋ"
+    },
+    {
+      "id": "10315_getCondition_gacksung",
+      "content": "ﺔﻣﻼﻋ ﺮﻳﺪ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﺭﺍﻮﻧ ﻮﻟ"
+    },
+    {
+      "id": "11016_getCondition_normal",
+      "content": "ﻮﻟ ﻪﻟﺇ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﻴﻠﻜﻨﺳ ﻱﺰﻣﺮﻘﻟﺍ ﺝﻭﺭ"
+    },
+    {
+      "id": "11016_getCondition_gacksung",
+      "content": "ﺝﻭﺭ ﻮﻟ ﻪﻟﺇ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺮﻴﻠﻜﻨﺳ ﻱﺰﻣﺮﻘﻟﺍ"
+    },
+    {
+      "id": "10717_getCondition_normal",
+      "content": "ﻚﻠﻣ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻴﻠﻜﺜﻴﻫ ﺝﻭﺭ ﻮﻟ ﻲﻓ ﺔﻳﺮﺑﻹﺍ ﻝﺎﻐﺷﻷﺍ"
+    },
+    {
+      "id": "10717_getCondition_gacksung",
+      "content": "ﻝﺎﻐﺷﻷﺍ ﻚﻠﻣ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻂﺑﺭﺍ\nﻰﺣ ﻒﻴﻠﻜﺜﻴﻫ ﺝﻭﺭ ﻮﻟ ﻲﻓ ﺔﻳﺮﺑﻹﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10617_getCondition_normal",
+      "content": "ﺔﻓﺮ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﺍﻮﻧ ﻮﻟ ﻲﻓ 3 ﻖﺑﺎﻄﻟﺎﺑ ﺔﻋﺍﺫﻹﺍ\nﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "10617_getCondition_gacksung",
+      "content": "ﺔﻋﺍﺫﻹﺍ ﺔﻓﺮ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻂﺑﺭﺍ\nﻰﺣ ﻮﻟ ﻎﻧﻮﻫ ﺭﺍﻮﻧ ﻮﻟ ﻲﻓ 3 ﻖﺑﺎﻄﻟﺎﺑ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "11116_getCondition_normal",
+      "content": "<nobr>ﺲﻴﺗﻭﺃ ﺝﺪﻳﻭ ﺐﺘﻜﻣ ﻞﻤ ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+    },
+    {
+      "id": "11116_getCondition_gacksung",
+      "content": "ﻰﺣ ﺲﻴﺗﻭﺃ ﺝﺪﻳﻭ ﺐﺘﻜﻣ ﻞﻤ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10316_getCondition_normal",
+      "content": "ﺝﺪﻳﻭ ﺐﺘﻜﻣ ﺢﺼ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ"
+    },
+    {
+      "id": "10316_getCondition_gacksung",
+      "content": "ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﺝﺪﻳﻭ ﺐﺘﻜﻣ ﺢﺼ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "11017_getCondition_normal",
+      "content": "ﺮﻴﻠﻜﻨﺳ ﺝﺪﻳﻭ ﺐﺘﻜﻣ ﺢﺼ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "11017_getCondition_gacksung",
+      "content": "ﻰﺣ ﺮﻴﻠﻜﻨﺳ ﺝﺪﻳﻭ ﺐﺘﻜﻣ ﺢﺼ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "10117_getCondition_normal",
+      "content": "ﺔﻓﺮ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻲﻓ 3 ﻲﻠﻔﺴﻟﺍ ﻖﺑﺎﻄﻟﺎﺑ ﻒﻴﻔﺠﺘﻟﺍ\nﻎﻧﺎﺳ ﻲﻳ ﺭﺍﻮﻧ"
+    },
+    {
+      "id": "10117_getCondition_gacksung",
+      "content": "ﻒﻴﻔﺠﺘﻟﺍ ﺔﻓﺮ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻂﺑﺭﺍ\nﻲﻳ ﺭﺍﻮﻧ ﻮﻟ ﻲﻓ 3 ﻲﻠﻔﺴﻟﺍ ﻖﺑﺎﻄﻟﺎﺑ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻎﻧﺎﺳ"
+    },
+    {
+      "id": "11217_getCondition_normal",
+      "content": "::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﻟ ﻲﻓ 2 ﻲﻠﻔﺴﻟﺍ ﻖﺑﺎﻄﻟﺎﺑ ﻁﻮﻴﺨﻟﺍ\nﺭﻮﻐﻳﺮﻏ ﺝﻭﺭ"
+    },
+    {
+      "id": "11217_getCondition_gacksung",
+      "content": "ﻁﻮﻴﺨﻟﺍ ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻂﺑﺭﺍ\nﺭﻮﻐﻳﺮﻏ ﺝﻭﺭ ﻮﻟ ﻲﻓ 2 ﻲﻠﻔﺴﻟﺍ ﻖﺑﺎﻄﻟﺎﺑ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "10516_getCondition_normal",
+      "content": "ﻉﺮﻓ ﺱﻤﺘﻣ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻮﺳﺮﻴﻣ ﻲﺳ"
+    },
+    {
+      "id": "10516_getCondition_gacksung",
+      "content": "ﻲﺳ ﻉﺮﻓ ﺱﻤﺘﻣ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻮﺳﺮﻴﻣ"
+    },
+    {
+      "id": "11018_getCondition_normal",
+      "content": "ﻜﻟﺍ ﻭﺫ ﻲﻠﻴﻠﻟﺍ ﻝﺍﺠﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﻴﻠﻜﻨﺳ ﺔﻠﻤﺜﻟﺍ"
+    },
+    {
+      "id": "11018_getCondition_gacksung",
+      "content": "ﻜﻟﺍ ﻭﺫ ﻲﻠﻴﻠﻟﺍ ﻝﺍﺠﻟﺍ ﻂﺑﺭﺍ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﺮﻴﻠﻜﻨﺳ ﺔﻠﻤﺜﻟﺍ"
+    },
+    {
+      "id": "10817_getCondition_normal",
+      "content": "ﺔﻐﺒﺼﻤﻟﺍ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﺍﻮﻧ ﻮﻟ ﻲﻓ 2 ﻲﻠﻔﺴﻟﺍ ﻖﺑﺎﻄﻟﺎﺑ\nﻞﻴﻋﺎﻤﺳﺇ"
+    },
+    {
+      "id": "10817_getCondition_gacksung",
+      "content": "ﺔﻐﺒﺼﻤﻟﺍ::ﺔﻴﻗﺍﺮﻟﺍ ﺀﺎﻳﺯﻷﺍ ﻂﺑﺭﺍ\nﺭﺍﻮﻧ ﻮﻟ ﻲﻓ 2 ﻲﻠﻔﺴﻟﺍ ﻖﺑﺎﻄﻟﺎﺑ\n3 ﻯﻮﺘﺴﻟﺍ ﻰﺣ ﻞﻴﻋﺎﻤﺳﺇ"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "dataList": [
+    {
+      "id": 107804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻒﻴﻠﻐﺘﻟﺍ ﺃﺪﺒﻨﻟ</nobr>",
+          "desc": "،[AaCeSeBa] ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻲﻓ [Paralysis] ﻦﻣ 1 ﻖﻟ\" ﻒﺄﻓ\nﺕﻼﻤﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ ﻰﻟﺇ \"ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺔﻋﺮ ﺄﻄﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n[Charge] ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [EndBattle]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.[Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﻯﺪﻟ [Breath] ﻱﻭﺎﺴﻳ ﺎﻓﺎﺿﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﺎﺋﺍﻮﺸﻋ ﺮﺘﺧﺍ [OnSucceedAttack]\nﺕﺍﺮﻴﺛﺄﺗ 4 ﻦﻣ ﺍﺣﺍﻭ ﺍﻴﺛﺄﺗ\n[Enhancement]ﻭ [Protection])\n.([Paralysis]ﻭ [Vulnerable]ﻭ\nﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ 3 ﻖﻃ ﻭﺃ ﻖﻟ\n.ﺭﺎﺘﺨﻟﺍ"
+                },
+                {
+                  "desc": "ﻦﻣ ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [OnSucceedAttack]\nﻯﺪﻟ [Charge] ﺩﺪﻋ ﺭﺍﺪﻘﻤﺑ ﻞﻘﻌﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                },
+                {
+                  "desc": "10 ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﺮﺴﺨﻳ [EnemyKill]\n.ﻞﻘﻌﻟﺍ ﻦﻣ"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

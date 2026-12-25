@@ -1,0 +1,324 @@
+{
+  "dataList": [
+    {
+      "id": 9021501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺘﻤﻳ ﻛ</nobr>",
+          "desc": "ﻦﻣ 10 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[Burst] + ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath])\n(2 ﻰﺼﻗﺃ ﺤﺑ) (ﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                },
+                {
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 2+ ﻖﻟ ،[BurstPoison] ﻑﺪﻬﻟﺍ\n[Burst] ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9021502,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺒﻗﺎﺜﻟﺍ ﻰﻌﻓﻷﺍ ﻉﺍﺭﺫ</nobr>",
+          "desc": "ﻦﻣ 8 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[Burst] + ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath])\n(3 ﻰﺼﻗﺃ ﺤﺑ) (ﻑﺪﻬﻟﺍ ﻰﻠﻋ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 2 ﻖﻟ ،[BurstPoison] ﻑﺪﻬﻟﺍ\n[Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9021503,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺮﺘﺘﺴﻤﻟﺍ ﻰﻌﻓﻷﺍ ﺔﻨﻌﻃ</nobr>",
+          "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛﻭ [SnakeStance]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺢﺒﺼﺗ ،[BurstPoison]\nﻚﺘﺸ ﻻ ﺓﺭﺎﻬﻣ\n[Breath]) ﻦﻣ 4 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﻰﻠﻋ [Burst] + ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(10 ﻰﺼﻗﺃ ﺤﺑ) (ﻑﺪﻬﻟﺍ\n[Burst] ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [WinDuel]\n[Breath] ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍﻭ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "%25+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [SnakeStance] ﻜﻟ\n(%50 ﻰﺼﻗﺃ ﺤﺑ)"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\n[SnakeStance] ﻜﻟ [BurstPoison]\nﻲﻓ 5 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(ﺭﻭﺩ ﻛ"
+                },
+                {
+                  "desc": "ﻦﻣ 8 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻖﻟ [OnSucceedAttack]\n[BurstPoison]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9021504,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺻﺮﻟﺍ ﺺﺮﺗ</nobr>",
+          "desc": "[CanDuelGuard]\nﻦﻣ 4 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Burst]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺓﺪﺣﺍﻭ ﺓﻣ) [SnakeStance]\n(ﺓﺭﺎﻬﻣ ﻜﻟ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9021601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺘﻤﻳ ﻉﺍﺭﺫ</nobr>",
+          "desc": "ﻦﻣ 10 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[Burst] + ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath])\n(2 ﻰﺼﻗﺃ ﺤﺑ) (ﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                },
+                {
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 2+ ﻖﻟ ،[BurstPoison] ﻑﺪﻬﻟﺍ\n[Burst] ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9021602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻤﺿﺎﻘﻟﺍ ﻰﻌﻓﻷﺍ ﻉﺍﺭﺫ</nobr>",
+          "desc": "ﻦﻣ 8 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[Burst] + ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath])\n(3 ﻰﺼﻗﺃ ﺤﺑ) (ﻑﺪﻬﻟﺍ ﻰﻠﻋ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1+ ﻖﻟ ،[BurstPoison] ﻑﺪﻬﻟﺍ\n[Burst] ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9021603,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻴﻔﺨﻟﺍ ﻰﻌﻓﻷﺍ ﺔﻨﻌﻃ</nobr>",
+          "desc": "ﻦﻣ 8 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[Burst] + ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath])\n(4 ﻰﺼﻗﺃ ﺤﺑ) (ﻑﺪﻬﻟﺍ ﻰﻠﻋ\n[Burst] ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [WinDuel]\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuel]\n[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﺓﺪﺣﺍﻭ ﺓﻣ) [BurstPoison]\n(ﺓﺭﺎﻬﻣ ﻜﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻡﺍﺪﺨﺘﺳﺍ ﺪﻋﺃ ،[SnakeStance] ﺓﺪﺣﻮﻟﺍ\nﺓﺪﺣﺍﻭ ﺓﻣ) ﺓﺪﺣﺍﻭ ﺓﻣ ﺔﻠﻤﻟﺍ ﻩﺬﻫ\n(ﺓﺭﺎﻬﻣ ﻜﻟ"
+                },
+                {
+                  "desc": "ﻖﻠ ﺎﻬﻣﺍﺪﺨﺘﺳﺍ ﺩﺎﻌﻟﺍ ﺔﻠﻤﻟﺍ -\n%70 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9021604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺻﺮﻟﺍ ﺐﺮﺗ</nobr>",
+          "desc": "[CanDuelGuard]\nﻦﻣ 4 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Burst]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺓﺪﺣﺍﻭ ﺓﻣ) [SnakeStance]\n(ﺓﺭﺎﻬﻣ ﻜﻟ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9102301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺭﺤﺘﻣ ﺪﺘﻤﻣ ﻉﺍﺭﺫ</nobr>",
+          "desc": "ﻦﻣ 10 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[Burst] + ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath])\n(2 ﻰﺼﻗﺃ ﺤﺑ) (ﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuel]\n[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                },
+                {
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 2+ ﻖﻟ ،[BurstPoison] ﻑﺪﻬﻟﺍ\n[Burst] ﺩﺪﻋ"
+                },
+                {
+                  "desc": "ﺍﺫﺇ [CriticalOnSucceedAttack]\n،[Breath] ﻦﻣ +10 ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﺘﻣﺍ\nﺪﻋﺃﻭ [SnakeStance] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺓﻣ) ﺓﺪﺣﺍﻭ ﺓﻣ ﺔﻠﻤﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ\nﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻦﻜﻤ ؛ﺓﺭﺎﻬﻣ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ\nﻲﻓ ﻰﺼﻗﺃ ﺪﺤﻛ [SnakeStance] ﻦﻣ 2\n(ﺭﻭﺩ ﻛ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9102302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺪﺘﻤﻤﻟﺍ ﻰﻌﻓﻷﺍ ﻉﺍﺭﺫ</nobr>",
+          "desc": "ﻦﻣ 8 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[Burst] + ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath])\n(3 ﻰﺼﻗﺃ ﺤﺑ) (ﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﻩﺬﻫ ﺖﻜﻠﺘﻣﺍ ﺍﺫﺇ [BeforeAttack]\n2+ ﻰﻠﻋ ﻞﺼﺣﺍ ،[SnakeStance] ﺓﺪﺣﻮﻟﺍ\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ\nﺓﺭﺎﻬﻣ ﻰﻟﺇ ﻝﺤﺘﺗ -\n[WideAreaRampage]\nﻚﻠﺘﻣﺍ ﺍﺫﺇ ،ﻪﺴﻔﻧ ﻑﺪﻬﻟﺍ ﺔﻤﺟﺎﻬ ﺪﻨﻋ -\n1+ ﻖﺤﻟﺃ ،[Burst] ﺩﺪﻋ ﻦﻣ ﻞﻗﺃ ﻭﺃ 1\nﻦﻣ 1 ﻚﻠﻬﺘﺳﺍﻭ [Burst] ﺩﺪﻋ ﻦﻣ\n[BurstPoison]\n[Burst] ﺩﺪﻋ ﻦﻣ 1+ ﻖﺤﻟﺃ [WinDuel]\nﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 2+ ﻖﻟ ،[BurstPoison] ﻑﺪﻬﻟﺍ\n[Burst] ﺩﺪﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 2+ ﻖﻟ ،[BurstPoison] ﻑﺪﻬﻟﺍ\n[Burst] ﺩﺪﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 2+ ﻖﻟ ،[BurstPoison] ﻑﺪﻬﻟﺍ\n[Burst] ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9102303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺎﺤﻟﺍ ﻰﻌﻓﻷﺍ ﺢﻣﺭ</nobr>",
+          "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﺘﻣﺍ ﺍﺫﺇ\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍﻭ [SnakeStance]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺢﺒﺼﺗ ،[BurstPoison]\nﻙﺎﺒﺘﺷﻻﺍ ﻞﺒﻘﺗ ﻻ ﺓﺭﺎﻬﻣ\nﻦﻣ 4 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[Burst] + ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath])\n(10 ﻰﺼﻗﺃ ﺤﺑ) (ﻑﺪﻬﻟﺍ ﻰﻠﻋ\n[Burst] ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [WinDuel]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍﻭ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﺘﻣﺍ ﺍﺫﺇ\nﺍﺮﺿ ﻖﻟ ،[SnakeStance]\n%100+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+                },
+                {
+                  "desc": "ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\n[SnakeStance] ﻜﻟ [BurstPoison]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(ﺭﻭﺩ ﻛ"
+                },
+                {
+                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻖﻟ [OnSucceedAttack]\n[BurstPoison]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9102304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺻﺮﻟﺍ ﺭﺎﻈﺘﻧﺍ</nobr>",
+          "desc": "[CanDuelGuard]\nﻦﻣ 4 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Burst]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) [SnakeStance]\n(ﺓﺭﺎﻬﻣ ﻛ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

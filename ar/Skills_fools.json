@@ -1,0 +1,130 @@
+{
+  "dataList": [
+    {
+      "id": 899901,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>.ﻯﻮﻠﺣ ﻲﻨﻄﻋﺃ</nobr>",
+          "desc": "ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[CandyForCharon]\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻤﻳ ﻢﻟ ﺍﺫﺇ [EndSkill]\nﻖﻟ ،[CandyForCharon]\n[CandyForCharon]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻑﺪﻬﻟﺍ ﺢﺒﺼﻳ ،[CandyForCharon]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺎﻧﺮﺘﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 899902,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>.ﻯﻮﻠﺣ ﻻ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 899903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "...ﺖﻧﺃ",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 899904,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>.ﺔﺒﺿﺎﻏ ﻲﻣﻮﻛ ...</nobr>",
+          "desc": "ﻡﻮﺠﻫ ﻥﺯﻭ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻥﻮﻜﻠﺘﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ ﺩﺪﻋ ﻱﻭﺎﺴﻳ\n[CandyForCharon]\nﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻥﻮﻜﻠﺘﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ ﺩﺪﻋ ﻱﻭﺎﺴﺗ\n[CandyForCharon]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 899905,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻡﻭﺮﺑ-ﻡﻭﺮﺑ",
+          "desc": "ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻚﻠﺘﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ ﺩﺪﻋ ﻱﻭﺎﺴﺗ\n[CandyForCharon]\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n[CandyForCharon] ﻚﻠﺘﻤﺗ ﺔﻮ ﻜﻟ\n(%100 ﻰﺼﻗﺃ ﺤﺑ)",
+          "coinlist": [
+            {},
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 899906,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>.ﻲﻣﻮﻛ ﺖﺑﺮﺿ</nobr>",
+          "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Agility] ﻦﻣ 2ﻭ [ParryingResultUp]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

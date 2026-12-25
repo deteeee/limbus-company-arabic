@@ -1,0 +1,264 @@
+{
+  "dataList": [
+    {
+      "id": "mainui_settings_game",
+      "content": "ﻡﺎﻋ"
+    },
+    {
+      "id": "mainui_settings_ego_fast_forward_speed",
+      "content": "<nobr>E.G.O ﻊﻳﺮﺴﺗ ﺔﻋﺮ</nobr>"
+    },
+    {
+      "id": "mainui_settings_graphic",
+      "content": "ﺕﺎﻣﻮﺳﺭ"
+    },
+    {
+      "id": "mainui_settings_sound",
+      "content": "ﺕﻮﺻ"
+    },
+    {
+      "id": "mainui_settings_notice",
+      "content": "ﺕﺍﺭﺎﻌﺷﺇ"
+    },
+    {
+      "id": "mainui_settings_etc",
+      "content": "ﻉﻮﻨﺘﻣ"
+    },
+    {
+      "id": "mainui_settings_download",
+      "content": "ﻞﻳﺰﻨﺗ"
+    },
+    {
+      "id": "mainui_settings_download_complete",
+      "content": "ﻞﻣﺎﻜﻟﺎﺑ ﻞﻳﺰﻨﺘﻟﺍ ﺗ"
+    },
+    {
+      "id": "mainui_settings_video_resource",
+      "content": "ﻮﻳﺪﻴﻓ ﺩﺭﺍﻮﻣ"
+    },
+    {
+      "id": "mainui_settings_audio_resource",
+      "content": "ﺔﺗﻮﺻ ﺩﺭﺍﻮﻣ"
+    },
+    {
+      "id": "mainui_settings_animation_resource",
+      "content": "ﺔﻛﺤﺘﻟﺍ ﻡﻮﺳﺮﻟﺍ ﺩﺭﺍﻮﻣ"
+    },
+    {
+      "id": "mainui_settings_ego_presentation",
+      "content": "ﺔﻛﺤﺘﻟﺍ E.G.O ﻡﻮﺳﺭ"
+    },
+    {
+      "id": "mainui_settings_on",
+      "content": "ﻞﻴﻐﺸﺗ"
+    },
+    {
+      "id": "mainui_settings_off",
+      "content": "ﻑﺎﻘﻳﺇ"
+    },
+    {
+      "id": "mainui_settings_play_once_per_day",
+      "content": "ﻡﻮﻴﻟﺍ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ"
+    },
+    {
+      "id": "mainui_settings_resolution",
+      "content": "ﺔﺪﻟﺍ"
+    },
+    {
+      "id": "mainui_settings_resolution_windowded",
+      "content": "ﺓﺬﻓﺎﻨﻟﺍ ﻊﺿﻭ"
+    },
+    {
+      "id": "mainui_settings_resolution_fullscreen",
+      "content": "<nobr>ﺔﺷﺎﺸﻟﺍ ﺀﻞﻣ</nobr>"
+    },
+    {
+      "id": "mainui_settings_texquality",
+      "content": "ﺕﺎﻣﺎﺨﻟﺍ ﺓﺩﻮﺟ"
+    },
+    {
+      "id": "mainui_settings_resolution_warning",
+      "content": "ﺯﺎﻬﺠﻟﺍ ﺓﺭﺍﺮﺣ ﻉﺎﻔﺗﺭﺍ ﻰﻟﺇ ﻰﻠﻋﻷﺍ ﺕﺎﺪﻟﺍ ﻱﺆ ﺪﻗ\n.ﺔﻓﺎﺿﺇ ﺔﻗﺎﻃ ﻙﻼﻬﺘﺳﺍﻭ"
+    },
+    {
+      "id": "mainui_settings_fps_warning",
+      "content": "ﻉﺎﻔﺗﺭﺍ ﻰﻟﺇ ﻰﻠﻋﻷﺍ ﺕﺍﺭﺎﻃﻹﺍ ﺕﻻﻌ ﻱﺆ ﺪﻗ\n.ﺔﻓﺎﺿﺇ ﺔﻗﺎﻃ ﻙﻼﻬﺘﺳﺍﻭ ﺯﺎﻬﺠﻟﺍ ﺓﺭﺍﺮﺣ ﺔﺟﺭﺩ"
+    },
+    {
+      "id": "mainui_settings_low",
+      "content": "ﺾﻔﺨﻨﻣ"
+    },
+    {
+      "id": "mainui_settings_middle",
+      "content": "ﻂﻮﺘ"
+    },
+    {
+      "id": "mainui_settings_high",
+      "content": "ﻲﻟﺎﻋ"
+    },
+    {
+      "id": "mainui_settings_postprocessing",
+      "content": "ﺔﻘﺣﻻ ﺔﺠﻟﺎﻌ"
+    },
+    {
+      "id": "mainui_settings_ppon",
+      "content": "ﻞﻴﻐﺸﺗ"
+    },
+    {
+      "id": "mainui_settings_ppoff",
+      "content": "ﻑﺎﻘﻳﺇ"
+    },
+    {
+      "id": "mainui_settings_ppdesc",
+      "content": "ﺮﺆ .ﺔﻛﺮﻌﻤﻟﺍ ﺀﺎﻨﺛﺃ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ ﻲﻓ ﻢﺤﺘﻳ\n.ﺔﺒﻌﻟﺍ ﺀﺍﺩﺃ ﻰﻠﻋ"
+    },
+    {
+      "id": "mainui_settings_antialiasing",
+      "content": "ﻑﺍﻮﺤﻟﺍ ﻢﻴﻌﻨﺗ"
+    },
+    {
+      "id": "mainui_settings_clear",
+      "content": "ﻂﺒﻀﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "mainui_settings_clear_ask",
+      "content": "؟ﺔﻴﺿﺍﺮﺘﻓﻻﺍ ﺕﺍﺩﺍﺪﻋﻹﺍ ﻰﻟﺇ ﺀﻲﺷ ﻛ ﻦﻴﻴﻌﺗ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "mainui_settings_render_acceleration",
+      "content": "ﻉﺴﻤﻟﺍ ﺽﺮﻌﻟﺍ"
+    },
+    {
+      "id": "mainui_settings_sound_master",
+      "content": "<nobr>ﻲﺴﻴﺋﺮﻟﺍ ﺕﻮﺼﻟﺍ</nobr>"
+    },
+    {
+      "id": "mainui_settings_sound_sfx",
+      "content": "ﺕﺍﺮﺛﺆﻤﻟﺍ"
+    },
+    {
+      "id": "mainui_settings_sound_voice",
+      "content": "ﺕﺍﻮﺻﻷﺍ"
+    },
+    {
+      "id": "mainui_settings_sound_battle_announcer",
+      "content": "ﻖﻌﻟﺍ"
+    },
+    {
+      "id": "mainui_settings_notice_enkephalin_full",
+      "content": "ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﺓﺩﺎﻌﺘﺳﺍ"
+    },
+    {
+      "id": "mainui_settings_notice_ads",
+      "content": "ﺔﻴﺠﻳﻭﺮﺗ ﺕﺎﻧﻼﻋﺇ"
+    },
+    {
+      "id": "mainui_settings_notice_ads_night",
+      "content": "(ﻴﻟ) ﺔﻴﺠﻳﻭﺮﺗ ﺕﺎﻧﻼﻋﺇ"
+    },
+    {
+      "id": "mainui_settings_change_launguage",
+      "content": "ﺔﻐﻟﺍ"
+    },
+    {
+      "id": "mainui_settings_change_launguage_ask",
+      "content": ".ﺔﺒﻌﻟﺍ ﻞﻴﻐﺸﺗ ﺓﺩﺎﻋﺇ ﺪﻌﺑ ﺔﻐﻟﺍ ﺕﺍﺮﻴﻴﻐﺗ ﻖﺒﻄ"
+    },
+    {
+      "id": "mainui_settings_faq_btn",
+      "content": "ﺀﻼﻤﻟﺍ ﺔﻣﺪﺧ"
+    },
+    {
+      "id": "connect_to_google_account",
+      "content": "ﻞﺟﻮﺟ ﻊﻣ ﻂﺑﺭ"
+    },
+    {
+      "id": "connect_to_apple_account",
+      "content": "ﻞﺑﺃ ﻊﻣ ﻂﺑﺭ"
+    },
+    {
+      "id": "explain_sucession",
+      "content": "ﺐﻌﻠﻟﺍ ﺕﺎﻧﺎﻴﺑ ﻊﻴﻤﺟ ﻑﺬﺣ ﺘﻴﺳ ،ﺏﺎﺴﺤﻟﺍ ﺖﻘﻠﻏﺃ ﺍﺫﺇ\n.ﺀﺍﺮﺸﻟﺍﻭ"
+    },
+    {
+      "id": "explain_sucession_remain_days",
+      "content": "ﻚﻨﻜﻤ .ﻡﺎﺃ 7 ﺎﻬﺗ ﺡﺎﻤﺳ ﺓﺮﺘﻓ ﻚﺤﻨﻣ ﺘﻴﺳ\nﻞﺒﻗ ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺘﺑ ﺖﻤﻗ ﺍﺫﺇ ﺏﺎﺴﺤﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ\n.ﺓﺮﺘﻔﻟﺍ ﻩﺬﻫ ﺀﺎﻬﺘﻧﺍ"
+    },
+    {
+      "id": "explain_writing_code_for_sucession",
+      "content": "،ﻩﻼﻋﺃ ﻁﻭﺮﺸﻟﺍ ﻰﻠﻋ ﻖﻓﺍﻮﺗ ﺖﻨﻛ ﺍﺫﺇ ※\n.ﻊﺑﺮﻤﻟﺍ ﻲﻓ ﺎﻫﺍﺮﺗ ﻲﺘﻟﺍ ﻑﻭﺮﻟﺍ ﻝﺎﺧﺩﺇ ﻰﺟﺮﻳ"
+    },
+    {
+      "id": "explain_secession_status",
+      "content": ".ﻕﻼﻏﻹﺍ ﺓﺮﺘﻓ ﻲﻓ ﺎﻟﺎﺣ ﺏﺎﺴﺤﻟﺍ\nﺔﻘﻴﻗﺩ {2} ﺔﻋﺎﺳ {1} ﻡﻮﻳ {0} :ﻲﺒﺘﻟﺍ ﺖﻗﻮﻟﺍ\n.ﻥﻵﺍ ﻝﻮﺧﺪﻟﺍ ﺖﻠﺠﺳ ﺍﺫﺇ ﺏﺎﺴﺤﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ ﻚﻨﻜﻤ\n؟ﺏﺎﺴﺤﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "recover",
+      "content": "ﺓﺩﺎﻌﺘﺳﺍ"
+    },
+    {
+      "id": "request_sucession",
+      "content": "ﻕﻼﻏﻹﺍ ﺐﻠﻃ"
+    },
+    {
+      "id": "request_sucession_success",
+      "content": ".ﺡﺎﺠﻨﺑ ﻕﻼﻏﻹﺍ ﺐﻠﻃ ﺗ"
+    },
+    {
+      "id": "mainui_settings_account",
+      "content": "ﺏﺎﺴﺣ"
+    },
+    {
+      "id": "account_secede",
+      "content": "ﺏﺎﺴﺤﻟﺍ ﻕﻼﻏﺇ"
+    },
+    {
+      "id": "connected_accounts",
+      "content": "ﺔﻄﺒﺗﺮﻟﺍ ﺕﺎﺑﺎﺴﺤﻟﺍ"
+    },
+    {
+      "id": "mainui_settings_bloom",
+      "content": "ﺞﻫﻮﺗ"
+    },
+    {
+      "id": "mainui_settings_blur",
+      "content": "ﺔﻴﺑﺎﺒﻀﻟﺍ"
+    },
+    {
+      "id": "mainui_settings_bloomdesc",
+      "content": "ﺀﺍﺩﺃ ﻰﻠﻋ ﺮﺆ .ﺀﻮﻀﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ ﺭﺎﺸﺘﻧﺍ ﻲﻓ ﻢﺤﺘﻳ\n.ﺔﺒﻌﻟﺍ"
+    },
+    {
+      "id": "mainui_settings_blurdesc",
+      "content": "ﺀﺍﺩﺃ ﻰﻠﻋ ﺮﺆ .ﺔﻴﺑﺎﺒﻀﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ ﻲﻓ ﻢﺤﺘﻳ\n.ﺔﺒﻌﻟﺍ"
+    },
+    {
+      "id": "mainui_settings_fps_common",
+      "content": "ﻱﺩﺎﻌﻟﺍ ﺕﺍﺭﺎﻃﻹﺍ ﻝﻌﻣ"
+    },
+    {
+      "id": "mainui_settings_fps_battle",
+      "content": "ﻝﺎﺘﻘﻟﺍ ﻲﻓ ﺕﺍﺭﺎﻃﻹﺍ ﻝﺪﻌﻣ"
+    },
+    {
+      "id": "mainui_settings_renderingscale",
+      "content": "ﺽﺮﻌﻟﺍ ﺱﺎﻴﻘﻣ"
+    },
+    {
+      "id": "mainui_settings_renderingscale_warning",
+      "content": ".ﻒﺗﺎﻬﻠﻟ ﻞﻗﺄﻓ «ﻂﻮﺘ»ﻭ ﺏﻮﺳﺎﺤﻠﻟ «ﻲﻟﺎﻋ» ﻞﻔ\n.ﺓﺭﺍﺮﺤﻟﺍﻭ ﺔﻗﺎﻄﻟﺍ ﻙﻼﻬﺘﺳﺍ ﺪﻳﺰﻳ ﻪﻌﻓﺭ"
+    },
+    {
+      "id": "mainui_settings_story_voice_download_title",
+      "content": "<nobr>ﺔﻘﻟﺍ ﺕﺍﻮﺻﺃ ﺓﺭﺍﺩﺇ</nobr>"
+    },
+    {
+      "id": "mainui_settings_story_voice_download_desc",
+      "content": "ﺎﻨﻫ ﺎﻬﻓﺬﺣ ﻭﺃ ﺺﺼﻘﻟﺍ ﺕﺍﻮﺻﺃ ﺕﺎﻔﻠﻣ ﻞﻳﺰﻨﺘﺑ ﻢﻗ"
+    },
+    {
+      "id": "mainui_settings_story_voice_download_button",
+      "content": "ﺓﺭﺍﺩﺇ"
+    }
+  ]
+}

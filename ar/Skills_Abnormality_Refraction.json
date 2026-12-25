@@ -1,0 +1,827 @@
+{
+  "dataList": [
+    {
+      "id": 851001,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻴﻛﺎﺑ ﺔﻌﻔﺻ</nobr>",
+          "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 15 ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [WhenUse]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttackHead]\nﻕﺮﻐﻟﺍ ﺩﺪﻋ ﻦﻣ 5+ﻭ ﻕﺮﻐﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851002,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺒﻴﺌﻛ ﺔﻌﻔﺻ</nobr>",
+          "desc": "5 ﻑﺪﻬﻟﺍ ﺪﻴﻌﺘﺴﻳ [StartDuel]\nﻞﻘﻌﻟﺍ ﻦﻣ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻞﻘﻌﻟﺎﺑ ﺍﺮﺿ ﻖﻟ [AlwaysUse]\nﺽﻭﺮﻌﻤﻟﺍ ﺭﺮﻀﻟﺍ ﻒﺼﻧ ﺭﺍﺪﻘﻤﺑ"
+                },
+                {
+                  "desc": "ﻱﺃ ﻖﻠ ﻻ [AlwaysUse]\nﺔﺼﻟﺎﺑ ﺭﺮﺿ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851003,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺒﺋﺍﺫ ﺔﻠﻘ</nobr>",
+          "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [WhenUse]\nﺭﺮﺿ ،0 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﻞﻘﻋ ﻥﺎﻛ ﺍﺫﺇ\n%10+ ﻲﻓﺎﺿﺇ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttackHead]\nﻑﺪﻬﻟﺍ ﻯﺪﻟ ﻕﺮﻐﻟﺍ ﺐﺴﺤﺑ ﺎﻓﺎﺿﺇ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttackHead]\nﻕﺮﻐﻟﺍ ﺐﺴﺤﺑ ﻞﻘﻌﻟﺎﺑ ﺎﻓﺎﺿﺇ\nﻑﺪﻬﻟﺍ ﻯﺪﻟ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851004,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻘﺪﺘﻣ ﺔﺑﺂﻛ</nobr>",
+          "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [WhenUse]\nﺭﺪﻗ ﺮﺒﻛﺃ ﺐﺣﺎﺻ ﺪﻌﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻕﺮﻐﻟﺍ ﻦﻣ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\nﻕﺮﻐﻟﺍ ﺩﺪﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttackHead]\nﻑﺪﻬﻟﺍ ﻯﺪﻟ ﻕﺮﻐﻟﺍ ﺐﺴﺤﺑ ﺎﻓﺎﺿﺇ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttackHead]\nﻕﺮﻐﻟﺍ ﺐﺴﺤﺑ ﻞﻘﻌﻟﺎﺑ ﺎﻓﺎﺿﺇ\nﻑﺪﻬﻟﺍ ﻯﺪﻟ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851005,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻠﻘﻟﺍ ﻞﻘﺛ</nobr>",
+          "desc": "ﺕﺍﺭﺎﻬﻤﻟﺍ ﻊﻴﻤﺟ ﻟﺃ [DefeatDuel]\nﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\nﺭﺮﺿ ،0 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﻞﻘﻋ ﻥﺎﻛ ﺍﺫﺇ\n%10+ ﻲﻓﺎﺿﺇ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻕﺮﻐﻟﺍ ﻒﺎﺿ [OnSucceedAttackHead]\nﻩﺩﺪﻋﻭ ﻑﺪﻬﻟﺍ ﻯﺪﻟ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851006,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺒﺋﺍﺫ ﺔﻠﻘ</nobr>",
+          "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [WhenUse]\nﺭﺮﺿ ،0 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﻞﻘﻋ ﻥﺎﻛ ﺍﺫﺇ\n%10+ ﻲﻓﺎﺿﺇ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttackHead]\nﻕﺮﻐﻟﺍ ﺐﺴﺤﺑ ﻞﻘﻌﻟﺎﺑ ﺎﻓﺎﺿﺇ\nﻑﺪﻬﻟﺍ ﻯﺪﻟ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851007,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺒﺋﺍﺫ ﺔﻠﻘ</nobr>",
+          "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [WhenUse]\nﺭﺮﺿ ،0 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﻞﻘﻋ ﻥﺎﻛ ﺍﺫﺇ\n%10+ ﻲﻓﺎﺿﺇ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttackHead]\nﻑﺪﻬﻟﺍ ﻯﺪﻟ ﻕﺮﻐﻟﺍ ﺐﺴﺤﺑ ﺎﻓﺎﺿﺇ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851008,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻮﻫﻭﺮﻛ",
+          "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﺔﻳﺎﻤﺤﻟﺍ",
+          "coinlist": []
+        }
+      ]
+    },
+    {
+      "id": 851901,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺪﻠﺒﻟﺍ ﺔﻟﻮﺟ ﻞﻴﻐﺸﺗ</nobr>",
+          "desc": "ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻦﻣ 4+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851902,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻟﻮﺠﻟﺍ ﻲﻓ ﻢﻜﺑ ﻫﺃ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\nﻲﻓ ﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ ﻑﺎﻌﺿﺇ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﻢﻜﻠﻀﻓ ﻦﻣ ﺍﻮﻧﻭﺎﻌﺗ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻞﻠﺸﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851904,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻞﻘﻨﻟﺍ ﻞﻴﺠﺴﺗ ﺔﺠﻟﺎﻌ</nobr>",
+          "desc": "<nobr>ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [WhenUse]</nobr>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻊﺿ [OnSucceedAttack]\nﺮﺳﻷﺍ ﻲﻓ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851905,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺰﻳﺰﻌﻟﺍ ﻱﺭﺎﺟ ﺎﻳ ﻚﺋﺎﻘﻠﺑ ﺕﺭﺮ</nobr>",
+          "desc": "[CantDuel]\nﺮﺳﻷﺍ ﻲﻓ ﺩﻮﺟﻮﻤﻟﺍ ﻑﺪﻬﻟﺍ ﻢﺟﺎﻬ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\nﻕﺮﺤﻟﺍ ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851906,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻡﺎﻈﻨﻟﺍ ﻲﻓ ﺄﻄﺧ ﺪﺻﺭ ﺗ</nobr>",
+          "desc": "<nobr>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺢﺮﺘﻳ</nobr>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻕﺮﺤﻟﺍ ﻦﻣ 5 ﻖﻠﻟ ﻦﺤﺸﻟﺍ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻕﺮﺤﻟﺍ ﻦﻣ 5 ﻖﻠﻟ ﻦﺤﺸﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851907,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻴﺑﺎﺴﺤﻟﺍ ﺔﺠﻟﺎﻌﻟﺍ ﺎﺟ</nobr>",
+          "desc": "ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]",
+          "coinlist": []
+        }
+      ]
+    },
+    {
+      "id": 851908,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>…ﻞﻴﻐﺸﺘﻟﺍ ﺓﺩﺎﻋﺇ</nobr>",
+          "desc": "",
+          "coinlist": []
+        }
+      ]
+    },
+    {
+      "id": 851909,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻞﻘﻨﻟﺍ ﻞﻴﺠﺴﺗ ﺔﺠﻟﺎﻌ</nobr>",
+          "desc": "[CantDuel]\n[CantChangeTarget]\nﺔﺻ ﻰﻠﻋﺃ ﺕﺍﺫ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻦﺤﺸﻟﺍ ﻛ ﻚﻠﻬﺘﺳﺍ [WhenUse]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻊﺿ [OnSucceedAttack]\nﺮﺳﻷﺍ ﻲﻓ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻝﻮﺧﺪﻟﺍ ﻉﻮﻨﻤﻣ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "1 ﻖﻟ [OnSucceedAttackHead]\nﻕﻤﺘﻟﺍ ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻉﺎﻀﺧﺇ",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\nﻕﻤﺘﻟﺍ ﻦﻣ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\nﻕﻤﺘﻟﺍ ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻝﻮﺧﺪﻟﺍ ﺮﻈﺣ</nobr>",
+          "desc": "<nobr>ﺔﺼﻟﺍ ﻦﻣ 10 ﺪﻌﺘﺳﺍ [DefeatDuel]</nobr>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\nﻕﻤﺘﻟﺍ ﺩﺪﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttackHead]\nﻕﻤﺘﻟﺍ ﺓﺷ ﻱﻭﺎﺴﻳ ﺔﺼﻟﺎﺑ\nﻑﺪﻬﻟﺍ ﻦﻣ ﻕﻤﺘﻟﺍ ﻛ ﻝﺃ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻥﻮﺒﻳﺮ ﺩﺍﺮﻓﺃ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\nﻕﻤﺘﻟﺍ ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺪﻴﻴﻘﺗ",
+          "desc": "",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\nﻕﻤﺘﻟﺍ ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻱﻌﺘﻟﺍ ﻉﻮﻨﻤﻣ</nobr>",
+          "desc": "ﺭﺪﻗ ﻰﻠﻋﺃ ﺕﺍﺫ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺔﺼﻟﺍ ﻦﻣ",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺭﺮﺿ ،ﻪﺟﻮﻟﺍ ﻰﻠﻋ 1 ﺔﻠﻤﻟﺍ ﺕﺮﻘﺘﺳﺍ ﺍﺫﺇ\n%10+ ﻲﻓﺎﺿﺇ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺭﺮﺿ ،ﻪﺟﻮﻟﺍ ﻰﻠﻋ 2 ﺔﻠﻤﻟﺍ ﺕﺮﻘﺘﺳﺍ ﺍﺫﺇ\n%10+ ﻲﻓﺎﺿﺇ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻰﻠﻋ 3ﻭ 2 ﻥﺎﺘﻠﻤﻌﻟﺍ ﺕﺮﻘﺘﺳﺍ ﺍﺫﺇ\n%30+ ﻲﻓﺎﺿﺇ ﺭﺮﺿ ،ﻪﺟﻮﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺎﻧﺍﺩ",
+          "desc": "ﻒﻴﻠﺤﻟ ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 2 ﺢﻨﻣﺍ [WhenUse]\nﻲﺋﺍﻮﺸﻋ ﺮﺧﺁ",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺭﺮﻀﻟﺍ ﺽﺎﻔﺨﻧﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺍﺮﺗﻮﺴﻟﺍ ﺡﺮﺷ</nobr>",
+          "desc": "ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 2 ﺢﻨﻣﺍ [WhenUse]\nﻲﺋﺍﻮﺸﻋ ﺮﺧﺁ ﻒﻴﻠﺤﻟ ﻡﻮﺠﻬﻟﺍ",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺓﺩﺎﻳﺯ ﻦﻣ 2 ﺢﻨﻣﺍ [OnSucceedAttack]\nﻲﻓ ﻲﺋﺍﻮﺸﻋ ﺮﺧﺁ ﻒﻴﻠﺤﻟ ﻡﻮﺠﻬﻟﺍ ﺓﻗ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻱﺮﺷﺎﻫﺎﻣ",
+          "desc": "ﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 3 ﺢﻨﻣﺍ [WhenUse]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "coinlist": []
+        }
+      ]
+    },
+    {
+      "id": 852704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺎﻫﺎﻔﺳ",
+          "desc": "ﻲﻓ ﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺯ ﻦﻣ 3 ﺢﻨﻣﺍ [WhenUse]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "coinlist": []
+        }
+      ]
+    },
+    {
+      "id": 852705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺎﺘﻴﻣﺍﺭﺎﺑ ﺎﻨﺟﺍﺮﺑ</nobr>",
+          "desc": "ﺕﺍﺫ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ [CantIdentify]\nﺎﻣﺭﺎﻜﻟﺍ ﻦﻣ ﺭﺪﻗ ﻰﻠﻋﺃ\nﻑﺪﻬﻟﺍ ﺎﻣﺭﺎﻛ ﺐﺴﺤﺑ ﺮﺒﻛﺃ ﺍﺮﺿ ﻖﻟ\n(ﺩﺪﻋ ﻜﻟ 2%+)\n،ﺎﻣﺭﺎﻛ ﻑﺪﻬﻟﺍ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ\n%50- ﺭﺮﺿ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺎﻣﺭﺎﻜﻟﺍ ﻦﻣ 50 ﻖﻟ ،ﺎﻣﺭﺎﻛ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺎﻧﺎﻴﻫﺪﻟﺍ",
+          "desc": "ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﺾﺧ [WinDuel]\nﻒﺼﻨﻟﺍ ﻰﻟﺇ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻡﻮﺠﻬﻟﺍ ﺓﻗ ﺽﺎﻔﺨﻧﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852707,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻲﻣﺍﺰﻟﺇ ﻥﺎﺑﺮ</nobr>",
+          "desc": "ﺎﻣﺭﺎﻜﻟﺍ ﻦﻣ 20 ﻖﻃ [DefeatDuel]\nﻲﻓ ﻲﺋﺍﻮﺸﻋ ﺮﺧﺁ ﻒﻴﻠﺣ ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 20 ﻖﻟ [OnSucceedAttack]\nﺎﻣﺭﺎﻜﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852708,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻰﻟﺎﺴﻜﻟﺍ ﻆﻗﻮﻣ</nobr>",
+          "desc": "ﺎﻣﺭﺎﻜﻟﺍ ﻦﻣ 20 ﻖﻃ [DefeatDuel]\nﻲﻓ ﻲﺋﺍﻮﺸﻋ ﺮﺧﺁ ﻒﻴﻠﺣ ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\nﺎﻣﺭﺎﻜﻟﺍ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\nﺎﻣﺭﺎﻜﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852709,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺍﺮﺘﻧﺎﻣ",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻝﺃ [OnSucceedAttack]\nﻲﺋﺍﻮﺸﻋ ﻖﻓﺍﻮﺗ ﻦﻣ E.G.O"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻝﺃ [OnSucceedAttack]\nﻲﺋﺍﻮﺸﻋ ﻖﻓﺍﻮﺗ ﻦﻣ E.G.O"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852710,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻰﻟﺎﺴﻜﻟﺍ ﻆﻗﻮﻣ</nobr>",
+          "desc": "[CantDuel]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﺍﺭﺎﺴﻣﺎﺳ"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻞﻠﺸﻟﺍ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻲﻓ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 3 ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852711,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺎﻫﺎﻔﺳ ﻲﻫﺩﻮﺑ</nobr>",
+          "desc": "ﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺯ\nﻦﻴﺤﺮﺘﻟﺍ ﺀﺍﺪﻋﻷﺍ ﻭﺃ ﻑﺪﻬﺘﺴﺗ",
+          "coinlist": []
+        }
+      ]
+    },
+    {
+      "id": 852801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺓﺩﺎﻴﻘﻟﺍ",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺭﺮﻀﻟﺍ ﺽﺎﻔﺨﻧﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺮﻄﺗ…",
+          "desc": "",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺪﻴﻴﻘﺘﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺶﻴﺘﻔﺘﻟﺍ ﻢﻛﺎﺤﻣ ﺹﺎﺼﻗ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻞﻠﺸﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852901,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "~ﺔﻋﺮﺑ",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\nﻲﻓ ﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ ﻑﺎﻌﺿﺇ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852902,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!~ﺎﺗﺎﻴﻨﻴﺒﻟﺍ ﺔﻠﻔﺣ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻓ ﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ ﻑﺎﻌﺿﺇ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                }
+              ]
+            },
+            {},
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺷﺎﺸﻬﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 853001,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻢﺤﻠﻟﺍ ﻥﺍﺭﻮﻓ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻞﻠﺸﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 853002,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻞﻘﻌﻟﺍ ﻰﻠﻋ ﺓﺮﻄﻴﺴﻟﺍ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺭﺮﻀﻟﺍ ﺽﺎﻔﺨﻧﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

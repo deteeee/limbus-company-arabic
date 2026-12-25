@@ -1,0 +1,141 @@
+{
+  "dataList": [
+    {
+      "id": 811301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺠﻬﺒﻟﺍ ﻦﻛ</nobr>",
+          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻓ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Binding]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 811302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻯﻮﻠﺴﻟﺍ ﻦﻛ</nobr>",
+          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [CriticalOnSucceedAttack]\nﻯﺪﻟ [Breath] ﻱﻭﺎﺴﻳ [Breath]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                },
+                {
+                  "desc": "ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 811303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺪﻫ ﻚﻴﻟﺇ</nobr>",
+          "desc": "ﺖﻧﺎﻛﻭ ،[Binding] ﻑﺪﻬﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻰﻠﻋﺃ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﻋﺮ\nﺔﻋﺮﻟﺍ ﻕﺭﺎﻓ ﻱﻭﺎﺴﺗ ﻙﺎﺒﺘﺷﺍ ﺓﻗ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﺮﺴﺧﺍ [OnSucceedAttack]"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]"
+                },
+                {
+                  "desc": "3 ﻖﻟ [CriticalOnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 811304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻒﻴﻠﻐﺘﻟﺍ ﺃﺪﺒﻨﻟ</nobr>",
+          "desc": "،[AaCeSeBa] ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻲﻓ [Paralysis] ﻦﻣ 1 ﻖﻟ\" ﻒﺄﻓ\nﺕﻼﻤﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ ﻰﻟﺇ \"ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺔﻋﺮ ﺄﻄﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n[Charge] ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [EndBattle]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.[Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﻯﺪﻟ [Breath] ﻱﻭﺎﺴﻳ ﺎﻓﺎﺿﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺎﺋﺍﻮﺸﻋ ﺮﺘﺧﺍ [OnSucceedAttack]\nﺕﺍﺮﻴﺛﺄﺗ 4 ﻦﻣ ﺍﺣﺍﻭ ﺍﻴﺛﺄﺗ\n[Enhancement]ﻭ [Protection])\n.([Paralysis]ﻭ [Vulnerable]ﻭ\nﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ 3 ﻖﻃ ﻭﺃ ﻖﻟ\n.ﺭﺎﺘﺨﻟﺍ"
+                },
+                {
+                  "desc": "ﻦﻣ ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [OnSucceedAttack]\nﻯﺪﻟ [Charge] ﺩﺪﻋ ﺭﺍﺪﻘﻤﺑ ﻞﻘﻌﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                },
+                {
+                  "desc": "10 ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﺮﺴﺨﻳ [EnemyKill]\n.ﻞﻘﻌﻟﺍ ﻦﻣ"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 811305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻴﻠﻌﺘﻟﺍ ﺖﻗﻭ ﻥﺎﺣ</nobr>",
+          "desc": "،ﻞﻣﺎﻜﻟﺎﺑ ﻉﺭﺪﻟﺍ ﺔﺻ ﺕﺪﻔﻧ ﺍﺫﺇ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺢﻧﺮﺘﺘﺴﻓ\nﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻉﺭﺪﻟﺍ ﻲﻓ ﺔﺻ ﺖﻴﻘﺑ ﺍﺫﺇﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement] ﻦﻣ 2",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    }
+  ]
+}

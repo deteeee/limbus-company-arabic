@@ -1,0 +1,252 @@
+{
+  "dataList": [
+    {
+      "id": "formation_ego_resource_detail",
+      "content": "ﻞﻴﺻﺎﻔﺘﻟﺍ"
+    },
+    {
+      "id": "formation_deck_code_auto_filled",
+      "content": "ﺕﺎﻮﻟﺍ ﻥﺎﻜﻣ ﺔﺳﺎﺳﻷﺍ E.G.Oﻭ ﺕﺎﻮﻟﺍ ﻊﺿﻭ ﺗ\n.ﺪﻌﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤﺗ ﻢﻟ ﻲﺘﻟﺍ E.G.O ﻭﺃ"
+    },
+    {
+      "id": "formation_deck_filled_complete",
+      "content": "<nobr>ﻖﻳﺮﻔﻟﺍ ﺰﻣﺭ ﻞﻴﻤﺤﺗ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "formation_set_to_default",
+      "content": "؟ﻖﻳﺮﻔﻟﺍ ﺍﺬﻫ ﺔﻠﻴﻜﺸﺗ ﻂﺒﺿ ﺓﺩﺎﻋﺇ ﺪﻳﺮ ﻞﻫ\n\n<size=80%>ﺔﺳﺎﺳﻷﺍ ﺕﺎﻮﻟﺍ ﺍﺪﻋ ﺎﻣ ﺕﺍﺰﻴﻬﺠﺘﻟﺍ ﻊﻴﻤﺟ ﻝﺍﺰﺳ</size>\n<size=80%>.ﺔﺳﺎﺳﻷﺍ E.G.Oﻭ</size>"
+    },
+    {
+      "id": "formation_unable_to_set_default",
+      "content": ".ﺔﺳﺎﺳﻷﺍ ﺔﻠﻴﻜﺸﺘﻟﺍ ﻂﺒﺿ ﺓﺩﺎﻋﺇ ﻚﻨﻜﻤ ﻻ"
+    },
+    {
+      "id": "formation_ego_resource_popup_title",
+      "content": "ﻖﻳﺮﻔﻠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻰﻠﻋ ﺔﻣﺎﻋ ﺓﺮﻈﻧ"
+    },
+    {
+      "id": "formation_ego_resource_popup_total_used",
+      "content": ":E.G.O ﺩﺭﺍﻮﻣ ﻕﺎﻔﻧﺇ ﻰﻠﻋ ﺔﻣﺎﻋ ﺓﺮﻈﻧ"
+    },
+    {
+      "id": "formation_ego_resource_popup_total_acquirable",
+      "content": "ﻦﻜﻤﻟﺍ E.G.O ﺩﺭﺍﻮﻣ ﻰﻠﻋ ﺔﻣﺎﻋ ﺓﺮﻈﻧ\n:ﺎﻬﻴﻠﻋ ﻝﻮﺼﺤﻟﺍ"
+    },
+    {
+      "id": "formation_ego_resource_popup_personality",
+      "content": "<nobr>ﺔﻮﻟﺍ ﺩﺭﺍﻮﻣ</nobr>"
+    },
+    {
+      "id": "formation_ego_resource_popup_ego",
+      "content": "<nobr>E.G.O ﺩﺭﺍﻮﻣ ﻕﺎﻔﻧﺇ</nobr>"
+    },
+    {
+      "id": "formation_code_popup_title",
+      "content": "<nobr>ﻖﻳﺮﻔﻟﺍ ﺰﻣﺭ</nobr>"
+    },
+    {
+      "id": "formation_code_popup_desc",
+      "content": ":ﻚﻨﻜﻤ ﻕﺮﻔﻟﺍ ﺯﻮﻣ ﻡﺍﺪﺨﺘﺳﺎﺑ\nﺎﻬﺘﻛﺭﺎﺸﻭ ﻚﻗﺮﻓ ﺕﻼﻴﻜﺸﺗ ﺦﺴﻧ -\nﺎﻬﻠﻴﻤﺤﺗﻭ ﻕﺮﻔﻟﺍ ﺕﻼﻴﻜﺸﺗ ﻖﺼﻟ -"
+    },
+    {
+      "id": "formation_code_popup_copy",
+      "content": "<nobr>ﻖﻳﺮﻔﻟﺍ ﺰﻣﺭ ﺦﺴﻧ</nobr>"
+    },
+    {
+      "id": "formation_code_popup_paste",
+      "content": "<nobr>ﻖﻳﺮﻔﻟﺍ ﺰﻣﺭ ﻞﻴﻤﺤﺗ</nobr>"
+    },
+    {
+      "id": "formation_code_popup_paste_desc",
+      "content": "ﺔﻠﻴﻜﺸﺗ ﺰﻴﻬﺠﺘﻟ ﺎﻨﻫ ﺥﻮﺴﻨﻤﻟﺍ ﻖﻳﺮﻔﻟﺍ ﺰﻣﺭ ﻖﺼﻟﺍ\n.ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "formation_code_popup_paste_input",
+      "content": "<nobr>ﺰﻣﺮﻟﺍ ﻞﺧﺩﺃ</nobr>"
+    },
+    {
+      "id": "formation_code_popup_copy_success",
+      "content": "<nobr>ﻖﻳﺮﻔﻟﺍ ﺰﻣﺭ ﺦﺴﻧ ﺗ</nobr>"
+    },
+    {
+      "id": "formation_side_button_all_personality",
+      "content": "<nobr>ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ</nobr>"
+    },
+    {
+      "id": "formation_side_button_all_ego",
+      "content": "<nobr>E.G.O ﻊﻴﻤﺟ</nobr>"
+    },
+    {
+      "id": "formation_side_button_friend_support",
+      "content": "ﻢﻋﺩ"
+    },
+    {
+      "id": "character_list_title_all_personality",
+      "content": "ﺕﺎﻮﻟﺍ"
+    },
+    {
+      "id": "character_list_title_all_personality_with_character_name",
+      "content": "<nobr>{0} :ﺕﺎﻮﻟﺍ</nobr>"
+    },
+    {
+      "id": "character_list_title_all_ego",
+      "content": "E.G.O"
+    },
+    {
+      "id": "character_list_title_all_ego_with_character_name",
+      "content": "<nobr>E.G.O: {0}</nobr>"
+    },
+    {
+      "id": "character_list_title_friend_support",
+      "content": "<nobr>{0} :ﻢﻋﺪﻟﺍ ﺕﺎﻮ</nobr>"
+    },
+    {
+      "id": "character_list_collect_rate",
+      "content": "<nobr>ﺀﺎﻨﺘﻗﻻﺍ ﺔﺒﺴﻧ</nobr>"
+    },
+    {
+      "id": "character_list_owned_toggle_label",
+      "content": "<nobr>ﻪﻴﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "character_list_sort_label",
+      "content": "<nobr>ﺐﺴﺣ ﺐﻴﺗﺮﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "character_list_friend_support_not_existed",
+      "content": "<nobr>.ﺐﻧﺬﻟﺍ ﺍﺬﻬﻟ ﻢﻋﺩ ﺕﺎﻮ ﺪﺟﻮ ﻻ</nobr>"
+    },
+    {
+      "id": "character_list_friend_support_impossible",
+      "content": ".ﺐﻧﺬﻟﺍ ﺍﺬﻬﻟ ﻢﻋﺩ ﺕﺎﻮ ﺰﻴﻬﺠﺗ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "view_personality_status_button_label",
+      "content": "ﺕﺎﻮﻟﺍ"
+    },
+    {
+      "id": "formation_ui_announcer",
+      "content": "ﻥﻮﻘﻌﻟﺍ"
+    },
+    {
+      "id": "formation_ui_announcer_detail",
+      "content": "<nobr>ﻖﻌﻟﺍ ﻞﻴﺻﺎﻔﺗ</nobr>"
+    },
+    {
+      "id": "formation_deck_code_invalid_code",
+      "content": "<nobr>.ﺢﻟﺎﺻ ﺮﻴﻏ ﺍﺬﻫ ﻖﻳﺮﻔﻟﺍ ﺰﻣﺭ</nobr>"
+    },
+    {
+      "id": "formation_ego_resource_popup_personality_desc",
+      "content": "ﺕﺎﻮ ﻊﻴﻄﺘﺴﺗ ﻲﺘﻟﺍ E.G.O ﺩﺭﺍﻮﻣ ﻰﻠﻋ ﺔﻣﺎﻋ ﺓﺮﻈﻧ\n.ﺔﻮ ﻜﻟ ﻞﻴﺼﻔﺗ ﻊﻣ ،ﺎﻬﻴﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻚﻘﻳﺮﻓ"
+    },
+    {
+      "id": "formation_ego_resource_popup_ego_desc",
+      "content": ".ﺰﺠ E.G.O ﻜﻟ E.G.O ﺩﺭﺍﻮﻣ ﻕﺎﻔﻧﺇ"
+    },
+    {
+      "id": "formation_current_personality",
+      "content": "<nobr>ﺓﺭﺎﺘﺨﻟﺍ ﺔﻮﻟﺍ</nobr>"
+    },
+    {
+      "id": "ego_sort_label_rarity",
+      "content": "ﺓﺭﺪﻨﻟﺍ"
+    },
+    {
+      "id": "ego_filter_label_attack_type",
+      "content": "<nobr>E.G.O ﻡﻮﺠﻫ ﻉﻮﻧ</nobr>"
+    },
+    {
+      "id": "ego_filter_label_attribute_type",
+      "content": "<nobr>E.G.O ﻖﻓﺍﻮﺗ</nobr>"
+    },
+    {
+      "id": "personality_filter_label_attack_type",
+      "content": "<nobr>ﺓﺭﺎﻬﻤﻟﺍ ﻡﻮﺠﻫ ﻉﻮﻧ</nobr>"
+    },
+    {
+      "id": "personality_filter_label_attribute_type",
+      "content": "<nobr>ﺓﺭﺎﻬﻤﻟﺍ ﻖﻓﺍﻮﺗ</nobr>"
+    },
+    {
+      "id": "character_list_personality_not_existed",
+      "content": ".ﺔﻴﻔﺼﺘﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﻖﺑﺎﻄﺗ ﺕﺎﻮ ﺪﺟﻮ ﻻ"
+    },
+    {
+      "id": "character_list_ego_not_existed",
+      "content": ".ﺔﻴﻔﺼﺘﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﻖﺑﺎﻄﻳ E.G.O ﺪﺟﻮﻳ ﻻ"
+    },
+    {
+      "id": "filter_condition_speed",
+      "content": "ﺔﻋﺮﻟﺍ"
+    },
+    {
+      "id": "filter_condition_defense",
+      "content": "<nobr>ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "filter_condition_grade",
+      "content": "<nobr>{0} ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "ego_sort_label_syncLevel",
+      "content": "<nobr>ﻁﻮﻴﺨﻟﺍ ﻝﺰﻏ</nobr>"
+    },
+    {
+      "id": "ego_sort_label_crimson_resist",
+      "content": "<nobr>ﺐﻀﻐﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "ego_sort_label_scarlet_resist",
+      "content": "<nobr>ﺓﻮﻬﺸﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "ego_sort_label_amber_resist",
+      "content": "<nobr>ﻞﺴﻜﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "ego_sort_label_shamrock_resist",
+      "content": "<nobr>ﺔﻫﺍﺮﺸﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "ego_sort_label_azure_resist",
+      "content": "<nobr>ﺔﺑﺂﻜﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "ego_sort_label_indigo_resist",
+      "content": "<nobr>ﺀﺎﻳﺮﺒﻜﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "ego_sort_label_violet_resist",
+      "content": "<nobr>ﺪﺴﺤﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "personality_info_list_not_owned",
+      "content": "<nobr>ﻙﻮﻠﻤﻣ ﺮﻴﻏ</nobr>"
+    },
+    {
+      "id": "formation_must_participate_specific_character_with_baton",
+      "content": "ﻥﺃ ﺐﺠﻳ .ﺔﻃﺎﻴﺘﺣﺍ ﺓﺪﺣﻮﻛ ﻝﻮﺧﺪﻟﺍ {0}ـﻟ ﻦﻜﻤ ﻻ\n.ﺓﺮﺷﺎﺒ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ {0} ﻙﺭﺎﺸ"
+    },
+    {
+      "id": "character_list_skin_not_existed",
+      "content": "ﺔﻴﻔﺼﺘﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﻖﺑﺎﻄﺗ ﺕﺎﻬﺟﺍﻭ ﺪﺟﻮ ﻻ"
+    },
+    {
+      "id": "character_list_title_all_skin",
+      "content": "ﺕﺎﻬﺟﺍﻮﻟﺍ"
+    },
+    {
+      "id": "character_list_title_all_skin_with_character_name",
+      "content": "<nobr>{0} :ﺔﻬﺟﺍﻮﻟﺍ ﻁﺎﻘﺳﺇ</nobr>"
+    },
+    {
+      "id": "mainui_common_skin",
+      "content": "ﺕﺎﻬﺟﺍﻮﻟﺍ"
+    },
+    {
+      "id": "formation_side_button_skin",
+      "content": "ﺕﺎﻬﺟﺍﻮﻟﺍ"
+    }
+  ]
+}

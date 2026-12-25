@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": "GetConfirmedObject",
+      "content": "<color=#ebcaa2>!{reward} ﺔﺮﺛﻷﺍ ﺔﻌﻄﻘﻟﺍ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ</color>"
+    },
+    {
+      "id": "GetConfirmedCoin",
+      "content": "<color=#ebcaa2>ﺔﺮﺛﻷﺍ ﺔﻌﻄﻘﻟﺍ ﻦﻣ {stack} ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ</color>\n<color=#ebcaa2>!{reward}</color>"
+    },
+    {
+      "id": "LoseConfirmedCoin",
+      "content": "<color=#ebcaa2>!{reward} ﺔﺮﺛﻷﺍ ﺔﻌﻄﻘﻟﺍ ﻦﻣ {stack} ﻥﺍﺪﻘﻓ</color>"
+    },
+    {
+      "id": "DestroyObject",
+      "content": "<color=#e30000>!ﺕﺪﻘ</color> <color=#ebcaa2>{reward} ﺔﺮﺛﻷﺍ ﺔﻌﻄﻘﻟﺍ</color>"
+    },
+    {
+      "id": "GetConfirmedObjectOnWinBattle",
+      "content": "<color=#ebcaa2>ﺔﻌﻄﻘﻟﺍ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻣﺩﺎﻘﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ</color>\n<color=#ebcaa2>!{reward} ﺔﺮﺛﻷﺍ</color>"
+    },
+    {
+      "id": "HiddenGiftUnlockHiddenRoute",
+      "content": "<color=#ebcaa2>!ﺔﻄﻳﺮﺨﻟﺍ ﻰﻠﻋ ﺪﻳﺪﺟ ﺭﺎﺴﻣ ﺮﻬﻇ ﺪﻘﻟ</color>"
+    }
+  ]
+}

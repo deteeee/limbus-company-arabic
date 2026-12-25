@@ -1,0 +1,232 @@
+{
+  "dataList": [
+    {
+      "id": "railway_dungeon_alarm_buff_no_one_select_for_heal",
+      "content": "<nobr>ﻲﻓﺎﻌﺘﻠﻟ ﺔﻠﺑﺎﻗ ﺔﻮ ﺪﺟﻮ ﻻ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_alarm_buff_no_one_select_for_resurrect",
+      "content": "<nobr>ﺀﺎﻴﺣﻺﻟ ﺔﻠﺑﺎﻗ ﺔﻮ ﺪﺟﻮ ﻻ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_healable",
+      "content": "<nobr>ﻲﻓﺎﻌﺘﻠﻟ ﻞﺑﺎﻗ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_resurrectable",
+      "content": "<nobr>ﺀﺎﻴﺣﻺﻟ ﻞﺑﺎﻗ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_ask_to_select_buff_and_rotate",
+      "content": "؟<color=#0f7137>ﻰﻟﻭﻷﺍ ﺔﺤﻤﻟﺍ</color> ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ ﺪﻳﺮ ﻞﻫ\n<size=90%> ،ﻚﺗﺍﺭﻭﺩ ﺩﺪﻋ ﻚﻟﺫ ﺪﻳﺰﻴﺳ</size>\n<color=#990000>ﺯﻌ</color>ﻭ ﺪﺣﺍﻭ <color=#0f7137>ﻒﻴﻠﺣ ﺯﻌ</color> ﺭﺎﻴﺘﺧﺍ ﻚﻨﻜﻤﻭ\n</size>.ﺪﺣﺍﻭ <color=#990000>ﺪﻋ</color>"
+    },
+    {
+      "id": "railway_dungeon_current_rotation_count_title",
+      "content": "<nobr>:ﺕﺍﺭﻭﺪﻟﺍ ﺩﺪﻋ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_rotation_count",
+      "content": "<nobr>ﺕﺍﺭﻭﺪﻟﺍ ﺩﺪﻋ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_cumulative_turn_count",
+      "content": "<nobr>ﺭﺍﻭﺩﻷﺍ ﻲﻟﺎﻤﺟﺇ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_banner_reward_condition_1",
+      "content": "{1} ﺕﺍﺭﻭﺩ ﺩﺪﻌﺑ 2 ﺨﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ\nﺮﺜﻛﺃ ﻭﺃ"
+    },
+    {
+      "id": "railway_dungeon_2_banner_reward_condition_2",
+      "content": "{1} ﺕﺍﺭﻭﺩ ﺩﺪﻌﺑ 2 ﺨﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ\nﺮﺜﻛﺃ ﻭﺃ"
+    },
+    {
+      "id": "railway_dungeon_2_banner_reward_condition_3",
+      "content": "ﻭﺃ {1} ﺕﺍﺭﻭﺩ ﺩﺪﻌﺑ 2 ﺨﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ\nﺎﻤﺟﺇ ﺍﻭﺩ {0} ﻦﻣ ﻞﻗﺄﺑﻭ ﺮﺜﻛﺃ"
+    },
+    {
+      "id": "railway_dungeon_2_banner_reward_condition_4",
+      "content": "ﻭﺃ {1} ﺕﺍﺭﻭﺩ ﺩﺪﻌﺑ 2 ﺨﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ\n<color=#d6e7f2>ﻯﺮﻛﺬﻟﺍ :2 ﻢﺳﻮﻤﻟﺍ</color> ﺀﺎﻬﺘﻧﺍ ﻞﺒﻗ ﺮﺜﻛﺃ"
+    },
+    {
+      "id": "railway_dungeon_2_banner_reward_condition_5",
+      "content": "ﻭﺃ {1} ﺕﺍﺭﻭﺩ ﺩﺪﻌﺑ 2 ﺨﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ\n<color=#d6e7f2>ﻯﺮﻛﺬﻟﺍ :2 ﻢﺳﻮﻤﻟﺍ</color> ﺀﺎﻬﺘﻧﺍ ﻞﺒﻗ ﺮﺜﻛﺃ"
+    },
+    {
+      "id": "railway_dungeon_2_banner_reward_condition_6",
+      "content": "ﻭﺃ {1} ﺕﺍﺭﻭﺩ ﺩﺪﻌﺑ 2 ﺨﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ\nﺀﺎﻬﺘﻧﺍ ﻞﺒﻗ ﻞﻗﺃ ﻭﺃ ﺎﻤﺟﺇ ﺍﻭﺩ {0}ﻭ ﺮﺜﻛﺃ\n<color=#d6e7f2>ﻯﺮﻛﺬﻟﺍ :2 ﻢﺳﻮﻤﻟﺍ</color>"
+    },
+    {
+      "id": "railway_dungeon_2_buff_list",
+      "content": "<nobr>ﺕﺍﺯﻌﻟﺍ ﺔﻤﺋﺎﻗ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_dummy_buff_name_1",
+      "content": "<nobr>(ﻲﺒﻳﺮﺠﺗ) 1 ﺯﻌﻟﺍ ﻢﺳﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_dummy_buff_name_2",
+      "content": "<nobr>(ﻲﺒﻳﺮﺠﺗ) 2 ﺯﻌﻟﺍ ﻢﺳﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_dummy_buff_name_3",
+      "content": "<nobr>(ﻲﺒﻳﺮﺠﺗ) 3 ﺯﻌﻟﺍ ﻢﺳﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_dummy_buff_name_4",
+      "content": "<nobr>(ﻲﺒﻳﺮﺠﺗ) 4 ﺯﻌﻟﺍ ﻢﺳﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_dummy_buff_name_5",
+      "content": "<nobr>(ﻲﺒﻳﺮﺠﺗ) 5 ﺯﻌﻟﺍ ﻢﺳﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_no_owned_buff_desc",
+      "content": "<nobr>.ﺔﻄﺸﻧ ﺕﺍﺯﻌ ﺪﺟﻮ ﻻ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_buff_effect_title",
+      "content": "<nobr>ﺓﺭﺎﺘﺨﻟﺍ ﺕﺍﺯﻌﻟﺍ ﺔﻤﺋﺎﻗ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_current_buff",
+      "content": "<nobr>ﺕﺍﺯﻌﻟﺍ ﺔﻟﺎﺣ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_buff_acquire_ally_buff",
+      "content": "<nobr>.ﺍﺣﺍﻭ <style=\"railwayDungeonAlly\">ﻒﻴﻠﺣ ﺯﻌ</style> ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_buff_acquire_enemy_buff",
+      "content": "<nobr>.ﺍﺣﺍﻭ <style=\"railwayDungeonEnemy\">ﺪﻋ ﺯﻌ</style> ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_buff_not_selectable",
+      "content": "<nobr>.ﺓﺭﻭﺪﻟﺍ ﻩﺬﻫ ﻲﻓ ﻩﺭﺎﻴﺘﺧﺍ ﻦﻜﻤ ﻻ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_buff_fixed_selection",
+      "content": "<nobr>ﺖﺑﺎﺛ ﺭﺎﻴﺧ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_select_buff_popup_title",
+      "content": "<nobr>ﺕﺍﺯﻌﻟﺍ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_select_ally_buff",
+      "content": "<nobr>ﻒﻴﻠﺤﻟﺍ ﺯﻌ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_select_enemy_buff",
+      "content": "<nobr>ﺪﻌﻟﺍ ﺯﻌ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_ally_buff",
+      "content": "<nobr>ﺀﺎﻔﻠﻟﺍ ﺕﺍﺯﻌ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_enemy_buff",
+      "content": "<nobr>ﺀﺍﺪﻋﻷﺍ ﺕﺍﺯﻌ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_select_resurrect",
+      "content": "<nobr>ﺎﻫﺅﺎﻴﺣﺇ ﺩﺍﺮﻤﻟﺍ ﺔﻮﻟﺍ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_empty_selected_buffs",
+      "content": "<nobr>.ﺓﺭﺎﺘﺨ ﺕﺍﺯﻌ ﺪﺟﻮ ﻻ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_ask_retry_when_all_died",
+      "content": "ﺔﻠﺻﺍﻮ ﻚﻧﺎﻜﻣﺈﺑ ﺪﻌﻳ ﻢﻟ .ﻚﻴﺒﻧﺬ ﻊﻴﻤﺟ ﺕﺎﻣ\n.ﺔﻬﺟﺍﻮﻟﺍ\nﺓﺮﺷﺎﺒ ﺔﻘﺑﺎﺴﻟﺍ ﺔﻟﺎﺤﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ ﺪﻳﺮ ﻞﻫ\n؟ﺔﻠﺣﺮﻤﻟﺍ ﻩﺬﻫ ﻝﻮﺧﺪﻟ"
+    },
+    {
+      "id": "railway_dungeon_2_ask_retry_when_defeat",
+      "content": "ﺓﺮﺷﺎﺒ ﺔﻘﺑﺎﺴﻟﺍ ﺔﻟﺎﺤﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ ﺪﻳﺮ ﻞﻫ\n؟ﺔﻠﺣﺮﻤﻟﺍ ﻩﺬﻫ ﻝﻮﺧﺪﻟ"
+    },
+    {
+      "id": "railway_dungeon_2_ask_retry_when_defeat_info",
+      "content": "ﻦﻴﺒﻧﺬﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻚﻨﻜﻤ ،ﺔﻠﺻﺍﻮﻟﺍ ﺕﺮﺘﺧﺍ ﺍﺫﺇ ※\nﺀﺍﺪﻋﻷﺍ ﺔﺻ ﻰﻘﺒﺘﺳ .ﺔﻛﺮﻌﻤﻟﺍ ﺔﻠﺻﺍﻮﻟ ﻦﻴﺒﺘﻟﺍ\n.ﻲﻫ ﺎﻤﻛ ﺕﺍﺯﻌﻟﺍ ﺕﺍﺮﻴﺛﺄﺗﻭ"
+    },
+    {
+      "id": "railway_dungeon_2_retry_stage",
+      "content": "<nobr>ﺔﻠﺣﺮﻤﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_retry_popup_exit",
+      "content": "<nobr>ﺔﻠﺣﺮﻤﻟﺍ ﺀﺎﻬﻧﺇ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_retry_popup_continue",
+      "content": "ﺔﻌﺑﺎﺘ"
+    },
+    {
+      "id": "railway_dungeon_2_retry_popup_retry",
+      "content": "<nobr>ﺍﺠ ﻝﻭﺎﺣ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_rotation_count",
+      "content": "<nobr>({0} ﺕﺍﺭﻭﺪﻟﺍ ﺩﺪﻋ)</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_rotation_count_short",
+      "content": "<nobr>{0} :ﺓﺭﻭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_turn_count_short",
+      "content": "<nobr>{0} :ﺭﺍﻭﺩﻷﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_rotation_node",
+      "content": "ﺓﺭﻭﺪﻟﺍ"
+    },
+    {
+      "id": "railway_dungeon_2_reward_condition_special_ticket",
+      "content": "ﻭﺃ <color=#005823>{1}</color> ﺕﺍﺭﻭﺩ ﺩﺪﻌﺑ 2 ﺨﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ ※\nﻞﺒﻗ ﻞﻗﺃ ﻭﺃ ﺎﻤﺟﺇ ﺍﻭﺩ <color=#005823>{0}</color>ﻭ ﺮﺜﻛﺃ\n<color=#32434f>ﻯﺮﻛﺬﻟﺍ :2 ﻢﺳﻮﻤﻟﺍ</color> ﺀﺎﻬﺘﻧﺍ"
+    },
+    {
+      "id": "railway_dungeon_2_special_reward_title",
+      "content": "<nobr>ﺔﺎﺧ ﺕﺂﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_fixed_enemy_buff",
+      "content": "<nobr>ﺔﺘﺑﺎﺜﻟﺍ ﺀﺍﺪﻋﻷﺍ ﺕﺍﺯﻌ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_pass_station",
+      "content": "<nobr>ﺔﺤﻤﻟﺍ ﺯﻭﺎﺠﺗ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_next_station",
+      "content": "<nobr>ﺔﻴﻟﺎﺘﻟﺍ ﺔﺤﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_final_station",
+      "content": "<nobr>ﺓﺮﻴﺧﻷﺍ ﺔﺤﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_2_banner_reward_condition_7",
+      "content": "ﻭﺃ {1} ﺕﺍﺭﻭﺩ ﺩﺪﻌﺑ 2 ﺨﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ\nﻞﺒﻗ ﻞﻗﺃ ﻭﺃ ﺎﻤﺟﺇ ﺍﻭﺩ {0}ﻭ ﺮﺜﻛﺃ\nﻦﻣ ﻞﺠﺴﻟﺍ ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ) <color=#d6e7f2>ﻯﺮﻛﺬﻟﺍ :2 ﻢﺳﻮﻤﻟﺍ</color> ﺀﺎﻬﺘﻧﺍ\n(ﺎﻳﺭﻮﻛ ﺖﻴﻗﻮﺘﺑ 20:15 2023.09.15 ﺪﻌﺑ ﺕﺃﺪﺑ ﺔﻟﻮﺟ"
+    },
+    {
+      "id": "railway_dungeon_2_reward_condition_special_ticket_14",
+      "content": "ﻭﺃ <color=#005823>{1}</color> ﺕﺍﺭﻭﺩ ﺩﺪﻌﺑ 2 ﺨﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ\nﻞﻗﺃ ﻭﺃ ﺎﻤﺟﺇ ﺍﻭﺩ <color=#005823>{0}</color>ﻭ ﺮﺜﻛﺃ\n<color=#32434f>ﻯﺮﻛﺬﻟﺍ :2 ﻢﺳﻮﻤﻟﺍ</color> ﺀﺎﻬﺘﻧﺍ ﻞﺒﻗ\nﺪﻌﺑ ﺕﺃﺪﺑ ﺔﻟﻮﺟ ﻦﻣ ﻞﺠﺴﻟﺍ ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ)\n(ﺎﻳﺭﻮﻛ ﺖﻴﻗﻮﺘﺑ 20:15 2023.09.15"
+    },
+    {
+      "id": "railway_dungeon_2_current_battle_turn_count",
+      "content": "<style=\"number_highlight\"><size=\"60%\">{0}</size></style> :ﺔﺤﻤﻟﺍ ﻩﺬﻫ ﻲﻓ ﺔﻗﺮﻐﺘﺴﻤﻟﺍ ﺭﺍﻭﺩﻷﺍ"
+    },
+    {
+      "id": "railway_dungeon_2_ask_retry_when_defeat_info_turn_count",
+      "content": "<style=\"yellow\">ﺔﻗﺮﻐﺘﺴﻤﻟﺍ ﺭﺍﻭﺩﻷﺍ</style> ﻑﺎﻀ ،ﺔﺤﻤﻟﺍ ﻝﺎﻤﻛﺇ ﺪﻨﻋ ※\n.<style=\"yellow\">ﺭﺍﻭﺩﻷﺍ ﻲﻟﺎﻤﺟﺇ</style> ﻰﻟﺇ <style=\"yellow\">ﺔﻟﺎﺤﻟﺍ ﺔﺤﻤﻟﺍ ﻲﻓ</style>"
+    },
+    {
+      "id": "railway_dungeon_2_ask_retry_when_defeat_info_save_battle",
+      "content": "ﻦﻴﺒﻧﺬﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻚﻨﻜﻤ ،ﺔﻠﺻﺍﻮﻟﺍ ﺕﺮﺘﺧﺍ ﺍﺫﺇ\nﺀﺍﺪﻋﻷﺍ ﺔﺻ ﻰﻘﺒﺘﺳ .ﺔﻛﺮﻌﻤﻟﺍ ﺔﻠﺻﺍﻮﻟ ﻦﻴﺒﺘﻟﺍ\n.ﻲﻫ ﺎﻤﻛ ﺕﺍﺯﻌﻟﺍ ﺕﺍﺮﻴﺛﺄﺗﻭ"
+    },
+    {
+      "id": "railway_dungeon_2_ask_retry_when_all_died_turn_count",
+      "content": "<style=\"yellow\">ﺔﺤﻤﻟﺍ ﻲﻓ ﺔﻗﺮﻐﺘﺴﻤﻟﺍ ﺭﺍﻭﺩﻷﺍ</style> ﻑﺎﻀ ﻻ ※\nﻝﺎﻤﻛﺇ ﺪﻌﺑ ﺇ <style=\"yellow\">ﺭﺍﻭﺩﻷﺍ ﻲﻟﺎﻤﺟﺇ</style> ﻰﻟﺇ <style=\"yellow\">ﺔﻟﺎﺤﻟﺍ</style>\n.ﺔﺤﻤﻟﺍ"
+    }
+  ]
+}

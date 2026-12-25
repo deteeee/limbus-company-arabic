@@ -1,0 +1,324 @@
+{
+  "dataList": [
+    {
+      "id": "mainui_shop_charge_enkephalin_tab",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ</nobr>"
+    },
+    {
+      "id": "mainui_shop_buy_enkephalin_box_tab",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﺇ ﻕﻭﺪﻨﺻ ﺀﺍﺮﺷ</nobr>"
+    },
+    {
+      "id": "mainui_shop_buy_enkephalin_box",
+      "content": "<nobr>.ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻕﻭﺪﻨﺻ ﺀﺍﺮﺷ ﺗ</nobr>"
+    },
+    {
+      "id": "mainui_shop_scarce_madness",
+      "content": "<nobr>.ﻲﺳﺎﻧﻮﻠﻟﺍ ﻦﻣ ﻲﻔﻜﻳ ﺎﻣ ﻚﻠﻤﺗ ﻻ</nobr>"
+    },
+    {
+      "id": "mainui_shop_ask_buy_enkephalin_box",
+      "content": "<nobr>؟ﻦﻴﻟﺎﻔﻴﻜﻧﺇ ﻖﻳﺩﺎﻨﺻ ﺀﺍﺮﺷ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "mainui_shop_own",
+      "content": "ﻙﻮﻠﻤﻣ"
+    },
+    {
+      "id": "mainui_shop_enkephalin_fulled",
+      "content": ".ﻞﻌﻔﻟﺎﺑ ﻯﻮﺼﻟﺍ ﻪﺘﻌﺳ ﻲﻓ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ"
+    },
+    {
+      "id": "mainui_shop_ask_charge_enkephalin",
+      "content": "<nobr>؟ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "mainui_shop_charge_enkephalin",
+      "content": "<nobr>.ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﺗ</nobr>"
+    },
+    {
+      "id": "mainui_shop_enkephalin_number",
+      "content": "ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ"
+    },
+    {
+      "id": "mainui_shop_madness_tab",
+      "content": "<nobr>ﻲﺳﺎﻧﻮﻠﻟﺍ ﺮﺠﺘﻣ</nobr>"
+    },
+    {
+      "id": "mainui_shop_package_tab",
+      "content": "ﻡﺰﺣ"
+    },
+    {
+      "id": "mainui_shop_only_once",
+      "content": "<nobr>ﻰﻟﻭﻷﺍ ﺓﻤﻟﺍ ﺽﻭﺮﻋ</nobr>"
+    },
+    {
+      "id": "mainui_shop_additional_give",
+      "content": "<nobr>ﺔﻓﺎﺿﺇ ﺕﺍﺩﺍﺪﻣﺇ</nobr>"
+    },
+    {
+      "id": "mainui_shop_not_free",
+      "content": "ﻉﻮﻓﺪﻣ"
+    },
+    {
+      "id": "mainui_shop_purchase_per_today_fulled",
+      "content": "ﻖﻳﺩﺎﻨﺻ ﺀﺍﺮﺸﻟ ﻰﺼﻗﻷﺍ ﺤﻟﺍ ﺖﻐﻠﺑ\n.ﻡﻮﻴﻟﺍ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ"
+    },
+    {
+      "id": "mainui_shop_purchase_success",
+      "content": "<nobr>.ﺡﺎﺠﻨﺑ ﺀﺍﺮﺸﻟﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "mainui_shop_enkephalin_box_scarce",
+      "content": ".ﺔﻴﻓﺎﻛ ﻦﻴﻟﺎﻔﻴﻜﻧﺇ ﻖﻳﺩﺎﻨﺻ ﻚﻠﻤﺗ ﻻ"
+    },
+    {
+      "id": "mainui_shop_lunacy_scarce",
+      "content": "<nobr>.ﻲﺳﺎﻧﻮﻠﻟﺍ ﻦﻣ ﻲﻔﻜﻳ ﺎﻣ ﻚﻠﻤﺗ ﻻ</nobr>"
+    },
+    {
+      "id": "mainui_shop_limit_purchase_permanent",
+      "content": "<nobr>{0} ﺒﺘﻣ</nobr>"
+    },
+    {
+      "id": "mainui_shop_limit_purchase_periodic",
+      "content": "<nobr>ﻥﻭﺰﺨﻤﻟﺍ ﻲﻓ {0}</nobr>"
+    },
+    {
+      "id": "mainui_shop_acquire_at_mailbox",
+      "content": ".ﺪﻳﺮﺒﻟﺍ ﻕﻭﺪﻨﺻ ﻦﻣ ﻪﻣﻼﺘﺳﺍ ﻦﻜﻤ ※"
+    },
+    {
+      "id": "mainui_shop_purchase_product_success",
+      "content": "ﺀﺍﺮﺷ ﺗ\n.ﺡﺎﺠﻨﺑ {0}"
+    },
+    {
+      "id": "mainui_shop_remain_days_minutes",
+      "content": "<nobr>ﺔﻋﺎﺳ {1} ﻡﻮﻳ {0} ﺒﺘﻣ</nobr>"
+    },
+    {
+      "id": "shopui_use_enkephalin_box",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﺇ ﻕﻭﺪﻨﺻ ﻡﺍﺪﺨﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "shopui_use_lunacy",
+      "content": "<nobr>ﻲﺳﺎﻧﻮﻠﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "shopui_no_more_purchase_chance_today",
+      "content": "<nobr>.ﻲﻣﻮﻴﻟﺍ ﺀﺍﺮﺸﻟﺍ ﺣ ﺖﻐﻠﺑ</nobr>"
+    },
+    {
+      "id": "shopui_scarce_lunacy",
+      "content": "<nobr>.ﻲﺳﺎﻧﻮﻠﻟﺍ ﻦﻣ ﻲﻔﻜﻳ ﺎﻣ ﻚﻠﻤﺗ ﻻ</nobr>"
+    },
+    {
+      "id": "shopui_scarce_enkephalin_box",
+      "content": ".ﺔﻴﻓﺎﻛ ﻦﻴﻟﺎﻔﻴﻜﻧﺇ ﻖﻳﺩﺎﻨﺻ ﻚﻠﻤﺗ ﻻ"
+    },
+    {
+      "id": "shopui_scarce_enkephalin",
+      "content": "<nobr>.ﺎﻛ ﺮﻴﻏ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ</nobr>"
+    },
+    {
+      "id": "shopui_make_enkephalin_module",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﺕﺍﺪﺣﻭ ﻊﻴﻤﺠﺗ</nobr>"
+    },
+    {
+      "id": "shopui_charge_enkephalin_about",
+      "content": "<nobr>؟ﻦﻴﻟﺎﻔﻴﻜﻧﺇ {0} ﻦﺤﺷ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "shopui_recover_enkephalin_after_time",
+      "content": ".{0} ﻝﻼﺧ ﻦﻴﻟﺎﻔﻴﻜﻧﺇ {1} ﺩﺎﻌﺘﺴﺳ"
+    },
+    {
+      "id": "shopui_ask_create_enkephalin_module",
+      "content": "<nobr>؟ﻦﻴﻟﺎﻔﻴﻜﻧﺇ ﺕﺍﺪﺣﻭ ﻊﻴﻤﺠﺗ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "shopui_charge_as_lunacy",
+      "content": "<nobr>ﻲﺳﺎﻧﻮﻠﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "shopui_charge_as_box",
+      "content": "<nobr>ﻖﻳﺩﺎﻨﺼﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "shopui_create_module",
+      "content": "ﺕﺍﺪﺣﻮﻟﺍ"
+    },
+    {
+      "id": "remain_days",
+      "content": "<nobr>ﻱ {0}</nobr>"
+    },
+    {
+      "id": "remain_hours",
+      "content": "<nobr>ﺱ {0}</nobr>"
+    },
+    {
+      "id": "remain_minutes",
+      "content": "<nobr>ﺩ {0}</nobr>"
+    },
+    {
+      "id": "enkephalin_charge_finished",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "unable_to_charge",
+      "content": "<nobr>ﻦﺤﺸﻟﺍ ﻦﻜﻤ ﻻ</nobr>"
+    },
+    {
+      "id": "lack_of_enkephalin_box",
+      "content": "<nobr>ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﻖﻳﺩﺎﻨﺼﻟﺍ</nobr>"
+    },
+    {
+      "id": "enkephalin_full",
+      "content": "<nobr>ﺊﻠﺘﻤ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ</nobr>"
+    },
+    {
+      "id": "purchase_limitation_full",
+      "content": "<nobr>ﺀﺍﺮﺸﻟﺍ ﺣ ﺖﻐﻠﺑ</nobr>"
+    },
+    {
+      "id": "lack_of_lunacy",
+      "content": "<nobr>ﺎﻛ ﺮﻴﻏ ﻲﺳﺎﻧﻮﻠﻟﺍ</nobr>"
+    },
+    {
+      "id": "create_enkephalin_module_success",
+      "content": "<nobr>ﺓﺪﺣﻮﻟﺍ ﻊﻴﻤﺠﺗ ﺗ</nobr>"
+    },
+    {
+      "id": "unable_to_create_enkephalin_module",
+      "content": "<nobr>ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺠﺗ ﻦﻜﻤ ﻻ</nobr>"
+    },
+    {
+      "id": "lack_of_enkephalin",
+      "content": "<nobr>ﺎﻛ ﺮﻴﻏ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ</nobr>"
+    },
+    {
+      "id": "remain_days_with_number",
+      "content": "<nobr>ﻡﻮﻳ {0} ﺒﺘﻣ</nobr>"
+    },
+    {
+      "id": "enkephalin_module",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﺇ ﺓﺪﺣﻭ</nobr>"
+    },
+    {
+      "id": "enkephalin_box",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻕﻭﺪﻨﺻ</nobr>"
+    },
+    {
+      "id": "today_purchase_count",
+      "content": "<nobr>ﻲﻣﻮﻴﻟﺍ ﺩﺪﻌﻟﺍ</nobr>"
+    },
+    {
+      "id": "lack_of_lunacy_ask_to_move_shop",
+      "content": "ﺏﺎﻫﺬﻟﺍ ﺪﻳﺮ ﻞﻫ .ﻲﺳﺎﻧﻮﻠﻟﺍ ﻦﻣ ﻲﻔﻜﻳ ﺎﻣ ﻚﻠﻤﺗ ﻻ\n؟ﺮﺠﺘﻤﻟﺍ ﻰﻟﺇ"
+    },
+    {
+      "id": "remain_hours_with_number",
+      "content": "<nobr>ﺔﻋﺎﺳ {0} ﺒﺘﻣ</nobr>"
+    },
+    {
+      "id": "enkephalin_module_count_max",
+      "content": "<nobr>ﺔﺌﻠﺘﻤ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﺕﺍﺪﺣﻭ</nobr>"
+    },
+    {
+      "id": "enkephalin_module_count_max_desc",
+      "content": "ﻲﻓ ﺎﻬﻨﻣ ﺮﻴﺜﻜﻟﺍ ﻚﻳﺪﻟ ؛ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺠﺗ ﻦﻜﻤ ﻻ\n.ﻥﺰﺨﻤﻟﺍ"
+    },
+    {
+      "id": "mainui_shop_lunacy_package_tab",
+      "content": "<nobr>2# ﺕﺎﻗﺎﺒﻟﺍ</nobr>"
+    },
+    {
+      "id": "mainui_shop_until_season_finished",
+      "content": "<nobr>7 ﻢﺳﻮﻤﻟﺍ ﺚﻳﺪﺤﺗ ﻰﺣ</nobr>"
+    },
+    {
+      "id": "mainui_shop_purchase",
+      "content": "ﺀﺍﺮﺷ"
+    },
+    {
+      "id": "mainui_shop_popup_title",
+      "content": "ﺮﺠﺘﻤﻟﺍ"
+    },
+    {
+      "id": "paidShop_category_SPECIAL",
+      "content": "ﺹﺎﺧ"
+    },
+    {
+      "id": "paidShop_category_PACKAGE",
+      "content": "ﻡﺰﺣ"
+    },
+    {
+      "id": "paidShop_category_LUNACY",
+      "content": "ﻲﺳﺎﻧﻮﻟ"
+    },
+    {
+      "id": "paidShop_category_GROWTH",
+      "content": "ﻮﻤﻨﻟﺍ"
+    },
+    {
+      "id": "returnpolicy_info_title",
+      "content": "<nobr>ﺩﺍﺩﺮﺘﺳﻻﺍ ﺔﺳﺎﻴﺳ</nobr>"
+    },
+    {
+      "id": "paidShop_Tab_LIMITED",
+      "content": "ﺩﻭﺪﺤﻣ"
+    },
+    {
+      "id": "paidShop_Tab_WEEKLY",
+      "content": "ﺔﻋﻮﺒﺳﺃ"
+    },
+    {
+      "id": "paidShop_Tab_MONTHLY",
+      "content": "ﻱﺮﻬﺷ"
+    },
+    {
+      "id": "paidShop_Tab_ALWAYS",
+      "content": "<nobr>ﺎﺋﺍﺩ ﺡﺎﺘﻣ</nobr>"
+    },
+    {
+      "id": "go_to_mail_popup",
+      "content": "<nobr>ﺩﺭﺍﻮﻟﺍ ﻕﻭﺪﻨﺻ ﻰﻟﺇ</nobr>"
+    },
+    {
+      "id": "membership_remain_side_title",
+      "content": "<nobr>[ﺔﻗﺎﺒﻟﺍ ﺀﺎﻬﺘﻧﺍ ﺭﺎﻌﺷﺇ]</nobr>"
+    },
+    {
+      "id": "membership_remain_side_desc",
+      "content": "<nobr>.{0} ﻰﻠﻋ ﻡﻮﻳ {1} ﺒﺘﻣ</nobr>"
+    },
+    {
+      "id": "returnpolicy_table_battlePassPackge",
+      "content": "<nobr>ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﺔﻗﺎﺑ</nobr>"
+    },
+    {
+      "id": "paid_runacy_lack",
+      "content": "<nobr>.ﺎﻛ ﺮﻴﻏ ﻉﻮﻓﺪﻤﻟﺍ ﻲﺳﺎﻧﻮﻠﻟﺍ</nobr>"
+    },
+    {
+      "id": "membership_remain_side_desc_oneDay",
+      "content": "<nobr>.ﻡﻮﻴﻟﺍ {0} ﺔﻴﺣﻼﺻ ﻲﻬﺘﻨﺗ</nobr>"
+    },
+    {
+      "id": "restore_purchase_btn",
+      "content": "<nobr>ﺕﺎﻳﺮﺘﺸﻤﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "restore_purchase_no_product",
+      "content": ".ﺓﺩﺎﻌﺘﺳﻼﻟ ﺔﻠﺑﺎﻗ ﺕﺎﺠﺘﻨ ﺪﺟﻮ ﻻ"
+    },
+    {
+      "id": "restore_purchase_succeed",
+      "content": ".ﺔﻤﻠﺘﺴﻤﻟﺍ ﺮﻴﻏ ﻚﺗﺎﺠﺘﻨ ﺓﺩﺎﻌﺘﺳﺍ ﺖﺗ"
+    },
+    {
+      "id": "paid_already",
+      "content": "<nobr>.ﺎﺒﺴ ﺮﺼﻨﻌﻟﺍ ﺍﺬﻫ ﺀﺍﺮﺷ ﺗ</nobr>"
+    }
+  ]
+}

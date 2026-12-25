@@ -1,0 +1,354 @@
+{
+  "dataList": [
+    {
+      "id": 9010101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "!ﻡﻭﺃ-ﺮﺸﺑ",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                },
+                {
+                  "desc": "1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Breath] ﺩﺪﻋ ﻦﻣ"
+                },
+                {
+                  "desc": "2 ﻖﻟ [CriticalOnSucceedAttack]\n[Paralysis] ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻡﻭﺃ-ﻢﻫﻮﻜﺴﻣﺃ",
+          "desc": "<nobr>ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﺪﻌﺘﺳﺍ [WinDuel]</nobr>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                },
+                {
+                  "desc": "1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Breath] ﺩﺪﻋ ﻦﻣ"
+                },
+                {
+                  "desc": "ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 40%+"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!!ﻡﻭﺃ ،ﻡﻭﺃ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺔﺟﺮﺤﻟﺍ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺔﺟﺮﺤﻟﺍ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+"
+                },
+                {
+                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻡﻭﺃ-ﺝﺯﺎﻃ ﻢﺤﻟ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                },
+                {
+                  "desc": "1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Breath] ﺩﺪﻋ ﻦﻣ"
+                },
+                {
+                  "desc": "3 ﻖﻟ [CriticalOnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﻡﻭﺃ-ﺎﻴﺸﻧ ﻭﺪﺒﺗ</nobr>",
+          "desc": "<nobr>ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﺪﻌﺘﺳﺍ [WinDuel]</nobr>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]"
+                },
+                {
+                  "desc": "ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 40%+"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﻡﻭﺃ-ﺓﺪﺋﺎﻓ ﻻ</nobr>",
+          "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [EndBattle]\n[Enhancement] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻉﺭﺩ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﻡﻭﺃ-ﺙﺎﺛﺃ ﻰﻟﺇ ﻚﻟﺤﻨﺳ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                },
+                {
+                  "desc": "1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Breath] ﺩﺪﻋ ﻦﻣ"
+                },
+                {
+                  "desc": "2 ﻖﻟ [CriticalOnSucceedAttack]\n[Paralysis] ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻡﻭﺃ-ﻙﺤﺘﻟﺍ ﺃﺪﺒﻨﻟ</nobr>",
+          "desc": "<nobr>ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﺪﻌﺘﺳﺍ [WinDuel]</nobr>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                },
+                {
+                  "desc": "ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 40%+"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>~ﻡﻭﻮﻫ ﻡﻭﻮﻫ</nobr>",
+          "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedEvade]\n.[Breath] ﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]\nﺢﺮﺘﻟﺍ ﺔﺒﺘﻋ ﻊﻓﺭﺍ [OnDefeatEvade]\n10 ﺭﺍﺪﻘﻤﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻡﻭﺃ-ﻚﺑ ﻚﺴﻣﺄﺳ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                },
+                {
+                  "desc": "2 ﻖﻟ [CriticalOnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﻡﻭﺃ-ﺍﻨﻛ ﺎﻧﺪﺟﻭ</nobr>",
+          "desc": "<nobr>ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﺪﻌﺘﺳﺍ [WinDuel]</nobr>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]"
+                },
+                {
+                  "desc": "ﺔﺟﺮﺤﻟﺍ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 50%+"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 1+ﻭ [Breath]"
+                },
+                {
+                  "desc": "ﺔﺟﺮﺤﻟﺍ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 50%+"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﻡﻭﺃ-ﺔﻴﻠﺤﻣ ﻡﺎﺧ ﺩﺍﻮﻣ</nobr>",
+          "desc": "[Breath] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuel]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺭﺮﻀﻟﺍ [CriticalOnSucceedAttack]\nﺓﺮﻴﺧﻷﺍ ﺔﻠﻤﻠﻟ 20%+"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺭﺮﻀﻟﺍ [CriticalOnSucceedAttack]\nﺓﺮﻴﺧﻷﺍ ﺔﻠﻤﻠﻟ 20%+"
+                },
+                {
+                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻻ [CriticalOnSucceedAttack]\nﺭﺮﺿ ﻖﻟ .[Breath] ﺩﺪﻋ ﻚﻠﻬﺘﺴ\n[Breath] ﻱﻭﺎﺴﻳ ﺎﻓﺎﺿﺇ ﻖﺤﺳ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﻡﻭﺃ-ﺓﺪﺋﺎﻓ ﻻ</nobr>",
+          "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [EndBattle]\n[Enhancement] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻉﺭﺩ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

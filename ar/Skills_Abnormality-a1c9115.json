@@ -1,0 +1,223 @@
+{
+  "dataList": [
+    {
+      "id": 112204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺵﺮﻌﻟﺎﺑ ﺔﺣﺎﻃﻹﺍ</nobr>",
+          "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 10 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 1+ﻭ [Breath]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 10 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [SlashDamageUp]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[SlashResistDown] ﻦﻣ 2 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 10 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Laceration] ﻦﻣ 5 ﻖﻟ"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻲﻓ [Paralysis] ﻦﻣ 2 ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Laceration] ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 112205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻢﻬﻣﺎﻈﻌﺑ ﺮﻔﻇﻷ</nobr>",
+          "desc": "100 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻉﺭﺪﻟﺍ ﻦﻣ\nﻉﺭﺪﻟﺍ ﺪﻔﻨﻳ ﻢﻟ ﺍﺫﺇ [WhenUse]\n5+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،ﻞﻣﺎﻜﻟﺎﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 20 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[SlashResistDown] ﻦﻣ 3 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 20 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﺿ 100%+"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 2+ﻭ [Laceration] ﻦﻣ 10 ﻖﻟ\n[Laceration] ﺩﺪﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 20 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                },
+                {
+                  "desc": "ﺍﺫﺇ [UnBrokenCoinOnSucceedAttack]\nﺔﻤﻴﻗ ﻢﺴﻗﺎﻓ ،ﻞﻣﺎﻜﻟﺎﺑ ﻉﺭﺪﻟﺍ ﺪﻔﻨﻳ ﻢﻟ\nﺎﻬﻘﻟﻭ ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻰﻠﻋ [Grudge]\n.ﺎﺑﺎﺛ ﺍﺮﺿ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 112305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻢﻬﻣﺎﻈﻌﺑ ﺮﻔﻇﻷ</nobr>",
+          "desc": "250 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻉﺭﺪﻟﺍ ﻦﻣ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]\nﻉﺭﺪﻟﺍ ﺪﻔﻨﻳ ﻢﻟ ﺍﺫﺇ [WhenUse]\n10+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،ﻞﻣﺎﻜﻟﺎﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 23 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[SlashResistDown]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 23 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﺿ 100%+"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻲﻓ [Paralysis] ﻦﻣ 5 ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 2+ﻭ [Laceration] ﻦﻣ 10 ﻖﻟ\n[Laceration] ﺩﺪﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 23 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                },
+                {
+                  "desc": "ﺍﺫﺇ [UnBrokenCoinOnSucceedAttack]\nﺔﻤﻴﻗ ﻢﺴﻗﺎﻓ ،ﻞﻣﺎﻜﻟﺎﺑ ﻉﺭﺪﻟﺍ ﺪﻔﻨﻳ ﻢﻟ\nﺎﻬﻘﻟﻭ ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻰﻠﻋ [Grudge]\n.ﺎﺑﺎﺛ ﺍﺮﺿ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 112309,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻢﻬﻣﺎﻈﻌﺑ ﺮﻔﻇﻷ</nobr>",
+          "desc": "[CantChangeTarget]\nﺔﺻ ﻞﻗﺃ ﺔﺒﺣﺎﺻ ﺓﺪﺣﻮﻠﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n.[Grudge] ﺔﻤﻴﻗ ﻒﺎﺿ [EnemyKill]\nﺔﻤﻴﻗ ﻱﻭﺎﺴﺗ ﺔﺻ ﺪﻌﺘﺳﺍ [EnemyKill]\n[Grudge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 25 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 25 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 25 ﺮﺴﺧﺍ ،ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﺖﻘﺸﺗ ﺍﺫﺇ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+                },
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\n.[Grudge] ﺔﻤﻴﻗ ﻱﻭﺎﺴﻳ ﺎﺑﺎﺛ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

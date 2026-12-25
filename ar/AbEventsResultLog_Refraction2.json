@@ -1,0 +1,128 @@
+{
+  "dataList": [
+    {
+      "id": "853901_success_1_1",
+      "content": "<color=#ebcaa2>ﺎﺣﻻ ﻰﻋﺪﺘﺴﺳ ﻲﺘﻟﺍ ﺔﻤﻳﺪﻘﻟﺍ ﺕﻼﻈﻤﻟﺍ ﻊﻴﻤﺟ</color>\n<color=#00ff9c>ﺎﻬﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %30 ﺾﻔﺧ</color> ﻊﻣ ﻰﻋﺪﺘﺴ"
+    },
+    {
+      "id": "853901_success_1_2",
+      "content": "<color=#fe4b48>(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "853901_failure_1_1",
+      "content": "<color=#fe4b48>(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "854101_success_1_1",
+      "content": "<color=#ebcaa2>%/[{1}] {2}% ﺮﺴﺨﻳ [{0}]</color>"
+    },
+    {
+      "id": "854101_success_1_2",
+      "content": "%/[{1}] {2} % <color=#ebcaa2>ﺐﺴﻜﺗ</color> <color=#ebcaa2>[{0}] ﺀﺍﺰﺟﺃ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "854101_failure_1_1",
+      "content": "<color=#ebcaa2>%/[{1}] {2}% ﻰﻠﻋ ﻞﺼﺤﻳ [{0}]</color>"
+    },
+    {
+      "id": "854101_failure_1_2",
+      "content": "%/[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "854201_success_1_1",
+      "content": "<color=#00ff9c>ﺔﺼﻟﺍ ﻦﻣ {1} ﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "854201_success_1_2",
+      "content": "{6}ﻭ ،[{3}] {4}ﻭ ،[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>\n%/[{5}]"
+    },
+    {
+      "id": "854201_failure_1_1",
+      "content": "<color=#00ff9c>ﺔﺼﻟﺍ ﻦﻣ {1} ﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "854201_failure_1_2",
+      "content": "{6}ﻭ ،[{3}] {4}ﻭ ،[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>\n%/[{5}]"
+    },
+    {
+      "id": "854401_success_1_1",
+      "content": "{1} {2} <color=#ebcaa2>ـﺑ ﺏﺎﺼ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "854401_success_1_2",
+      "content": "ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ <color=#00ff9c>{1} {2}</color> ﻰﻠﻋ ﻞﺼﺤﻳ [{0}]"
+    },
+    {
+      "id": "854401_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> ﻦﻣ <color=#ebcaa2>{1} ﻛ ﻞﻳﺯ</color>"
+    },
+    {
+      "id": "854501_success_1_1",
+      "content": "<color=#ebcaa2>ﺢﺮﺘﻳ {0}</color>"
+    },
+    {
+      "id": "854501_success_1_2",
+      "content": ".<color=#e30000>[{1}]</color> {2} <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "854501_failure_1_1",
+      "content": "<color=#e30000>ﺔﺼﻟﺍ ﻦﻣ {1} ﺪﻘﻔﺗ</color> <color=#ebcaa2>[{0}] ﺓﺍﻮﻧ</color>"
+    },
+    {
+      "id": "854901_success_1_1",
+      "content": "<color=#ebcaa2>!ﺔﺤﺮﺘ ﺔﺠﻟﺍ</color>"
+    },
+    {
+      "id": "854901_failure_1_1",
+      "content": "<color=#e30000>[{1}] {2}</color> <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "854901_failure_1_2",
+      "content": "<color=#e30000>[{1}] {2}</color> <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "855001_success_1_1",
+      "content": "<color=#e30000>[{1}] {2}</color> <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "855001_success_1_2",
+      "content": "<color=#e30000>[{1}] {2}</color> <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "855001_failure_1_1",
+      "content": "<color=#e30000>ﻦﻣ {1} ﺮﺴﺨﻳ) ﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %20</color> <color=#ebcaa2>ﺮﺴﺨﻳ [{0}]</color>\n<color=#e30000>(ﺔﺼﻟﺍ</color>"
+    },
+    {
+      "id": "855501_success_1_1",
+      "content": "<color=#e30000>{1} {2}</color> <color=#ebcaa2> ﺮﺴﺨﻳ </color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "855501_success_1_2",
+      "content": "<color=#e30000>{1} {2}</color> <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "855501_failure_1_1",
+      "content": "<color=#e30000>{1} {2}</color> <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "855501_failure_1_2",
+      "content": "<color=#e30000>{1} {2}</color> <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}] ﺐﻧﺬﻟﺍ</color>"
+    },
+    {
+      "id": "855601_1_1",
+      "content": ".%{0} ﺔﺒﺴﻨﺑ ﺍﺮﺿ ﺕﺎﺼﺨﺸﻟﺍ ﻊﻴﻤﺟ ﻖﺤﻠ"
+    },
+    {
+      "id": "855601_1_2",
+      "content": ".%{0} ﺔﺒﺴﻨﺑ ﺍﺮﺿ ﺕﺎﺼﺨﺸﻟﺍ ﻊﻴﻤﺟ ﻰﻠﺘﺗ"
+    },
+    {
+      "id": "85560101_success_1_1",
+      "content": "ﺔﻠﺻ ﺕﺍﺭﺎﻬﻤﺑ <color=#00ff9c>ﺭﺮﻀﻟﺍ ﻦﻣ %{1} ﻖﺤﻠﺗ</color> ﺕﺎﺼﺨﺸﻟﺍ ﻊﻴﻤﺟ\n[{0}]"
+    },
+    {
+      "id": "85560101_success_1_2",
+      "content": "ﺕﺍﺭﺎﻬﻣ ﻦﻣ <color=#e30000>ﺭﺮﻀﻟﺍ ﻦﻣ %{1} ﻰﻠﺘﺗ</color> ﺕﺎﺼﺨﺸﻟﺍ ﻊﻴﻤﺟ\n[{0}] ﺔﻠﺻ"
+    }
+  ]
+}

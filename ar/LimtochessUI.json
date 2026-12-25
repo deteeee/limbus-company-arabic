@@ -1,0 +1,4992 @@
+{
+  "dataList": [
+    {
+      "id": "limtochess_entrance_continue",
+      "content": "ﺔﻌﺑﺎﺘ"
+    },
+    {
+      "id": "limtochess_entrance_new_game",
+      "content": "ﺓﺪﻳﺪﺟ ﺔﻳﺍﺪﺑ"
+    },
+    {
+      "id": "limtochess_entrance_pass",
+      "content": "ﺓﺮﻛﺬﺗ\nﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ"
+    },
+    {
+      "id": "limtochess_entrance_overwrite_title",
+      "content": "ﺓﺪﻳﺪﺟ ﺔﻳﺍﺪﺑ"
+    },
+    {
+      "id": "limtochess_entrance_overwrite_desc",
+      "content": "ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺔﻟﻮﺟ ﻦﻋ ﻲﺨﺘﻟﺍ ﺪﻳﺮ ﻞﻫ\n؟ﺓﺪﻳﺪﺟ ﺔﻟﻮﺟ ﺀﺪﺑﻭ ﺔﻳﺭﺎﺠﻟﺍ\nﺕﺂﻓﺎﻜﻟﺍ ﻭﺃ ﻚﻟ ﺢﻨﻤﺳ «ﺪﻴﻛﺄﺗ» ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ\nﺃﺪﺒﺗ ﺛ ،ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﻲﻓ ﻲﻟﺎﺤﻟﺍ ﻚﻣﻘﺗ ﺐﺴﺤﺑ\n.ﺓﺪﻳﺪﺠﻟﺍ ﺔﻟﻮﺠﻟﺍ"
+    },
+    {
+      "id": "limtochess_mode_name",
+      "content": "ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ"
+    },
+    {
+      "id": "limtochess_mode_title",
+      "content": "(ﺎﺘﻴﺑ) ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ"
+    },
+    {
+      "id": "limtochess_entrance_enter",
+      "content": "ﻝﻮﺧﺩ"
+    },
+    {
+      "id": "limtochess_entrance_auto_select_bonus",
+      "content": "ﻲﻓ ﺔﻓﺎﺿﺇ ﺕﺍﻣ {0}+ ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ\nﺔﻟﻮﺠﻟﺍ ﻩﺬﻫ"
+    },
+    {
+      "id": "limtochess_entrance_locked",
+      "content": "<nobr>.{0} ﺪﻌﺑ ﻝﻮﺧﺪﻟﺍ ﻦﻜﻤ</nobr>"
+    },
+    {
+      "id": "limtochess_room_type_start",
+      "content": "ﺔﻳﺍﺪﺒﻟﺍ ﺔﻓﺮ"
+    },
+    {
+      "id": "limtochess_room_type_empty",
+      "content": "ﺔﻏﺭﺎﻓ ﺔﻓﺮ"
+    },
+    {
+      "id": "limtochess_room_type_normal",
+      "content": "ﺔﺩﺎﻋ"
+    },
+    {
+      "id": "limtochess_room_type_elite",
+      "content": "ﺔﺒﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_room_type_rest",
+      "content": "ﺔﺣﺍﺮﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_room_type_temptation",
+      "content": "ﺀﺍﺮﻏﻹﺍ"
+    },
+    {
+      "id": "limtochess_room_type_event",
+      "content": "ﺙﺪﺣ"
+    },
+    {
+      "id": "limtochess_room_type_segment_boss",
+      "content": "ﻢﻴﻋﺰﻟﺍ"
+    },
+    {
+      "id": "limtochess_room_type_final_boss",
+      "content": "ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_title_room",
+      "content": "<nobr>{2}# {1} {0} ﻂﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_roominfo_bonus_none",
+      "content": "-"
+    },
+    {
+      "id": "limtochess_roominfo_bonus_mp_recover",
+      "content": "(ﺔﻓﺮﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ ﻞﻔ) {0}+ ﻞﻘﻌﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_bonus_mp_risk",
+      "content": "ﻝﻮﺧﺩ ﺪﻨﻋ ﻞﻔ) {0}- ﻞﻘﻌﻟﺍ ﻥﺍﺪﻘﻓ ﺮﻄﺧ\n(ﺔﻓﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_list_effect",
+      "content": "ﺕﺍﺮﻴﺛﺄﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_list_penalty",
+      "content": "ﺕﺎﺑﻮﻘﻟﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_list_event_boss",
+      "content": ".ﻩﺬﻫ ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﻡﺎﺘﺧ ﻲﻓ ﻪﻬﺟﺍﻮﺘﺳ ﺎﻤﻟ ﻂﺧ"
+    },
+    {
+      "id": "limtochess_roominfo_list_event_skip",
+      "content": "ﺕﺍﺮﻴﺛﺄﺗ ﻱﺃ ﻰﻠﺘﺗ ﻻ ﻲﻛ ﺭﺎﻴﺘﺧﺍ ﻥﻭﺩ ﺭﺩﺎﻏ\nﻖﺋﺍﻮﻋ ﻭﺃ"
+    },
+    {
+      "id": "limtochess_roominfo_list_tempt_offer",
+      "content": "ﻞﺼﺤﺘﻟ E.G.O ﻭﺃ ﺔﻮ ﺭﺎﻴﺘﺧﺍ ﻚﻨﻜﻤ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\n.(ﺎﻤﻬﻨﻣ ﺎﺃ ﺭﺎﺘﺨﺗ ﻻﺃ ﻚﻨﻜﻤﻭ) ﺎﻬﻴﻠﻋ"
+    },
+    {
+      "id": "limtochess_roominfo_list_tempt_mp",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺠﻟ {0} ﻞﻘﻌﻟﺍ ،ﺽﺮﻌﻟﺍ ﺐﺴﺤﺑ"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_pick",
+      "content": "ﻩﺎﻧﺩﺃ ﺔﺣﺍﺮﺘﺳﻻﺍ ﺕﺍﺮﻴﺛﺄﺗ ﺪﺣﺃ ﺮﺘﺧﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_mp",
+      "content": "ﻞﻘﻌﻟﺍ ﺪﻌﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_reroll",
+      "content": "ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ ﺕﺍﻣ"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_syncup",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺓﺪﺣﺍﻭ ﺔﻮﻟ 1+ ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_freeroll_carry",
+      "content": "ﺔﻣﺪﺨﺘﺴﻟﺍ ﺮﻴﻏ ﺕﺎﻴﻣﺮﻟﺍ ﻞﻘﺘﻨﺗ) ﺔﻓﺎﺿﻹﺍ ﺕﺎﻴﻣﺮﻟﺍ\n(ﻲﻟﺎﺘﻟﺍ ﻂﺨﻟﺍ ﻰﻟﺇ"
+    },
+    {
+      "id": "limtochess_roominfo_list_event_pool",
+      "content": "ﺪﺣﺃ ﺮﺘﺧﺍ .ﻩﺎﻧﺩﺃ ﺙﺍﺪﺣﻷﺍ ﺪﺣﺃ ﺮﻬﻈﻳ ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\nﻩﺮﻴﺛﺄﺗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﻪﺗﺍﺭﺎﻴﺧ"
+    },
+    {
+      "id": "limtochess_roominfo_to_formation",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﺮﺸﻧ"
+    },
+    {
+      "id": "limtochess_roominfo_move",
+      "content": "ﻞﻴﺜﻤﺘﻟﺍ ﻝﻮﺧﺩ"
+    },
+    {
+      "id": "limtochess_roominfo_cannot_move",
+      "content": "ﻪﻏﻮﻠﺑ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "limtochess_battleprep_step_formation",
+      "content": "ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_battleprep_step_defense",
+      "content": "ﺔﺠﻴﺗﺍﺮﺘﺳﺍ\nﻉﺎﻓﺪﻟﺍ"
+    },
+    {
+      "id": "limtochess_battleprep_step_briefing",
+      "content": "ﺯﺎﺠﻳﻹﺍ"
+    },
+    {
+      "id": "limtochess_battleprep_back",
+      "content": "ﻉﻮﺟﺭ"
+    },
+    {
+      "id": "limtochess_packpreview_grade",
+      "content": "<nobr>{0} ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_packpreview_label_random",
+      "content": "ﻲﺋﺍﻮﺸﻋ"
+    },
+    {
+      "id": "limtochess_pack_mix_identity",
+      "content": "<nobr>ﺕﺎﻮ {0} ﻞﺻﺃ ﻦﻣ {1} ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_pack_mix_ego",
+      "content": "E.G.O ﻦﻣ {0} ﻞﺻﺃ ﻦﻣ {1} ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "limtochess_pack_keep_identity",
+      "content": "<nobr>ﺕﺎﻮ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_pack_keep_ego",
+      "content": "<nobr>E.G.O: {0}</nobr>"
+    },
+    {
+      "id": "limtochess_pack_keep_suffix",
+      "content": "ﺡﺎﺘﻣ"
+    },
+    {
+      "id": "limtochess_pack_mix_identity_none",
+      "content": "ﺕﺎﻮ ﻻ"
+    },
+    {
+      "id": "limtochess_pack_mix_ego_none",
+      "content": "E.G.O ﻻ"
+    },
+    {
+      "id": "limtochess_pack_cost",
+      "content": "<nobr>{0} ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_packpreview_tier_line",
+      "content": "<nobr>ﺕﺎﻮ {1} / {0}</nobr>"
+    },
+    {
+      "id": "limtochess_personality_name",
+      "content": "{0} {1}"
+    },
+    {
+      "id": "limtochess_level",
+      "content": "<nobr>{0} ﻯﻮﺘﺴﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_battleprep_start",
+      "content": "!ﺔﻛﺮﻌﻤﻟﺍ ﻰﻟﺇ"
+    },
+    {
+      "id": "limtochess_defense_option_placeholder",
+      "content": "N"
+    },
+    {
+      "id": "limtochess_defense_option_queue",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_defense_type_guard",
+      "content": "ﺔﻳﺎﻤﺣ"
+    },
+    {
+      "id": "limtochess_defense_type_evade",
+      "content": "ﺔﻏﻭﺍﺮ"
+    },
+    {
+      "id": "limtochess_defense_type_counter",
+      "content": "ﺎﻀ ﻡﻮﺠﻫ"
+    },
+    {
+      "id": "limtochess_defense_preset_name_0",
+      "content": "ﻊﻓﺍﺪﺗ ﻻ"
+    },
+    {
+      "id": "limtochess_defense_preset_name_4",
+      "content": "ﻡﻮﺠﻬﻠﻟ ﺽﻌﺘﻟﺍ ﺪﻨﻋ"
+    },
+    {
+      "id": "limtochess_defense_preset_name_6",
+      "content": "ﺕﻮﻤﻟﺍ ﺮﻳﺬﻧ"
+    },
+    {
+      "id": "limtochess_defense_preset_name_7",
+      "content": "ﻱﻮﻗ ﻡﻮﺠﻬﻟ ﺽﻌﺘﻟﺍ ﺪﻨﻋ"
+    },
+    {
+      "id": "limtochess_defense_preset_name_11",
+      "content": "ﺭﻮﺑﺎﻄﻟﺍ ﻲﻓ ﻪﺴﻔﻧ ﻖﻓﺍﻮﺘﻟﺍ ﻦﻣ ﺕﺍﺭﺎﻬﻣ +{0}"
+    },
+    {
+      "id": "limtochess_defense_preset_name_12",
+      "content": "ﺔﺎﺧ ﻁﻭﺮﺷ"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_0",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻡﺪﺨﺘﺴﻳ ﻻ"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_4",
+      "content": "ﻰﻠﻋ ﺔﻣﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺪﻋ ﻬﻳ ﺎﻣﺪﻨﻋ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_6",
+      "content": "ﻞﺗﺎﻗ ﺭﺮﺿ ﻲﻠﺗ ﻰﻠﻋ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻚﺷﻮﺗ ﺎﻣﺪﻨﻋ"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_7",
+      "content": "ﺓﺭﺎﻬﻤﻟﺍ ﻭﺃ 3 ﺓﺭﺎﻬﻤﻟﺍ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺪﻋ ﻬﻳ ﺎﻣﺪﻨﻋ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ ﺓﺯﻌﻟﺍ 3"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_11",
+      "content": "ﻪﺴﻔﻧ ﻖﻓﺍﻮﺘﻟﺍ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ ﺕﺍﺭﺎﻬﻣ {0} ﺪﺟﻮﻳ ﺎﻣﺪﻨﻋ\nﺭﻮﺑﺎﻄﻟﺍ ﻲﻓ"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_12",
+      "content": "ﺔﻮﻟﺎﺑ ﺔﺎﺨﻟﺍ ﻁﻭﺮﺸﻟﺍ ﻖﺤﺗ ﺪﻨﻋ"
+    },
+    {
+      "id": "limtochess_defense_default",
+      "content": "ﻲﺿﺍﺮﺘﻓﺍ"
+    },
+    {
+      "id": "limtochess_defense_all_default",
+      "content": "ﻲﺿﺍﺮﺘﻓﻻﺍ ﻰﻟﺇ ﻜﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_defense_all_selected",
+      "content": "ﻊﻴﻤﺠﻟﺍ ﻰﻠﻋ ﺓﺩﺤﻟﺍ ﺔﻮﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﻖﻴﺒﻄﺗ"
+    },
+    {
+      "id": "limtochess_defense_all_none",
+      "content": "ﻊﻓﺍﺪﻳ ﺪﺣﺃ ﻻ"
+    },
+    {
+      "id": "limtochess_briefing_average_level",
+      "content": "ﻯﻮﺘﺴﻟﺍ ﻂﻮﺘ"
+    },
+    {
+      "id": "limtochess_briefing_enemy_status",
+      "content": "ﺪﻌﻟﺍ ﺔﻟﺎﺣ"
+    },
+    {
+      "id": "limtochess_briefing_speed",
+      "content": "ﺔﻋﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_briefing_ally",
+      "content": "ﺀﺎﻔﻠﻟﺍ"
+    },
+    {
+      "id": "limtochess_briefing_enemy",
+      "content": "ﺀﺍﺪﻋﻷﺍ"
+    },
+    {
+      "id": "limtochess_briefing_headcount",
+      "content": "ﺕﺍﺪﺣﻮﻟﺍ ﺩﺪﻋ"
+    },
+    {
+      "id": "limtochess_briefing_threat_0",
+      "content": "ﺾﻔﺨﻨﻣ"
+    },
+    {
+      "id": "limtochess_briefing_threat_1",
+      "content": "ﻂﻮﺘ"
+    },
+    {
+      "id": "limtochess_briefing_threat_2",
+      "content": "ﻝﺎﻋ"
+    },
+    {
+      "id": "limtochess_briefing_threat_3",
+      "content": "ﺝﺮﺣ"
+    },
+    {
+      "id": "limtochess_briefing_script_0",
+      "content": "ﺔﺩﺎﻋ"
+    },
+    {
+      "id": "limtochess_briefing_script_1",
+      "content": "ﺔﺒﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_briefing_script_2",
+      "content": "ﻢﻴﻋﺰﻟﺍ"
+    },
+    {
+      "id": "limtochess_briefing_wave_tag",
+      "content": "<nobr>{0}× ﺔﺟﻮﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_briefing_enemy_count",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_briefing_refill",
+      "content": ".ﺀﺍﺪﻋﻷﺍ ﻦﻣ ﺰﻳﺰﻌﺗ ﺕﺍﺪﺣﻭ {0} ﺮﻬﻈﺘﺳ"
+    },
+    {
+      "id": "limtochess_briefing_no_refill",
+      "content": ".ﻥﻮﻴﻓﺎﺿﺇ ﺀﺍﺪﻋﺃ ﺮﻬﻈﻳ ﻦﻟ"
+    },
+    {
+      "id": "limtochess_briefing_speed_faster",
+      "content": ".ﺐﻟﺎﻐﻟﺍ ﻲﻓ ﻻﻭﺃ ﺀﺎﻔﻠﻟﺍ ﻙﺤﺘﻳ"
+    },
+    {
+      "id": "limtochess_briefing_speed_slower",
+      "content": ".ﺐﻟﺎﻐﻟﺍ ﻲﻓ ﻻﻭﺃ ﺀﺍﺪﻋﻷﺍ ﻙﺤﺘﻳ"
+    },
+    {
+      "id": "limtochess_briefing_speed_similar",
+      "content": ".ﺔﺑﺭﺎﻘﺘﻣ ﺀﺍﺪﻋﻷﺍﻭ ﺀﺎﻔﻠﻟﺍ ﺔﻋﺮ"
+    },
+    {
+      "id": "limtochess_briefing_multi_action_tag",
+      "content": "<nobr>{0}× ﺔﻴﻟﺎﺘﺘ ﺕﺍﺀﺍﺮﺟﺇ</nobr>"
+    },
+    {
+      "id": "limtochess_briefing_multi_action_grow_tag",
+      "content": "<nobr>{1}×→{0}× ﺔﻴﻟﺎﺘﺘ ﺕﺍﺀﺍﺮﺟﺇ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_my_deck",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﺽﺮﻋ"
+    },
+    {
+      "id": "limtochess_packselect_deck_tag",
+      "content": "{0} {1}"
+    },
+    {
+      "id": "limtochess_packselect_reroll",
+      "content": "ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ ﺕﺍﻣ"
+    },
+    {
+      "id": "limtochess_packselect_deck_count",
+      "content": "<nobr>ﻖﻳﺮﻔﻟﺍ ﻲﻓ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_swap",
+      "content": "ﺔﻣﺰﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_packselect_swap_cost",
+      "content": "ﺕﺍﻣ ﻦﻣ {0} ﻚﻠﻬﺘﺴﺗ · ﺔﻣﺰﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ\nﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_packselect_swap_done",
+      "content": "ﻂﻠﺨﻟﺍ ﺪﻴﻋ"
+    },
+    {
+      "id": "limtochess_packselect_card_reroll",
+      "content": "ﻝﺍﺪﺒﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_packselect_rest_title",
+      "content": "ﺔﻓﺮﻟﺍ ﻩﺬﻫ ﻡﺰﺣ"
+    },
+    {
+      "id": "limtochess_packselect_rest_desc",
+      "content": "ﻯﺪﺣﺈﺑ ﺔﻟﺎﺤﻟﺍ ﺔﻣﺰﻟﺍ ﻝﺍﺪﺒﺘﺳﻻ ﻂﻠﺨﻟﺍ ﺪﻋﺃ\nﻩﺎﻧﺩﺃ ﻡﺰﺤﻟﺍ"
+    },
+    {
+      "id": "limtochess_packselect_open_pack",
+      "content": "ﺔﻣﺰﻟﺍ ﺢﺘﻓ"
+    },
+    {
+      "id": "limtochess_packselect_open_pack_mix",
+      "content": "E.G.O {1} · ﺕﺎﻮ {0} · ﺔﻣﺰﻟﺍ ﺢﺘﻓ"
+    },
+    {
+      "id": "limtochess_packselect_open_pack_step",
+      "content": "{0} ({1}/{2})"
+    },
+    {
+      "id": "limtochess_packselect_odds_cost",
+      "content": "ﺔﻮﻟﺍ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "limtochess_packselect_odds_ego",
+      "content": "E.G.O ﺔﺟﺭﺩ"
+    },
+    {
+      "id": "limtochess_packselect_odds_sync",
+      "content": "ﻂﺑﺮﻟﺍ ﺔﻗﺎﻄﺑ"
+    },
+    {
+      "id": "limtochess_packselect_odds_item_cost",
+      "content": "<nobr>%{1} {0} ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_odds_item_sync",
+      "content": "<nobr>%{1} {0} ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_odds_item",
+      "content": "{0} {1}%"
+    },
+    {
+      "id": "limtochess_packselect_pack_title",
+      "content": "<nobr>[ {0} ] ﺔﻣﺰ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_confirm",
+      "content": "ﺪﻴﻛﺄﺗ"
+    },
+    {
+      "id": "limtochess_packselect_confirm_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_packselect_confirm_preview",
+      "content": ":ﺩﺪﺤﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_packselect_toggle_recruit",
+      "content": "ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_packselect_toggle_replace",
+      "content": "ﻝﺍﺪﺒﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment",
+      "content": "ﺔﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_count",
+      "content": "<nobr>{0}+ ﺔﻗﺎﻗﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_generic_count",
+      "content": "<nobr>{0}+ ﺔﻣﺎﻋ ﺔﻗﺎﻗﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_toggle_syncup",
+      "content": "ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_packselect_desc_recruit",
+      "content": ".ﻖﻳﺮﻔﻟﺍ ﻰﻟﺇ ﻒﺃ\n.{0} ﻂﺑﺮﻟﺍ ﺪﻨﻋ ﺃﺪﺒﻳ"
+    },
+    {
+      "id": "limtochess_packselect_desc_replace",
+      "content": "<nobr>.[{0}] ﺔﻟﺎﺤﻟﺍ ﺔﻮﻟﺍ ﻝﺪﺒﺘﺴﻳ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_desc_ego_equip",
+      "content": "<nobr>.ﺔﻏﺭﺎﻔﻟﺍ {0} ﺔﻧﺎﺧ ﻲﻓ ﺰﺟ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_ego_tier",
+      "content": "<nobr>{0} ﻁﻮﻴﺨﻟﺍ ﻝﺰﻏ ﺔﺟﺭﺩ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_sync_change",
+      "content": "<nobr>{1} ﻂﺑﺮﻟﺍ → {0} ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_summary_recruit",
+      "content": "<nobr>{0} ﺪﻴﻨﺠﺗ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_summary_replace",
+      "content": "<nobr>{0} ﺔﻮ ﻝﺍﺪﺒﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_summary_syncup",
+      "content": "<nobr>{1} ﻂﺑﺮﻟﺍ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment",
+      "content": "ﺕﺎﻗﺎﻗﺭ {2} ﻞﺻﺃ ﻦﻣ {1}) {0} ﺕﺎﻗﺎﻗﺭ ﻰﻠﻋ ﻞﺼﺣﺍ\n(ﻂﺑﺮﻠﻟ ﺔﻣﺯﻻ"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep",
+      "content": "<nobr>{0} ﺕﺎﻗﺎﻗﺭ ﻦﻣ {1} ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_generic",
+      "content": "<nobr>{1}+ ﺔﻣﺎﻋ ﺔﻗﺎﻗﺭ ﻰﻠﻋ {0} ﻞﺼﺣ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_gain",
+      "content": "<nobr>({3} / {2}) {1}+ {0} ﺔﻗﺎﻗﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_syncup",
+      "content": "({3}/{4}) {2} ﻰﺣ ﻂﺑﺮ → {1}+ {0} ﺔﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap",
+      "content": "<nobr>{2} ﻰﺣ ﻂﺑﺮ → {1}+ {0} ﺔﻗﺎﻗﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap_generic",
+      "content": "ﺔﻗﺎﻗﺭﻭ {2} ﻰﺣ ﻂﺑﺮ → {1}+ {0} ﺔﻗﺎﻗﺭ\n{3}+ ﺔﻣﺎﻋ"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep_gain",
+      "content": "<nobr>({2} :ﻥﺨﻤﻟﺍ) {1}+ {0} ﺔﻗﺎﻗﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_summary_none",
+      "content": ".E.G.O / ﺔﻮ ﺩﺤ ﻢﻟ\nﻰﻠﻋ 1/2/3 ﺔﻮﻟﺍ ﻂﺑﺮﻟ ﺕﺎﻗﺎﻗﺭ 2/3/3 ﻡﺰﻠﻳ ※\nﻲﻟﺍﻮﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_equip",
+      "content": "<nobr>E.G.O ﺰﺠﻳ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_replace",
+      "content": "<nobr>{0} ﻯﺪﻟ E.G.O ﻝﺍﺪﺒﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_discard",
+      "content": ""
+    },
+    {
+      "id": "limtochess_packselect_full",
+      "content": "ﻰﻠﻋ ﻂﻐﺿﺍ .ﻰﺼﻗﺃ ﺤﻛ ﺕﺎﻗﺎﻄﺑ {0} ﺪﻳﺪﺤﺗ ﻚﻨﻜﻤ\n.ﺎﻫﺪﻳﺪﺤﺗ ﺀﺎﻐﻟﻹ ﺍﺠ ﺓﺩﺤ ﺔﻗﺎﻄﺑ"
+    },
+    {
+      "id": "limtochess_packselect_full_identity",
+      "content": "ﻰﻠﻋ ﻂﻐﺿﺍ .ﻰﺼﻗﺃ ﺤﻛ ﺕﺎﻮ {0} ﺪﻳﺪﺤﺗ ﻚﻨﻜﻤ\n.ﺎﻫﺪﻳﺪﺤﺗ ﺀﺎﻐﻟﻹ ﺍﺠ ﺓﺩﺤ ﺔﻗﺎﻄﺑ"
+    },
+    {
+      "id": "limtochess_packselect_full_ego",
+      "content": "ﻂﻐﺿﺍ .ﻰﺼﻗﺃ ﺤﻛ E.G.O ﺕﺎﻗﺎﻄﺑ {0} ﺪﻳﺪﺤﺗ ﻚﻨﻜﻤ\n.ﺎﻫﺪﻳﺪﺤﺗ ﺀﺎﻐﻟﻹ ﺍﺠ ﺓﺩﺤ ﺔﻗﺎﻄﺑ ﻰﻠﻋ"
+    },
+    {
+      "id": "limtochess_packselect_count_identity",
+      "content": "<nobr>{0}/{1} ﺔﻮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_count_ego",
+      "content": "E.G.O {0}/{1}"
+    },
+    {
+      "id": "limtochess_packselect_need_identity",
+      "content": ".ﺪﻴﻛﺄﺘﻠﻟ ﻯﺮﺧﺃ ﺔﻮ ﺕﺎﻗﺎﻄﺑ {0} ﺩﺣ"
+    },
+    {
+      "id": "limtochess_packselect_need_ego",
+      "content": ".ﺪﻴﻛﺄﺘﻠﻟ ﻯﺮﺧﺃ E.G.O ﺕﺎﻗﺎﻄﺑ {0} ﺩﺣ"
+    },
+    {
+      "id": "limtochess_packselect_need_both",
+      "content": "E.G.O ﺕﺎﻗﺎﻄﺑ {1}ﻭ ﻯﺮﺧﺃ ﺔﻮ ﺕﺎﻗﺎﻄﺑ {0} ﺩﺣ\n.ﺪﻴﻛﺄﺘﻠﻟ ﻯﺮﺧﺃ"
+    },
+    {
+      "id": "limtochess_roster_count",
+      "content": "<nobr>{0}/{1} ﻖﻳﺮﻔﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_roster_replace_note",
+      "content": ".({0}) ﻲﻟﺎﺤﻟﺍ ﻂﺨﻠﻟ ﻰﺼﻗﻷﺍ ﺤﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻎﻠﺑ\n.ﻦﻴﺒﻧﺬﻟﺍ ﻦﻣ {1} ﻝﺃ"
+    },
+    {
+      "id": "limtochess_confirm_unclaimed_title",
+      "content": ".ﺪﻌﺑ ﺎﻬﻤﻠﺘﺴﺗ ﻢﻟ ﺕﺂﻓﺎﻜ ﻚﻳﺪﻟ"
+    },
+    {
+      "id": "limtochess_confirm_unclaimed_desc",
+      "content": "{0}\n؟ﻝﺎﺣ ﻱﺃ ﻰﻠﻋ ﺔﻌﺑﺎﺘﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "limtochess_confirm_overwrite_title",
+      "content": "ﺓﺪﻳﺪﺟ ﺔﻳﺍﺪﺑ"
+    },
+    {
+      "id": "limtochess_packselect_reroll_bonus_title",
+      "content": "ﺔﻓﺎﺿﺇ ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_packselect_reroll_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_elite_swap_title",
+      "content": "<nobr>{0} :ﺔﻮﻟﺍ ﻝﺍﺪﺒﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_elite_swap_head",
+      "content": "ﺎﻬﻟﺍﺪﺒﺘﺳﺍ ﺩﺍﺮﻤﻟﺍ ﺔﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_elite_personality_sync",
+      "content": "<nobr>{1} ﻂﺑﺮﻟﺍ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_elite_recruit_title",
+      "content": "<nobr>{0} :ﺪﻴﻨﺠﺗ</nobr>"
+    },
+    {
+      "id": "limtochess_elite_replace_title",
+      "content": "<nobr>{0} :ﻝﺍﺪﺒﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_elite_keyword_head",
+      "content": "<nobr>ﺔﻮ {0} ﻂﺑﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_elite_base_ego",
+      "content": "ﺐﻧﺬﻠﻟ ﻲﺳﺎﺳﻷﺍ E.G.O"
+    },
+    {
+      "id": "limtochess_elite_growth_title",
+      "content": "<nobr>{0}+ ﺕﺎﻗﺎﻗﺭ :ﺔﻴﻗﺮﺗ</nobr>"
+    },
+    {
+      "id": "limtochess_elite_growth_head",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺪﺣﺍﻭ ﺐﻧﺬﻟ ﺕﺎﻗﺎﻗﺭ ﺢﻨﻣﺍ"
+    },
+    {
+      "id": "limtochess_elite_growth_desc",
+      "content": ".ﺕﺎﻮﻟﺍ ﻂﺑﺮﻟ ﻡﺪﺨﺘﺴ"
+    },
+    {
+      "id": "limtochess_elite_skip_title",
+      "content": "ﺾﻓﺭ"
+    },
+    {
+      "id": "limtochess_elite_skip_head",
+      "content": "ﻲﻟﺎﺤﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻰﻠﻋ ﺀﺎﻘﺑﻹﺍ"
+    },
+    {
+      "id": "limtochess_elite_sync",
+      "content": "<nobr>{0} ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_elite_fragments_label",
+      "content": "<nobr>ﺕﺎﻗﺎﻗﺭ {0} ﻚﻠﻤﺗ</nobr>"
+    },
+    {
+      "id": "limtochess_elite_back",
+      "content": "ﻉﻮﺟﺭ"
+    },
+    {
+      "id": "limtochess_elite_confirm",
+      "content": "ﺪﻴﻛﺄﺗ"
+    },
+    {
+      "id": "limtochess_confirm_pack_none",
+      "content": "{0} ﻡﻼﺘﺳﺍ ﻚﻨﻜﻤ .ﺔﻮ ﺔﻗﺎﻄﺑ ﻱﺃ ﺩﺤ ﻢﻟ\n.ﻰﺼﻗﺃ ﺤﻛ"
+    },
+    {
+      "id": "limtochess_confirm_pack_left",
+      "content": "{1}/{2}) ﻯﺮﺧﺃ ﺔﻮ ﺕﺎﻗﺎﻄﺑ {0} ﻡﻼﺘﺳﺍ ﻚﻨﻜﻤ\n.(ﺓﺩﺤ"
+    },
+    {
+      "id": "limtochess_confirm_pack_none_ego",
+      "content": "{0} ﻡﻼﺘﺳﺍ ﻚﻨﻜﻤ .E.G.O ﺔﻗﺎﻄﺑ ﻱﺃ ﺩﺤ ﻢﻟ\n.ﻰﺼﻗﺃ ﺤﻛ"
+    },
+    {
+      "id": "limtochess_confirm_pack_none_both",
+      "content": "ﺕﺎﻗﺎﻄﺑ {0} ﻡﻼﺘﺳﺍ ﻚﻨﻜﻤ .ﺔﻗﺎﻄﺑ ﻱﺃ ﺩﺤ ﻢﻟ\n.ﻰﺼﻗﺃ ﺤﻛ E.G.O ﺕﺎﻗﺎﻄﺑ {1}ﻭ ﺔﻮ"
+    },
+    {
+      "id": "limtochess_confirm_pack_left_ego",
+      "content": "{1}/{2}) ﻯﺮﺧﺃ E.G.O ﺕﺎﻗﺎﻄﺑ {0} ﻡﻼﺘﺳﺍ ﻚﻨﻜﻤ\n.(ﺓﺩﺤ"
+    },
+    {
+      "id": "limtochess_confirm_pack_left_both",
+      "content": "ﺕﺎﻗﺎﻄﺑ {1}ﻭ ﻯﺮﺧﺃ ﺔﻮ ﺕﺎﻗﺎﻄﺑ {0} ﻡﻼﺘﺳﺍ ﻚﻨﻜﻤ\n.(ﺓﺩﺤ {2}/{3}) ﻯﺮﺧﺃ E.G.O"
+    },
+    {
+      "id": "limtochess_confirm_reward_skip",
+      "content": "ﺕﺂﻓﺎﻜﻟﺍ ﻦﻣ ﺃ ﻡﻼﺘﺳﺍ ﻥﻭﺩ ﺔﻌﺑﺎﺘﻟﺍ\n.({0}) ﺔﺣﺎﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_confirm_reward_rest_generic",
+      "content": ".ﺎﻬﻗﺎﻔﻧﻹ ﺔﻣﺎﻋ ﺕﺎﻗﺎﻗﺭ ﻚﻳﺪﻟ ﻝﺍﺰﺗ ﻻ\nﻦﻣ ﻦﻤﺘﺗ ﻦﻠﻓ ،ﺎﻬﻴﻬﻨﻳ ﺔﺣﺍﺮﺘﺳﻻﺍ ﺓﺄﻓﺎﻜ ﻡﻼﺘﺳﺍ\n.ﻚﻟﺫ ﺪﻌﺑ ﺎﻨﻫ ﺎﻬﻗﺎﻔﻧﺇ"
+    },
+    {
+      "id": "limtochess_confirm_ego_replace_title",
+      "content": "E.G.O ﻝﺍﺪﺒﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_confirm_ego_replace_desc",
+      "content": "'{2}' ﻞﻌﻔﻟﺎﺑ ﻱﻮﺤﺗ {0} ﻯﺪﻟ {1} ﺔﻧﺎﺧ\n.({3} ﺔﺟﺭﺪﻟﺍ)\n؟({5} ﺔﺟﺭﺪﻟﺍ) '{4}'ـﺑ ﺎﻬﻟﺍﺪﺒﺘﺳﺍ ﺪﻳﺮ ﻞﻫ\n.ﺪﻳﺪﺠﻟﺍ E.G.O ﻞﻫﺎﺠﺘﻳ ﺀﺎﻐﻟﻹﺍ"
+    },
+    {
+      "id": "limtochess_elite_disabled_swap",
+      "content": ".ﺎﻬﻟﺍﺪﺒﺘﺳﺍ ﻦﻜﻤ ﺕﺎﻮ ﺪﺟﻮ ﻻ"
+    },
+    {
+      "id": "limtochess_elite_disabled_keyword",
+      "content": ".ﺭﺎﻴﺘﺧﻼﻟ ﺔﺣﺎﺘ ﺕﺎﻮ ﺪﺟﻮ ﻻ"
+    },
+    {
+      "id": "limtochess_elite_disabled_growth",
+      "content": ".ﺕﺎﻗﺎﻗﺮﻟﺍ ﻡﻼﺘﺳﻻ ﻥﻮﺣﺎﺘﻣ ﻥﻮﺒﻧﺬ ﺪﺟﻮﻳ ﻻ"
+    },
+    {
+      "id": "limtochess_elite_head_swap",
+      "content": "ﺔﻮﻟﺍ ﻝﺍﺪﺒﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_elite_head_recruit",
+      "content": "ﺔﻮ ﺪﻴﻨﺠﺗ"
+    },
+    {
+      "id": "limtochess_elite_head_growth",
+      "content": "ﺔﻴﻗﺮﺗ"
+    },
+    {
+      "id": "limtochess_elite_growth_target",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺪﺣﺍﻭ ﺐﻧﺬﻟ ﺕﺎﻗﺎﻗﺭ {0} ﺢﻨﻣﺍ"
+    },
+    {
+      "id": "limtochess_elite_base_ego_equipped",
+      "content": "ﺐﻧﺬﻠﻟ ﻲﺳﺎﺳﻷﺍ E.G.O ﺰﻴﻬﺠﺗ ﺗ"
+    },
+    {
+      "id": "limtochess_elite_roster_full_head",
+      "content": "ﺊﻠﺘﻤ ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_elite_roster_full_desc",
+      "content": "ﺪﻴﻨﺠﺘﻠﻟ ﻖﻳﺮﻔﻟﺍ ﻦﻣ ﺔﻮ {0} ﺔﻟﺍﺯﺇ ﺐﺠﻳ"
+    },
+    {
+      "id": "limtochess_elite_skip_desc",
+      "content": "ﻡﻼﺘﺳﺍ ﻥﻭﺩ ﺔﻌﺑﺎﺘﻟﺍ\n.ﺔﺒﺨﻟﺍ ﺓﺄﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_start_title_direct",
+      "content": "ﻲﺋﺍﺪﺘﺑﻻﺍ ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_start_title_auto",
+      "content": "ﻲﺋﺍﺪﺘﺑﻻﺍ ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_start_toggle_direct",
+      "content": "ﻱﻭﺪﻳ ﻖﻳﺮﻓ"
+    },
+    {
+      "id": "limtochess_start_toggle_auto",
+      "content": "ﻲﺋﺍﻮﺸﻋ ﻖﻳﺮﻓ"
+    },
+    {
+      "id": "limtochess_start_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_start_remaining_cost",
+      "content": "ﺔﻴﺒﺘﻟﺍ ﺔﻔﻠﻜﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_start_clear_all",
+      "content": "ﻜﻟﺍ ﺪﻳﺪﺤﺗ ﺀﺎﻐﻟﺇ"
+    },
+    {
+      "id": "limtochess_start_empty_slot",
+      "content": "ﺔﺣﺎﺘ ﺔﻧﺎﺧ"
+    },
+    {
+      "id": "limtochess_start_empty",
+      "content": "ﺪﻳﺪﺤﺘﻟﺍ ﺀﺎﻐﻟﺇ"
+    },
+    {
+      "id": "limtochess_start_locked_band",
+      "content": "ﺮﺸﻨﻟﺍ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "limtochess_start_locked_list",
+      "content": ".ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺔﻤﺋﺎﻘﻟﺍ ﻞﻳﺪﻌﺗ ﻦﻜﻤ ﻻ ※"
+    },
+    {
+      "id": "limtochess_start_block_budget",
+      "content": "ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺔﻔﻠﻜﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_start_block_topcost",
+      "content": "<nobr>{0} ﺔﻔﻠﻜﺘﻟﺍ ﺣ</nobr>"
+    },
+    {
+      "id": "limtochess_start_block_full",
+      "content": "ﺊﻠﺘﻤ ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_start_block_auto",
+      "content": "ﻞﻌﻔﻣ ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_start_desc_auto",
+      "content": "ﺔﻓﺎﺿﺇ ﺓﺮﺒﺧ ﺐﺴﻜﻟ ﺔﺋﺍﻮﺸﻌﻟﺍ ﻕﺮﻔﻟﺍ ﻡﺪﺨﺘﺳﺍ ※\nﺓﺮﻛﺬﺘﻠﻟ"
+    },
+    {
+      "id": "limtochess_start_desc_topcost",
+      "content": ""
+    },
+    {
+      "id": "limtochess_start_start",
+      "content": "ﺀﺪﺒﻟﺍ"
+    },
+    {
+      "id": "limtochess_start_saved_deck",
+      "content": "ﺔﺋﺍﻮﺸﻌﻟﺍ ﻕﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_start_reroll",
+      "content": "ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_start_rolls_left",
+      "content": "ﺕﺎﻴﻣﺮﻟﺍ\nﺔﻴﺒﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_start_rolls_bonus",
+      "content": "ﻚﻣﻘﺗ ﺐﺴﺤﺑ {0}+ ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ ·\nﺔﻘﺑﺎﺴﻟﺍ ﺔﻟﻮﺠﻟﺍ ﻲﻓ"
+    },
+    {
+      "id": "limtochess_start_reroll_help",
+      "content": "(더미) 자동 편성을 다시 굴립니다.\n\n· 매일 <color=#5f77fa>{0}회</color> 주어지며, 날짜가 바뀌면 다시 채워집니다.\n· 판이 끝나면(클리어·패배·포기 무관) 처치한 도상 보스 수에 따라 다음 판에 쓸 <color=#f8c200>새로고침 보너스</color>를 받습니다. 보너스는 이전 보너스에 더해지지 않고 새로 정해집니다.\n{1}\n· 보너스는 매일 횟수보다 먼저 쓰이고, 날짜가 바뀌어도 사라지지 않습니다.\n· 매일 남은 횟수와 보너스를 합쳐 최대 {2}회까지 쓸 수 있습니다.\n\n현재 보너스 : <color=#f8c200>{3}</color>"
+    },
+    {
+      "id": "limtochess_start_reroll_help_tier",
+      "content": "<color=#f8c200>{1}+</color> : {0} ﻥﻮﻣﻭﺰﻬﻤﻟﺍ ﻂﺨﻟﺍ ﺀﺎﻤﻋ -"
+    },
+    {
+      "id": "limtochess_start_reroll_help_single",
+      "content": "<nobr>ﺓﻣ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_start_reroll_help_range",
+      "content": "<nobr>ﺓﻣ {1} ~ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_start_reroll_help_open",
+      "content": "<nobr>ﺓﻣ +{0}</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_deck_tag_more",
+      "content": "..."
+    },
+    {
+      "id": "limtochess_confirm_underfilled_desc",
+      "content": "ﺮﺸﻧ ﺗ) .ﺮﺸﻨﻠﻟ ﺔﻠﺑﺎﻘﻟﺍ ﺕﺎﻮﻟﺍ ﻛ ﺩﺤ ﻢﻟ\n({1} / {0}"
+    },
+    {
+      "id": "limtochess_confirm_underfilled_proceed",
+      "content": "؟ﻝﺎﺣ ﻱﺃ ﻰﻠﻋ ﺔﻌﺑﺎﺘﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "limtochess_map_roster_standby",
+      "content": "ﻲﻃﺎﻴﺘﺣﺍ"
+    },
+    {
+      "id": "limtochess_map_extra_move_steps",
+      "content": "ﺔﻓﺎﺿﻹﺍ ﺕﺎﻴﻣﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_map_extra_roll_warning",
+      "content": "ﻂﺨﻟﺍ ﻩﺸﺗ ﺙﺪﺤ ﻲﻣﺮﻟﺍ ﻲﻓ ﻁﺍﺮﻓﻹﺍ"
+    },
+    {
+      "id": "limtochess_map_unreachable_room",
+      "content": ".ﺎﻟﺎﺣ ﻞﻴﺜﻤﺘﻟﺍ ﺍﺬﻫ ﻍﻮﻠﺑ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "limtochess_map_legend_title",
+      "content": "ﺯﻮﻣﻟﺍ ﻞﻴﻟﺩ"
+    },
+    {
+      "id": "limtochess_map_legend_normal",
+      "content": "ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "limtochess_map_legend_elite",
+      "content": "ﺔﺒﺨﻟﺍ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "limtochess_map_legend_boss",
+      "content": "ﻢﻴﻋﺰﻟﺍ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "limtochess_map_legend_rest",
+      "content": "ﺔﺣﺍﺮﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_map_legend_temptation",
+      "content": "ﺀﺍﺮﻏﻹﺍ"
+    },
+    {
+      "id": "limtochess_map_section",
+      "content": "<nobr>{0} ﻂﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_roll_penalty_title",
+      "content": "ﻂﺨﻟﺍ ﻩﺸﺗ"
+    },
+    {
+      "id": "limtochess_roll_penalty_count",
+      "content": "<nobr>ﻂﺨﻟﺍ ﺕﺎﻫﺸﺗ ﻦﻣ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_roll_penalty_next",
+      "content": "<nobr>({0} ﻞﺻﺃ ﻦﻣ) ﺪﺣﺍﻭ ﻲﺋﺍﻮﺸﻋ ﻩﺸﺗ</nobr>"
+    },
+    {
+      "id": "limtochess_roll_penalty_next_short",
+      "content": "+1"
+    },
+    {
+      "id": "limtochess_roll_penalty_level",
+      "content": "<nobr>{0}+ ﺪﻌﻟﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "limtochess_roll_penalty_clash_power",
+      "content": "<nobr>{0}+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ</nobr>"
+    },
+    {
+      "id": "limtochess_roll_penalty_final_power",
+      "content": "<nobr>{0}+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_roll_penalty_damage",
+      "content": "%{0}+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+    },
+    {
+      "id": "limtochess_roll_penalty_max_hp",
+      "content": "<nobr>%{0}+ ﺔﺼﻠﻟ ﻰﺼﻗﻷﺍ ﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_roll_penalty_boss_max_hp",
+      "content": "<nobr>%{0}+ ﻢﻴﻋﺰﻟﺍ ﺔﺼﻟ ﻰﺼﻗﻷﺍ ﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_roll_penalty_level_name",
+      "content": "ﺪﻌﻟﺍ ﻯﻮﺘﺴ"
+    },
+    {
+      "id": "limtochess_roll_penalty_clash_power_name",
+      "content": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ"
+    },
+    {
+      "id": "limtochess_roll_penalty_final_power_name",
+      "content": "ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ"
+    },
+    {
+      "id": "limtochess_roll_penalty_damage_name",
+      "content": "ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
+    },
+    {
+      "id": "limtochess_roll_penalty_max_hp_name",
+      "content": "ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ"
+    },
+    {
+      "id": "limtochess_roll_penalty_boss_max_hp_name",
+      "content": "ﻢﻴﻋﺰﻟﺍ ﺔﺼﻟ ﻰﺼﻗﻷﺍ ﺤﻟﺍ"
+    },
+    {
+      "id": "limtochess_map_setting_title",
+      "content": "ﺕﺍﺩﺍﺪﻋﻹﺍ"
+    },
+    {
+      "id": "limtochess_map_setting_leave",
+      "content": "ﺝﻭﺮﺧﻭ ﺖﺆ ﻑﺎﻘﻳﺇ"
+    },
+    {
+      "id": "limtochess_map_setting_abandon",
+      "content": "ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺔﻟﻮﺟ ﻦﻋ ﻲﺨﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_map_setting_close",
+      "content": "ﻕﻼﻏﺇ"
+    },
+    {
+      "id": "limtochess_map_setting_wait",
+      "content": "ﺔﻟﻭﺎﺤﻟﺍ ﻰﺟﺮ .ﺎﻟﺎﺣ ﺝﻭﺮﺨﻟﺍ ﻦﻜﻤ ﻻ\n.ﻞﻴﻠﻗ ﺪﻌﺑ"
+    },
+    {
+      "id": "limtochess_confirm_leave_title",
+      "content": "ﺝﻭﺮﺧﻭ ﺖﺆ ﻑﺎﻘﻳﺇ"
+    },
+    {
+      "id": "limtochess_confirm_leave_desc",
+      "content": "ﺔﻳﺭﺎﺠﻟﺍ ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺔﻟﻮﺟ ﻑﺎﻘﻳﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺔﻫﺩﺮﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍﻭ ﺎﺆ\nﻲﻓ «ﺔﻌﺑﺎﺘ» ﺮﺘﺧﺍ ،ﺔﻓﻮﻗﻮﻣ ﺔﻟﻮﺟ ﻑﺎﻨﺌﺘﺳﻻ\n.ﺔﻫﺩﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_confirm_abandon_title",
+      "content": "ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺔﻟﻮﺟ ﻦﻋ ﻲﺨﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_confirm_abandon_desc",
+      "content": "ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺔﻟﻮﺟ ﻦﻋ ﻲﺨﺘﻟﺍ ﺪﻳﺮ ﻞﻫ\n؟ﺔﻳﺭﺎﺠﻟﺍ\nﻞﺼﺤﺗﻭ ﺔﻟﻮﺠﻟﺍ ﻦﻋ ﻰﺨﺘﺘﺳ «ﺪﻴﻛﺄﺗ» ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ\nﺔﻏﺎﻴﺻ ﻲﻓ ﻲﻟﺎﺤﻟﺍ ﻚﻣﻘﺗ ﺐﺴﺤﺑ ﺕﺂﻓﺎﻜﻟﺍ ﻰﻠﻋ\n.ﺕﺎﻄﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_title",
+      "content": "ﺔﻛﺮﻌﻤﻟﺍ ﺮﻳﺮﻘﺗ"
+    },
+    {
+      "id": "limtochess_report_tab_hp",
+      "content": "ﺀﺍﺪﻋﻷﺍ / ﺀﺎﻔﻠﻟﺍ ﺔﺻ ﻂﺨ"
+    },
+    {
+      "id": "limtochess_report_ally",
+      "content": "ﺀﺎﻔﻠﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_enemy",
+      "content": "ﺀﺍﺪﻋﻷﺍ"
+    },
+    {
+      "id": "limtochess_report_legend_death",
+      "content": "ﺕﻮﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_legend_ego",
+      "content": "E.G.O ﻡﺍﺪﺨﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_report_detail_ally_death",
+      "content": "ﻒﻴﻠﺣ ﺕﻮﻣ"
+    },
+    {
+      "id": "limtochess_report_detail_ego",
+      "content": "E.G.O ﻡﺍﺪﺨﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_report_retry_title",
+      "content": "ﺔﻛﺮﻌﻤﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_report_retry_desc",
+      "content": "؟ﻥﻵﺍ ﺔﻬﺟﺍﻮﻟﺍ ﻩﺬﻫ ﺓﺩﺎﻋﺇ ﺪﻳﺮ ﻞﻫ\nﻚﻨﻜﻤ .ﻂﺨﻟﺍ ﺔﻄﻳﺮﺧ ﻰﻟﺇ ﺓﺩﻮﻌﻠﻟ «ﺀﺎﻐﻟﺇ» ﺮﺘﺧﺍ\n.ﺎﺣﻻ ﺍﺠ ﺔﻬﺟﺍﻮﻟﺍ ﻩﺬﻫ ﻝﻮﺧﺩ"
+    },
+    {
+      "id": "limtochess_report_retry_button",
+      "content": "<nobr>(<color=#6F87FF>{2}</color> :ﻲﺒﺘﻟﺍ) ﺔﻟﻭﺎﺤﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "limtochess_report_retry_button_unlimited",
+      "content": "<nobr><color=#6F87FF>{0}</color> ﺔﻟﻭﺎﺤﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "limtochess_final_clear",
+      "content": "ﺯﺎﺠﻧﻹﺍ ﺗ"
+    },
+    {
+      "id": "limtochess_final_fail",
+      "content": "ﻞﺸﻓ"
+    },
+    {
+      "id": "limtochess_report_defeat_title",
+      "content": "ﻂﺨﻟﺍ ﻞﺸﻓ"
+    },
+    {
+      "id": "limtochess_report_defeat_title_alt",
+      "content": "ﻂﺨﻟﺍ ﻞﺸﻓ"
+    },
+    {
+      "id": "limtochess_report_p0_line",
+      "content": "،ﺯﻮﻓ {1} :ﺕﺎﻛﺎﺒﺘﺷﻻﺍ · {0} ﺔﻛﺮﺘﺸﻟﺍ ﺭﺍﻭﺩﻷﺍ\n/ {3} ﺀﺎﻔﻠﻟﺍ :ﺔﻬﺟﺍﻮ ﻼﺑ ﻡﻮﺠﻫ · ﺓﺭﺎﺴﺧ {2}\n· {7} ﻰﻠﺘﻘﻟﺍ · {6} → {5} ﻞﻘﻌﻟﺍ · {4} ﺀﺍﺪﻋﻷﺍ\n/ {9} ﻖﻘﺤﺘﻤﻟﺍ ﻁﺮﺸﻟﺍ / {8} ﻞﻔﻤﻟﺍ ﻉﺎﻓﺪﻟﺍ\n{10} ﺖﺋﺎﻔﻟﺍ ﺭﻮﺑﺎﻄﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_p0_death",
+      "content": "{0} ← {1}「{2}」"
+    },
+    {
+      "id": "limtochess_report_p0_death_more",
+      "content": "<nobr>ﻥﻭﺮﺧﺁ {1}ﻭ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_report_p0_death_noskill",
+      "content": "{0} ← {1}"
+    },
+    {
+      "id": "limtochess_final_stage",
+      "content": "{0} / {1}"
+    },
+    {
+      "id": "limtochess_final_time",
+      "content": "<nobr>{0} ﻲﻀﻘﻨﻤﻟﺍ ﺖﻗﻮﻟﺍ ﻲﻟﺎﻤﺟﺇ</nobr>"
+    },
+    {
+      "id": "limtochess_final_count",
+      "content": "{0}<color=#a16a3b>/{1}</color>"
+    },
+    {
+      "id": "limtochess_final_complete",
+      "content": "ﻞﻤﺘﻜ"
+    },
+    {
+      "id": "limtochess_final_incomplete",
+      "content": "ﻞﻤﺘﻜ ﺮﻴﻏ"
+    },
+    {
+      "id": "limtochess_final_gift_enhance",
+      "content": "{0} +{1}"
+    },
+    {
+      "id": "limtochess_final_empty",
+      "content": "-"
+    },
+    {
+      "id": "limtochess_final_completion",
+      "content": "완성 판정"
+    },
+    {
+      "id": "limtochess_final_ego",
+      "content": "E.G.O"
+    },
+    {
+      "id": "limtochess_rest_mp_title",
+      "content": "<nobr>{0}+ ﻞﻘﻌﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_rest_mp_desc",
+      "content": "<nobr>{1} → {0} ﻲﻟﺎﺤﻟﺍ ﻂﻮﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_rest_reroll_title",
+      "content": "<nobr>{0}+ ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "limtochess_rest_reroll_desc",
+      "content": ".E.G.O / ﺕﺎﻮﻟﺍ / ﻡﺰﺤﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﻹ ﻡﺪﺨﺘﺴ"
+    },
+    {
+      "id": "limtochess_rest_syncup_title",
+      "content": "<nobr>ﺓﺪﺣﺍﻭ ﺔﻮﻟ {0}+ ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_rest_syncup_desc",
+      "content": "ﻥﻮﻜﻳ ﻥﺃ ﺐﺠﻳ .ﺎﻬﻄﺑﺮﻟ ﻖﻳﺮﻔﻟﺍ ﻦﻣ ﺓﺪﺣﺍﻭ ﺔﻮ ﺮﺘﺧﺍ\n.ﻞﻗﺃ ﻭﺃ {0} ﺎﻬﻄﺑﺭ"
+    },
+    {
+      "id": "limtochess_rest_syncup_disabled",
+      "content": ".ﻂﺑﺮﻠﻟ ﺔﺣﺎﺘ ﺕﺎﻮ ﺪﺟﻮ ﻻ"
+    },
+    {
+      "id": "limtochess_rest_syncup_unowned_cap",
+      "content": "ﺓﺩﻭﺪﺤﻣ ﻚﺑﺎﺴﺣ ﻲﻓ ﺓﺩﻮﺟﻮﻤﻟﺍ ﺮﻴﻏ ﺕﺎﻮﻟﺍ\n.{0} ﻂﺑﺮﻟﺎﺑ"
+    },
+    {
+      "id": "limtochess_rest_freeroll_title",
+      "content": "<nobr>{0}+ ﺔﻓﺎﺿﻹﺍ ﺕﺎﻴﻣﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_rest_freeroll_carry",
+      "content": "ﻰﻟﺇ ﺔﻣﺪﺨﺘﺴﻟﺍ ﺮﻴﻏ ﺔﻓﺎﺿﻹﺍ ﺕﺎﻴﻣﺮﻟﺍ ﻞﻘﺘﻨﺗ\n.ﻲﻟﺎﺘﻟﺍ ﻂﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_rest_generic_label",
+      "content": "ﺔﻣﺎﻋ ﺔﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_rest_generic_use",
+      "content": "ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_rest_generic_desc",
+      "content": "ﻂﺑﺮﻟﺍ ﺪﻨﻋ ﺕﺎﻮﻟﺍ ﻂﺑﺮﻟ ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﻡﺪﺨﺘﺳﺍ\n.ﻞﻗﺃ ﻭﺃ {1}\n1/2/3 ﺔﻮﻟﺍ ﻂﺑﺮﻟ ﺔﻣﺎﻋ ﺕﺎﻗﺎﻗﺭ 4/6/6 ﻡﺰﻠﻳ ※\n.ﻲﻟﺍﻮﺘﻟﺍ ﻰﻠﻋ\nﻦﻣ ﺏﻮﻠﻄﻤﻟﺍ ﺾﻔﺨﺗ ﻚﺗﺯﻮﺣ ﻲﻓ ﺔﻮ ﺔﻗﺎﻗﺭ ﻛ ※\n.2 ﺭﺍﺪﻘﻤﺑ ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_rest_generic_none",
+      "content": ".ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺎﺑ ﻂﺑﺮﻠﻟ ﺔﺣﺎﺘ ﺕﺎﻮ ﺪﺟﻮ ﻻ\n(ﻞﻗﺃ ﻭﺃ {0} ﻂﺑﺮﻟﺍ ﺪﻨﻋ ﺕﺎﻮﻠﻟ ﻂﻘﻓ ﺡﺎﺘﻣ)"
+    },
+    {
+      "id": "limtochess_rest_generic_confirm",
+      "content": "؟ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "limtochess_rest_growth_title",
+      "content": "ﺔﻴﻗﺮﺗ :ﺔﺣﺍﺮﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_rest_generic_title",
+      "content": "ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_rest_empty",
+      "content": "ﺰﺠ ﺮﻴﻏ"
+    },
+    {
+      "id": "limtochess_bossreward_empty_slot",
+      "content": "ﺰﺠ ﺮﻴﻏ"
+    },
+    {
+      "id": "limtochess_rest_sync_change",
+      "content": "<nobr>{1} ﻂﺑﺮﻟﺍ → {0} ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_rest_sync_cap",
+      "content": "<nobr>{0} ﺔﺟﺭﺪﻟﺍ ﺪﻨﻋ ﻂﺑﺮﻟﺍ ﺣ</nobr>"
+    },
+    {
+      "id": "limtochess_rest_generic_need",
+      "content": "<nobr>ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﻦﻣ {0} ﻡﺰﻠﻳ</nobr>"
+    },
+    {
+      "id": "limtochess_rest_not_target",
+      "content": "ﻞﺆﻣ ﺮﻴﻏ"
+    },
+    {
+      "id": "limtochess_rest_select",
+      "content": "ﺭﺎﻴﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_current_deck",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﺽﺮﻋ"
+    },
+    {
+      "id": "limtochess_current_deck_sync",
+      "content": "<nobr>{0} ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_giftstatus_title",
+      "content": "E.G.O ﺔﺪﻫ ﺔﻟﺎﺣ"
+    },
+    {
+      "id": "limtochess_tempt_title_original",
+      "content": "ﺀﺍﺮﻏﻹﺍ"
+    },
+    {
+      "id": "limtochess_tempt_original_title",
+      "content": "{0} ﻂﺑﺮﻟﺎﺑ E.G.O + ﺔﻮ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "limtochess_tempt_recruit",
+      "content": "<nobr>ﻖﻳﺮﻔﻟﺍ ﻰﻟﺇ {0} ﻒﺃ</nobr>"
+    },
+    {
+      "id": "limtochess_tempt_replace",
+      "content": "<nobr>{0} ﻝﺍﺪﺒﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_tempt_replace_before",
+      "content": "{1} ﻂﺑﺮﻟﺍ · {0} :ﺔﻟﺎﺤﻟﺍ ﺔﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_tempt_ego_equip",
+      "content": "<nobr>{2} ﺔﺟﺭﺪﻟﺍ ﺪﻨﻋ {1} {0} ﺰﺟ</nobr>"
+    },
+    {
+      "id": "limtochess_tempt_ego_no_slot",
+      "content": "ﺕﺎﻧﺎﺧ ﺩﻮﺟﻭ ﻡﺪﻌﻟ E.G.O ﻰﻠﻋ ﻞﺼﺤﺗ ﻦﻟ\n.ﺔﺣﺎﺘ E.G.O"
+    },
+    {
+      "id": "limtochess_tempt_ego_none",
+      "content": ".ﻪﻴﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺡﺎﺘﻣ E.G.O ﺪﺟﻮﻳ ﻻ"
+    },
+    {
+      "id": "limtochess_tempt_skip_title",
+      "content": "ﺾﻓﺭ"
+    },
+    {
+      "id": "limtochess_tempt_skip_desc",
+      "content": ".ﻲﻟﺎﺤﻟﺍ ﻚﻘﻳﺮﻓ ﻰﻠﻋ ﺀﺎﻘﺑﻹﺍ"
+    },
+    {
+      "id": "limtochess_tempt_roll_penalty",
+      "content": "{0}+ ﻂﺨﻟﺍ ﻩﺸﺗ .ﻲﻣﺮﻟﺍ ﺕﺍﺩﺎﻋﺇ ﻲﻔﻜﺗ ﻻ"
+    },
+    {
+      "id": "limtochess_tempt_before_label",
+      "content": "ﺔﻟﺎﺤﻟﺍ ﺔﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_tempt_before_sync",
+      "content": "ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_battleprep_level_label",
+      "content": "ﻲﻟﺎﺤﻟﺍ ﺔﻮﻟﺍ ﻯﻮﺘﺴ"
+    },
+    {
+      "id": "limtochess_briefing_threat_title",
+      "content": "ﺪﻳﺪﻬﺘﻟﺍ ﻯﻮﺘﺴ"
+    },
+    {
+      "id": "limtochess_briefing_threat_reason",
+      "content": "<nobr>{0} ﻯﻮﺘﺴﻟﺍ ﻕﺭﺎﻓ</nobr>"
+    },
+    {
+      "id": "limtochess_briefing_threat_reason_script",
+      "content": "<nobr>{2} · {0} ﻯﻮﺘﺴﻟﺍ ﻕﺭﺎﻓ</nobr>"
+    },
+    {
+      "id": "limtochess_briefing_threat_script_1",
+      "content": "1+ ﺔﺒﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_briefing_threat_script_2",
+      "content": "2+ ﻢﻴﻋﺰﻟﺍ"
+    },
+    {
+      "id": "limtochess_briefing_weak_label",
+      "content": "ﻒﻌﻀﻟﺍ"
+    },
+    {
+      "id": "limtochess_briefing_weak_none",
+      "content": "ﻒﻌﺿ ﻁﺎﻘﻧ ﻻ"
+    },
+    {
+      "id": "limtochess_briefing_egores_title",
+      "content": "ﺔﺒﺴﺘﻜﻟﺍ ﺩﺭﺍﻮﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_briefing_egores_demand",
+      "content": "ﺔﺑﻮﻠﻄﻤﻟﺍ ﺩﺭﺍﻮﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_briefing_appear",
+      "content": "ﺀﺍﺪﻋﻷﺍ\nﻥﻭﺯﺭﺎﺒﻟﺍ"
+    },
+    {
+      "id": "limtochess_briefing_reinforce",
+      "content": "<nobr>ﺀﺍﺪﻋﻷﺍ ﺕﺍﺰﻳﺰﻌﺗ ﻦﻣ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_briefing_refill_card",
+      "content": "<nobr>ﻦﻴﻴﻃﺎﻴﺘﺣﻻﺍ ﻦﻣ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_screen_title",
+      "content": "ﺔﻣﺰ ﺭﺎﻴﺘﺧﺍ :ﺔﻛﺮﻌﻤﻟﺍ ﺓﺄﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_elite_screen_title",
+      "content": "ﺔﺒﺨﻟﺍ ﺓﺄﻓﺎﻜ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_bossreward_screen_title",
+      "content": "ﻂﺨﻟﺍ ﻝﺎﻤﻛﺇ ﺕﺂﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_bossreward_gift_rule",
+      "content": "한 칸은 전투 편성 키워드에서, 나머지 셋은 무작위입니다."
+    },
+    {
+      "id": "limtochess_bossreward_gift_rule_pair",
+      "content": "전투 편성 키워드 1칸 · 보유 기프트 짝 1칸 · 무작위 2칸"
+    },
+    {
+      "id": "limtochess_bossreward_gift_skip_full",
+      "content": "기프트 {0}개 보유"
+    },
+    {
+      "id": "limtochess_bossreward_gift_skip_none",
+      "content": "고를 수 있는 기프트 없음"
+    },
+    {
+      "id": "limtochess_bossreward_progress",
+      "content": "؛4 ﻂﺑﺮﻟﺎﺑ ﺕﺍﺪﺣﻭ {0}/{1} :ﻖﻳﺮﻔﻟﺍ ﺀﺎﻨﺑ ﺗ\nﺰﺠﻣ E.G.O ﻦﻣ {2}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_title",
+      "content": "기프트 강화 +1"
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_desc",
+      "content": "선택하면 현재 소지하고 있는 기프트 중 1개가 강화됩니다."
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_twice_title",
+      "content": "기프트 강화 +1 ({0}회)"
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_twice_desc",
+      "content": "선택하면 현재 소지하고 있는 기프트를 {0}번 골라 강화합니다."
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_disabled",
+      "content": "강화할 수 있는 기프트가 없습니다."
+    },
+    {
+      "id": "limtochess_bossreward_reroll_title",
+      "content": "<nobr>{0}+ ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "limtochess_bossreward_reroll_desc",
+      "content": ".ﻂﻠﺨﻟﺍ ﺕﺍﺩﺎﻋﺇ ﻦﻣ {0} ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺗ"
+    },
+    {
+      "id": "limtochess_bossreward_sync_under_title",
+      "content": "ﻞﻗﺃ ﻭﺃ {0} ﻂﺑﺭ ﺔﺟﺭﺪﺑ ﺓﺪﺣﺍﻭ ﺔﻮﻟ {1}+ ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_bossreward_sync_plus_title",
+      "content": "ﻞﻗﺃ ﻭﺃ {0} ﻂﺑﺭ ﺔﺟﺭﺪﺑ ﺓﺪﺣﺍﻭ ﺔﻮﻟ {1}+ ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_bossreward_sync_desc",
+      "content": ".ﻁﻭﺮﺸﻟﺍ ﻲﻓﻮﺘﺴﺗ {0} ﻞﺻﺃ ﻦﻣ ﺓﺪﺣﺍﻭ ﺔﻮ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_bossreward_sync_disabled",
+      "content": ".ﻂﺑﺮﻠﻟ ﺔﺣﺎﺘ ﺕﺎﻮ ﺪﺟﻮ ﻻ"
+    },
+    {
+      "id": "limtochess_bossreward_generic_title",
+      "content": "<nobr>{0}+ ﺔﻣﺎﻋ ﺔﻗﺎﻗﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_bossreward_generic_desc",
+      "content": "ﻡﺪﺨﺘﺴ .ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﻦﻣ {0}+ ﻰﻠﻋ ﻞﺼﺣﺍ\n.ﺕﺎﺣﺍﺮﺘﺳﻻﺍ ﻲﻓ ﻯﺮﺧﺃ ﺕﺎﻮ ﻂﺑﺮﻟ"
+    },
+    {
+      "id": "limtochess_bossreward_gift_pick",
+      "content": "ﺔﺪﻬﻟﺍ ﺔﻴﻗﺮﺗ :ﻂﺨﻟﺍ ﻝﺎﻤﻛﺇ ﺕﺂﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_bossreward_gift_pick_count",
+      "content": "({0}/{1}) ﺔﺪﻬﻟﺍ ﺔﻴﻗﺮﺗ :ﻂﺨﻟﺍ ﻝﺎﻤﻛﺇ ﺕﺂﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_bossreward_enhance_change",
+      "content": "강화 {0} → {1}"
+    },
+    {
+      "id": "limtochess_bossreward_enhance_max",
+      "content": "강화 최대"
+    },
+    {
+      "id": "limtochess_bossreward_sync_pick",
+      "content": "ﺔﻴﻗﺮﺗ :ﻂﺨﻟﺍ ﻝﺎﻤﻛﺇ ﺕﺂﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_bossreward_enhance_none",
+      "content": "강화 불가"
+    },
+    {
+      "id": "limtochess_bossreward_pack_random",
+      "content": "({0} ﺔﺟﺭﺪﻟﺍ) ﺓﺪﺣﺍﻭ ﺔﺋﺍﻮﺸﻋ ﺔﻣﺰ +"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner",
+      "content": "ﻩﺭﺎﺘﺨﺗ ﺐﻧﺬﻟ ﺓﺪﺣﺍﻭ ﺔﻣﺰ ﻰﻠﻋ ﻞﺼﺣﺍ +\n({0} ﺔﺟﺭﺪﻟﺍ)"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_pick",
+      "content": "ﻦﻴﺒﻧﺬﻟﺍ ﻡﺰﺣ :ﻂﺨﻟﺍ ﻝﺎﻤﻛﺇ ﺕﺂﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_change",
+      "content": "<nobr>{0} ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺐﻧﺬ ﺔﻣﺰ</nobr>"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_not_joined",
+      "content": "ﺔﻮﻟﺍ ﺔﻗﺎﻄﺑ ﺮﺒﻋ ﻩﺪﺟ — ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺲﻴﻟ"
+    },
+    {
+      "id": "limtochess_gauge_cycle",
+      "content": "<nobr>{0} ﺭﻭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_unitstatus_break",
+      "content": "ﺢﺮﺗ"
+    },
+    {
+      "id": "limtochess_unitstatus_panic",
+      "content": "ﺮﻋ"
+    },
+    {
+      "id": "limtochess_unitstatus_erode",
+      "content": "ﻞﻛﺂﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_skillart_awaken",
+      "content": "ﻅﺎﻘﻳﻹﺍ"
+    },
+    {
+      "id": "limtochess_skillart_erosion",
+      "content": "ﻞﻛﺂﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_unitstatus_lowmorale",
+      "content": "ﻖﻗ"
+    },
+    {
+      "id": "limtochess_egobar_auto_target",
+      "content": "ﺎﺋﺎﻘﻠﺗ ﻑﻬﺘﺴﻣ"
+    },
+    {
+      "id": "limtochess_egobar_waiting",
+      "content": "ﻞﻴﻌﻔﺘﻠﻟ ﺩﺍﺪﻌﺘﺳﻻﺍ ﻊﺿﻭ ﻲﻓ"
+    },
+    {
+      "id": "limtochess_egobar_waiting_target",
+      "content": "<nobr>{0} → ﻞﻴﻌﻔﺘﻠﻟ ﺩﺍﺪﻌﺘﺳﻻﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_egobar_lethal",
+      "content": "ﻚﻴﺷﻭ ﺕﻮﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_egobar_aimed",
+      "content": "<nobr>{0} ﻑﻬﺘﺴﻣ</nobr>"
+    },
+    {
+      "id": "limtochess_egobar_retreat",
+      "content": "ﺐﺤﺴﻨﻳ"
+    },
+    {
+      "id": "limtochess_egobar_block_defect",
+      "content": "ﻞﻌﻣ"
+    },
+    {
+      "id": "limtochess_egobar_block_inactionable",
+      "content": "ﺔﻛﺮﺤﻟﺍ ﻦﻋ ﺰﺟﺎﻋ"
+    },
+    {
+      "id": "limtochess_egobar_block_resource",
+      "content": "ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺩﺭﺍﻮﻣ"
+    },
+    {
+      "id": "limtochess_egobar_block_unusable",
+      "content": "ﻡﺍﺪﺨﺘﺳﻻﺍ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "limtochess_egobar_onesided",
+      "content": "ﻡﻮﺠﻫ\nﺔﻬﺟﺍﻮ ﻼﺑ"
+    },
+    {
+      "id": "limtochess_egobar_resonance",
+      "content": "ﻦﻴﻧﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack",
+      "content": "<nobr>{0} ﻡﺰﻠﻳ — ﺩﺭﺍﻮﻤﻟﺍ ﻲﻓ ﺺﻘﻧ</nobr>"
+    },
+    {
+      "id": "limtochess_egobar_notice_no_overclock",
+      "content": "ﺔﻠﺑﺎﻘ ﺓﺭﺎﻬﻣ ﻻ — ﻖﺋﺎﻔﻟﺍ ﻦﺤﺸﻟﺍ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "limtochess_roominfo_pack_label",
+      "content": "<nobr>{1} {0} ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_battle_pause",
+      "content": "ﺖﺆ ﻑﺎﻘﻳﺇ"
+    },
+    {
+      "id": "limtochess_battle_resume",
+      "content": "ﻑﺎﻨﺌﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_battle_speed",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_battle_resume_hint",
+      "content": "ﺔﻌﺑﺎﺘﻠﻟ [ﺖﺆ ﻑﺎﻘﻳﺇ/ﻞﻴﻐﺸﺗ] ﺭﺯ ﻂﻐﺿﺍ"
+    },
+    {
+      "id": "limtochess_battle_resume_hint_key",
+      "content": "ﺔﻌﺑﺎﺘﻠﻟ [ﺖﺆ ﻑﺎﻘﻳﺇ/ﻞﻴﻐﺸﺗ] ﺭﺯ ﻂﻐﺿﺍ"
+    },
+    {
+      "id": "limtochess_battle_tail_speed",
+      "content": "<nobr>{0}× ﺓﺮﻴﺧﻷﺍ ﺔﻠﺣﺮﻤﻟﺍ ﻊﻳﺮﺴﺗ</nobr>"
+    },
+    {
+      "id": "limtochess_battle_toggle_damage",
+      "content": "ﺭﺮﻀﻟﺍ ﻡﺎﻗﺭﺃ"
+    },
+    {
+      "id": "limtochess_battle_toggle_hitfx",
+      "content": "타격감"
+    },
+    {
+      "id": "limtochess_battle_toggle_ally_cards",
+      "content": "ﺀﺎﻔﻠﻟﺍ ﺕﺎﻗﺎﻄﺑ"
+    },
+    {
+      "id": "limtochess_battle_toggle_enemy_cards",
+      "content": "ﺀﺍﺪﻋﻷﺍ ﺕﺎﻗﺎﻄﺑ"
+    },
+    {
+      "id": "limtochess_battle_stage",
+      "content": "<nobr>{1} ﺔﻠﺣﺮﻤﻟﺍ {0} ﻂﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_battle_turn",
+      "content": "<nobr>{0} ﻙﺮﺘﺸﻟﺍ ﺭﻭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_report_seconds",
+      "content": "{0}s"
+    },
+    {
+      "id": "limtochess_report_time",
+      "content": "ﻲﻀﻘﻨﻤﻟﺍ ﺖﻗﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_enemy_avg_level",
+      "content": "ﺀﺍﺪﻋﻷﺍ ﻯﻮﺘﺴ ﻂﻮﺘ"
+    },
+    {
+      "id": "limtochess_gauge_skill_tier",
+      "content": "<nobr>{0} ﺓﺭﺎﻬﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_gauge_clash",
+      "content": "ﻙﺎﺒﺘﺷﻻﺍ"
+    },
+    {
+      "id": "limtochess_gauge_onesided",
+      "content": "ﻡﻮﺠﻫ\nﺔﻬﺟﺍﻮ ﻼﺑ"
+    },
+    {
+      "id": "limtochess_battle_retry_used_up",
+      "content": "ﺔﻏﺎﻴﺻ ﺔﻟﻮﺟ ﻲﻬﻨﺳ ﺔﻤﻳﺰﻬﻟﺍ !ﻚﻟ ﺔﻟﻭﺎﺤ ﺮﺧﺁ ﻩﺬﻫ\n.ﻩﺬﻫ ﺕﺎﻄﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_battle_retry_count",
+      "content": "({2} :ﻲﺒﺘﻟﺍ) ﺕﻻﻭﺎﺤﻟﺍ ﻦﻣ {0} ﺖﻣﺪﺨﺳﺍ"
+    },
+    {
+      "id": "limtochess_battle_retry_count_unlimited",
+      "content": "(ﺓﺩﻭﺪﺤﻣ ﺮﻴﻏ) ﺕﻻﻭﺎﺤﻟﺍ ﻦﻣ {0} ﺖﻣﺪﺨﺳﺍ"
+    },
+    {
+      "id": "limtochess_battle_retry_confirm_title",
+      "content": "ﺔﻛﺮﻌﻤﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_battle_retry_confirm_desc",
+      "content": "ﺔﻟﻭﺎﺤ ﺰﻣﺭ ﻙﻼﻬﺘﺳﺍ ﻰﻟﺇ ﺀﺪﺒﻟﺍ ﺓﺩﺎﻋﺇ ﻱﺆﺳ\n({2} :ﻲﺒﺘﻟﺍ) .ﺪﺣﺍﻭ\n؟ﺀﺪﺒﻟﺍ ﺓﺩﺎﻋﺇ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "limtochess_battle_giveup_confirm_title",
+      "content": "ﺔﻛﺮﻌﻤﻟﺍ ﻦﻣ ﺏﺎﺤﺴﻧﻻﺍ"
+    },
+    {
+      "id": "limtochess_battle_giveup_confirm_desc",
+      "content": ".ﺪﺣﺍﻭ ﺔﻟﻭﺎﺤ ﺰﻣﺭ ﻙﻼﻬﺘﺳﺍ ﻰﻟﺇ ﻲﺨﺘﻟﺍ ﻱﺆﺳ\n({2} :ﻲﺒﺘﻟﺍ)\nﻩﺬﻫ ﻝﻮﺧﺩ ﻚﻨﻜﻤﻭ ﻂﺨﻟﺍ ﺔﻄﻳﺮﺧ ﻰﻟﺇ ﺩﻮﻌﺘﺳ\n؟ﻲﺨﺘﻟﺍ ﺪﻳﺮ ﻞﻫ .ﺍﺠ ﺔﻬﺟﺍﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_battle_giveup_confirm_desc_last",
+      "content": ".ﺕﻻﻭﺎﺤﻟﺍ ﺕﺪﻔﻧ\nﻞﻫ .ﻩﺬﻫ ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺔﻟﻮﺟ ﻲﻬﻨﻴﺳ ﻲﺨﺘﻟﺍ\n؟ﻲﺨﺘﻟﺍ ﺪﻳﺮ"
+    },
+    {
+      "id": "limtochess_room_info_elite_fx",
+      "content": "ﺔﺒﺨﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ"
+    },
+    {
+      "id": "limtochess_elite_fx_brawler",
+      "content": "ﻥﻭﺮﺟﺎﺸﺘﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_elite_fx_brawler_desc",
+      "content": "{0}+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ"
+    },
+    {
+      "id": "limtochess_elite_fx_footwork",
+      "content": "ﻦﻴﻣﺪﻘﻟﺍ ﺔﻛﺮﺣ"
+    },
+    {
+      "id": "limtochess_elite_fx_footwork_desc",
+      "content": "{0}+ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺠﻟ ﻯﻮﺼﻟﺍﻭ ﺎﻴﻧﺪﻟﺍ ﺔﻋﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_elite_fx_weapon",
+      "content": "ﺔﻨﻬﻤﻟﺍ ﺕﺍﻭﺩﺃ"
+    },
+    {
+      "id": "limtochess_elite_fx_weapon_desc",
+      "content": "%{0}+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻖﻠ"
+    },
+    {
+      "id": "limtochess_elite_fx_firststrike",
+      "content": "ﻰﻟﻭﻷﺍ ﺔﺑﺮﻀﻟﺍ"
+    },
+    {
+      "id": "limtochess_elite_fx_firststrike_desc",
+      "content": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻥﺍﺪﻴﻤﻟﺍ ﻲﻓ ﺀﺍﺪﻋﻷﺍ ﻖﻠ\nﺭﺍﻭﺩﺃ {0} ﺓﻟ {1}%+"
+    },
+    {
+      "id": "limtochess_elite_fx_tough",
+      "content": "ﺔﺑﻼﺼﻟﺍ"
+    },
+    {
+      "id": "limtochess_elite_fx_tough_desc",
+      "content": "%{0}+ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﺔﺼﻟ ﻰﺼﻗﻷﺍ ﺤﻟﺍ"
+    },
+    {
+      "id": "limtochess_elite_fx_struggle",
+      "content": "ﺐﻀﻏ ﺔﺑﻮﻧ"
+    },
+    {
+      "id": "limtochess_elite_fx_struggle_desc",
+      "content": "ﻰﻠﻋ ﻞﻗﺃ ﻭﺃ %50 ﺔﺼﺑ ﺀﺍﺪﻋﻷﺍ ﻞﺼﺤﻳ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﻉﺭﺎﺴﺘﻟﺍ ﻦﻣ {1}ﻭ ﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺯ ﻦﻣ {0}"
+    },
+    {
+      "id": "limtochess_elite_fx_boss",
+      "content": "ﺮﻴﺒﻜﻟﺍ ﻢﻴﻋﺰﻟﺍ"
+    },
+    {
+      "id": "limtochess_elite_fx_boss_desc",
+      "content": "ﻲﻓ ﻰﻠﻋﻷﺍ ﻮﻫ ﺪﺣﺍﻭ ﺪﻋ ﻞﺼﺤﻳ :ﺔﻬﺟﺍﻮﻟﺍ ﺔﻳﺍﺪﺑ\nﻰﺼﻗﻷﺍ ﺤﻟﺍ ﻦﻣ %{0}+ ﻰﻠﻋ ﺔﺼﻠﻟ ﻰﺼﻗﻷﺍ ﺤﻟﺍ\n%{1}+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ ﺔﺼﻠﻟ"
+    },
+    {
+      "id": "limtochess_elite_fx_brawl",
+      "content": "ﺔﻔﻠﺨﻟﺍ ﺔﻗﺯﻷﺍ ﻮﻠﺗﺎﻘﻣ"
+    },
+    {
+      "id": "limtochess_elite_fx_brawl_desc",
+      "content": "ﻥﻮﻠﺘﻳﻭ %{0}+ ﺔﺒﺴﻨﺑ ﺍﺮﺿ ﺀﺍﺪﻋﻷﺍ ﻖﻠ\n%{1}+ ﺔﺒﺴﻨﺑ ﺍﺮﺿ"
+    },
+    {
+      "id": "limtochess_elite_fx_loyalty",
+      "content": "ﺀﻻﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_elite_fx_loyalty_desc",
+      "content": "ﻦﻳﺮﺧﻵﺍ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ ،ﺪﻋ ﻱﺃ ﺔﻤﻳﺰﻫ ﺪﻨﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ {0} ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﻰﻠﻋ"
+    },
+    {
+      "id": "limtochess_elite_fx_interest",
+      "content": "ﺪﺋﺍﻮﻔﻟﺍ ﻊﻣ"
+    },
+    {
+      "id": "limtochess_elite_fx_interest_desc",
+      "content": "ﺩﺍﺩﺰﻳﻭ ؛{0}+ ﻡﻮﺠﻫ ﻯﻮﺘﺴ ﻰﻠﻋ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ\nﻰﺼﻗﺃ ﺤﺑ) ﻲﻀﻤﻳ ﺭﻭﺩ ﻛ ﻊﻣ {1}+ ﺭﺍﺪﻘﻤﺑ\n({2}+ ﻲﻟﺎﻤﺟﺇ"
+    },
+    {
+      "id": "limtochess_elite_fx_companion",
+      "content": "ﻲﻌﻣ ﻙﺬﺧﺁ"
+    },
+    {
+      "id": "limtochess_elite_fx_companion_desc",
+      "content": "ﻦﻣ %{0}+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺀﺍﺪﻋﻷﺍ ﻰﻠﺘﻳ\nﻲﺋﺎﻬﻨﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ %{1} ﺪﺮﻭ ؛ﺕﺍﺭﺎﻬﻤﻟﺍ\nﻢﺎﻬﻤﻟﺍ ﺐﻧﺬﻟﺍ ﻰﻟﺇ ﻰﻠﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_elite_fx_intimidate",
+      "content": "ﺩﺍﺪﺒﺘﺳﻻﺍ"
+    },
+    {
+      "id": "limtochess_elite_fx_intimidate_desc",
+      "content": "ﻭﺃ ﻙﺎﺒﺘﺷﻻ ﺐﻧﺬ ﺓﺭﺎﺴﺧ ﺪﻨﻋ ﻞﻘﻌﻟﺍ ﻦﻣ {0}× ﺮﺴﺧﺍ\nﺮﺧﺁ ﺐﻧﺬ ﺔﻤﻳﺰﻫ ﺪﻨﻋ"
+    },
+    {
+      "id": "limtochess_elite_fx_backer",
+      "content": "ﻤﺤﻣ ﻙﺮﻬﻇ"
+    },
+    {
+      "id": "limtochess_elite_fx_backer_desc",
+      "content": "ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ ،ﻥﺍﺪﻴﻤﻟﺍ ﻰﻟﺇ ﻲﻃﺎﻴﺘﺣﺍ ﺪﻋ ﻞﺧﺩ ﺎﻤﻛ\nﺛ ،ﻞﻘﻌﻟﺍ ﻦﻣ {0}+ ﻞﻘﻌﻟﺍ ﺕﺍﺪﺣﻭ ﻦﻣ ﺀﺍﺪﻋﻷﺍ\nﺰﻳﺰﻌﺗ ﻦﻣ {2}ﻭ ﻉﺭﺎﺴﺘﻟﺍ ﻦﻣ {1} ﻰﻠﻋ ﻥﻮﻠﺼﺤﻳ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_deck_title",
+      "content": "<nobr>{0} ﺭﺎﻴﺘﺧﻻﺍ ﺙﺪﺣ</nobr>"
+    },
+    {
+      "id": "limtochess_event_deck_text",
+      "content": "ﻰﻠﻋ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ .ﻖﻳﺮﻔﻟﺍ ﻞﻘﺻ ﺖﻗﻭ ﻥﺎﺣ\n.ﺔﻟﻮﺠﻟﺍ ﺔﻳﺎﻬﻧ ﻰﺣ «ﺐﻗﺍﻮﻌﻟﺍ»"
+    },
+    {
+      "id": "limtochess_event_boss_title",
+      "content": "<nobr>{0} ﻢﻴﻋﺰﻟﺍ ﺭﺎﻴﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_event_boss_text",
+      "content": "ﻻ .ﺔﻟﻮﺠﻟﺍ ﻩﺬﻬﻟ ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ ﺮﺘﺧﺍ\n.ﺐﻗﺍﻮﻋ ﺪﺟﻮ"
+    },
+    {
+      "id": "limtochess_event_effect_none",
+      "content": "ﺮﻴﺛﺄﺗ ﻼﺑ"
+    },
+    {
+      "id": "limtochess_event_effect_reroll_segment",
+      "content": "<nobr>{0}+ ﻂﺨﻟﺍ ﺍﺬﻫ ﻲﻓ ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "limtochess_event_effect_reroll_carry",
+      "content": "(ﻲﻟﺎﺘﻟﺍ ﻂﺨﻟﺍ ﻰﻟﺇ ﻞﻘﺘﻨﺗ) {0}+ ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_event_effect_sync_pick",
+      "content": "ﺓﺩﺤﻟﺍ ﺕﺎﻮﻟﺍ ﻦﻣ {0}ـﻟ 1+ ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_effect_sync_pick_set",
+      "content": "{1} ﻂﺑﺮﻟﺍ ﻰﻟﺇ ﺓﺩﺤﻟﺍ ﺕﺎﻮﻟﺍ ﻦﻣ {0} ﻂﺑﺭ"
+    },
+    {
+      "id": "limtochess_event_effect_sync_random",
+      "content": "ﺔﺋﺍﻮﺸﻌﻟﺍ ﺕﺎﻮﻟﺍ ﻦﻣ {0}ـﻟ 1+ ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_effect_recruit_pick",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺲﻴﻟ ﺍﺣﺍﻭ ﺎﻧﺬﻣ ﺪﺟ\n{1} ﻂﺑﺮﻟﺎﺑ ﺪﺠ"
+    },
+    {
+      "id": "limtochess_event_effect_pack_random",
+      "content": "ﺔﺋﺍﻮﺸﻋ ﺔﻣﺰ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "limtochess_event_effect_pack_keyword",
+      "content": "ﺎﻬﻴﻠﻋ ﻞﺼﺣﺍﻭ ﺔﺣﺎﺘﻔﻣ ﺔﻤﻠﻛ ﺔﻣﺰ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_effect_pack_random_grade",
+      "content": "{0} ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺔﺋﺍﻮﺸﻋ ﺔﻣﺰ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "limtochess_event_effect_pack_keyword_grade",
+      "content": "{0} ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺔﺣﺎﺘﻔﻣ ﺔﻤﻠﻛ ﺔﻣﺰ ﺮﺘﺧﺍ\nﺎﻬﻴﻠﻋ ﻞﺼﺣﺍﻭ"
+    },
+    {
+      "id": "limtochess_event_effect_ego_pick",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺐﻧﺬﻟ ﺍﺣﺍﻭ E.G.O ﺰﺟ"
+    },
+    {
+      "id": "limtochess_event_effect_ego_keyword",
+      "content": "ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﻦﻣ ﺍﺣﺍﻭ E.G.O ﺰﺟ\nﺓﺩﺤﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_effect_reroll_to_generic",
+      "content": "ﻦﻣ {0} ﻛ ﻞﺑﺎﻘ ﺓﺪﺣﺍﻭ ﺔﻣﺎﻋ ﺔﻗﺎﻗﺭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﻴﺒﺘﻟﺍ ﻂﻠﺨﻟﺍ ﺕﺍﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_event_effect_swap_affiliation_random",
+      "content": "ﻦﻴﻴﺋﺍﻮﺸﻌﻟﺍ ﻦﻴﺒﻧﺬﻟﺍ ﻦﻣ {0} ﺕﺎﻮ ﻝﺪﺒﺘﺳﺍ\nﻪﺴﻔﻧ ﻞﻴﺼﻔﻟﺍ ﻦﻣ ﺕﺎﻮﺑ"
+    },
+    {
+      "id": "limtochess_event_effect_swap_affiliation_pick",
+      "content": "ﻪﺴﻔﻧ ﻞﻴﺼﻔﻟﺍ ﻦﻣ ﺔﻮﺑ ﺪﺣﺍﻭ ﺐﻧﺬ ﺔﻮ ﻝﺪﺒﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_event_effect_cost_up_tail",
+      "content": "\n1+ ﺔﻔﻠﻜﺘﻟﺍ ﺓﺩﺎﻳﺰﻟ %{0} ﻝﺎﻤﺘﺣﺍ"
+    },
+    {
+      "id": "limtochess_event_effect_swap_pick",
+      "content": "ﺔﻔﻠﺘﺨ ﺔﻮﺑ ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺍﺣﺍﻭ ﺎﻧﺬﻣ ﻝﺪﺒﺘﺳﺍ\nﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ ﻞﻘﺘﻨﺗ"
+    },
+    {
+      "id": "limtochess_event_effect_swap_all_cost_up",
+      "content": "ﺔﻔﻠﺘﺨ ﺔﺋﺍﻮﺸﻋ ﺕﺎﻮﺑ ﻪﻛ ﻖﻳﺮﻔﻟﺍ ﻝﺪﺒﺘﺳﺍ\nﺓﺩﺎﻳﺰﻟ %{0} ﻝﺎﻤﺘﺣﺍ ؛ﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ ﻞﻘﺘﻨﺗ\n1+ ﺔﻔﻠﻜﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_effect_swap_one_random",
+      "content": "ﺔﻮﺑ ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺍﺣﺍﻭ ﺎﺋﺍﻮﺸﻋ ﺎﻧﺬﻣ ﻝﺪﺒﺘﺳﺍ\nﺔﺋﺍﻮﺸﻋ\nﺎﺋﺍﻮﺸﻋ ﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ ﺩﺤ"
+    },
+    {
+      "id": "limtochess_event_effect_swap_one_cost_up",
+      "content": "ﺔﻮﺑ ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺍﺣﺍﻭ ﺎﺋﺍﻮﺸﻋ ﺎﻧﺬﻣ ﻝﺪﺒﺘﺳﺍ\nﺔﺋﺍﻮﺸﻋ\nﺓﺩﺎﻳﺰﻟ %{0} ﻝﺎﻤﺘﺣﺍ ؛ﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ ﻞﻘﺘﻨﺗ\n1+ ﺔﻔﻠﻜﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_effect_pack_grade_open",
+      "content": "ﺔﻣﺰ ﻰﻠﻋ ﻞﺼﺣﺍ · ﻂﻠﺨﻟﺍ ﺕﺍﺩﺎﻋﺇ ﻦﻣ {0} ﻖﻔﻧﺃ\n{1} ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺔﺋﺍﻮﺸﻋ"
+    },
+    {
+      "id": "limtochess_event_effect_pack_sync_tail",
+      "content": "\n{0} ﺔﻮﻟﺍ ﻂﺑﺭ ﺔﺟﺭﺩ"
+    },
+    {
+      "id": "limtochess_event_reroll_left",
+      "content": "<nobr>{0} :ﺔﻴﺒﺘﻟﺍ ﻂﻠﺨﻟﺍ ﺕﺍﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "limtochess_event_effect_swap_cost_up_pick",
+      "content": "ﺓﺪﺣﺍﻭ ﺔﻔﻠﻜﺘﺑ ﻰﻠﻋﺃ ﺔﻮﺑ ﻪﻟﺪﺒﺘﺳﺍﻭ ﺎﻧﺬﻣ ﺮﺘﺧﺍ\nﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ ﻞﻘﺘﻨﺗ"
+    },
+    {
+      "id": "limtochess_event_effect_swap_cost_up_pick_multi",
+      "content": "ﻰﻠﻋﺃ ﺕﺎﻮﺑ ﻢﻬﻟﺪﺒﺘﺳﺍﻭ ﻦﻴﺒﻧﺬﻟﺍ ﻦﻣ {0} ﺮﺘﺧﺍ\nﺓﺪﺣﺍﻭ ﺔﻔﻠﻜﺘﺑ\nﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ ﻞﻘﺘﻨﺗ"
+    },
+    {
+      "id": "limtochess_event_effect_swap_one_pick",
+      "content": "ﺔﺋﺍﻮﺸﻋ ﺔﻮﺑ ﻪﻟﺪﺒﺘﺳﺍﻭ ﺎﻧﺬﻣ ﺮﺘﺧﺍ\n{0} ﺔﻔﻠﻜﺘﻟﺍ ؛ﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ ﻞﻘﺘﻨﺗ"
+    },
+    {
+      "id": "limtochess_event_effect_final_boss",
+      "content": "<nobr>{0} → ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_event_effect_segment_boss",
+      "content": "<nobr>{1} → {0} ﻂﺨﻟﺍ ﻢﻴﻋﺯ</nobr>"
+    },
+    {
+      "id": "limtochess_event_effect_segment_pool",
+      "content": "<nobr>{0} ﻂﺨﻟﺍ ﻒﻴﺿ</nobr>"
+    },
+    {
+      "id": "limtochess_event_effect_stage_unlock",
+      "content": "{0} ﻢﻴﻋﺰﻟﺍ ﺭﺎﻴﺧ ﺮﻬﻈﻳ ﺪﻗ · ﻢﻴﻋﺰﻟﺍ ﻲﻓ ﺮﻴﻴﻐﺗ ﻻ"
+    },
+    {
+      "id": "limtochess_event_effect_decline",
+      "content": "ﻢﻴﻋﺰﻟﺍ ﻲﻓ ﺮﻴﻴﻐﺗ ﻻ"
+    },
+    {
+      "id": "limtochess_event_locked",
+      "content": "<nobr>{0} ﻡﺰﻫﺍ :ﻞﻔﻘﻣ</nobr>"
+    },
+    {
+      "id": "limtochess_event_hardship_hp",
+      "content": "%{0}+ ﺔﺻ ﻰﻠﻋ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ"
+    },
+    {
+      "id": "limtochess_event_hardship_dmg",
+      "content": "%{0}+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻖﻠ"
+    },
+    {
+      "id": "limtochess_event_hardship_none",
+      "content": "ﻖﺋﺍﻮﻋ ﻼﺑ"
+    },
+    {
+      "id": "limtochess_event_pick_cost_up_sinner",
+      "content": "ﻰﻠﻋﺃ ﺔﻮﺑ ﻪﻟﺪﺒﺘﺴﺘﺳ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ ﺮﺘﺧﺍ\n.ﺓﺪﺣﺍﻭ ﺔﻔﻠﻜﺘﺑ"
+    },
+    {
+      "id": "limtochess_event_pick_swap_one_sinner",
+      "content": ".ﺔﺋﺍﻮﺸﻋ ﺔﻮﺑ ﻪﻟﺪﺒﺘﺴﺘﺳ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_pick_sinner",
+      "content": ".ﻂﺑﺮﺳ ﻲﺘﻟﺍ ﺔﻮﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_pick_personality",
+      "content": ".ﺪﺠﺳ ﻲﺘﻟﺍ ﺔﻮﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_pick_ego",
+      "content": ".ﻩﺰﺠﺘﺳ ﻱﺬﻟﺍ E.G.O ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_pick_keyword",
+      "content": ".ﺔﻣﺰﻠﻟ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_boss_name_jun",
+      "content": "ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ ﺪﺋﺎﻗ ﻥﻮﺟ"
+    },
+    {
+      "id": "limtochess_event_boss_name_ricardo",
+      "content": "ﻭﺩﺭﺎﻜﻳﺭ"
+    },
+    {
+      "id": "limtochess_event_boss_name_cleaners",
+      "content": "ﺔﻨﻳﺪﻤﻟﺍ ﻮﺴﻜﻣ"
+    },
+    {
+      "id": "limtochess_event_boss_name_alley",
+      "content": "ﻊﺑﺭﻷﺍ ﻭﺫﻭ ﺔﻗﺯﻷﺍ ﺔﺳﺍﺮﺣ ﺐﻠﻛ"
+    },
+    {
+      "id": "limtochess_event_boss_name_blackcloud",
+      "content": "ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ"
+    },
+    {
+      "id": "limtochess_event_boss_name_leruse",
+      "content": "ﺝﻭﺭ ﻮﻟ ﺔﻣﻼﻋ ﺮﻳﺪ"
+    },
+    {
+      "id": "limtochess_event_skip_text",
+      "content": "/ ﻞﻘﻌﻟﺍ ﺓﺭﺎﺴﺧ :ﻦﻣ ﺭﺎﺘﺨ) 1× ﺔﺋﺍﻮﺸﻋ ﺔﺑﻮﻘ\nﺓﻗ / ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ / ﺔﺼﻟﺍ / ﺕﺎﻗﺎﻗﺮﻟﺍ\n(ﻙﺎﺒﺘﺷﻻﺍ"
+    },
+    {
+      "id": "limtochess_event_skip_short",
+      "content": "ﺾﻓﺭ"
+    },
+    {
+      "id": "limtochess_event_skip_text_reserve_roll",
+      "content": "/ ﻞﻘﻌﻟﺍ ﺓﺭﺎﺴﺧ :ﻦﻣ ﺭﺎﺘﺨ) 1× ﺔﺋﺍﻮﺸﻋ ﺔﺑﻮﻘ\nﺓﻗ / ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ / ﺔﺼﻟﺍ / ﺕﺎﻗﺎﻗﺮﻟﺍ\n(ﻙﺎﺒﺘﺷﻻﺍ"
+    },
+    {
+      "id": "limtochess_event_skip_short_reserve_roll",
+      "content": "<nobr>{0}+ ﺔﻓﺎﺿﺇ ﺕﺎﻴﻣﺭ ﻞﺑﺎﻘ ﺾﻓﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_event_penalty_none",
+      "content": "ﺕﺎﺑﻮﻘ ﻼﺑ"
+    },
+    {
+      "id": "limtochess_event_penalty_mentalall",
+      "content": "{0}- ﻞﻘﻌﻟﺍ :ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ"
+    },
+    {
+      "id": "limtochess_event_penalty_mentalrandom",
+      "content": "{1}- ﻞﻘﻌﻟﺍ :ﻦﻴﻴﺋﺍﻮﺸﻌﻟﺍ ﻦﻴﺒﻧﺬﻟﺍ ﻦﻣ {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_fragmentsinner",
+      "content": "<nobr>0 ﻰﻟﺇ ﺖﻀ {0} ﻂﺑﺭ ﺔﻗﺎﻗﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_event_penalty_fragmentgeneric",
+      "content": "<nobr>ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﻦﻣ {0} ﺕﺪﻘ</nobr>"
+    },
+    {
+      "id": "limtochess_event_penalty_fragment_random",
+      "content": "무작위 1명"
+    },
+    {
+      "id": "limtochess_event_penalty_hpall",
+      "content": "ﺓﺭﻮﺸﻨﻤﻟﺍ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺪﻘﻔﺗ :ﺔﻬﺟﺍﻮﻟﺍ ﺔﻳﺍﺪﺑ\nﺔﺼﻟﺍ ﻦﻣ {0}%"
+    },
+    {
+      "id": "limtochess_event_penalty_hprandom",
+      "content": "ﺓﺭﻮﺸﻨﻤﻟﺍ ﺕﺎﻮﻟﺍ ﻦﻣ {0} ﺪﻘﻔﺗ :ﺔﻬﺟﺍﻮﻟﺍ ﺔﻳﺍﺪﺑ\nﺔﺼﻟﺍ ﻦﻣ %{1} ﺔﺋﺍﻮﺸﻌﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_penalty_attackdownall",
+      "content": "ﺓﺭﻮﺸﻨﻤﻟﺍ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺪﻘﻔﺗ :ﺔﻬﺟﺍﻮﻟﺍ ﺔﻳﺍﺪﺑ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﻦﻣ {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_attackdownrandom",
+      "content": "ﺓﺭﻮﺸﻨﻤﻟﺍ ﺕﺎﻮﻟﺍ ﻦﻣ {0} ﺪﻘﻔﺗ :ﺔﻬﺟﺍﻮﻟﺍ ﺔﻳﺍﺪﺑ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﻦﻣ {1} ﺔﺋﺍﻮﺸﻌﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_penalty_clashdownall",
+      "content": "ﺓﺭﻮﺸﻨﻤﻟﺍ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺪﻘﻔﺗ :ﺔﻬﺟﺍﻮﻟﺍ ﺔﻳﺍﺪﺑ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻦﻣ {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_clashdownrandom",
+      "content": "ﺓﺭﻮﺸﻨﻤﻟﺍ ﺕﺎﻮﻟﺍ ﻦﻣ {0} ﺪﻘﻔﺗ :ﺔﻬﺟﺍﻮﻟﺍ ﺔﻳﺍﺪﺑ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻦﻣ {1} ﺔﺋﺍﻮﺸﻌﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_penalty_pending",
+      "content": "ﺔﻴﻟﺎﺘﻟﺍ ﺔﻬﺟﺍﻮﻟﺍ ﻲﻓ ﺕﺎﺑﻮﻘﻟﺍ ﻦﻣ {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_nextbattle",
+      "content": "다음 전투 1회 — {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_immediate",
+      "content": "즉시 — {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_fragment_now",
+      "content": "(지금 {0}개)"
+    },
+    {
+      "id": "limtochess_event_penalty_label",
+      "content": "ﺕﺎﺑﻮﻘﻟﺍ"
+    },
+    {
+      "id": "limtochess_hud_hardship",
+      "content": "<nobr>{0} :ﻖﺋﺎﻌﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_hud_segment_penalty",
+      "content": "<nobr>{0} :ﻂﺨﻟﺍ ﻩﺸﺗ</nobr>"
+    },
+    {
+      "id": "limtochess_hud_none",
+      "content": "ﺀﻲﺷ ﻻ"
+    },
+    {
+      "id": "limtochess_hud_hardship_hp",
+      "content": "<nobr>%{0} ﺪﻌﻟﺍ ﺔﺻ</nobr>"
+    },
+    {
+      "id": "limtochess_hud_hardship_dmg",
+      "content": "<nobr>%{0} ﺪﻌﻟﺍ ﺭﺮﺿ</nobr>"
+    },
+    {
+      "id": "limtochess_hud_hardship_atk",
+      "content": "<nobr>{0} ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "limtochess_hud_hardship_def",
+      "content": "<nobr>{0} ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "limtochess_hud_hardship_order",
+      "content": "<nobr>{0} :ﺩﺪﺤﻤﻟﺍ ﻖﺋﺎﻌﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_hud_penalty_order",
+      "content": "<nobr>{0} :ﺐﻴﺗﺮﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_hud_penalty_target_all",
+      "content": "ﺍﺬﻫ ﻦﻤﺿ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻊﻴﻤﺟ ﻲﻓ ﻂﺨﻟﺍ ﻩﺸﺗ ﺮﺆ\n.ﻂﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_hud_penalty_target_boss",
+      "content": "ﺍﺬﻫ ﻦﻤﺿ ﻢﻴﻋﺰﻟﺍ ﺔﻬﺟﺍﻮ ﻲﻓ ﻂﺨﻟﺍ ﻩﺸﺗ ﺮﺆ\n.ﻂﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_pick_swap",
+      "content": "ﻞﻘﺘﻨﺗ) .ﺎﻬﻠﺤﻣ ﺤﺘﺳ ﻲﺘﻟﺍ ﺔﻮﻟﺍ ﺮﺘﺧﺍ\n(ﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ"
+    },
+    {
+      "id": "limtochess_synergy_line",
+      "content": "<nobr>{0} :ﺭﺯﺂﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_synergy_item",
+      "content": "{0}(덱 {1}명)"
+    },
+    {
+      "id": "limtochess_synergy_item_strength",
+      "content": "{0} {1}(덱 {2}명)"
+    },
+    {
+      "id": "limtochess_synergy_more",
+      "content": "+{0}"
+    },
+    {
+      "id": "limtochess_synergy_tag",
+      "content": "{0} {1}명"
+    },
+    {
+      "id": "limtochess_synergy_strength_1",
+      "content": "ﻒﻴﻌﺿ"
+    },
+    {
+      "id": "limtochess_synergy_strength_2",
+      "content": "ﻱﺩﺎﻋ"
+    },
+    {
+      "id": "limtochess_synergy_strength_3",
+      "content": "ﻱﻮﻗ"
+    },
+    {
+      "id": "limtochess_synergy_set_full_stop_office",
+      "content": "ﺔﻳﺎﻬﻨﻟﺍ ﺔﻄﻘ ﺐﺘﻜﻣ"
+    },
+    {
+      "id": "limtochess_synergy_set_black_beast_hongyuan_lord",
+      "content": "ﻮﻟ ﻎﻧﻮﻫ ﻥﺍﻮﻴﻐﻧﻮﻫ ﺪﺳ + ﻮﺸﻴﻫ"
+    },
+    {
+      "id": "limtochess_synergy_set_black_beast_horse_family_ga",
+      "content": "ﺔﺤﺮ + ﻎﻧﺎﺳ ﻲﻳ ﻭﻭ ﻉﺮﻓ ﺱﻤﺘﻣ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ\nﻞﻴﻋﺎﻤﺳﺇ ﺔﻠﺋﺎﻌﻟﺍ ﺔﻣﺎﻋﺰﻟ"
+    },
+    {
+      "id": "limtochess_synergy_set_blade_lineage",
+      "content": "ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ"
+    },
+    {
+      "id": "limtochess_synergy_set_blade_lineage_chakyeong_hwido",
+      "content": "ﻈﻟﺎﺑ ﺢﺸﻤﻟﺍ ﻞﺼﻨﻟﺍ ﺪﺸﻨﻣ + ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ"
+    },
+    {
+      "id": "limtochess_synergy_set_black_cloud",
+      "content": "ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ"
+    },
+    {
+      "id": "limtochess_synergy_set_wedge_office",
+      "content": "ﺝﺪﻳﻭ ﺐﺘﻜﻣ"
+    },
+    {
+      "id": "limtochess_synergy_set_wedge_dawn_office",
+      "content": "ﺮﺠﻔﻟﺍ ﺐﺘﻜﻣ + ﺝﺪﻳﻭ"
+    },
+    {
+      "id": "limtochess_synergy_set_dawn_office",
+      "content": "ﺮﺠﻔﻟﺍ ﺐﺘﻜﻣ"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house",
+      "content": "ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house_thumb",
+      "content": "ﻡﺎﻬﺑﻹﺍ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house_middle",
+      "content": "ﻰﻄﺳﻮﻟﺍ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house_ring",
+      "content": "ﺮﺼﻨﺒﻟﺍ :ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ"
+    },
+    {
+      "id": "limtochess_synergy_set_ring_finger",
+      "content": "ﺮﺼﻨﺒﻟﺍ"
+    },
+    {
+      "id": "limtochess_synergy_set_ring_finger_fauvism",
+      "content": "ﺮﺼﻨﺒﻟﺍ ﻦﻣ ﻥﻮﻴﺸﺣﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_synergy_set_index_finger",
+      "content": "ﺔﺑﺎﺒﺴﻟﺍ"
+    },
+    {
+      "id": "limtochess_synergy_set_thumb_finger",
+      "content": "ﻡﺎﻬﺑﻹﺍ"
+    },
+    {
+      "id": "limtochess_synergy_set_middle_finger",
+      "content": "ﻰﻄﺳﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_synergy_set_middle_finger_spider_house",
+      "content": "ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑﻭ ﻰﻄﺳﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_synergy_set_le_rouge",
+      "content": "ﺝﻭﺭ ﻮﻟ"
+    },
+    {
+      "id": "limtochess_synergy_set_le_noir",
+      "content": "ﺭﺍﻮﻧ ﻮﻟ"
+    },
+    {
+      "id": "limtochess_synergy_set_la_mancha_land",
+      "content": "ﺪﻧﻻﺎﺸﻧﺎﻣﻻ"
+    },
+    {
+      "id": "limtochess_synergy_set_la_mancha_land_mircalla",
+      "content": "ﻻﺎﻛﺮﻴﻣ-ﻕﻮﺗ + ﺪﻧﻻﺎﺸﻧﺎﻣﻻ"
+    },
+    {
+      "id": "limtochess_synergy_set_n_corp_ego",
+      "content": "N ﺔﻛﺮﺷ E.G.O"
+    },
+    {
+      "id": "limtochess_synergy_set_n_corp_fanatic",
+      "content": "N ﺔﻛﺮﺷ ﺐﻌﺘ"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_solemn_lament",
+      "content": "ﺐﻴﻬﻣ ﺀﺎﺛﺭ"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_hyungtan",
+      "content": "ﺔﻣﻭﺆﺸﻤﻟﺍ ﺔﺻﺎﺻﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_gyeongmyeol_gyeongoe",
+      "content": "ﺔﺒﻫﺭ ،ﺀﺍﺭﺩﺯﺍ"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_hongyeomsal",
+      "content": "ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻤﺠﻧ"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_aedd",
+      "content": "AEDD"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_matan",
+      "content": "ﺔﺮﺤﺴﻟﺍ ﺔﺻﺎﺻﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_love_and_hate",
+      "content": "ﺔﻫﺍﺮﻜﻟﺍﻭ ﻟﺍ ﻢﺳﺎﺑ"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_ohyeol_eupru",
+      "content": "ﺙﻠﻤﻟﺍ ﻡﺪﻟﺍ ﻉﻮﻣ"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_samcheon_daesegye",
+      "content": "ﻑﻻﺁ ﺔﺛﻼﺜﻟﺍ ﻢﻟﺍﻮﻌﻟﺍ"
+    },
+    {
+      "id": "limtochess_synergy_set_wuthering_heights",
+      "content": "ﻎﻨﻳﺭﺫﻭ ﺕﺎﻌﻔﺗﺮ"
+    },
+    {
+      "id": "limtochess_synergy_set_t_corp",
+      "content": "T ﺔﻛﺮﺷ"
+    },
+    {
+      "id": "limtochess_synergy_set_dieci",
+      "content": "ﻲﺸﺘﻳﺩ ﺔﻌﻤﺟ"
+    },
+    {
+      "id": "limtochess_synergy_set_pequod",
+      "content": "ﺩﻭﻮﻜﻴﺑ"
+    },
+    {
+      "id": "limtochess_synergy_set_seven",
+      "content": "ﻦﻔﻴﺳ ﺔﻌﻤﺟ"
+    },
+    {
+      "id": "limtochess_synergy_set_cinq",
+      "content": "ﻚﻧﺎﺳ ﺔﻌﻤﺟ"
+    },
+    {
+      "id": "limtochess_synergy_set_zwei",
+      "content": "ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ"
+    },
+    {
+      "id": "limtochess_synergy_set_liu",
+      "content": "ﻮﻴﻟ ﺔﻌﻤﺟ"
+    },
+    {
+      "id": "limtochess_synergy_set_w_corp",
+      "content": "W ﺔﻛﺮﺷ"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_equipment",
+      "content": "E.G.O ﺩﺎﺘﻋ"
+    },
+    {
+      "id": "limtochess_synergy_set_fixer",
+      "content": "ﻥﻮﺤﺼﻟﺍ"
+    },
+    {
+      "id": "limtochess_synergy_set_backstreet_cook",
+      "content": "R.B."
+    },
+    {
+      "id": "limtochess_sync_change",
+      "content": "<nobr>{1} ﻂﺑﺮﻟﺍ → {0} ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_event_cost_up_sinner",
+      "content": "{3} → ({2} ﺔﻔﻠﻜﺘﻟﺍ) · {1} · {0}"
+    },
+    {
+      "id": "limtochess_event_swap_one_sinner",
+      "content": "<nobr>({2} ﺔﻔﻠﻜﺘﻟﺍ) · {1} · {0}</nobr>"
+    },
+    {
+      "id": "limtochess_sync_target",
+      "content": "{2} ﻂﺑﺮﻟﺍ ﻦﻣ {0} ﻂﺑﺮﻟﺍ ﺕﺍﺫ {1} ﺔﻮﻟﺍ ﻂﺑﺭ -\n{3} ﻂﺑﺮﻟﺍ ﻰﻟﺇ"
+    },
+    {
+      "id": "limtochess_sync_level",
+      "content": "<nobr>{0} ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_sync_of_cap",
+      "content": "<nobr>{0}/{1} ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_sync_keep",
+      "content": "<nobr>{0} ﻂﺑﺮﻟﺍ ﺪﻨﻋ ﻰﻘﺒﻳ ·</nobr>"
+    },
+    {
+      "id": "limtochess_sync_card_name",
+      "content": "<nobr>{1} ﻂﺑﺮﻟﺍ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_sync_after_replace",
+      "content": "<nobr>ﻞﻳﺪﺒﺘﻟﺍ ﺪﻌﺑ {0} ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned",
+      "content": "(3 ﺔﺟﺭﺪﻟﺎﺑ ﺩﻭﺪﺤﻣ ﻂﺑﺮﻟﺍ .ﺔﻛﻮﻠﻤﻣ ﺮﻴﻏ)"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned_sub",
+      "content": "3 ﺔﺟﺭﺪﻟﺎﺑ ﺩﻭﺪﺤﻣ ﻂﺑﺮﻟﺍ .ﺔﻛﻮﻠﻤﻣ ﺮﻴﻏ ·"
+    },
+    {
+      "id": "limtochess_sync_generic_cost",
+      "content": "<nobr>ﺔﻣﺎﻋ ﺕﺎﻗﺎﻗﺭ {0} ·</nobr>"
+    },
+    {
+      "id": "limtochess_pack_outcome_fill",
+      "content": "{0} ﻂﺑﺮﻟﺎﺑ ﺪﺠ → ﺪﺠﻣ ﺮﻴﻏ"
+    },
+    {
+      "id": "limtochess_pack_outcome_replace",
+      "content": "<nobr>{1} ﻂﺑﺮﻟﺍ → {0} ﻂﺑﺮﻟﺍ :ﻝﺍﺪﺒﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_pack_outcome_syncup",
+      "content": "{1} ﻂﺑﺮﻟﺍ → {0} ﻂﺑﺮﻟﺍ ؛ﺎﻬﺴﻔﻧ ﺔﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_pack_outcome_fragment_up",
+      "content": "{4} ﻂﺑﺮﻟﺍ → {3} ﻂﺑﺮﻟﺍ → {1}/{2} {0}+ ﺔﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_reward_fragment_up",
+      "content": "{2} ﻂﺑﺮﻟﺍ → {1} ﻂﺑﺮﻟﺍ → {0}+ ﺔﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_cost_label",
+      "content": "<nobr>{0} ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_affiliation_tail",
+      "content": "<nobr>{0} ﻞﻴﺼﻓ ·</nobr>"
+    },
+    {
+      "id": "limtochess_affiliation_name_L_CORP",
+      "content": "L ﺔﻛﺮﺷ"
+    },
+    {
+      "id": "limtochess_start_topcost_block_hint",
+      "content": "{0} ﺔﻔﻠﻜﺘﺑ ﺕﺎﻮ {1} ﻰﺣ ﻙﻼﺘﻣﺍ ﻦﻜﻤ ·"
+    },
+    {
+      "id": "limtochess_start_topcost_hint",
+      "content": "ﺕﺎﻮ {1} ﻰﺣ ﻙﻼﺘﻣﺍ ﻱﻭﺪﻴﻟﺍ ﻖﻳﺮﻔﻠﻟ ﻦﻜﻤ ·\n(ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻠﻟ ﺣ ﻼﺑ) {0} ﺔﻔﻠﻜﺘﺑ"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned_tail",
+      "content": "({0} ﺔﺟﺭﺪﻟﺎﺑ ﺩﻭﺪﺤﻣ ﻂﺑﺮﻟﺍ) ﺔﻛﻮﻠﻤﻣ ﺮﻴﻏ ·"
+    },
+    {
+      "id": "limtochess_pack_hover_replace",
+      "content": "{1} ﻂﺑﺮﻟﺍ ﺪﻨﻋ {0}\n{2} ﻰﻟﺇ ﺔﻗﺎﻄﺒﻟﺍ ﻩﺬﻫ ﻂﺑﺭﺍ →"
+    },
+    {
+      "id": "limtochess_pack_hover_syncup",
+      "content": "{0} ﻂﺑﺮﻟﺍ ؛ﺎﻬﺴﻔﻧ ﺔﻮﻟﺍ\n{1} ﻂﺑﺮﻟﺍ →"
+    },
+    {
+      "id": "limtochess_reward_no_target_sync",
+      "content": "ﺪﻨﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﻥﺃ ﺎﻣﺇ ※) ﺔﻠﺆﻣ ﺕﺍﺪﺣﻭ ﻻ\n(ﻲﻟﺎﺤﻟﺍ ﻚﻘﻳﺮﻓ ﻲﻓ ﺖﺴﻴﻟ ﻭﺃ ،+{0} ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_reward_face_sync_plus",
+      "content": "<nobr>{0}+ ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_reward_why_capped",
+      "content": "<nobr>ﻰﺼﻗﻷﺍ ﺤﻟﺍ ﻎﻠﺑ · {0}+ ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_reward_why_generic_cost",
+      "content": "ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﻦﻣ {1} ﻡﺰﻠﻳ · {0} ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_reward_why_generic_max",
+      "content": "ﻰﻟﺇ ﺔﻴﻗﺮﺘﻟﺍ ﺔﻣﺎﻌﻟﺍ ﺔﻗﺎﻗﺮﻠﻟ ﻦﻜﻤ · {0} ﻂﺑﺮﻟﺍ\n{1} ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_reward_why_not_target",
+      "content": "<nobr>ﻞﺆﻣ ﺮﻴﻏ · {0} ﻂﺑﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_reward_title_sync_up_small",
+      "content": "({0} ﻂﺑﺮﻟﺍ ﻰﺣ) ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺓﺪﺣﺍﻭ ﺔﻮ ﻂﺑﺭﺍ"
+    },
+    {
+      "id": "limtochess_reward_face_sync_personality",
+      "content": "<nobr>ﺔﻮ {0} ﻂﺑﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_reward_title_sync_under",
+      "content": "<nobr>{0} ﻂﺑﺮﻟﺍ ﻥﻭﺩ ﺓﺪﺣﺍﻭ ﺔﻮ</nobr>"
+    },
+    {
+      "id": "limtochess_reward_label_sync_up_small",
+      "content": "ﻰﺣ) ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺓﺪﺣﺍﻭ ﺔﻮﻟ {0}+ ﻂﺑﺮﻟﺍ\n({1} ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned_short",
+      "content": "({0} ﺔﺟﺭﺪﻟﺎﺑ ﺩﻭﺪﺤﻣ ﻂﺑﺮﻟﺍ) ﺔﻛﻮﻠﻤﻣ ﺮﻴﻏ"
+    },
+    {
+      "id": "limtochess_generic_rule_tail",
+      "content": "<nobr>{0} ﻂﺑﺮﻟﺍ ﻰﻟﺇ 1+</nobr>"
+    },
+    {
+      "id": "limtochess_completion_sync4",
+      "content": "동기화 4단계 {0}/{1}명 (1단계 조건 {2}명)"
+    },
+    {
+      "id": "limtochess_completion_stage2",
+      "content": "ﻦﻣ {0} + 4 ﻂﺑﺮﻟﺎﺑ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ :2 ﺔﻠﺣﺮﻤﻟﺍ\n({1}/{2}) ﺔﻮ ﻜﻟ 4 ﺔﺟﺭﺩ E.G.O"
+    },
+    {
+      "id": "limtochess_completion_record",
+      "content": "4 ﻂﺑﺮﻟﺎﺑ {0} ﺕﺎﻮ ﻦﻣ {1} :ﻲﺳﺎﻴﻗ ﻢﻗﺭ"
+    },
+    {
+      "id": "limtochess_roominfo_name_battle",
+      "content": "<nobr>{0} ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "limtochess_roominfo_name_room",
+      "content": "{0}"
+    },
+    {
+      "id": "limtochess_roominfo_name_hidden",
+      "content": "ﺔﺑﺂﻜﻟﺍ ﻲﻓ ﺔﻓﺮ"
+    },
+    {
+      "id": "limtochess_roominfo_name_visited",
+      "content": "<nobr>ﺎﻬﺗﺭﺎﻳﺯ ﻖﺒﺳ · {0}</nobr>"
+    },
+    {
+      "id": "limtochess_roominfo_name_current",
+      "content": "<nobr>ﻲﻟﺎﺤﻟﺍ ﻊﻗﻮﻤﻟﺍ · {0}</nobr>"
+    },
+    {
+      "id": "limtochess_roominfo_pack_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_packtip_cost_low",
+      "content": "1~0 ﺔﻔﻠﻜﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_packtip_chance_line",
+      "content": "{0}  {1}"
+    },
+    {
+      "id": "limtochess_packtip_percent",
+      "content": "{0}%"
+    },
+    {
+      "id": "limtochess_packtip_percent_under_min",
+      "content": "<0.01%"
+    },
+    {
+      "id": "limtochess_part_focus_header",
+      "content": "ﺮﻳﺬﺤﺗ"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole",
+      "content": "ﻝﻮﺒﻴﻠﻴﺘﻟﺍ ﻢﻳﺪﻘﺗ"
+    },
+    {
+      "id": "limtochess_entrance_pass_locked_title",
+      "content": "ﻞﻔﻘﻣ"
+    },
+    {
+      "id": "limtochess_final_title_cleared",
+      "content": "ﻂﺨﻟﺍ ﺡﺎﺠﻧ"
+    },
+    {
+      "id": "limtochess_final_title_defeated",
+      "content": "ﻂﺨﻟﺍ ﻞﺸﻓ"
+    },
+    {
+      "id": "limtochess_final_title_abandoned",
+      "content": "ﺔﻏﺎﻴﺼﻟﺍ ﻦﻋ ﻲﺨﺘﻟﺍ ﺗ"
+    },
+    {
+      "id": "limtochess_final_mode_auto",
+      "content": "ﻲﺋﺍﻮﺸﻋ ﻖﻳﺮﻓ"
+    },
+    {
+      "id": "limtochess_final_mode_manual",
+      "content": "ﻱﻭﺪﻳ ﻖﻳﺮﻓ"
+    },
+    {
+      "id": "limtochess_final_summary_line",
+      "content": "ﺕﺎﻮ ﻦﻣ {3} · {1}/{2} ﻂﺨﻟﺍ ﻡﻘﺗ · {0}\n{4} ﺔﻮﻟﺍ ﻯﻮﺘﺴ · ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_auto_bonus",
+      "content": "ﺔﻏﺎﻴﺻ ﺓﺮﻛﺬﺗ ﺓﺮﺒﺧ :ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ ﺓﺄﻓﺎﻜ ※\n%40+ ﺕﺎﻄﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_measure_line",
+      "content": "ﺕﻻﻭﺎﺤ ﻲﻟﺎﻤﺟﺇ · {0} :ﻕﺮﻐﺘﺴﻤﻟﺍ ﺖﻗﻮﻟﺍ ﻲﻟﺎﻤﺟﺇ\nx{1} :ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_duration_hours",
+      "content": "<nobr>ﺔﻘﻴﻗﺩ {1} ،ﺔﻋﺎﺳ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_duration_minutes",
+      "content": "<nobr>ﺔﻴﻧﺎﺛ {1} ،ﺔﻘﻴﻗﺩ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_final_defeat_where",
+      "content": "<nobr>{0} - ﻞﺸﻔﻟﺍ ﺔﻠﺣﺮﻣ</nobr>"
+    },
+    {
+      "id": "limtochess_final_completion_none",
+      "content": "ﻲﺋﺎﻬﻨﻟﺍ ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_not_in_roster",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﻦﻣ ﻞﻳﺯ"
+    },
+    {
+      "id": "limtochess_final_damage_head",
+      "content": "{1} ،ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ {0} ] ﻉﻮﻤﺠﻣ :ﺭﺮﻀﻟﺍ ﻞﺠﺳ\n[ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ {2} ،ﺔﺒﺨ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "limtochess_final_damage_row",
+      "content": "ﻰﻠﺘﻤﻟﺍ ﺭﺮﻀﻟﺍ · (%{1}) {0} ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ\n{4} ﺮﺸﻨﻟﺍ ﺕﺍﻣ · {3} ﺕﺍﺀﺎﺼﻗﻹﺍ · {2}"
+    },
+    {
+      "id": "limtochess_final_damage_row_deaths",
+      "content": "<nobr>{0} ﻡﺰ ·</nobr>"
+    },
+    {
+      "id": "limtochess_final_damage_total",
+      "content": "ﺭﺮﻀﻟﺍ · {0} ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ - ﻉﻮﻤﺠﻤﻟﺍ\n{2} ﺕﺍﺀﺎﺼﻗﻹﺍ · {1} ﻰﻠﺘﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_battle_log_head",
+      "content": "ﺔﻛﺮﻌﻤﻟﺍ ﺕﺎﻴﺋﺎﺼﺣﺇ"
+    },
+    {
+      "id": "limtochess_final_battle_log_line",
+      "content": "ﺖﻗﻮﻟﺍ · (ﺭﺍﻭﺩﻷﺍ ﻦﻣ {2} ﻰﻀﻣ) {1} — {0}\n{4} :ﻥﻮﻣﻭﺰﻬﻤﻟﺍ ﺀﺎﻔﻠﻟﺍ · {3} :ﻲﻀﻘﻨﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_battle_result_win",
+      "content": "ﺭﺎﺼﺘﻧﺍ"
+    },
+    {
+      "id": "limtochess_room_title",
+      "content": "<nobr>{1} {0} ﻂﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_room_label_final_boss",
+      "content": "ﺓﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "limtochess_report_subline",
+      "content": "<nobr>ﺭﺍﻭﺩﻷﺍ ﻦﻣ {1} · {0}</nobr>"
+    },
+    {
+      "id": "limtochess_report_round",
+      "content": "<nobr>ﺭﺍﻭﺩﻷﺍ ﻦﻣ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_report_retry_left",
+      "content": "<nobr>({0} :ﻲﺒﺘﻟﺍ) ﺔﻛﺮﻌﻤﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "limtochess_report_continue",
+      "content": "ﺔﻌﺑﺎﺘ"
+    },
+    {
+      "id": "limtochess_event_hardship_stacked",
+      "content": "<nobr>{1} — {0} ﺔﻤﻠﺘﺴﻤﻟﺍ ﻖﺋﺍﻮﻌﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_event_boss_current",
+      "content": "<nobr>{0} :ﻲﻟﺎﺤﻟﺍ ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_event_pick_guide",
+      "content": "ﺀﺍﺪﻋﻷﺍ ﻰﻠﻋ ﻖﻄﻭ ﻢﻛﺍﺮﺘﺗ ﺔﻓﺎﻀﻤﻟﺍ ﻖﺋﺍﻮﻌﻟﺍ\n.ﺔﻘﺣﻼﻟﺍ ﻙﺭﺎﻌﻤﻟﺍ ﻊﻴﻤﺟ ﻲﻓ"
+    },
+    {
+      "id": "limtochess_event_card_selected",
+      "content": "ﺭﺎﺘﺨ"
+    },
+    {
+      "id": "limtochess_event_card_select",
+      "content": "ﺭﺎﻴﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_choice_confirm",
+      "content": "ﺪﻴﻛﺄﺗ"
+    },
+    {
+      "id": "limtochess_event_keyword_picked",
+      "content": "<nobr>{0} :ﺓﺭﺎﺘﺨﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_event_roster_note",
+      "content": "ﻝﺍﺪﺒﺘﺳﺍ ﻰﻟﺇ ﺪﻴﻨﺠﺘﻟﺍ ﻱﺆﺳ — {0}/{1} :ﻖﻳﺮﻔﻟﺍ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺓﺪﺣﺍﻭ ﺔﻮ"
+    },
+    {
+      "id": "limtochess_event_none",
+      "content": ".ﺔﺣﺎﺘ ﺙﺍﺪﺣﺃ ﺪﺟﻮ ﻻ"
+    },
+    {
+      "id": "limtochess_event_back_to_map",
+      "content": "ﻂﺨﻟﺍ ﺔﻄﻳﺮﺧ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_empty_slot",
+      "content": "ﺔﻏﺭﺎﻓ ﻖﻳﺮﻓ ﺔﻧﺎﺧ"
+    },
+    {
+      "id": "limtochess_event_unknown_personality",
+      "content": "ﺔﻟﻮﻬﺠﻣ ﺔﻮ"
+    },
+    {
+      "id": "limtochess_event_unknown_ego",
+      "content": "ﻝﻮﻬﺠﻣ E.G.O"
+    },
+    {
+      "id": "limtochess_notice_battle_quit",
+      "content": ".ﺔﻛﺮﻌﻤﻟﺍ ﺖﻴﻐﻟ\nﺔﻛﺮﻌﻤﻠﻟ ﺔﻘﺑﺎﺴﻟﺍ ﺔﻟﺎﺤﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ ﺎﺟ\n.ﺮﺷﺎﺒ"
+    },
+    {
+      "id": "limtochess_notice_server_wait",
+      "content": ".ﻡﺩﺎﺨﻟﺍ ﺕﺎﻧﺎﻴﺑ ﻞﻴﻤﺤﺗ ﺎﺟ\n.ﻞﻴﻠﻗ ﺪﻌﺑ ﺍﺠ ﺔﻟﻭﺎﺤﻟﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "limtochess_notice_deck_unavailable",
+      "content": ".ﺎﻟﺎﺣ ﺔﺣﺎﺘ ﺮﻴﻏ ﺔﻠﻴﻜﺸﺘﻟﺍ ﻩﺬﻫ"
+    },
+    {
+      "id": "limtochess_notice_rolls_used_up",
+      "content": ".ﻖﻳﺮﻔﻟﺍ ﻂﻠﺧ ﺕﺍﺩﺎﻋﺇ ﻦﻣ ﺪﻳﺰﻣ ﻻ"
+    },
+    {
+      "id": "limtochess_notice_auto_rolls_used_up",
+      "content": ".ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻂﻠﺧ ﺕﺍﺩﺎﻋﺇ ﻦﻣ ﺪﻳﺰﻣ ﻻ"
+    },
+    {
+      "id": "limtochess_notice_pick_one",
+      "content": ".ﻗﻷﺍ ﻰﻠﻋ ﺓﺪﺣﺍﻭ ﺔﻮ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_notice_roll_first",
+      "content": ".ﻭﺃ ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ ﻰﺟﺮ"
+    },
+    {
+      "id": "limtochess_notice_cost_over",
+      "content": ".ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺔﻔﻠﻜﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_notice_max_picks",
+      "content": "ﻰﻟﺇ ﺕﺎﻮﻟﺍ ﻦﻣ {0} ﻰﻟﺇ ﻞﺼﻳ ﺎﻣ ﺔﻓﺎﺿﺇ ﻚﻨﻜﻤ\n.ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_notice_run_in_progress",
+      "content": "«ﺔﻌﺑﺎﺘ» ﺮﺘﺧﺍ .ﻞﻌﻔﻟﺎﺑ ﻡﻘﺘﻟﺍ ﺪﻴﻗ ﺔﻟﻮﺟ ﻙﺎﻨﻫ\n.ﻑﺎﻨﺌﺘﺳﻼﻟ"
+    },
+    {
+      "id": "limtochess_notice_already_picked",
+      "content": ".ﺎﺒﺴ ﻩﺭﺎﻴﺘﺧﺍ ﺗ"
+    },
+    {
+      "id": "limtochess_notice_no_target",
+      "content": ".ﺔﻠﻫﺆﻣ ﻑﺍﺪﻫﺃ ﺪﺟﻮ ﻻ"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_desc",
+      "content": "<nobr>؟{0}ـﺑ ﺎﺨﻟﺍ E.G.O ﻝﺍﺪﺒﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_title",
+      "content": "ﺔﻮﻟﺍ ﻝﺍﺪﺒﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_desc",
+      "content": "<nobr>؟{0} ﺔﻮ ﻝﺍﺪﺒﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_notice_reroll_charged",
+      "content": "<nobr>.ﻂﻠﺨﻟﺍ ﺕﺍﺩﺎﻋﺇ ﻦﻣ {0} ﻦﺤﺷ ﺗ</nobr>"
+    },
+    {
+      "id": "limtochess_notice_reroll_short",
+      "content": ".ﻂﻠﺨﻟﺍ ﺕﺍﺩﺎﻋﺇ ﺕﺪﻔﻧ"
+    },
+    {
+      "id": "limtochess_notice_identity_joined",
+      "content": ".ﺔﻮﻟﺍ ﺪﻴﻨﺠﺗ ﺗ"
+    },
+    {
+      "id": "limtochess_notice_identity_replaced",
+      "content": ".ﺔﻮﻟﺍ ﻝﺍﺪﺒﺘﺳﺍ ﺗ"
+    },
+    {
+      "id": "limtochess_notice_sync_up",
+      "content": "{2} → {1} ﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ :{0} ﺔﻮﻟﺍ ﻂﺑﺭ ﺗ"
+    },
+    {
+      "id": "limtochess_notice_level_catch_up",
+      "content": "<nobr>{1} → {0} :ﺔﻮﻟﺍ ﻯﻮﺘﺴ ﻊﻔﺗﺭﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_formation_cost",
+      "content": "<nobr>{0} ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_notice_server_error",
+      "content": ".ﻡﺩﺎﺨﻟﺍ ﻲﻓ ﺄﻄﺧ ﺙﺪﺣ\n.ﻞﻴﻠﻗ ﺪﻌﺑ ﺔﻟﻭﺎﺤﻟﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "limtochess_notice_battle_enter_failed",
+      "content": "ﺍﺠ ﺔﻟﻭﺎﺤﻟﺍ ﻰﺟﺮ .ﺔﻛﺮﻌﻤﻟﺍ ﻝﻮﺧﺩ ﺭﻌﺗ\n.ﻞﻴﻠﻗ ﺪﻌﺑ"
+    },
+    {
+      "id": "limtochess_roster_replace_title",
+      "content": "ﺔﻟﺍﺯﻺﻟ ﺕﺎﻮﻟﺍ ﻦﻣ {0} ﺮﺘﺧﺍ - ﻖﻳﺮﻔﻟﺍ ﺣ ﺯﻭﺎﺠﺗ"
+    },
+    {
+      "id": "limtochess_roster_replace_desc",
+      "content": "ﻲﻓ ﺕﺎﻮﻟﺍ ﻦﻣ {0} ﻰﻟﺇ ﻞﺼﻳ ﺎﻤﺑ ﻂﺨﻟﺍ ﺍﺬﻫ ﺢﻤﺴﻳ\nﻦﻣ {1} ﻰﻟﺇ ﻚﻘﻳﺮﻓ ﺪﻴﻨﺠﺘﻟﺍ ﻊﻓﺮﻴﺳ .ﻚﻘﻳﺮﻓ\n.ﺕﺎﻮﻟﺍ\nﺔﺟﺭﺩ ﺐﺴﺤﺑ ﺔﻟﺍﺰﻟﺍ ﺕﺎﻮﻟﺍ ﺕﺎﻗﺎﻗﺭ ﻆﺤ\nﺕﺪﺟ ﺍﺫﺇ ﺔﻇﻮﻔﺤﻤﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﻖﻄﺳﻭ ،ﺎﻬﻄﺑﺭ\n.ﺍﺠ ﻪﺴﻔﻧ ﺐﻧﺬﻟﺍ"
+    },
+    {
+      "id": "limtochess_roster_replace_confirm",
+      "content": "ﻡﻼﺘﺳﺍﻭ ﺔﻟﺍﺯﺇ"
+    },
+    {
+      "id": "limtochess_roster_replace_count",
+      "content": "<nobr>{0}/{1} ﺭﺎﻴﺘﺧﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "limtochess_roster_replace_head",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﺣ ﺯﻭﺎﺠﺗ"
+    },
+    {
+      "id": "limtochess_roster_replace_sub",
+      "content": "<nobr>ﺔﻟﺍﺯﻺﻟ ﺕﺎﻮﻟﺍ ﻦﻣ {0} ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_roster_replace_card_power",
+      "content": "<nobr>{0} ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ</nobr>"
+    },
+    {
+      "id": "limtochess_roster_replace_card_refund",
+      "content": "{0} :ﺔﻟﺍﺯﻹﺍ ﺪﻨﻋ ﺔﻇﻮﻔﺤﻤﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_roster_replace_exclude",
+      "content": "ﺔﻟﺍﺯﺇ"
+    },
+    {
+      "id": "limtochess_roster_replace_cancel",
+      "content": "ﺀﺎﻐﻟﺇ"
+    },
+    {
+      "id": "limtochess_roster_replace_limit",
+      "content": "ﺮﻘﻧﺍ .ﺕﺎﻮﻟﺍ ﻦﻣ {0} ﻰﻟﺇ ﻞﺼﻳ ﺎﻣ ﻝﺍﺪﺒﺘﺳﺍ ﻚﻨﻜﻤ\nﻩﺮﻴﻏ ﺭﺎﻴﺘﺧﺍ ﻞﺒﻗ ﻩﺪﻳﺪﺤﺗ ﺀﺎﻐﻟﻹ ﺩﺤﻣ ﺐﻧﺬ ﻰﻠﻋ"
+    },
+    {
+      "id": "limtochess_formation_all_join",
+      "content": ".ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﻙﺭﺎﺸ ﻥﺃ ﺐﺠﻳ"
+    },
+    {
+      "id": "limtochess_weekly_reset_end_title",
+      "content": "ﺔﻟﻮﺠﻟﺍ ﺖﻬﺘﻧﺍ"
+    },
+    {
+      "id": "limtochess_weekly_reset_end_desc",
+      "content": "ﺔﻏﺎﻴﺻ ﺔﻟﻮﺟ ﺔﻋﻮﺒﺳﻷﺍ ﻂﺒﻀﻟﺍ ﺓﺩﺎﻋﺇ ﺖﻬﻧﺃ\n.ﺔﻟﺎﺤﻟﺍ ﺕﺎﻄﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_claim_reward",
+      "content": "ﺕﺂﻓﺎﻜﻟﺍ ﻡﻼﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_final_exit",
+      "content": "ﺝﻭﺮﺧ"
+    },
+    {
+      "id": "limtochess_report_duel_win",
+      "content": "ﺀﺎﻔﻠﻟﺍ ﻙﺎﺒﺘﺷﺍ ﺕﺍﺭﺎﺼﺘﻧﺍ"
+    },
+    {
+      "id": "limtochess_report_mp_avg",
+      "content": "(ﺀﺎﻔﻠﻟﺍ) ﻞﻘﻌﻟﺍ ﻂﻮﺘ"
+    },
+    {
+      "id": "limtochess_report_table_title",
+      "content": "ﺔﻛﺮﻌﻤﻟﺍ ﺕﺎﻴﺋﺎﺼﺣﺇ"
+    },
+    {
+      "id": "limtochess_report_dealt",
+      "content": "ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_taken",
+      "content": "ﻰﻠﺘﻤﻟﺍ ﺭﺮﻀﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_ego_damage",
+      "content": "ﻖﻠﻟﺍ E.G.O ﺭﺮﺿ"
+    },
+    {
+      "id": "limtochess_report_kill",
+      "content": "ﺕﺍﺀﺎﺼﻗﻹﺍ"
+    },
+    {
+      "id": "limtochess_report_duel",
+      "content": "ﺔﺑﻮﺴﻜﻤﻟﺍ ﺕﺎﻛﺎﺒﺘﺷﻻﺍ"
+    },
+    {
+      "id": "limtochess_report_dealt_count",
+      "content": "(ﺕﺎﺑﺮﻀﻟﺍ) ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_taken_count",
+      "content": "(ﺕﺎﺑﺮﻀﻟﺍ) ﻰﻠﺘﻤﻟﺍ ﺭﺮﻀﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_damage_count",
+      "content": "{0} ({1})"
+    },
+    {
+      "id": "limtochess_report_duel_rate",
+      "content": "(%) ﺔﺑﻮﺴﻜﻤﻟﺍ ﺕﺎﻛﺎﺒﺘﺷﻻﺍ"
+    },
+    {
+      "id": "limtochess_report_one_sided",
+      "content": "ﻡﻮﺠﻬﻟﺍ ﻝﺪﻌﻣ\nﺔﻬﺟﺍﻮ ﻼﺑ"
+    },
+    {
+      "id": "limtochess_report_weak_resist",
+      "content": "<color=#6FB2FF>ﺔﻣﻭﺎﻘﻟﺍ</color>/<color=#FF6B5E>ﻒﻌﻀﻟﺍ</color>\nﺔﻠﺘﺴﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_dot",
+      "content": "ﻦﻣﺰﻟﺍ ﺮﺒﻋ ﺭﺮﻀﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_tab_attack",
+      "content": "ﻖﻠﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_tab_hit",
+      "content": "ﻰﻠﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_total_ally",
+      "content": "ﺀﺎﻔﻠﻟﺍ ﻉﻮﻤﺠﻣ"
+    },
+    {
+      "id": "limtochess_report_total_enemy",
+      "content": "ﺀﺍﺪﻋﻷﺍ ﻉﻮﻤﺠﻣ"
+    },
+    {
+      "id": "limtochess_sweeper_banner_start_time",
+      "content": "ﺹ 3:13"
+    },
+    {
+      "id": "limtochess_sweeper_banner_elapsed",
+      "content": "<nobr>ﺔﻘﻴﻗﺩ {0} ﺖﻀﻣ</nobr>"
+    },
+    {
+      "id": "limtochess_sweeper_banner_night_start",
+      "content": ".ﺔﻔﻠﺨﻟﺍ ﺔﻗﺯﻷﺍ ﻲﻓ ﺔﻠﻴﻠﻟﺍ ﺕﺃﺪﺑ"
+    },
+    {
+      "id": "limtochess_sweeper_banner_rush",
+      "content": ".ﻥﻮﺑﺮﺘﻘﻳ ﻦﻴﺴﻜﻤﻟﺍ ﻦﻣ ﺪﻳﺰﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_sweeper_banner_night_end",
+      "content": ".ﺎﻬﺘﻳﺎﻬﻧ ﻦﻣ ﺏﺮﺘﻘﺗ ﺔﻔﻠﺨﻟﺍ ﺔﻗﺯﻷﺍ ﻲﻓ ﺔﻠﻴﻠﻟﺍ"
+    },
+    {
+      "id": "limtochess_battle_hardship_label",
+      "content": "ﻖﺋﺎﻌﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_result_title",
+      "content": "ﺔﺋﺎﻬﻨﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﺞﺋﺎﺘﻧ"
+    },
+    {
+      "id": "limtochess_final_pass_exp",
+      "content": "<nobr>{0}+ ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺓﺮﻛﺬﺗ ﺓﺮﺒﺧ</nobr>"
+    },
+    {
+      "id": "limtochess_final_segment_progress",
+      "content": "ﻡﻘﺗ\nﻂﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_battle_progress",
+      "content": "ﺕﺎﻬﺟﺍﻮﻟﺍ\nﺔﺿﺎﺨﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_participants",
+      "content": "ﺕﺎﻮﻟﺍ\nﺔﻛﺭﺎﺸﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_identity_level",
+      "content": "ﺔﻮﻟﺍ ﻯﻮﺘﺴ"
+    },
+    {
+      "id": "limtochess_final_level_value",
+      "content": "<nobr>{0} ﻯﻮﺘﺴﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_final_damage_title",
+      "content": "ﺭﺮﻀﻟﺍ ﻞﺠﺳ"
+    },
+    {
+      "id": "limtochess_final_battle_detail_bracket",
+      "content": "{2} ،ﺔﺒﺨ ﺔﻬﺟﺍﻮ {1} ،ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ {0} ]\n[ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "limtochess_final_clash_value",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_final_reward_title",
+      "content": "ﺕﺂﻓﺎﻜﻟﺍ ﻞﺠﺳ"
+    },
+    {
+      "id": "limtochess_final_pack_picked",
+      "content": "ﺭﺎﺘﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_reroll_used",
+      "content": "ﺔﻣﺪﺨﺘﺴﻟﺍ ﻂﻠﺨﻟﺍ ﺕﺍﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_final_generic_shards",
+      "content": "ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_acquired_identity",
+      "content": "ﺓﺪﺠﻤﻟﺍ ﺕﺎﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_acquired_ego",
+      "content": "ﺐﺴﺘﻜﻟﺍ E.G.O"
+    },
+    {
+      "id": "limtochess_final_history_title",
+      "content": "ﻞﺠﺴﻟﺍ"
+    },
+    {
+      "id": "limtochess_final_history_change",
+      "content": "{0} → {1}"
+    },
+    {
+      "id": "limtochess_final_history_ego",
+      "content": "[{0}] {1}"
+    },
+    {
+      "id": "limtochess_battle_buildpower_label",
+      "content": "ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ"
+    },
+    {
+      "id": "limtochess_battle_distortion_row",
+      "content": "ﻂﺨﻟﺍ ﻩﺸﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_line",
+      "content": "• {0}"
+    },
+    {
+      "id": "limtochess_roominfo_effect_hardship",
+      "content": "<nobr>{1} ﻭﺃ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_roominfo_section_packs",
+      "content": "ﺔﺣﺎﺘﻟﺍ ﻡﺰﺤﻟﺍ :ﺮﺼﻨﻟﺍ ﺕﺂﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_reroll_segment",
+      "content": "ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ ﺕﺍﻣ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_sync_pick",
+      "content": "ﻂﺑﺮﻠﻟ ﺔﻮ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_sync_random",
+      "content": "ﺔﺋﺍﻮﺸﻋ ﺔﻮ ﻂﺑﺭ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_recruit_pick",
+      "content": "ﺔﻮ ﺪﻴﻨﺠﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_pack_random",
+      "content": "ﺔﺋﺍﻮﺸﻋ ﺔﻣﺰ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_pack_keyword",
+      "content": "ﺔﺣﺎﺘﻔﻣ ﺕﺎﻤﻠﻛ ﺔﻣﺰ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_pick",
+      "content": "E.G.O ﺰﻴﻬﺠﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_keyword",
+      "content": "ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻠﻟ E.G.O ﺰﻴﻬﺠﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_reroll_to_generic",
+      "content": "ﺔﻣﺎﻋ ﺕﺎﻗﺎﻗﺭ ﻰﻟﺇ ﻞﻳﻮﺤﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_affiliation_random",
+      "content": "ﻪﺴﻔﻧ ﻞﻴﺼﻔﻟﺍ ﻦﻤﺿ ﻲﺋﺍﻮﺸﻋ ﻞﻳﺪﺒﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_affiliation_pick",
+      "content": "ﻪﺴﻔﻧ ﻞﻴﺼﻔﻟﺍ ﻦﻤﺿ ﻞﻳﺪﺒﺗ ﺭﺎﻴﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_pick",
+      "content": "ﺎﻬﻟﺍﺪﺒﺘﺳﺍﻭ ﺔﻮ ﺪﻴﻨﺠﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_all",
+      "content": "ﻞﻣﺎﻜﻟﺎﺑ ﻖﻳﺮﻔﻟﺍ ﺮﻴﻴﻐﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_one",
+      "content": "ﺓﺪﺣﺍﻭ ﺔﻮ ﺮﻴﻴﻐﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_pack_grade_open",
+      "content": "ﺔﺟﺭﺪﻟﺍ ﺔﻣﺰ ﺢﺘﻓ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_cost_up_pick",
+      "content": "ﺔﻔﻠﻜﺘﻠﻟ 1+ ﻞﻳﺪﺒﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_one_pick",
+      "content": "ﺓﺭﺎﺘﺨ ﺓﺪﺣﺍﻭ ﺔﻮ ﺮﻴﻴﻐﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_final_boss",
+      "content": "ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ ﺮﻴﻴﻐﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_stage_unlock",
+      "content": "ﻢﻴﻋﺰﻟﺍ ﺭﺎﻴﺧ ﺢﺘﻓ"
+    },
+    {
+      "id": "limtochess_packtip_deck_match",
+      "content": "<nobr>ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺕﺎﻮﻟﺍ ﻦﻣ {1} {0}</nobr>"
+    },
+    {
+      "id": "limtochess_packtip_guarantee_head",
+      "content": "<nobr>ﺔﻧﻮﻤﻀﻤﻟﺍ {1} ﺕﺎﻗﺎﻄﺑ ﻦﻣ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_packtip_chance_head",
+      "content": "ﺕﻻﺎﻤﺘﺣﻻﺍ"
+    },
+    {
+      "id": "limtochess_packtip_identity",
+      "content": "ﺔﻮ"
+    },
+    {
+      "id": "limtochess_packtip_ego",
+      "content": "E.G.O"
+    },
+    {
+      "id": "limtochess_packtip_keep",
+      "content": "ﺡﺎﺘﻣ"
+    },
+    {
+      "id": "limtochess_gauge_cycle_state_extended",
+      "content": "ﻙﺮﺘﺸﻟﺍ ﺭﻭﺪﻟﺍ ﺪﻳﺪﻤﺗ"
+    },
+    {
+      "id": "limtochess_option_retry_left",
+      "content": "<nobr>{0} :ﺕﻻﻭﺎﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_roominfo_list_merit",
+      "content": "ﺮﺼﻨﻟﺍ ﺕﺂﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_roominfo_merit_pack",
+      "content": "<nobr>{0} ﻦﻣ ﺓﺪﺣﺍﻭ ﺔﻣﺰ ﺢﺘﻓﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_roominfo_merit_reroll",
+      "content": "<nobr>{0}+ ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "limtochess_roominfo_merit_elite",
+      "content": "ﻭﺃ ،E.G.O/ﺔﻮ ﻞﻳﺪﺒﺗ) ﺓﺪﺣﺍﻭ ﺔﺒﺨ ﺓﺄﻓﺎﻜ ﺮﺘﺧﺍ\n(ﻂﺑﺭ ﻭﺃ ،ﺪﻴﻨﺠﺗ"
+    },
+    {
+      "id": "limtochess_roominfo_merit_level",
+      "content": "<nobr>{0}+ ﺔﻮﻟﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "limtochess_ego_choice_title",
+      "content": "<nobr>E.G.O {0} ﻦﻣ {1} ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_ego_choice_desc",
+      "content": "ﻯﺪﻟ {1} ﺔﻧﺎﺧ ﻲﻓ ﻂﻘﻓ ﺪﺣﺍﻭ E.G.O ﺰﻴﻬﺠﺗ ﻦﻜﻤ\n.ﻩﺰﻴﻬﺠﺗ ﺩﺍﺮﻤﻟﺍ E.G.O ﺮﺘﺧﺍ .{0}"
+    },
+    {
+      "id": "limtochess_ego_choice_warning",
+      "content": ".ﺭﺎﺘﺨﻟﺍ ﺮﻴﻏ E.G.O ﺪﻔﺳ"
+    },
+    {
+      "id": "limtochess_ego_choice_current",
+      "content": "<nobr>{0} ﺔﺟﺭﺪﻟﺍ · ﻲﻟﺎﺤﻟﺍ E.G.O</nobr>"
+    },
+    {
+      "id": "limtochess_ego_choice_new",
+      "content": "<nobr>{0} ﺔﺟﺭﺪﻟﺍ · ﺪﻳﺪﺠﻟﺍ E.G.O</nobr>"
+    },
+    {
+      "id": "limtochess_ego_choice_confirm",
+      "content": "ﺰﻴﻬﺠﺗ"
+    },
+    {
+      "id": "limtochess_ego_choice_back",
+      "content": "ﻉﻮﺟﺭ"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_keep",
+      "content": "<nobr>{0}ـﺑ ﺎﺨﻟﺍ E.G.O ﻦﻳﺰﺨﺗ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_ego_same_grade",
+      "content": "ﺔﺨﺴﻧ ﺰﺠﺳ .{0}ـﻟ E.G.O {1} ﻦﻣ {2} ﺕﺮﺘﺧﺍ\n.ﺪﻴﻛﺄﺘﻟﺍ ﺪﻨﻋ ﻂﻘﻓ ﺓﺪﺣﺍﻭ"
+    },
+    {
+      "id": "limtochess_band_ready_buff_turn",
+      "content": "<nobr>{0} ﺭﻭﺪﻟﺍ ﻦﻣ ﺍﺎﺒﺘﻋﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_roominfo_choice_1",
+      "content": "1 ﺭﺎﻴﺘﺧﻻﺍ ﺙﺪﺣ"
+    },
+    {
+      "id": "limtochess_roominfo_choice_2",
+      "content": "2 ﺭﺎﻴﺘﺧﻻﺍ ﺙﺪﺣ"
+    },
+    {
+      "id": "limtochess_roominfo_choice_3",
+      "content": "3 ﺭﺎﻴﺘﺧﻻﺍ ﺙﺪﺣ"
+    },
+    {
+      "id": "limtochess_roominfo_choice_4",
+      "content": "4 ﺭﺎﻴﺘﺧﻻﺍ ﺙﺪﺣ"
+    },
+    {
+      "id": "limtochess_roominfo_choice_5",
+      "content": "5 ﺭﺎﻴﺘﺧﻻﺍ ﺙﺪﺣ"
+    },
+    {
+      "id": "limtochess_roominfo_choice_6",
+      "content": "6 ﺭﺎﻴﺘﺧﻻﺍ ﺙﺪﺣ"
+    },
+    {
+      "id": "limtochess_roominfo_choice_7",
+      "content": "7 ﺭﺎﻴﺘﺧﻻﺍ ﺙﺪﺣ"
+    },
+    {
+      "id": "limtochess_roominfo_choice_8",
+      "content": "8 ﺭﺎﻴﺘﺧﻻﺍ ﺙﺪﺣ"
+    },
+    {
+      "id": "limtochess_roominfo_choice_option",
+      "content": "{0} · {1}"
+    },
+    {
+      "id": "limtochess_briefing_skill",
+      "content": "ﺕﺍﺭﺎﻬﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_ink_lobby_run_title",
+      "content": "ﻂﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺎﺟ"
+    },
+    {
+      "id": "limtochess_ink_lobby_ticker",
+      "content": "ﺐﻌﻠﻟﺍ ﺔﻤﻈﻧﺃ ﺮﻐﺘﺗ ﺪﻗ—ﺎﺘﻴﺑ ﺔﻠﺣﺮﻣ ﻲﻓ ※\nﻝﻼﺧ ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﻊﺿﻭ ﻲﻓ ﺕﺎﻴﺋﺮﻤﻟﺍﻭ\n.ﺎﺘﻴﺑ ﺓﺮﺘﻓ"
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource",
+      "content": "ﻲﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺩﺭﻮﻣ"
+    },
+    {
+      "id": "limtochess_ink_start_primary",
+      "content": "ﺀﺪﺑ\nﺔﻏﺎﻴﺼﻟﺍ"
+    },
+    {
+      "id": "limtochess_ink_start_reroll_info",
+      "content": "ﺕﺍﺩﺎﻋﺇ ﻦﻣ {1} ﻰﻟﺇ ﻞﺼﻳ ﺎﻤﺑ ﻅﺎﻔﺘﺣﻻﺍ ﻚﻨﻜﻤ ·\n.ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻂﻠﺧ\nﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻂﻠﺧ ﺕﺍﺩﺎﻋﺇ ﻦﻣ {0} ﺪﻴﻌﺘﺴﺗ ·\n.ﻡﻮﻳ ﻛ\nﺐﺴﻛ ﻚﻨﻜﻤ ،ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺔﻟﻮﺟ ﺀﺎﻬﺘﻧﺍ ﺪﻨﻋ ·\nﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻂﻠﺧ ﺕﺍﺩﺎﻋﺇ ﻦﻣ {1} ﻰﻟﺇ ﻞﺼﻳ ﺎﻣ\n.ﻚﻣﻘﺗ ﺐﺴﺤﺑ"
+    },
+    {
+      "id": "limtochess_ink_map_formation",
+      "content": "ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_ink_start_deck_empty",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ ﻦﻋ ﺔﺠﺗﺎﻨﻟﺍ ﻕﺮﻔﻟﺍ ﻆﺤ ·\nﺪﻳﺮ ﻱﺬﻟﺍ ﻖﻳﺮﻔﻟﺍ ﺮﺘﺧﺍ .ﺔﺷﺎﺸﻟﺍ ﻞﻔﺳﺃ ﻲﺋﺍﻮﺸﻌﻟﺍ\n.ﻪﺑ ﻝﻮﺧﺪﻟﺍ"
+    },
+    {
+      "id": "limtochess_ink_event_pick_skip",
+      "content": "ﺾﻓﺭ"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_reward",
+      "content": "ﺓﺄﻓﺎﻜﻟﺍ"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission_progress",
+      "content": "<nobr>%{0} ﺯﺎﺠﻧﻹﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_ink_pass_max",
+      "content": "ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "limtochess_ink_pass_featured",
+      "content": "<nobr>{0} ﻯﻮﺘﺴﻟﺍ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "limtochess_ink_pass_featured_receivable",
+      "content": "ﻡﻼﺘﺳﻼﻟ ﺔﺣﺎﺘ"
+    },
+    {
+      "id": "limtochess_ink_pass_featured_need",
+      "content": "ﺔﻓﺎﺿﺇ ﺓﺮﻛﺬﺘﻟﺍ ﺓﺮﺒﺧ ﻦﻣ {0} ﻡﺰﻠﻳ"
+    },
+    {
+      "id": "limtochess_ink_pass_featured_received",
+      "content": "ﺓﺄﻓﺎﻜﻟﺍ ﻡﻼﺘﺳﺍ ﺗ"
+    },
+    {
+      "id": "limtochess_ink_pass_count",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_ink_pass_coming",
+      "content": "ﺎﻳﺮﻗ"
+    },
+    {
+      "id": "limtochess_ink_result_mvp_tag",
+      "content": "MVP"
+    },
+    {
+      "id": "limtochess_ink_prep_ego_owned_demand",
+      "content": "ﺏﻮﻠﻄﻤﻟﺍ / ﻙﻮﻠﻤﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_ink_pass_featured_item",
+      "content": "{0} x {1}"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_empty",
+      "content": "ﺔﺣﺎﺘ ﺕﺍﺯﺎﺠﻧﺇ ﺪﺟﻮ ﻻ"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_progress",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_receivable",
+      "content": "ﻡﻼﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_received",
+      "content": "ﻡﻼﺘﺳﻻﺍ ﺗ"
+    },
+    {
+      "id": "limtochess_battleprep_sortie_label",
+      "content": "ﺮﺸﻨﻠﻟ ﺔﻠﺑﺎﻘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_ink_pass_exp",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_ink_pass_beta_notice",
+      "content": "ﺓﺮﻛﺬﺘﻟﺍ ﺓﺮﺒﺧ ﻦﻣ 1,000 ﻰﻟﺇ ﻞﺼﻳ ﺎﻣ ﺐﺴﻛ ﻚﻨﻜﻤ ·\n.ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺐﻌﻟ ﺮﺒﻋ ﻉﻮﺒﺳﺃ ﻛ\nﺡﻮﺘﻔﻤﻟﺍ ﻯﻮﺘﺴﻠﻟ ﻰﺼﻗﻷﺍ ﺤﻟﺍ ﺖﻐﻠﺑ ﻰﺘﻣ ·\nﺐﻌﻟ ﻦﻣ ﺓﺮﺒﺨﻟﺍ ﻦﻣ ﺪﻳﺰﻣ ﺐﺴﻛ ﻦﻣ ﻦﻤﺘﺗ ﻦﻟ ،ﺎﻟﺎﺣ\n.ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ\nﻑﺎﻀ ﺕﺍﺯﺎﺠﻧﺇ ﻦﻣ ﺐﺴﻜ ﺓﺪﺋﺍﺯ ﺓﺮﺒﺧ ﻱﺃ ·\nﺤﻟﺍ ﻊﻓﺭ ﺪﻨﻋ ﺎﺋﺎﻘﻠﺗ ﻖﻄﺳ ﺒﻘﺘﺴﻣ\n.ﺓﺮﻛﺬﺘﻟﺍ ﻯﻮﺘﺴﻟ ﻰﺼﻗﻷﺍ"
+    },
+    {
+      "id": "limtochess_ink_start_drawer_open",
+      "content": "ﺮﺸﻨﻠﻟ ﺔﻮ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_ink_gauge_cycle",
+      "content": "<nobr>{0} ﺭﻭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_ink_band_ready_buff_turn",
+      "content": "ﺮﻴﺛﺄﺘﻟﺍ ﻱﺮﺴﻳ\n{0} ﺭﻭﺪﻟﺍ ﻦﻣ"
+    },
+    {
+      "id": "limtochess_ego_guide_aim_click",
+      "content": "ﻑﺪﻬﺘﺴﻟﺍ ﺪﻌﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_ego_guide_aim_cancel",
+      "content": "(ﺀﺎﻐﻟﻺﻟ ﻦﻤﻳﻷﺍ ﺰﻟﺎﺑ ﺮﻘﻧﺍ)"
+    },
+    {
+      "id": "limtochess_ego_guide_drop_fire",
+      "content": "ﻞﻴﻌﻔﺘﻠﻟ ﺪﻋ ﻰﻠﻋ ﺎﻬﺘﻓﺃ"
+    },
+    {
+      "id": "limtochess_ego_guide_drop_reserve",
+      "content": "ﺭﻮﺑﺎﻄﻟﺍ ﻰﻟﺇ ﺔﻓﺎﺿﻺﻟ ﺪﻋ ﻰﻠﻋ ﺎﻬﺘﻓﺃ"
+    },
+    {
+      "id": "limtochess_ego_guide_drop_cancel",
+      "content": "(ﺀﺎﻐﻟﻺﻟ ﻍﺭﺎﻓ ﻥﺎﻜﻣ ﻲﻓ ﺎﻬﺘﻓﺃ)"
+    },
+    {
+      "id": "limtochess_ego_badge_duel",
+      "content": "ﻙﺎﺒﺘﺷﻻﺍ"
+    },
+    {
+      "id": "limtochess_ego_badge_oneside",
+      "content": "ﺔﻬﺟﺍﻮ ﻼﺑ"
+    },
+    {
+      "id": "limtochess_ego_badge_impossible",
+      "content": "ﺡﺎﺘﻣ ﺮﻴﻏ"
+    },
+    {
+      "id": "limtochess_ego_badge_target",
+      "content": "E.G.O ﻑﺪﻫ"
+    },
+    {
+      "id": "limtochess_ego_badge_resonance",
+      "content": "<nobr>{0} {1} ﻦﻴﻧﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_ego_badge_absolute",
+      "content": "<nobr>ﻖﻠﻄﻟﺍ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_egoaim_guide",
+      "content": "ﺪﻋ ﻰﻟﺇ ﺎﻬﺒﺤﺳﺍ"
+    },
+    {
+      "id": "limtochess_egoaim_resonance",
+      "content": "<nobr>{0} ﻦﻴﻧﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_egoaim_absolute",
+      "content": "<nobr>{0} ﻖﻠﻄ ﻦﻴﻧﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_egoaim_target",
+      "content": "{0} ({1})"
+    },
+    {
+      "id": "limtochess_packpreview_detail",
+      "content": "ﻞﻴﺻﺎﻔﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_ink_start_exp_up",
+      "content": "%40+ ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺓﺮﻛﺬﺗ ﺓﺮﺒﺧ"
+    },
+    {
+      "id": "limtochess_cost_tag",
+      "content": "ﺔﻔﻠﻜﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_elite_replace_target_label",
+      "content": "ﺔﻣﺩﺎﻘﻟﺍ ﺔﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_result_dmg_label",
+      "content": "ﺭﺮﻀﻟﺍ"
+    },
+    {
+      "id": "limtochess_buildpower_help",
+      "content": ".ﻲﻟﺎﺤﻟﺍ ﻚﻘﻳﺮﻓ ﺭﻄﺗ ﻯﺪﻣ ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ ﺮﻬﻈ\n\nﻂﺑﺮﻟﺍ ﺕﺎﺟﺭﺩﻭ ﻰﻠﻋﻷﺍ ﺕﺎﻮﻟﺍ ﺔﻔﻠﻜﺗ ﺎﻫﺪﻳﺰﺗ\nﺐﻠﺟ ﺎﻫﺪﻳﺰﻳ ﺎﻤﻛ .ﻰﻠﻋﻷﺍ ﺕﺎﻳﻮﺘﺴﻟﺍﻭ ﻰﻠﻋﻷﺍ\nﻞﻴﺼﻔﻟﺍ ﻭﺃ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﻲﻓ ﻙﺮﺘﺸﺗ ﺕﺎﻮ\nﺕﺎﻮﻟﺍ ﻢﻬﺴﺗﻭ .ﻰﻠﻋﺃ ﺔﺟﺭﺩ ﻱﺫ E.G.O ﺰﻴﻬﺠﺗﻭ ﻪﺴﻔﻧ\n.ﺔﻃﺎﻴﺘﺣﻻﺍ ﺕﺎﻮﻟﺍ ﻦﻣ ﺮﺜﻛﺃ ﺎﻬﻴﻓ ﺔﻧﺍﺪﻴﻤﻟﺍ\n\nﻻﻭ ،ﻚﻘﻳﺮﻓ ﺓﻗ ﻰﻠﻋ ﺮﺆ ﺩﺠ ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ ※\n.ﻝﺎﺘﻘﻟﺍ ﻲﻓ ﺎﻬﻟ ﺮﺷﺎﺒ ﺮﺛﺃ"
+    },
+    {
+      "id": "limtochess_event_block_no_boss_set",
+      "content": "ﻢﻴﻋﺯ ﺩﺤ ﻢﻟ"
+    },
+    {
+      "id": "limtochess_event_block_same_boss",
+      "content": "ﻲﻟﺎﺤﻟﺍ ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ ﻞﺜﻣ"
+    },
+    {
+      "id": "limtochess_event_block_cleared_boss",
+      "content": "ﺎﺒﺴ ﻡﻭﺰﻬﻣ ﻢﻴﻋﺰﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_block_no_target",
+      "content": "ﻑﺪﻫ ﻻ"
+    },
+    {
+      "id": "limtochess_event_block_not_enough_reroll",
+      "content": "ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﻂﻠﺨﻟﺍ ﺕﺍﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_event_block_skip_off",
+      "content": "ﻞﻌﻣ ﻲﻄﺨﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_packselect_roster_cap_short",
+      "content": "ﻦﻴﺒﻧﺬﻟﺍ ﻦﻣ ﻲﻔﻜﻳ ﺎﻣ ﺪﺟﻮﻳ ﻻ .{0} :ﻖﻳﺮﻔﻟﺍ ﺣ\n.ﺕﺎﻗﺎﻄﺒﻟﺍ ﻦﻣ ﻞﻗﺃ ﺍﺪﻋ ﺮﺘﺧﺍ .ﻝﺍﺪﺒﺘﺳﻼﻟ"
+    },
+    {
+      "id": "limtochess_ink_start_auto_cost_info",
+      "content": "ﺣ ﻦﻤﺿ ﺎﺋﺍﻮﺸﻋ ﺕﺎﻮ ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ ﺭﺎﺘﺨﻳ ·\n.{0} ﻩﺭﺪﻗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "limtochess_notice_roster_cap_up",
+      "content": "{1} ﻰﻟﺇ {0} ﻦﻣ ﻖﻳﺮﻔﻟﺍ ﻢﺠﺤﻟ ﻰﺼﻗﻷﺍ ﺤﻟﺍ ﺩﺍﺯ"
+    },
+    {
+      "id": "limtochess_level_bonus",
+      "content": "<nobr>{1}+{0} ﻯﻮﺘﺴﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_ink_gauge_cycle_extended",
+      "content": "<nobr>ﺩﻤﻣ - {0} ﺭﻭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_battle_effect_level",
+      "content": "<nobr>{0} ﺀﺍﺪﻋﻷﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "limtochess_roster_replace_power_now",
+      "content": "ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ"
+    },
+    {
+      "id": "limtochess_buildpower_recommended_label",
+      "content": "ﺎﻬﺑ ﻰﺻﻮﻤﻟﺍ ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10910",
+      "content": "ﻕﻭﺪﻨﺻ ﻦﻣ +15 ﻍﻮﻠﺑ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺎﺎﺘﻣ ﺏﺎﺤﺴﻧﻻﺍ ﻥﺎﻛ ﺍﺫﺇ ﻥﻮﻳﺩﻭﺭ - ﻲﻋﺎﺴﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11011",
+      "content": "ﻕﻭﺪﻨﺻ ﻦﻣ +15 ﻍﻮﻠﺑ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺎﺎﺘﻣ ﺏﺎﺤﺴﻧﻻﺍ ﻥﺎﻛ ﺍﺫﺇ ﺮﻴﻠﻜﻨﺳ - ﻲﻋﺎﺴﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10812",
+      "content": "ﻕﻼﻃﻹﺍ ﻦﻣ +3 ﻍﻮﻠﺑ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺎﺎﺘﻣ ﺏﺎﺤﺴﻧﻻﺍ ﻥﺎﻛ ﺍﺫﺇ [始]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10613",
+      "content": "ﺔﻃﺎﻴﺘﺣﺍ ﺓﺪﺣﻭ ﺕﺮﻓﻮﺗ ﺍﺫﺇ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺏﺎﺤﺴﻧﻻﺍ ﻮﺸﻴﻫ ﺪﺣﺃ ﻥﺎﻜﻣﺈﺑ ﻥﺎﻛﻭ ﺓﺪﺋﺎﻋ ﻭﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10710",
+      "content": "ﺪﻨﻋ ﻭﺃ ،ﻥﺎﻫﻻﻭﺩ ﺰﻴﻬﺠﺗ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺎﻓ ﻥﺎﻫﻻﻭﺩ ﻥﺎﻛ ﺍﺫﺇ ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ\nﻡﻮﺠﻫ ﺔﺣﺎﺗﻹ ،+15 ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻞﻘﻋ ﻥﺎﻛﻭ\nﺯﻌﻣ ﺎﻀ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10415",
+      "content": "ﺢﺑﺫ ﺰﻴﻬﺠﺗ ﻦﻜﻤ ﺎﻣﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n«ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ» ﻒﻴﻠﺣ ﺿ [天殺] ﺎﺸﻧﺎﻴﺗ - ﺕﺍﻭﺎﻤﺴﻟﺍ\nﻥﺍﺪﻴﻤﻟﺍ ﻲﻓ ﺩﻮﺟﻮﻤﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10416",
+      "content": ":ﺭﺍﻮﻧ ﻮﻟ ﻦﻴﺑ ﻞﻳﺪﺒﺘﻟﺍ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺮﻓﻮﺗ ﺍﺫﺇ ﻭﺃ ،ﻆﻘﻴﺘﺴﻤﻟﺍ ﻉﺭﺪﻟﺍﻭ ﻦﻳﺩﺮﺒﻐﻟﺍ ﻒﻄﻌﻣ\nﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ ﺯﻌﻣ ﻡﻮﺠﻫ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10216",
+      "content": "ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺩﻮﺟﻭ ﻡﺪﻋﻭ ﺔﺭﺎﻨﻟﺍ ﺔﺷﺍﺮﻔﻟﺍ ﺕﻮﺑﺎﺗ ﻦﻣ +30 ﻊﻣ\nﻡﻮﻤﺤﻣ ﺕﻮﺑﺎﺗ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11216",
+      "content": "ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺮﺠﻔﻟﺍ ﺭﻮﻧ ﻦﻣ +30 ﻊﻣ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10110",
+      "content": "ﺀﺎﻴﺣﻷﺍ ﻉﻮﻤﺠﻣ ﻎﻠﺒﻳ ﺎﻣﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻦﻣ ﻞﻗﺃ ﻭﺃ %25 (ﺓﺮﻴﺧﺬﻟﺍ) ﻦﻴﻠﺣﺍﺮﻟﺍﻭ (ﺓﺮﻴﺧﺬﻟﺍ)\n40- ﻦﻣ ﻰﻠﻋﺃ ﻞﻘﻌﻟﺍ ﻥﻮﻜﻳﻭ ﻢﻛﺍﺮﺘﻠﻟ ﻰﺼﻗﻷﺍ ﺎﻤﻫﺣ\nﻢﻴﻘﻠﺘﻟﺍ ﺓﺩﺎﻋﺇ ﺪﻌﺑ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10115",
+      "content": "ﻓ ﺰﻴﻬﺠﺗ ﻦﻜﻤ ﺎﻣﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nII - ﺪﻴﻘﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10213",
+      "content": "ﺐﺄﺘﻣ ﺰﻴﻬﺠﺗ ﻦﻜﻤ ﺎﻣﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺔﻌﻤﻟ ﻰﻟﺇ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺓﺭﺎﻬﻣ ﻞﻳﺪﺒﺗ ﻦﻜﻤ ﻭﺃ ﻲﻣﺮﻠﻟ\n[閃弓] ﺱﻮﻘﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10309",
+      "content": "ﺖﻗﻮﻟﺍ ﻞﻴﻌﻔﺗ ﻦﻜﻤ ﺎﻣﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺭﺎﻌﺘﺴﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10314",
+      "content": "ﺪﻴﻘﻟﺍ ﻔﻟ ﻦﻜﻤ ﺎﻣﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺔﻴﻟﺎﺘﻟﺍ ﺔﻠﺣﺮﻤﻟﺍ ﻰﻟﺇ ﻡﻘﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10315",
+      "content": "ﻪﻟﺇ ﺔﻛﺮﺑ ﻦﻣ +100 ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺯﻌﻣ ﻡﻮﺠﻫ ﺮﻓﻮﺗ ﺍﺫﺇ ﺞﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10412",
+      "content": "ﻞﻴﻌﻔﺗ ﻦﻜﻤ ﺎﻣﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺓﺮﻈﻨﻟﺍ ﺀﺍﺭﺩﺯﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10514",
+      "content": "ﺔﻘﻠﻃ ﻉﻮﻤﺠﻣ ﻎﻠﺒﻳ ﺎﻣﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻭﺃ %25 [ﻕﺩﺮﺧ] ﻍﺍﻮﺑﻷﺍ ﺔﻘﻠﻃﻭ [ﺔﺳﺎﺳﺃ] ﻍﺍﻮﺑﻷﺍ\nﻰﻠﻋﺃ ﻞﻘﻌﻟﺍ ﻥﻮﻜﻳﻭ ﻢﻛﺍﺮﺘﻠﻟ ﻰﺼﻗﻷﺍ ﺎﻤﻫﺣ ﻦﻣ ﻞﻗﺃ\nﻢﻴﻘﻠﺘﻟﺍ ﺓﺩﺎﻋﺇ ﺪﻌﺑ 40- ﻦﻣ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10611",
+      "content": "ﺖﻧﺎﻛ ﺍﺫﺇ ﺓﺮﻴﺧﺬﻟﺍ ﺩﺎﻔﻧ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺔﺣﺎﺘ ﻢﻴﻘﻠﺘﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10713",
+      "content": "ﺩﺪﻋ ﻦﻣ 15 ﻦﻣ ﻞﻗﺃ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻁﺮﻔﻟﺍ ﻦﺤﺸﻟﺍ ﺰﻴﻬﺠﺗ ﻥﺎﻜﻣﻹﺎﺑ ﻥﺎﻛ ﺍﺫﺇ ﻦﺤﺸﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10813",
+      "content": "ﺩﻮﺟﻭ ﺪﻨﻋ ﺕﻻﺪﺒﻟﺍ ﺮﻴﻴﻐﺘﻟ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺭﻮﺑﺎﻄﻟﺍ ﻲﻓ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﻗﻷﺍ ﻰﻠﻋ ﻦﻴﺘﺨﺴﻧ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10816",
+      "content": "ﺱﺎﻴﻘﻟﺍ ﺔﻓﺮ ﻰﻟﺇ ﻝﻮﺧﺪﻠﻟ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺀﺎﻨﺛﺃ ﺝﻼﻌﻠﻟ ﻭﺃ ،ﻞﻗﺃ ﻭﺃ ﺔﺼﻟﺍ ﻦﻣ %10 ﺪﻨﻋ\nﻥﻭﺩ ﺔﺼﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ ﺱﺎﻴﻘﻟﺍ ﺔﻓﺮ ﻲﻓ ﺀﺎﻘﺒﻟﺍ\nﻰﺼﻗﻷﺍ ﺤﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10902",
+      "content": "ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺎﻀﻟﺍ ﻡﻮﺠﻬﻟﺍ ﺢﻴﺘ +5 ﻥﺍﺰﻻﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺔﺑﺎﺤﺴﻟﺍ ﻞﺼﻧ ﺔﺒﻠﺴﻟﺍ ﺓﺭﺪﻟﺍ ﻦﻣ ﺯﻌﻤﻟﺍ\nﺔﻤﺗﺎﻘﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10909",
+      "content": "ﺖﻗﻮﻟﺍ ﻞﻴﻌﻔﺗ ﻦﻜﻤ ﺎﻣﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺭﺎﻌﺘﺴﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10913",
+      "content": "ﺫﻮﺤﺸﻣ ﻦﻣ 3 ﻦﻣ ﻞﻗﺃ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻊﻓﺩ ﺪﻌﺑ 40- ﻦﻣ ﻰﻠﻋﺃ ﻞﻘﻌﻟﺍ ﻥﺎﻛ ﺍﺫﺇ ﻉﻮﻣﻟﺎﺑ\nﻞﻘﻌﻟﺍ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10915",
+      "content": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻦﻣ ﻉﺍﻮﻧﺃ +3 ﻢﺟﺎﻬﻟﺍ ﺪﻌﻟﺍ ﻯﺪﻟ ﻥﺎﻛﻭ ﻞﺄﺘﻟﺍ\nﺪﻘﻨﻟﺍ ﻞﻴﻌﻔﺗ ﺔﺣﺎﺗﻹ ،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10916",
+      "content": "ﺔﻘﻠﻃ ﻦﻣ 5 ﻦﻣ ﻞﻗﺃ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺎﻬﺑﺎﺴﺘﻛﺍ ﻦﻜﻣﺃ ﺍﺫﺇ ﻉﺭﺎﺴﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11113",
+      "content": "ﺖﻗﻮﻟﺍ ﻞﻴﻌﻔﺗ ﻦﻜﻤ ﺎﻣﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺭﺎﻌﺘﺴﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11213",
+      "content": "ﻦﻣ %40 ﺪﻨﻋ ﺪﻋ ﻥﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻲﻓﺎﺿﻹﺍ ﻲﺳﺮﻴﻣ ﻡﻮﺠﻫ ﺰﻴﻬﺠﺗ ﻦﻜﻣﺃﻭ ﻞﻗﺃ ﻭﺃ ﺔﺼﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10111",
+      "content": "ﺪﻨﻋ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺕﺎﺠﻟﺍ ﺀﺍﻮﻏﺇ ﻦﻣ 3 ﻦﻣ ﻞﻗﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10113",
+      "content": "ﻡﻮﺠﻫ ﺬﻴﻔﻨﺘﻟ ﺪﻋ ﺩﻮﺟﻭ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻦﻣ 2 ﻦﻣ ﻞﻗﺃ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛﻭ ﻪﻴﻠﻋ ﺎﻀ\nﺔﻗﻤ ﺓﺮﻛﺍﺫ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10114",
+      "content": "ﻢﻟ ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻦﻜﻳ ﻢﻟﻭ [ﻭﻭ] ﺀﺎﺨﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻪﺒﺴﺘﻜﺗ ﻥﺃ ﺍﺮﻘﻣ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10207",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n6 ﻦﻣ ﻞﻗﺃ ﻑﺎﺠﺗﺭﻻﺍ ﺩﺪﻋ ﻥﺎﻛ ﺍﺫﺇ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10210",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n5 ﻦﻣ ﻞﻗﺃ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻥﺎﻛ ﺍﺫﺇ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10211",
+      "content": "ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺎﻬﺴﻔﻧ ﻰﻠﻋ ﻕﺮﺤﻟﺍ ﻦﻣ +10 ﻊﻣ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10212",
+      "content": "ﺎﻀ ﻡﻮﺠﻬﻟ ﻑﺪﻫ ﺩﻮﺟﻭ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n[ﻭﺎﻣ] ﺀﺎﺨﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟﻭ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10312",
+      "content": "ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺔﻫﺍﺮﻜﻟﺍ/ﻟﺍ ﺩﺪﻋ ﻦﻣ 4 ﻦﻣ ﻞﻗﺃ ﻊﻣ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10313",
+      "content": "ﺎﻀ ﻡﻮﺠﻬﻟ ﻑﺪﻫ ﺩﻮﺟﻭ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n[發角] ﻥﻭﺮﻟﺍ ﻤﻧ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟﻭ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10411",
+      "content": "ﺎﻀ ﻡﻮﺠﻬﻟ ﻑﺪﻫ ﺩﻮﺟﻭ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n[ﻭﺎﻣ] ﺀﺎﺨﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟﻭ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10413",
+      "content": "ﻢﻟ ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻲﻣﺎﺤﻟﺍ ﺔﻌﺿﻭ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10503",
+      "content": "ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n5 ﻦﻣ ﻞﻗﺃ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻥﺎﻛ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10506",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n5 ﻦﻣ ﻞﻗﺃ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻥﺎﻛ ﺍﺫﺇ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10612",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n10 ﻦﻣ ﻞﻗﺃ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻥﺎﻛ ﺍﺫﺇ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10709",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n5 ﻦﻣ ﻞﻗﺃ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻥﺎﻛ ﺍﺫﺇ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10714",
+      "content": "ﺎﻀ ﻡﻮﺠﻬﻟ ﻑﺪﻫ ﺩﻮﺟﻭ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n[血炎] ﻡﺪﻟﺍ ﺐﻬﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟﻭ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10810",
+      "content": "ﻢﻟ ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺔﻋﺎﻓﺩ ﺔﻌﺿﻭ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10905",
+      "content": "ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n5 ﻦﻣ ﻞﻗﺃ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻥﺎﻛ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10912",
+      "content": "ﻢﻟ ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺍﺮﻘﻣ ﻦﻜﻳ ﻢﻟﻭ ﻰﻌﻓﻷﺍ ﻉﺍﺭﺫ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺎﻬﺒﺴﺘﻜﺗ ﻥﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10914",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n5 ﻦﻣ ﻞﻗﺃ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻥﺎﻛ ﺍﺫﺇ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11010",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n3 ﻦﻣ ﻞﻗﺃ ﻑﺎﺠﺗﺭﻻﺍ ﺩﺪﻋ ﻥﺎﻛ ﺍﺫﺇ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11014",
+      "content": "ﺎﻀ ﻡﻮﺠﻬﻟ ﻑﺪﻫ ﺩﻮﺟﻭ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n[血炎] ﻡﺪﻟﺍ ﺐﻬﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟﻭ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11015",
+      "content": "ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n،ﻥﺍﺰﻻﺍ ﻦﻣ +25 ﺪﻨﻋﻭ .25 ﻦﻣ ﻞﻗﺃ ﻥﺍﺰﻻﺍ ﻥﺎﻛ\nﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11110",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n15 ﻦﻣ ﻞﻗﺃ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻥﺎﻛ ﺍﺫﺇ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11112",
+      "content": "ﺎﻀ ﻡﻮﺠﻬﻟ ﻑﺪﻫ ﺩﻮﺟﻭ ﺪﻨﻋ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n[ﻭﺎﻣ] ﺀﺎﺨﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟﻭ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11211",
+      "content": "ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n50 ﻦﻣ ﻞﻗﺃ 12 ﺔﻘﻄﻨﻤﻟﺍ ﺩﻮﻗﻭ ﻥﺎﻛ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11212",
+      "content": "ﻢﻟ ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺍﺮﻘﻣ ﻦﻜﻳ ﻢﻟﻭ ﻰﻌﻓﻷﺍ ﻉﺍﺭﺫ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺎﻬﺒﺴﺘﻜﺗ ﻥﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11215",
+      "content": "ﻢﻟ ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺪﻬﺠﻟﺍ ﻲﻟﺎﻋ ﻲﺟﺭﺎﺧ ﻞﻜﻴﻫ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10105",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﺮﺜﻛﺃ ﻭﺃ ﻦﻴﺘﺨﺴﻧ ﻯﻮﺳ ﺭﻮﺑﺎﻄﻟﺍ ﻲﻓ ﺒﺘﻳ ﻢﻟ ﺍﺫﺇ\n1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11105",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﺮﺜﻛﺃ ﻭﺃ ﻦﻴﺘﺨﺴﻧ ﻯﻮﺳ ﺭﻮﺑﺎﻄﻟﺍ ﻲﻓ ﺒﺘﻳ ﻢﻟ ﺍﺫﺇ\n1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10108",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻥﺎﻛﻭ ﺭﻮﺑﺎﻄﻟﺍ ﻲﻓ 3 ﺓﺭﺎﻬﻣ ﻙﺎﻨﻫ ﻦﻜﺗ ﻢﻟ ﺍﺫﺇ\nﺓﺮﻴﺼﺒﻟﺍ ﻰﻠﻋ ﻅﺎﻔﺤﻠﻟ ﺺﺨﺘﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻥﺎﻜﻣﺈﺑ\nﺎﻬﺑﺎﺴﺘﻛﺍ ﻭﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10608",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻥﺎﻛﻭ ﺭﻮﺑﺎﻄﻟﺍ ﻲﻓ 3 ﺓﺭﺎﻬﻣ ﻙﺎﻨﻫ ﻦﻜﺗ ﻢﻟ ﺍﺫﺇ\nﺓﺮﻴﺼﺒﻟﺍ ﻰﻠﻋ ﻅﺎﻔﺤﻠﻟ ﺺﺨﺘﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻥﺎﻜﻣﺈﺑ\nﺎﻬﺑﺎﺴﺘﻛﺍ ﻭﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10510",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﺓﺮﻴﺼﺒﻟﺍ ﻰﻠﻋ ﻅﺎﻔﺤﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻥﺎﻜﻣﺈﺑ ﻥﺎﻛ ﺍﺫﺇ\nﺭﻮﺑﺎﻄﻟﺍ ﻲﻓ 3 ﺓﺭﺎﻬﻤﻟﺍ ﻙﻼﻬﺘﺳﺍ ﻥﻭﺩ ﺎﻬﺑﺎﺴﺘﻛﺍ ﻭﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10907",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﺓﺮﻴﺼﺒﻟﺍ ﻰﻠﻋ ﻅﺎﻔﺤﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻥﺎﻜﻣﺈﺑ ﻥﺎﻛ ﺍﺫﺇ\nﺭﻮﺑﺎﻄﻟﺍ ﻲﻓ 3 ﺓﺭﺎﻬﻤﻟﺍ ﻙﻼﻬﺘﺳﺍ ﻥﻭﺩ ﺎﻬﺑﺎﺴﺘﻛﺍ ﻭﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10116",
+      "content": "ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺪﻌﺑ +%60 ﺔﺼﻟﺍ ﺖﻧﺎﻛﻭ 7 ﻦﻣ ﻞﻗﺃ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻥﺎﻛ\nﺎﻳﺃ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍﻭ .ﺔﺼﻟﺍ ﺔﻔﻠﻜﺗ ﻊﻓﺩ\nﺔﺼﻟﺍ ﺖﻧﺎﻛﻭ 15 ﻦﻣ ﻰﻠﻋﺃ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻥﺎﻛ ﺍﺫﺇ\n%85 ﻥﻭﺩ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10310",
+      "content": "ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻦﻣ ﻞﻗﺃﻭ ﻡﺪﻟﺍ ﺔﻤﻴﻟﻭ ﻦﻣ +10 ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ\n+%60 ﺔﺻﻭ ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻦﻣ 10"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10414",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n10 ﻦﻣ ﻞﻗﺃ ﺎﻬﻳﺪﻟﻭ +%80 ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺔﺷﺎﺸﻬﻟﺍ ﻞﻤﺤﺗ ﻻﻭ ﺕﻼﺘﺒﻟﺍ ﻦﻣ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10513",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻡﺪﻟﺍ ﻉﺭﺩ ﻦﻣ 3 ﻦﻣ ﻞﻗﺃ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﺔﺼﻟﺍ ﻦﻣ +%60 ﺪﻨﻋ ﻑﺪﻬﺘﺴﻟﺍ ﻒﻴﻠﺤﻟﺍ ﻥﺎﻛﻭ ﺐﻠﺼﻟﺍ\nﻒﻳﺰﻨﻟﺍ ﺔﻔﻠﻜﺗ ﻊﻓﺩ ﺪﻌﺑ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10605",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻞﻗﺃ ﺎﻬﻳﺪﻟﻭ ﻞﻗﺃ ﻭﺃ %50 ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nK ﺔﻛﺮﺷ ﺔﻟﻮﺒﻣﺃ ﻦﻣ 2 ﻦﻣ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10702",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﺻ ﺖﻧﺎﻛﻭ +3 ﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻥﺎﻛ ﺍﺫﺇ\nﺔﺼﻟﺍ ﻦﻣ 5 ﻙﻼﻬﺘﺳﺍ ﺪﻌﺑ +60%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10705",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n~ 20- ﻦﻴﺑ ﻞﻘﻌﻟﺍﻭ ،ﻰﻠﻋﺃ ﻭﺃ %60 ﺔﺼﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ\n5 ﻦﻣ ﻞﻗﺃ ﺲﻔﻨﻟﺍ ﻰﻠﻋ ﻕﺮﻐﻟﺍﻭ ،0"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11005",
+      "content": "ﻞﻗﺃ ﻭﺃ 30- ﻞﻘﻌﻟﺍ ﻥﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11006",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﺮﻓﻮﺘﺗﻭ ﺓﺬﻳﻮﻌﺘﻟﺍ ﻦﻣ 4 ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﺎﻬﻠﻘﻨﻟ 3 ﺓﺭﺎﻬﻣ ﻚﻟﺫ ﺪﻌﺑ ﺎﻬﻟ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11016",
+      "content": "ﻢﻟ ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n،ﺢﺒﻜ ﻻ ﻱﺬﻟﺍ ﺝﺎﻴﻬﻟﺍ ﺔﻟﺎﺣ ﻲﻓ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻦﻜﺗ\n+%60 ﺎﻬﺘﺻ ﺖﻧﺎﻛﻭ ،15 ﻦﻣ ﻞﻗﺃ ﺾﺒﻨﻟﺍ ﺩﺪﻋ ﻥﺎﻛﻭ\nﺔﺼﻟﺍ ﺔﻔﻠﻜﺗ ﻊﻓﺩ ﺪﻌﺑ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11107",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻞﻘﻌﻟﺍ ﻥﺎﻛﻭ 6 ﻦﻣ ﻞﻗﺃ ﺔﺮﺤﺴﻟﺍ ﺔﺻﺎﺻﺮﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ\nﻞﻘﻌﻟﺍ ﺔﻔﻠﻜﺗ ﻊﻓﺩ ﺪﻌﺑ +20- ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11210",
+      "content": "%40 ﻥﻭﺩ ﺔﺼﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻻﺇﻭ .ﻡﺪﻟﺍ ﺔﻤﻴﻟﻭ ﺮﻓﻮﺘﺗﻭ\n3 ﻦﻣ ﻞﻗﺃ ﻞﻴﻠﻋ ﻠﻗ ﻥﺎﻛ ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ\nﻊﻓﺩ ﺪﻌﺑ +%60 ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﺻ ﺖﻧﺎﻛﻭ\nﻒﻳﺰﻨﻟﺍ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11214",
+      "content": "ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﺻ ﺖﻧﺎﻛﻭ 8 ﻦﻣ ﻞﻗﺃ ﺡﺎﺒﺼﻤﻟﺍ ﻥﺎﻛ\nﺔﺼﻟﺍ ﺔﻔﻠﻜﺗ ﻊﻓﺩ ﺪﻌﺑ +60%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10215",
+      "content": "- ﺓﺭﺤﺘﻤﻟﺍ ﺕﺍﺬﻟﺍ ﺀﺎﻨﺛﺃ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻻﻭ ﻞﻗﺃ ﻭﺃ %70 ﻒﻴﻠﺣ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ ﻖﺪﺘﻟﺍ ﺔﻟﺎﺣ\nﺪﻋﺎﺴ ﻉﺎﻓﺩ ﺪﺟﻮﻳ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10614",
+      "content": "ﻭﺃ %70 ﻒﻴﻠﺣ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺪﻋﺎﺴ ﻉﺎﻓﺩ ﺪﺟﻮﻳ ﻻﻭ ﻞﻗﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10615",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﺪﻋ ﻱﺃ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟﻭ ﻥﺍﺰﻻﺍ ﻦﻣ 5 ﻦﻣ ﻞﻗﺃ ﺪﻨﻋ\n[ﻮﻟ ﻎﻧﻮﻫ] ﻖﻮ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10711",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﺎﺎﺘﻣ ﻮﻟ ﻎﻧﻮﻫ ﺔﻳﺎﻬﻨﻟﺍ ﺔﻄﻘ ﺐﺘﻜﻣ ﻥﺎﻛ ﺍﺫﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟﻭ ﺓﺪﻋﺎﺴﻠﻟ\n【ﺹﺎﻘﻟﺍ】ﺰﻴﻛﺮﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10808",
+      "content": "ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻭﺃ 35 ﻦﻳﺭﻭﺎﺠﻟﺍ ﻦﻴﻔﻴﻠﺤﻟﺍ ﻦﻣ ﻱﺃ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻞﻘﻌﻟﺍ ﻦﻣ ﻞﻗﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10811",
+      "content": "ﻦﻣ ﻦﻴﻔﻴﻠﺣ ﻉﺮﺳﺃ ﺪﺣﺃ ﻥﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺩ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻪﻳﺪﻟ ﺲﻴﻟﻭ ﻞﻗﺃ ﻭﺃ %70 ﺔﺼﺑ ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ\nﻉﺎﻓﺪﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10815",
+      "content": "ﻭﺃ %70 ﻒﻴﻠﺣ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺪﻋﺎﺴ ﻉﺎﻓﺩ ﺪﺟﻮﻳ ﻻﻭ ﻞﻗﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10911",
+      "content": "ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻒﻳﺰﻨﻟﺍ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 3 ﺮﺧﺁ ﻒﻴﻠﺣ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺩ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10917",
+      "content": "ﺪﺣﺃ ﻭﺃ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻧﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺩ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻭﺃ %70 ﺔﺼﺑ ﺔﺻ ﻲﺒﺴﻧ ﻰﻧﺩﺃ ﻲﺣﺎﺻ ﻦﻴﻔﻴﻠﺤﻟﺍ\nﻉﺭﺩ ﻼﺑﻭ ﻞﻗﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10410",
+      "content": "ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻭﺃ ﺀﺍﺮﻤﺤﻟﺍ ﻥﻮﻴﻌﻟﺍ ﻦﻣ ﻪﺒﺴﻜﺘﺳ ﺎﻣ ﻥﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺩ\n،ﺎﻀﻟﺍ ﺎﻬﻣﻮﺠﻫ ﻪﺤﻨﻤﻴﺳ ﺎﻣ ﻚﻟﺫ ﻲﻓ ﺎﻤﺑ ،ﻡﺪﻨﻟﺍ\n7 ﻦﻣ ﻞﻗﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11116",
+      "content": "ﻭﺃ %70 ﻒﻴﻠﺣ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺪﻋﺎﺴ ﻉﺎﻓﺩ ﺪﺟﻮﻳ ﻻﻭ ﻞﻗﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10316",
+      "content": "4 ﻢﺟﺎﻬﻟﺍ ﺪﻌﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺩ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺮﻴﻠﻜﻨﺳ - ﺝﺪﻳﻭ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11017",
+      "content": "4 ﻢﺟﺎﻬﻟﺍ ﺪﻌﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺩ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ - ﺝﺪﻳﻭ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10617",
+      "content": "،ﺀﺎﻐﺻﻹﺍ ﺖﻗﻭ ﻥﺎﺣ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻻﺇﻭ .ﻡﻮﺠﻬﺑ ﺎﻬﻓﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ ﻉﺎﻓﺩ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺎﻓ\nﺀﺎﻔﻠﻟﺍ ﺪﺣﺃ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺩ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺎﻓ\nﺪﻋﺎﺴ ﻉﺎﻓﺩ ﺪﺟﻮﻳ ﻻﻭ ﻞﻗﺃ ﻭﺃ 70%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10717",
+      "content": "ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ،ﻡﻮﺠﻬﺑ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﺮﺜﻛﺃ ﻭﺃ %50 ﺎﻬﺘﺻ ﺖﻧﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺩ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10117",
+      "content": "ﻢﺟﺎﻬﻟﺍ ﺪﻌﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ ﻉﺎﻓﺩ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n\"ﻉﺎﻓﺪﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻑﺍﺪﻬﺘﺳﺍ ﺮﻈﺤ :ﺓﺪﻋﺎﻘﻟﺍ\""
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11217",
+      "content": "ﻒﻴﻠﺣ ﻱﺃ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ ﻉﺎﻓﺩ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﻂﻴﺨﻟﺍ ﻁﺎﺑﺭ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10516",
+      "content": "ﻢﻟ ﺍﺫﺇ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻦﻣ ﺪﺑ ﻉﺎﻓﺪﻟﺍ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\nﺍﺮﻘﻣ ﻦﻜﻳ ﻢﻟﻭ ﻰﻌﻓﻷﺍ ﻉﺍﺭﺫ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺎﻬﺒﺴﺘﻜﺗ ﻥﺃ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10817",
+      "content": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ ﻉﺎﻓﺩ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ\n1 ﺓﺭﺎﻬﻤﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻚﺷﻭ ﻰﻠﻋ ﺖﻧﺎﻛﻭ ﻥﺎﻌﻤﻠﻟﺍ ﻂﻴﺳﻭ\nﻊﻳﺮﺴﺗ ﻦﻣ +12 ﺎﻬﻳﺪﻟ ﻥﺎﻛ ﺍﺫﺇ ﻭﺃ ؛2 ﺓﺭﺎﻬﻤﻟﺍ ﻭﺃ\nﻡﻮﺠﻬﻠﻟ ﺎﻬﺿﺮﻌﺗ ﺪﻨﻋ ﺯﺮﻐﻟﺍ ﺩﺪﻋ ﻢﻈﻨﻣ"
+    },
+    {
+      "id": "limtochess_defense_identity_retreat_support",
+      "content": "ﻞﻴﻋﺎﻤﺳﺇ ﻢﻋﺩ ﺮﻴﺛﺄﺗ ﺮﺒﻋ ﺏﺎﺤﺴﻧﻻﺍ ﺮﻓﻮﺘﻳ ﺎﻣﺪﻨﻋ"
+    },
+    {
+      "id": "limtochess_defense_identity_fallback",
+      "content": "ﺔﻮﻟﺎﺑ ﺔﺎﺨﻟﺍ ﻁﻭﺮﺸﻟﺍ ﻖﺤﺗ ﺪﻨﻋ"
+    },
+    {
+      "id": "limtochess_event_choice_tag_gain",
+      "content": "ﺫﺍﻮﺤﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_event_choice_tag_cost",
+      "content": "ﺔﺒﻗﺎﻌﻟﺍ"
+    },
+    {
+      "id": "limtochess_buildpower_band_low",
+      "content": "ﺮﺧ"
+    },
+    {
+      "id": "limtochess_buildpower_band_fit",
+      "content": "ﻝﺩﺎﻋ"
+    },
+    {
+      "id": "limtochess_buildpower_band_high",
+      "content": "ﻞﻬﺳ"
+    },
+    {
+      "id": "limtochess_buildpower_penalty_hint",
+      "content": "ﺔﺑﻮﻘﻟﺍ ﻞﻴﺻﺎﻔﺗ ﺽﺮﻋ"
+    },
+    {
+      "id": "limtochess_buildpower_range",
+      "content": "{0}~{1}"
+    },
+    {
+      "id": "limtochess_packselect_cap_title",
+      "content": "ﺊﻠﺘﻤ ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "limtochess_packselect_cap_desc",
+      "content": "ﺪﻴﻨﺠﺘﻠﻟ ﻖﻳﺮﻔﻟﺍ ﻦﻣ ﺓﺪﺣﺍﻭ ﺔﻮ ﺔﻟﺍﺯﺇ ﺐﺠﻳ"
+    },
+    {
+      "id": "limtochess_egoreplace_sync_label",
+      "content": "ﻁﻮﻴﺨﻟﺍ ﻝﺰﻏ"
+    },
+    {
+      "id": "limtochess_report_to_formation_retry",
+      "content": "ﺔﻟﻭﺎﺤﻟﺍ ﺓﺩﺎﻋﺇﻭ ﻖﻳﺮﻔﻟﺍ ﺮﻴﻴﻐﺗ"
+    },
+    {
+      "id": "limtochess_rest_generic_short",
+      "content": ".ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺔﻣﺎﻌﻟﺍ ﺔﻮﻟﺍ ﺕﺎﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_lobby_run_level",
+      "content": "<nobr>{0} ﺔﻮﻟﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_boss_reward",
+      "content": "ﻢﻴﻋﺰﻟﺍ ﺔﻤﻳﺰﻫ ﺓﺄﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_packselect_slot_reroll_identity",
+      "content": "ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_packselect_slot_reroll_ego",
+      "content": "ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_packselect_slot_reroll_used",
+      "content": "ﻂﻠﺨﻟﺍ ﺪﻴﻋ"
+    },
+    {
+      "id": "limtochess_packselect_sync_keep",
+      "content": "<nobr>{0} ﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ ﻰﻠﻋ ﺀﺎﻘﺑﻹﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_roominfo_list_event_skip_head",
+      "content": "ﺭﺎﻴﺘﺧﻻﺍ ﻡﺪﻋ ﻝﺎﺣ ﻲﻓ"
+    },
+    {
+      "id": "limtochess_packselect_title_event_reward",
+      "content": "ﺙﺪﺤﻟﺍ ﺓﺄﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_ink_start_reroll_caption",
+      "content": "ﺔﻴﺒﺘﻟﺍ ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ ﺕﺍﻣ"
+    },
+    {
+      "id": "limtochess_packselect_title_normal_reward",
+      "content": "ﺔﺩﺎﻌﻟﺍ ﺔﻬﺟﺍﻮﻟﺍ ﺀﺎﻬﻧﺇ ﺓﺄﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_packselect_title_elite_reward",
+      "content": "ﺔﺒﺨﻟﺍ ﺔﻬﺟﺍﻮ ﺀﺎﻬﻧﺇ ﺓﺄﻓﺎﻜ"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole_broken",
+      "content": "ﻝﻮﺒﻴﻠﻴﺘﻟﺍ ﺮﻴﻣﺪﺗ ﺗ"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole_failed",
+      "content": "ﻝﻮﺒﻴﻠﻴﺘﻟﺍ ﺮﻴﻣﺪﺗ ﻞﺸﻓ"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole_imminent",
+      "content": "ﺔﻜﻴﺷﻭ ﺀﺍﺮﻤﺤﻟﺍ ﻖﻋﺍﻮﺼﻟﺍ"
+    },
+    {
+      "id": "limtochess_report_axis_round",
+      "content": "T{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_replace_identity",
+      "content": "ﺔﻮﻟﺍ ﻝﺍﺪﺒﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_packselect_toggle_replace_ego",
+      "content": "E.G.O ﻝﺍﺪﺒﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource_help",
+      "content": "ﻛ ﺔﻳﺍﺪﺑ ﻲﻓ .ﻙﺭﺎﻌﻤﻟﺍ ﻦﻴﺑ E.G.O ﺩﺭﺍﻮﻣ ﻞﻘﺘﻨﺗ ﻻ\nﻚﻘﻳﺮﻓ ﺐﺴﺤﺑ E.G.O ﺩﺭﺍﻮﻣ ﻰﻠﻋ ﻞﺼﺤﺗ ،ﺔﻛﺮﻌﻣ\n.ﻲﻟﺎﺤﻟﺍ\n\nﻚﻟﺫ ﺕﺍﺭﺎﻬﻣ ﺩﺪﻋ ﻲﻟﺎﻤﺟﺇ ﻒﺼﻧ ﻰﻠﻋ ﻞﺼﺤﺗ ،ﻖﻓﺍﻮﺗ ﻜﻟ\nﺎﻬﻴﻓ ﺎﻤﺑ ،ﻚﺘﻠﻴﻜﺸﺗ ﻲﻓ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﻯﺪﻟ ﻖﻓﺍﻮﺘﻟﺍ\n.(ﻞﻔﺳﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ) ﺔﻃﺎﻴﺘﺣﻻﺍ ﺕﺎﻮﻟﺍ\n3 ـﺑ ﺐﺴﺤ 3 ﺓﺭﺎﻬﻤﻟﺍﻭ 2 ﺓﺭﺎﻬﻤﻟﺍﻭ 1 ﺓﺭﺎﻬﻤﻟﺍ ·\n.ﻲﻟﺍﻮﺘﻟﺍ ﻰﻠﻋ 1ﻭ 2ﻭ\n.ﻉﺎﻓﺪﻟﺍ ﺕﺍﺭﺎﻬﻣ ﺐﺴﺤ ﻻ ·"
+    },
+    {
+      "id": "limtochess_pass_weekly_max_limit",
+      "content": "ﻲﻋﻮﺒﺳﻷﺍ ﺓﺮﻛﺬﺘﻟﺍ ﺓﺮﺒﺧ ﺣ"
+    },
+    {
+      "id": "limtochess_beta_desc_at_all",
+      "content": "ﺐﻌﻠﻟﺍ ﺔﻤﻈﻧﺃ ﺮﻐﺘﺗ ﺪﻗ—ﺎﺘﻴﺑ ﺔﻠﺣﺮﻣ ﻲﻓ ※\nﻝﻼﺧ ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﻊﺿﻭ ﻲﻓ ﺕﺎﻴﺋﺮﻤﻟﺍﻭ\n.ﺎﺘﻴﺑ ﺓﺮﺘﻓ"
+    },
+    {
+      "id": "limtochess_buildpower_line_change",
+      "content": "<nobr>({2}) {1} ← {0} ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ</nobr>"
+    },
+    {
+      "id": "limtochess_buildpower_line_range",
+      "content": "<nobr>{2} ~ {1} ← {0} ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ</nobr>"
+    },
+    {
+      "id": "limtochess_buildpower_roster_drop",
+      "content": "<nobr>{0} :ﺔﻟﺍﺯﻹﺍ ﺪﻨﻋ ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ</nobr>"
+    },
+    {
+      "id": "limtochess_buildpower_roster_result_pending",
+      "content": "ﺔﻟﺍﺯﻹﺍ ﺪﻌﺑ ؟ ← ﺪﻴﻨﺠﺘﻟﺍ ﺪﻌﺑ {0} :ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ"
+    },
+    {
+      "id": "limtochess_buildpower_roster_result",
+      "content": "ﺪﻌﺑ {1} ← ﺪﻴﻨﺠﺘﻟﺍ ﺪﻌﺑ {0} :ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ\n({2}) ﺔﻟﺍﺯﻹﺍ"
+    },
+    {
+      "id": "limtochess_buildpower_roster_now",
+      "content": "<nobr>{0} :ﻲﻟﺎﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_event_effect_final_boss_weakness",
+      "content": "<nobr>{1} {0} ← ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_event_boss_hidden_name",
+      "content": "???"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_jun",
+      "content": "[ﺀﺎﻳﺮﺒﻛ · ﺔﻫﺍﺮﺷ · ﻊﻄﻗ :ﻪﺑ ﻰﺻﻮﻤﻟﺍ]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_ricardo",
+      "content": "[ﺪﺴﺣ · ﻞﺴﻛ · ﻖﺤﺳ :ﻪﺑ ﻰﺻﻮﻤﻟﺍ]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_cleaners",
+      "content": "[ﺀﺎﻳﺮﺒﻛ · ﺓﻮﻬﺷ · ﻦﻌﻃ :ﻪﺑ ﻰﺻﻮﻤﻟﺍ]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_alley",
+      "content": "[ﺀﺎﻳﺮﺒﻛ · ﻞﺴﻛ · ﻖﺤﺳ :ﻪﺑ ﻰﺻﻮﻤﻟﺍ]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_blackcloud",
+      "content": "[ﺀﺎﻳﺮﺒﻛ · ﻊﻄﻗ :ﻪﺑ ﻰﺻﻮﻤﻟﺍ]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_leruse",
+      "content": "[ﺔﻫﺍﺮﺷ · ﻊﻄﻗ :ﻪﺑ ﻰﺻﻮﻤﻟﺍ]"
+    },
+    {
+      "id": "limtochess_egoaim_part_hold",
+      "content": "ﺀﺍﺰﺟﻷﺍ ﺭﺎﻴﺘﺧﺍ ﺢﺘﻔﻟ ﺮﺆﻟﺍ ﺭﻣ"
+    },
+    {
+      "id": "limtochess_egoaim_part_picking",
+      "content": "ﺀﺰﺠﻟﺍ ﺭﺎﻴﺘﺧﺍ ﺎﺟ"
+    },
+    {
+      "id": "limtochess_egoaim_part_closing",
+      "content": "ﺀﺍﺰﺟﻷﺍ ﺭﺎﻴﺘﺧﺍ ﻦﻣ ﺝﻭﺮﺨﻟﺍ ﺎﺟ"
+    },
+    {
+      "id": "limtochess_egoaim_part_cancel",
+      "content": "ﻕﻼﻏﺇ"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "content": "ﻝﺎﻤﻛﻹﺍ ﺕﺍﻣ"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "content": "ﺀﺎﻤﻋﻟﺍ"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "content": "ﺔﻠﻴﻜﺸﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "content": "ﻚﺳﺎﻤﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "content": "ﺔﻏﺎﻴﺼﻟﺍ"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "content": "ﻖﺋﺍﻮﻌﻟﺍ"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BATTLE",
+      "content": "ﺔﻟﺎﺘﻗ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001001",
+      "content": "1 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001002",
+      "content": "2 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001003",
+      "content": "ﺓﻣ {0} ﺩﺪﻋ 3 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\n(ﻲﻤﻛﺍﺮﺗ)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001005",
+      "content": "ﺓﻣ {0} ﺩﺪﻋ 4 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\n(ﻲﻤﻛﺍﺮﺗ)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001008",
+      "content": "ﺓﻣ {0} ﺩﺪﻋ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\n(ﻲﻤﻛﺍﺮﺗ)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001012",
+      "content": "(ﻲﻤﻛﺍﺮﺗ) ﺓﻣ {0} ﺔﺒﺨﻟﺍ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001013",
+      "content": "(ﻲﻤﻛﺍﺮﺗ) ﺓﻣ {0} ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002001",
+      "content": "ﺍﻴﺧﺃ ﺎﻴﻋﺯ ﻥﻮﺠﺑ ﻂﺨﻟﺍ ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002002",
+      "content": "ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ ﺮﻬﻈﻳ ﻱﺬﻟﺍ ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ ﻡﺰﻫﺍ\nﻲﻓ \".ﺏﺍﺬﺟ ﺎﻬﻋﺎﻘﻳﺇ .ﺎﻣ ﻥﺎﻜﻣ ﻦﻣ ﺏﺎﺴﻨﺗ ﻰﻘﻴﺳﻮﻣ\"\nﺭﺎﻴﺘﺧﺍ ﺙﺪﺣ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002003",
+      "content": "ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ ﺮﻬﻈﻳ ﻱﺬﻟﺍ ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ ﻡﺰﻫﺍ\nﻲﻤﻗﺮﻟﺍ ﻱﺯﺎﻬﺟ ﺝﺮﺧ ﻥﺃ ﻞﻀﻓﻷﺍ .ﻲﺑ ﻂﻴﺤ ﻡﻼﻈﻟﺍ\"\nﺭﺎﻴﺘﺧﺍ ﺙﺪﺣ ﻲﻓ \".ﺖﻗﻮﻟﺍ ﻦﻣ ﻖﻘﺤﺗﺃﻭ PDA"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002004",
+      "content": "ﺕﻮﺻ\" ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ ﺮﻬﻈﻳ ﻱﺬﻟﺍ ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ ﻡﺰﻫﺍ\nﺭﺎﻴﺘﺧﺍ ﺙﺪﺣ ﻲﻓ \"...ﺢﺒﻨﻳ ﺎﻣ ﺀﻲﺷ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002005",
+      "content": "\" ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ ﺮﻬﻈﻳ ﻱﺬﻟﺍ ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ ﻡﺰﻫﺍ\nﺭﺎﻴﺘﺧﺍ ﺙﺪﺣ ﻲﻓ \".ﻲﺑﺎﺤﺴﻟﺍ ﻡﺎﻛﺮﻟﺍ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002006",
+      "content": "ﻊﺒﺗﺍ\" ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ ﺮﻬﻈﻳ ﻱﺬﻟﺍ ﺮﻴﺧﻷﺍ ﻢﻴﻋﺰﻟﺍ ﻡﺰﻫﺍ\nﺭﺎﻴﺘﺧﺍ ﺙﺪﺣ ﻲﻓ \".ﺪﻬﻤﻟﺍ ﺔﻤﻴﻧﺮﺗ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003001",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 8 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ ﻕﺮﺤﻟﺍ ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003002",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 8 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ ﻒﻳﺰﻨﻟﺍ ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003003",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 8 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ ﻑﺎﺠﺗﺭﻻﺍ ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003004",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 8 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ ﻕﻤﺘﻟﺍ ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003005",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 8 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ ﻕﺮﻐﻟﺍ ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003006",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 8 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ ﻥﺍﺰﻻﺍ ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003007",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 8 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ ﻦﺤﺸﻟﺍ ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003008",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 8 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﺮﺜﻛﺃ ﻭﺃ ﻊﻄﻗ ﺎﺗﺭﺎﻬﻣ ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003009",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 8 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﺮﺜﻛﺃ ﻭﺃ ﻦﻌﻃ ﺎﺗﺭﺎﻬﻣ ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003010",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 8 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﺮﺜﻛﺃ ﻭﺃ ﻖﺤﺳ ﺎﺗﺭﺎﻬﻣ ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003011",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 6 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ \"H ﺔﻛﺮﺷ\" ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003012",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 6 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ \"ﺐﻛﺎﻨﻌﻟﺍ ﺖﻴﺑ\" ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003013",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 6 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ \"ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ\" ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003014",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 6 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ \"ﻒﻳﺰﻴﺳ\" ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003015",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 4 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ \"ﺪﻧﻻﺎﺸﻧﺎﻣﻻ\" ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003016",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 4 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ \"ﻡﺎﻬﺑﻹﺍ\" ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003017",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 3 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ \"ﺔﺑﺎﺒﺴﻟﺍ\" ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003018",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 6 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ \"ﻰﻄﺳﻮﻟﺍ\" ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003019",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 4 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ \"ﺮﺼﻨﺒﻟﺍ\" ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003020",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 3 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ \"ﺮﺠﻔﻟﺍ ﺐﺘﻜﻣ\" ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003021",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 3 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ \"ﺝﺪﻳﻭ ﺐﺘﻜﻣ\" ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003022",
+      "content": "ﺕﻻﻮﺟ ﻲﻓ ﺓﻣ {0} 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻲﺋﺍﻮﺸﻋ ﻖﻳﺮﻔﺑ ﺕﺃﺪﺑ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003025",
+      "content": "ﻻ ﻱﻭﺪﻳ ﻖﻳﺮﻔﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\n3 ﺔﺋﺍﺪﺘﺑﻻﺍ ﻪﺗﺎﻮ ﻦﻣ ﻱﺃ ﺔﻔﻠﻜﺗ ﺯﻭﺎﺠﺘﺗ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003026",
+      "content": "ﻦﻣ ﻞﻗﺃ ﺔﻏﺎﻴﺻ ﺓﻘﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﺎﻬﺑ ﻰﺻﻮﻤﻟﺍ ﺔﻏﺎﻴﺼﻟﺍ ﺓﻗ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003027",
+      "content": "800 ﺔﻏﺎﻴﺻ ﺓﻘﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﺮﺜﻛﺃ ﻭﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003028",
+      "content": "1,200 ﺔﻏﺎﻴﺻ ﺓﻘﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﺮﺜﻛﺃ ﻭﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003029",
+      "content": "1,500 ﺔﻏﺎﻴﺻ ﺓﻘﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﺮﺜﻛﺃ ﻭﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004001",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 4 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ 4 ﻂﺑﺮﻟﺍ ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004002",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 6 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ 4 ﻂﺑﺮﻟﺍ ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004003",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 7 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ 4 ﻂﺑﺮﻟﺍ ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004004",
+      "content": "ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 8 ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻖﻳﺮﻔﻟﺍ ﻲﻓ 4 ﻂﺑﺮﻟﺍ ﺕﺎﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005001",
+      "content": "ﻎﻧﺎﺳ ﻲﻳ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ ﻦﻣ\nZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005002",
+      "content": "ﻦﻣ ﺖﺳﻭﺎﻓ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ\nZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005003",
+      "content": "ﻥﻭﺩ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ ﻦﻣ ﻲﺗﻮﺨﻴﻛ\nZAYIN ~ WAW ﻦﻣ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005004",
+      "content": "ﻦﻣ ﻮﺷﻮﻳﺭ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ\nZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005005",
+      "content": "ﻦﻣ ﻮﺳﺮﻴﻣ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ\nZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005006",
+      "content": "ﻮﻟ ﻎﻧﻮﻫ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ ﻦﻣ\nZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005007",
+      "content": "ﻒﻴﻠﻜﺜﻴﻫ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ ﻦﻣ\nZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005008",
+      "content": "ﻞﻴﻋﺎﻤﺳﺇ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ ﻦﻣ\nZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005009",
+      "content": "ﻥﻮﻳﺩﻭﺭ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ ﻦﻣ\nZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005010",
+      "content": "ﺮﻴﻠﻜﻨﺳ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ ﻦﻣ\nZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005011",
+      "content": "ﻦﻣ ﺲﻴﺗﻭﺃ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ\nZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005012",
+      "content": "ﺭﻮﻐﻳﺮﻏ ﺔﻮ ﺩﻮﺟﻮﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﻧﺎﺧ ﻛ ﻲﻓ E.G.O ـﺑ ﺓﺰﺠ 4 ﻂﺑﺮﻟﺍ ﻦﻣ\nZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005013",
+      "content": "ﺪﻌﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ ،ﺓﺪﺣﺍﻭ ﺔﻟﻮﺟ ﻲﻓ\nﺮﺜﻛﺃ ﻭﺃ ﺕﺍﻣ 5 ﻡﺰﺤﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005014",
+      "content": "ﺪﻌﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ ،ﺓﺪﺣﺍﻭ ﺔﻟﻮﺟ ﻲﻓ\nﺮﺜﻛﺃ ﻭﺃ ﺕﺍﻣ 10 ﻡﺰﺤﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005015",
+      "content": "ﺪﻌﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ ،ﺓﺪﺣﺍﻭ ﺔﻟﻮﺟ ﻲﻓ\nﺮﺜﻛﺃ ﻭﺃ ﺓﻣ 15 ﻡﺰﺤﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005017",
+      "content": "ﺪﻌﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ ،ﺓﺪﺣﺍﻭ ﺔﻟﻮﺟ ﻲﻓ\nﺮﺜﻛﺃ ﻭﺃ ﺕﺍﻣ 5 ﺕﺎﻮﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005018",
+      "content": "ﺪﻌﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ ،ﺓﺪﺣﺍﻭ ﺔﻟﻮﺟ ﻲﻓ\nﺮﺜﻛﺃ ﻭﺃ ﺕﺍﻣ 10 ﺕﺎﻮﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005019",
+      "content": "ﺪﻌﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ ،ﺓﺪﺣﺍﻭ ﺔﻟﻮﺟ ﻲﻓ\nﺮﺜﻛﺃ ﻭﺃ ﺓﻣ 15 ﺕﺎﻮﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005020",
+      "content": "ﻥﻭﺩ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ ،ﺓﺪﺣﺍﻭ ﺔﻟﻮﺟ ﻲﻓ\nﺓﺪﺣﺍﻭ ﺓﻣ ﻮﻟﻭ ﺕﺎﻮﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005025",
+      "content": "ﻦﻣ ﺔﻣﺩﺎﻘﻟﺍ ﺕﺎﻮﻟﺎﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﺕﺍﺪﺣﻮﻟﺍ ﺏﺎﺴﺘﺣﺍ ﻥﻭﺩ) ﻲﺋﺍﺪﺘﺑﻻﺍ ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻟﺍ\n(ﺖﻟﺪﺒﺳﺍ ﺍﺫﺇ ﺔﻬﻤﻟﺍ ﻞﻴﺤﺘﺴﺗ ؛ﺔﻃﺎﻴﺘﺣﻻﺍ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005026",
+      "content": "ﺪﻌﺻﺍ] ﺭﺎﻴﺘﺧﺍ ﺪﻌﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\n[ﺔﻴﻟﺎﺧ ﺕﻼﻓﺎﺣ ﺔﺤﻣ] ﺭﺎﻴﺘﺧﻻﺍ ﺙﺪﺣ ﻲﻓ [.ﺔﻠﻓﺎﺤﻟﺍ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006001",
+      "content": "ﻖﺋﺍﻮﻋ ﺩﻮﺟﻭ ﻊﻣ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006002",
+      "content": "5 ﻂﺨﻟﺍ ﻩﺸﺗ ﻊﻣ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006003",
+      "content": "ﻖﺋﺍﻮﻋ ﺩﻮﺟﻭ ﻊﻣ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\n5 ﻂﺨﻟﺍ ﻩﺸﺗﻭ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006004",
+      "content": "ﻥﻭﺩ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻰﺣ ﻞﻤﻛﺃ\nﺔﻟﻭﺎﺤ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007002",
+      "content": "ﻗﻷﺍ ﻰﻠﻋ ﺍﺪﻋ 30 ﻡﺰﻫﺍ ،ﺓﺪﺣﺍﻭ ﺔﻟﻮﺟ ﻲﻓ\nﺎﻬﺴﻔﻧ ﺔﻮﻟﺎﺑ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007003",
+      "content": "ﺔﻮ ﻖﺤﻠ ﺚﻴﺤﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻪﻘﺤﻟﺃ ﻱﺬﻟﺍ ﺭﺮﻀﻟﺍ ﻲﻟﺎﻤﺟﺇ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ %50 ﺓﺪﺣﺍﻭ\nﺔﻬﺟﺍﻮﻟﺍ ﻚﻠﺗ ﻲﻓ ﺀﺎﻔﻠﻟﺍ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007004",
+      "content": "ﺪﺣﺍﻭ E.G.O ﻡﺍﺪﺨﺘﺳﺎﺑ ﺮﺜﻛﺃ ﻭﺃ ﺀﺍﺪﻋﺃ 3 ﻡﺰﻫﺍ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007005",
+      "content": "E.G.O ﻡﺍﺪﺨﺘﺳﺍ ﺪﻌﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﺮﺜﻛﺃ ﻭﺃ ﺕﺍﻣ ﺲﻤﺧ"
+    },
+    {
+      "id": "limtochess_pass_level_up_popup_title",
+      "content": "ﺓﺮﻛﺬﺘﻟﺍ ﻯﻮﺘﺴ ﻊﻓﺭ"
+    },
+    {
+      "id": "limtochess_pass_level_up_popup_name",
+      "content": "ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ ﺓﺮﻛﺬﺗ"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel",
+      "content": "ﻙﺎﺒﺘﺷﻻﺍ"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_rate",
+      "content": "<nobr>%{0} ﻙﺎﺒﺘﺷﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_predicted",
+      "content": "ﻚﺒﺘﺸﻳ ﺪﻗ"
+    },
+    {
+      "id": "limtochess_egobar_hint_onesided",
+      "content": "ﺔﻬﺟﺍﻮ ﻼﺑ"
+    },
+    {
+      "id": "limtochess_egobar_hint_auto_target",
+      "content": "ﻲﺋﺎﻘﻠﺗ"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission",
+      "content": "ﺕﺍﺯﺎﺠﻧﻹﺍ"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack_item",
+      "content": "+{1} {0}"
+    },
+    {
+      "id": "limtochess_roominfo_retry_label",
+      "content": "ﺕﻻﻭﺎﺤﻟﺍ"
+    },
+    {
+      "id": "limtochess_roominfo_retry_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_grade_badge",
+      "content": "{0}-{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_joined",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﻲﻓ"
+    },
+    {
+      "id": "limtochess_ending_skip",
+      "content": "ﻲﺨﺗ"
+    },
+    {
+      "id": "limtochess_rerollrate_title",
+      "content": "ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ ﺐﺴﻧ"
+    },
+    {
+      "id": "limtochess_rerollrate_desc",
+      "content": ".E.G.Oﻭ ﺕﺎﻮﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ ﺐﺴﻧ ﻲﻠﻳ ﺎﻤﻴﻓ\nﺔﻳﺮﺸﻌﻟﺍ ﺔﻟﺰﻨﻤﻟﺍ ﻰﻟﺇ ﻞﻔﺳﻸﻟ ﺐﺴﻨﻟﺍ ﺐﻳﺮﻘﺗ ﻯﺮﺟ\n.%100 ﻮﻫ ﺐﺴﻨﻟﺍ ﻊﻴﻤﺠﻟ ﻲﻠﻌﻔﻟﺍ ﻉﻮﻤﺠﻤﻟﺍﻭ ؛ﺔﻴﻧﺎﺜﻟﺍ"
+    },
+    {
+      "id": "limtochess_rerollrate_head_rate",
+      "content": "ﺐﺴﻨﻟﺍ"
+    },
+    {
+      "id": "limtochess_map_hardship_run_notice",
+      "content": "ﺔﻟﻮﺟ ﻲﻓ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ﻖﺋﺍﻮﻌﻟﺍ ﻱﺮﺴﺘﺳ ※\n.ﻩﺬﻫ ﺕﺎﻄﺨﻟﺍ ﺔﻏﺎﻴﺻ"
+    },
+    {
+      "id": "limtochess_map_levelup_title",
+      "content": "ﻯﻮﺘﺴﻟﺍ ﻊﻓﺭ"
+    },
+    {
+      "id": "limtochess_map_levelup_card_gain",
+      "content": "<nobr>{0}+ ﻯﻮﺘﺴﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_rerollrate_head_ego",
+      "content": "E.G.O ﺔﺟﺭﺩ"
+    },
+    {
+      "id": "limtochess_rerollrate_head_cost",
+      "content": "ﺔﻮﻟﺍ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "limtochess_report_attempt_no",
+      "content": "#{0}"
+    },
+    {
+      "id": "limtochess_report_attempt_title",
+      "content": "ﺔﻟﻭﺎﺤﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_card_season",
+      "content": "<nobr>{0} ﻢﺳﻮﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_battle_dealmeter_title",
+      "content": "ﺭﺮﻀﻟﺍ ﺔﻠﻴﺼﺣ"
+    },
+    {
+      "id": "limtochess_battleprep_exit",
+      "content": "ﺝﻭﺮﺧ"
+    },
+    {
+      "id": "limtochess_confirm_replace_accept",
+      "content": "ﻝﺍﺪﺒﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_confirm_replace_decline",
+      "content": "ﺀﺎﻐﻟﺇ"
+    },
+    {
+      "id": "limtochess_tempt_roll_count",
+      "content": "ﺩﺮﻨﻟﺍ ﺕﺎﻴﻣﺭ"
+    },
+    {
+      "id": "limtochess_option_retry_left_label",
+      "content": ":ﺕﻻﻭﺎﺤﻟﺍ"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment",
+      "content": "ﺕﺎﻗﺎﻗﺮﻟﺍ ﻡﻼﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_replace_gain",
+      "content": "E.G.O ﺔﻗﺎﻗﺭ · {0}ـﺑ ﺎﺨﻟﺍ E.G.O ﻝﺍﺪﺒﺘﺳﺍ\n{1}+ ﺔﻣﺎﻋ"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_fragment",
+      "content": "E.G.O ﺔﻗﺎﻗﺭ · ﻲﻟﺎﺤﻟﺍ E.G.O ـﺑ ﻆﻔﺘﺤﻳ {0}\n{1}+ ﺔﻣﺎﻋ"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_replace",
+      "content": "ﻝﺍﺪﺒﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment",
+      "content": "ﺕﺎﻗﺎﻗﺮﻟﺍ ﻡﻼﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment_desc",
+      "content": "؟{0}ـﺑ ﺎﺨﻟﺍ E.G.O ﻝﺍﺪﺒﺘﺳﺍ ﺪﻳﺮ ﻞﻫ\nﺎﺃ ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ {1} ﻰﻠﻋ ﻞﺼﺤﺘﺳ\n.ﻙﺭﺎﻴﺘﺧﺍ ﻥﺎﻛ"
+    },
+    {
+      "id": "limtochess_ego_choice_warning_fragment",
+      "content": "ﺓﺭﻮﺻ ﻲﻓ ﺭﺎﺘﺨﻟﺍ ﺮﻴﻏ E.G.O ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺘﻴﺳ\n.ﺔﻣﺎﻋ E.G.O ﺕﺎﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_notice_ego_fragment_gain",
+      "content": ".ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ {0} ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺗ\n({1} :ﻙﻮﻠﻤﻤﻟﺍ)"
+    },
+    {
+      "id": "limtochess_rest_egofragment_use",
+      "content": "E.G.O ﻁﻮﻴﺧ ﻝﺰﻏ"
+    },
+    {
+      "id": "limtochess_rest_egofragment_count",
+      "content": "<nobr>ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ {0}</nobr>"
+    },
+    {
+      "id": "limtochess_egogrowth_title",
+      "content": "E.G.O ﻁﻮﻴﺧ ﻝﺰﻏ"
+    },
+    {
+      "id": "limtochess_egogrowth_desc",
+      "content": "E.G.O ﺕﺎﻗﺎﻗﺭ ﻡﺪﺨﺘﺳﺍﻭ ﺍﺠ E.G.O ﺮﺘﺧﺍ\n.ﻰﻠﻋﺃ ﺔﺟﺭﺩ ﻰﻟﺇ ﻪﻃﻮﻴﺧ ﻝﺰﻐﻟ ﺔﻣﺎﻌﻟﺍ\nﺔﻏﺎﻴﺻ ﺔﻟﻮﺟ ﻝﺍﻮﻃ ﺔﻳﺭﺎﺳ ﻝﺰﻐﻟﺍ ﺔﺟﺭﺩ ﻰﻘﺒﺗ\n.ﻂﻘﻓ ﻩﺬﻫ ﺕﺎﻄﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_change",
+      "content": "<nobr>{1} ﻝﺰﻏ ▶ {0} ﻝﺰﻏ</nobr>"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_max",
+      "content": "<nobr>(ﻰﺼﻗﻷﺍ) {0} ﻝﺰﻏ</nobr>"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_cost",
+      "content": "ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ {0} ﻡﺰﻠﻳ"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_cost_short",
+      "content": "(ﺔﻴﻓﺎﻛ ﺮﻴﻏ) ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ {0} ﻡﺰﻠﻳ"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_max",
+      "content": ".ﻞﻌﻔﻟﺎﺑ ﻝﺰﻐﻟﺍ ﻦﻣ ﻰﺼﻗﻷﺍ ﺤﻟﺍ ﻎﻠﺑ"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_short",
+      "content": ".ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_egogrowth_confirm",
+      "content": "ﻁﻮﻴﺨﻟﺍ ﻝﺰﻏ"
+    },
+    {
+      "id": "limtochess_egogrowth_close",
+      "content": "ﻕﻼﻏﺇ"
+    },
+    {
+      "id": "limtochess_notice_ego_rolls_used_up",
+      "content": ".E.G.O ﻂﻠﺧ ﺓﺩﺎﻋﺇ ﻦﻣ ﺪﻳﺰﻣ ﻻ"
+    },
+    {
+      "id": "limtochess_ink_start_ego_title",
+      "content": "ﺔﺋﺍﻮﺸﻌﻟﺍ E.G.O ﺔﻠﻴﻜﺸﺗ"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost",
+      "content": "<nobr>{0}/{1} ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "limtochess_ink_start_ego_sub",
+      "content": "{0} · {1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_kept",
+      "content": "ﺰﻴﻬﺠﺘﻠﻟ ﺪﺟ"
+    },
+    {
+      "id": "limtochess_ink_start_ego_reroll",
+      "content": "E.G.O ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource_demand",
+      "content": "ﺏﻮﻠﻄﻤﻟﺍ / ﺩﺭﺍﻮﻤﻟﺍ ﺪﻴﻟﻮﺗ"
+    },
+    {
+      "id": "limtochess_ink_start_ego_info",
+      "content": "E.G.O ﺮﺻﺎﻨﻋ ﺔﺋﺍﻮﺸﻌﻟﺍ E.G.O ﺔﻠﻴﻜﺸﺗ ﺭﺎﺘﺨﺗ ·\n.{0} ﻩﺭﺪﻗ ﺔﻔﻠﻜﺗ ﺣ ﻦﻤﺿ ﺎﺋﺍﻮﺸﻋ\nﺕﻼﻴﻜﺸﺗ ﻦﻣ {1} ﻰﻟﺇ ﻞﺼﻳ ﺎﻤﺑ ﻅﺎﻔﺘﺣﻻﺍ ﻚﻨﻜﻤ ·\n.ﻂﻠﺧ ﺓﺩﺎﻋﺇ ﻝﺃ ﺎﻬﻴﻓ ﺎﻤﺑ ،ﺔﺋﺍﻮﺸﻌﻟﺍ E.G.O\nﻦﻳﺩﻮﺟﻮﻤﻟﺍ ﺮﻴﻏ ﻦﻴﺒﻧﺬﻟﺎﺑ ﺎﺨﻟﺍ E.G.O ﺰﺠ ·\n.ﻢﻫﺪﻴﻨﺠﺗ ﺪﻨﻋ ﻖﻳﺮﻔﻟﺍ ﻲﻓ"
+    },
+    {
+      "id": "limtochess_reward_fragment_syncup",
+      "content": "ﻂﺑﺮﻠﻟ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_ink_start_cost_bonus_info",
+      "content": "ﻂﻠﺨﻟﺍ ﺓﺩﺎﻋﺇ ﺭﺎﺘﺨﺘﺳ :{0} ﻂﺨﻟﺍ ﺓﺄﻓﺎﻜ ·\nﺣ ﻦﻤﺿ ﺔﺋﺍﻮﺸﻋ ﺕﺎﻮ ﻲﺋﺍﻮﺸﻌﻟﺍ ﻖﻳﺮﻔﻠﻟ ﺔﻴﻟﺎﺘﻟﺍ\n.{1} ﻩﺭﺪﻗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_label",
+      "content": "ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_event_effect_ego_sinner_pick",
+      "content": "ﺰﻴﻬﺠﺘﻠﻟ ﺍﺣﺍﻭ ﺮﺘﺧﺍ ﺛ ،ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺔﻮ ﺮﺘﺧﺍ\nﺔﻘﺑﺎﻄﻟﺍ ﺮﺜﻛﻷﺍ ﻰﻠﻋ E.G.O ﻦﻣ {0} ﻦﻴﺑ ﻦﻣ\n.ﺔﻮﻠﻟ"
+    },
+    {
+      "id": "limtochess_event_effect_ego_any_sinner_pick",
+      "content": "ﻦﻴﺑ ﻦﻣ ﺰﻴﻬﺠﺘﻠﻟ ﺍﺣﺍﻭ ﺮﺘﺧﺍ ﺛ ،ﺎﻧﺬﻣ ﺮﺘﺧﺍ\nﺮﺜﻛﻷﺍ ﻰﻠﻋ ﺎﺋﺍﻮﺸﻋ ﺓﺭﺎﺘﺨﻟﺍ E.G.O ﻦﻣ {0}\n.ﺐﻧﺬﻟﺍ ﺍﺬﻬﻟ"
+    },
+    {
+      "id": "limtochess_event_pick_ego_sinner",
+      "content": ".E.G.O ﺰﻴﻬﺠﺘﻟ ﺐﻧﺬﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_pick_ego_any_sinner",
+      "content": "ﻥﺨﺳ .E.G.O ﻰﻠﻋ ﻞﺼﺤﻴﺳ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ ﺮﺘﺧﺍ\n،ﻦﻳﺪﺠﻤﻟﺍ ﺮﻴﻏ ﻦﻴﺒﻧﺬﻟﺎﺑ ﺎﺨﻟﺍ E.G.O\n.ﻢﻫﺪﻴﻨﺠﺗ ﺪﻨﻋ ﺰﺠﻭ"
+    },
+    {
+      "id": "limtochess_event_pick_ego_store",
+      "content": "ﺪﻨﻋ ﺎﺋﺎﻘﻠﺗ ﺰﺠﺳ .ﻪﻨﻳﺰﺨﺘﻟ E.G.O ﺮﺘﺧﺍ\n.ﻲﻨﻌﻤﻟﺍ ﺐﻧﺬﻟﺍ ﺪﻴﻨﺠﺗ"
+    },
+    {
+      "id": "limtochess_event_unrecruited_sinner",
+      "content": "<nobr>ﺪﺠﻣ ﺮﻴﻏ · {0}</nobr>"
+    },
+    {
+      "id": "limtochess_event_unrecruited",
+      "content": "ﺪﺠﻣ ﺮﻴﻏ"
+    },
+    {
+      "id": "limtochess_event_ego_sinner_desc",
+      "content": "ﻩﺬﻬﻟ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻠﻟ ﻖﺑﺎﻄﻟﺍ E.G.O ﺡﺮﺘﻘﻳ\n.ﺔﻮﻟﺍ"
+    },
+    {
+      "id": "limtochess_event_ego_equip_now_desc",
+      "content": ".ﺍﻮﻓ ﺭﺎﺘﺨﻟﺍ E.G.O ﺰﺠﻳ"
+    },
+    {
+      "id": "limtochess_event_ego_store_desc",
+      "content": "ﺪﺠﻣ ﺮﻴﻏ {0}\n.ﺪﻴﻨﺠﺘﻟﺍ ﺪﻨﻋ ﺰﺠ"
+    },
+    {
+      "id": "limtochess_event_ego_store_equip_desc",
+      "content": "ﻲﻓ ﻩﺰﻴﻬﺠﺘﻟ ﺐﻧﺬﻟﺍ ﺪﺟ .ﻦﻳﺰﺨﺘﻠﻟ ﺮﺘﺧﺍ\n.{0} ﺔﻧﺎﺧ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_sinner_pick",
+      "content": "ﺔﻮﻠﻟ ﻖﺑﺎﻄﻟﺍ E.G.O ﺰﺟ"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_any_sinner_pick",
+      "content": "E.G.O ﺰﻴﻬﺠﺘﻟ ﺐﻧﺬﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_use",
+      "content": "ﺔﻣﺎﻌﻟﺍ ﺔﻮﻟﺍ ﺕﺎﻗﺎﻗﺮﺑ ﻞﻳﺪﺒﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_rate",
+      "content": "ﺓﺪﺣﺍﻭ ﺔﻮ ﺔﻗﺎﻗﺭ ← E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ {0}"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_title",
+      "content": "ﺔﻣﺎﻌﻟﺍ ﺔﻮﻟﺍ ﺕﺎﻗﺎﻗﺮﺑ ﻞﻳﺪﺒﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_confirm",
+      "content": "ﻦﻣ {1} ﻰﻟﺇ ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ {0} ﻝﺣ\n.ﺔﻣﺎﻌﻟﺍ ﺔﻮﻟﺍ ﺕﺎﻗﺎﻗﺭ\n{3} ← {2} ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ\n{5} ← {4} ﺔﻣﺎﻌﻟﺍ ﺔﻮﻟﺍ ﺕﺎﻗﺎﻗﺭ\n.ﺎﻬﻠﺻﺃ ﻰﻟﺇ ﺔﻟﺤﻤﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﺓﺩﺎﻋﺇ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_short",
+      "content": "ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ {0} ﻡﺰﻠﻳ\n.ﻞﻳﺪﺒﺘﻠﻟ"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_unavailable",
+      "content": ".ﻲﻟﺎﺤﻟﺍ ﺖﻗﻮﻟﺍ ﻲﻓ ﻞﻳﺪﺒﺘﻟﺍ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_count",
+      "content": "{0} / {1}"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_minus",
+      "content": "−"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_plus",
+      "content": "+"
+    },
+    {
+      "id": "limtochess_egogrowth_desc_stored",
+      "content": "ﺕﺎﻗﺎﻗﺭ ﻡﺪﺨﺘﺳﺍﻭ ﺎﻧﺰﺨﻣ ﻭﺃ ﺍﺠ E.G.O ﺮﺘﺧﺍ\nﺪﻨﻋ .ﻰﻠﻋﺃ ﺔﺟﺭﺩ ﻰﻟﺇ ﻪﻃﻮﻴﺧ ﻝﺰﻐﻟ ﺔﻣﺎﻌﻟﺍ E.G.O\nﺔﺟﺭﺪﺑ E.G.O ﻲﻨﻌﻤﻟﺍ ﺐﻧﺬﻟﺍ ﺰﻬﺠﻴﺳ ،ﺪﻴﻨﺠﺘﻟﺍ\n.ﺔﻘﺤﻟﺍ ﻝﺰﻐﻟﺍ\nﺔﻏﺎﻴﺻ ﺔﻟﻮﺟ ﻝﺍﻮﻃ ﺔﻳﺭﺎﺳ ﻝﺰﻐﻟﺍ ﺔﺟﺭﺩ ﻰﻘﺒﺗ\n.ﻂﻘﻓ ﻩﺬﻫ ﺕﺎﻄﺨﻟﺍ"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_stored",
+      "content": "<nobr>ﻥﺨﻣ · {0}</nobr>"
+    },
+    {
+      "id": "limtochess_report_retry_button_label",
+      "content": "ﺔﻟﻭﺎﺤﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "limtochess_report_retry_button_count",
+      "content": "<nobr>(<color=#6F87FF>{0}</color> :ﻲﺒﺘﻟﺍ)</nobr>"
+    },
+    {
+      "id": "limtochess_event_ego_full_slot_desc",
+      "content": ".ﻞﻌﻔﻟﺎﺑ ﺔﺌﻠﺘﻤ {0} ﺔﻧﺎﺧ\n.ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ {1} ﻡﻼﺘﺳﻻ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_ego_full_store_desc",
+      "content": ".ﻞﻌﻔﻟﺎﺑ ﺔﺌﻠﺘﻤ {0} ﻦﻳﺰﺨﺗ ﺔﻧﺎﺧ\n.ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ {1} ﻡﻼﺘﺳﻻ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_ego_held_tier_up_desc",
+      "content": ".ﻞﻌﻔﻟﺎﺑ E.G.O ﺍﺬﻫ ﻚﻳﺪﻟ\n.ﺓﺪﺣﺍﻭ ﺔﺟﺭﺩ ﻪﻃﻮﻴﺧ ﻝﺰﻐﻟ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_ego_held_max_desc",
+      "content": "ﻰﺼﻗﻷﺍ ﺤﻟﺍ ﻎﻠﺑ ﺪﻗﻭ ﻞﻌﻔﻟﺎﺑ E.G.O ﺍﺬﻫ ﻚﻳﺪﻟ\n.ﻝﺰﻐﻟﺍ ﻦﻣ\n.ﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ {1} ﻡﻼﺘﺳﻻ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_event_ego_held_max_none_desc",
+      "content": "ﻰﺼﻗﻷﺍ ﺤﻟﺍ ﻎﻠﺑ ﺪﻗﻭ ﻞﻌﻔﻟﺎﺑ E.G.O ﺍﺬﻫ ﻚﻳﺪﻟ\n.ﻝﺰﻐﻟﺍ ﻦﻣ\n.ﺎﻴﺷ ﻢﻠﺘﺴﺗ ﻦﻟﻭ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_equip",
+      "content": "ﺰﻴﻬﺠﺗ"
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_store",
+      "content": "ﻦﻳﺰﺨﺗ"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_choice_desc",
+      "content": "؟{0}ـﺑ ﺎﺨﻟﺍ E.G.O ﻝﺍﺪﺒﺘﺳﺍ ﺪﻳﺮ ﻞﻫ\n{4} ﻰﻟﺇ \"{3}\" ﻞﻳﻮﺤﺗﻭ ،\"{2}\" {1} :ﻝﺍﺪﺒﺘﺳﻻﺍ ·\nﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ\n:ﻡﻼﺘﺳﻻﺍ ·"
+    },
+    {
+      "id": "limtochess_ink_start_reroll_cost",
+      "content": "<nobr>{0}+ ﺔﻓﺎﺿﺇ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_extra_fragment",
+      "content": "· {0}ـﺑ ﺔﺎﺨﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﺓﺭﻮﺻ ﻲﻓ ﻡﻼﺘﺳﻻﺍ\n{1}+ ﺔﻣﺎﻋ E.G.O ﺔﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_label",
+      "content": "ﺔﻔﻠﻜﺘﻟﺍ"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_value",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_rest_egofragment_label",
+      "content": "ﺔﻣﺎﻋ E.G.O ﺔﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_keep",
+      "content": "ﺀﺎﻐﻟﺇ"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_pack_desc",
+      "content": "؟{0}ـﺑ ﺎﺨﻟﺍ E.G.O ﻝﺍﺪﺒﺘﺳﺍ ﺪﻳﺮ ﻞﻫ\n{4} ﻰﻟﺇ \"{3}\" ﻞﻳﻮﺤﺗﻭ ،\"{2}\" {1} :ﻝﺍﺪﺒﺘﺳﻻﺍ ·\nﺔﻣﺎﻌﻟﺍ E.G.O ﺕﺎﻗﺎﻗﺭ ﻦﻣ"
+    },
+    {
+      "id": "limtochess_elite_fragments_label_generic",
+      "content": "ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ"
+    },
+    {
+      "id": "limtochess_notice_generic_fragment_gain",
+      "content": ".ﺔﻣﺎﻌﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﻦﻣ {0} ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺗ\n({1} :ﻙﻮﻠﻤﻤﻟﺍ)"
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_gain",
+      "content": "+{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment_count",
+      "content": "<nobr>E.G.O +{0} ﺔﻗﺎﻗﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_generic_label",
+      "content": "ﺔﻣﺎﻋ ﺔﻮ ﺔﻗﺎﻗﺭ"
+    },
+    {
+      "id": "limtochess_final_ego_generic_shards",
+      "content": "<nobr>ﺔﻣﺎﻌﻟﺍ E.G.O ﺔﻗﺎﻗﺭ</nobr>"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_notice",
+      "content": ".ﺎﻬﻠﺻﺃ ﻰﻟﺇ ﺔﻟﺤﻤﻟﺍ ﺕﺎﻗﺎﻗﺮﻟﺍ ﺓﺩﺎﻋﺇ ﻦﻜﻤ ﻻ ※"
+    },
+    {
+      "id": "limtochess_ink_pass_claim_all",
+      "content": "ﻜﻟﺍ ﻡﻼﺘﺳﺍ"
+    },
+    {
+      "id": "limtochess_notice_ego_tier_up",
+      "content": "→ {1} ﻁﻮﻴﺨﻟﺍ ﻝﺰﻏ ﺔﺟﺭﺩ :{0} ﻁﻮﻴﺧ ﻝﺰﻏ\n{2} ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005016",
+      "content": "ﻥﻭﺩ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ ،ﺓﺪﺣﺍﻭ ﺔﻟﻮﺟ ﻲﻓ\nﺓﺪﺣﺍﻭ ﺓﻣ ﻮﻟﻭ ﻡﺰﺤﻟﺍ ﻂﻠﺧ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005021",
+      "content": "ﺕﺍﺀﺍﺮﻏﻹﺍ ﻦﻣ +1 ﻊﻣ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005022",
+      "content": "ﺕﺍﺀﺍﺮﻏﻹﺍ ﻦﻣ +2 ﻊﻣ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005023",
+      "content": "ﻦﻣ +2 ﺓﺭﺎﻳﺯ ﺪﻌﺑ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻲﺘﻟﺍ ﺭﺎﻴﺘﺧﻻﺍ ﺙﺍﺪﺣﺃ ﺀﺎﻨﺜﺘﺳﺎﺑ) ﺭﺎﻴﺘﺧﻻﺍ ﺙﺍﺪﺣﺃ\n(ﻢﻴﻋﺰﻟﺍ ﺮﻐﺗ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006005",
+      "content": "ﻦﻣ +2 ﻚﻳﺪﻟﻭ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻂﺨﻟﺍ ﺕﺎﻫﺸﺗ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006006",
+      "content": "ﻩﺸﺗ ﻱﺃ ﻥﻭﺩ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻂﺨﻟﺍ ﻲﻓ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007001",
+      "content": "ﻲﻓ ﺎﻬﺴﻔﻧ ﺔﻮﻟﺎﺑ ﻗﻷﺍ ﻰﻠﻋ ﺀﺍﺪﻋﺃ 5 ﻡﺰﻫﺍ\nﺓﺪﺣﺍﻭ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007006",
+      "content": "ﻒﻴﻠﺣ ﻱﺃ ﺕﻮﻣ ﻥﻭﺩ ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007007",
+      "content": "ﻦﻣ 2 ﺕﻮﻣ ﻊﻣ 5 ﻂﺨﻟﺍ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ ﻰﺣ ﻞﻤﻛﺃ\nﺓﺪﺣﺍﻭ ﺔﻟﻮﺟ ﻲﻓ ﻞﻗﺃ ﻭﺃ ﺀﺎﻔﻠﻟﺍ"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007008",
+      "content": "ﺔﻌﺿﻭ» ﺓﺭﺎﻬﻣ ﺀﺎﻐﻟﺇ ﺪﻌﺑ ﻢﻴﻋﺰﻟﺍ ﺔﻬﺟﺍﻮ ﻞﻤﻛﺃ\nﻦﻣ ﺔﺜﻟﺎﺜﻟﺍ ﺔﻠﺋﺎﻌﻟﺍ ﻢﻴﻋﺯ ،ﻲﻨﻴﻣ ﻯﺪﻟ «ﻝﻼﺘﺳﻻﺍ\nﻗﻷﺍ ﻰﻠﻋ ﻦﻴﺗﻣ ،ﻮﻣﻮﻛﻭﺭﻮﻛ ﺓﺮﻴﺸﻋ"
+    },
+    {
+      "id": "limtochess_egogrowth_desc_sinner",
+      "content": ".E.G.O ﻁﻮﻴﺧ ﻝﺰﻐﻟ ﺎﻧﺬﻣ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "limtochess_egogrowth_back",
+      "content": "ﺐﻧﺬﻟﺍ ﺭﺎﻴﺘﺧﺍ ﻰﻟﺇ"
+    },
+    {
+      "id": "limtochess_egogrowth_sinner_head",
+      "content": ".{0}ـﺑ ﺎﺨﻟﺍ E.G.O ﻁﻮﻴﺧ ﻝﺰﻏ"
+    },
+    {
+      "id": "limtochess_egogrowth_cancel",
+      "content": "ﺀﺎﻐﻟﺇ"
+    },
+    {
+      "id": "limtochess_egogrowth_ok",
+      "content": "ﺪﻴﻛﺄﺗ"
+    },
+    {
+      "id": "limtochess_egogrowth_current_deck",
+      "content": "ﻲﻟﺎﺤﻟﺍ ﻖﻳﺮﻔﻟﺍ ﺔﻌﺟﺍﺮ"
+    },
+    {
+      "id": "limtochess_sideview_focus_badge",
+      "content": "<nobr>{0} :ﺰﻴﻛﺮﺘﻟﺍ</nobr>"
+    }
+  ]
+}

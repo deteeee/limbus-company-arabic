@@ -1,0 +1,556 @@
+{
+  "dataList": [
+    {
+      "id": "mirror_dungeon_get_ego_gift_with_enemy_buff_less_count",
+      "content": ".E.G.O ﺎﻳﺍﺪﻫ ﻦﻣ ﺔﻴﺒﺘ ﺕﺍﺭﺎﻴﺘﺧﺍ ﻚﻳﺪﻟ ﻝﺍﺰﺗ ﻻ\n\n؟E.G.O ﺔﺪﻫ ﺭﺎﻴﺘﺧﺍ ﻥﻭﺩ ﺔﻌﺑﺎﺘﻟﺍ ﺪﻳﺮ ﻞﻫ\n\nﻚﺗﺍﺭﺎﻴﺘﺧﺍ ﺩﺪﻌﺑ ﺔﺋﺍﻮﺸﻋ ﻦﺤﻣ ﻰﻠﻋ ﻞﺼﺤﺘﺳ ※)\n(ﺔﻴﺒﺘﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_easy_difficulty",
+      "content": "ﻱﺩﺎﻋ"
+    },
+    {
+      "id": "mirror_dungeon_hard_difficulty",
+      "content": "ﺐﻌﺻ"
+    },
+    {
+      "id": "mirror_dungeon_start_bonus_formation_rest_point",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_start_bonus_formation_total",
+      "content": "ﺓﺄﻓﺎﻜ\nﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ"
+    },
+    {
+      "id": "mirror_dungeon_start_buff_Panel_reset_selection",
+      "content": "<nobr>ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﺭﺎﻴﺘﺧﺍ ﺀﺎﻐﻟﺇ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_start_buff_Panel_applied_effect",
+      "content": "<nobr>ﺔﻠﻔﻤﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_reward_popup_rest_bonus_guide",
+      "content": "ﻰﻠﻋ ﻲﻟﺎﺤﻟﺍ ﻖﻳﺮﻔﻟﺍ ﺝﺭﺎﺧ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﺗ\nﺓﺪﺣﺍﻭ ﻡﻮﺠﻧ ﺀﻮﺿ ﺓﺄﻓﺎﻜ"
+    },
+    {
+      "id": "mirror_user_start_buff",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "mirror_enemy_buff",
+      "content": "ﻦﺤﻤﻟﺍ"
+    },
+    {
+      "id": "mirror_enemy_addenemylevel_desc",
+      "content": "<nobr>{0}+ ﺀﺍﺪﻋﻷﺍ ﻯﻮﺘﺴ ﻉﺎﻔﺗﺭﺍ</nobr>"
+    },
+    {
+      "id": "mirror_card_pack",
+      "content": "<nobr>ﺔﻤﺴﻟﺍ ﺔﻣﺰ</nobr>"
+    },
+    {
+      "id": "mirror_acquired_random_enemy_buff_popup_title",
+      "content": "<nobr>ﺔﻨﺤﻣ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "mirror_acquired_enemy_buff_popup_desc",
+      "content": "<nobr>.ﺔﻨﺤﻣ ﺔﻓﺎﺿﺇ ﺖﺗ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_purchase_complete_modal_title",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ ﺭﺎﻴﺘﺧﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_purchase_complete_modal_desc",
+      "content": "<nobr>.ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ ﺭﺎﻴﺘﺧﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "mirror_recovered_unit_status",
+      "content": "ﺀﺎﻴﺣﺇ ﺪﻴﻋﻭ ،ﻞﻣﺎﻜﻟﺎﺑ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻰﻓﺎﻌﺗ\nﻦﻴﻣﻭﺰﻬﻤﻟﺍ ﺀﺎﻔﻠﻟﺍ\n(ﻢﻫﺅﺎﻴﺣﺇ ﻦﻜﻤ ﻻ ﻦﻣ ﺀﺎﻨﺜﺘﺳﺎﺑ)"
+    },
+    {
+      "id": "mirror_start_buff_cannot_purchase_side_popup_title",
+      "content": "<nobr>ﻡﻘﺘﻟﺍ ﻦﻜﻤ ﻻ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_cannot_purchase_side_popup_desc",
+      "content": "<nobr>ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "user_enemy_buff_empty_list",
+      "content": "<nobr>ﺔﻄﺸﻧ ﺕﺍﺮﻴﺛﺄﺗ ﺪﺟﻮ ﻻ</nobr>"
+    },
+    {
+      "id": "mirror_start_set_buff_type",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_type",
+      "content": "<nobr>ﺔﻴﻤﺠﻨﻟﺍ ﺪﻴﻗﺎﻨﻌﻟﺍ ﺔﻤﻌﻧ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_purchase_button",
+      "content": "ﻝﻮﺧﺩ"
+    },
+    {
+      "id": "user_enemy_buff_select_event_buff",
+      "content": "<nobr>ﺭﺎﻴﺨﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_heal_desc_one_revive",
+      "content": "<nobr>ﺭﺎﺘﺨﻟﺍ ﺐﻧﺬﻟﺍ ﺀﺎﻴﺣﺇ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_heal_desc_all_revive",
+      "content": "<nobr>ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ ﺀﺎﻴﺣﺇ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_guide_mirror_hard_ab_battle",
+      "content": "<nobr>ﺫﻭﺬﺷ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_heal_enter",
+      "content": ".ﺎﻨﻫ ﻩﺅﺎﻴﺣﺇ ﻭﺃ ﺐﻧﺬ ﺝﻼﻋ ﺎﻨﻨﻜﻤ\n؟ﻞﻌﻔﻧ ﺍﺫﺎﻣ"
+    },
+    {
+      "id": "dungeon_shop_heal_select_one",
+      "content": ".{0}ـﻟ ﻞﻘﻌﻟﺍﻭ ﺔﺼﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ ﺖﺗ"
+    },
+    {
+      "id": "dungeon_shop_heal_all",
+      "content": ".ﻢﻬﻠﻘﻋﻭ ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ ﺔﺻ ﺓﺩﺎﻌﺘﺳﺍ ﺖﺗ"
+    },
+    {
+      "id": "dungeon_shop_heal_revive_select_one",
+      "content": ".ﻪﺋﺎﻴﺣﺇ ﺪﻌﺑ ﺔﻛﺮﻌﻤﻟﺍ ﻰﻟﺇ {0} ﺩﺎﻋ"
+    },
+    {
+      "id": "mirrordungeon_revive_log",
+      "content": "ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ ﻞﻴﻌﻔﺗ ﺗ\n[{0}] ﻲﻴﺣ"
+    },
+    {
+      "id": "mirror_start_buff_unlock_condition_needs_held_buff_points",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ ﻦﻣ +{0} ﺪﻨﻋ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_purchase_modal_after_selected_bonus",
+      "content": "<nobr>ﺔﻴﺒﺘﻟﺍ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_purchase_modal_exchanged_cost",
+      "content": "ﺔﻔﻠﻜﺘﻟﺍ"
+    },
+    {
+      "id": "mirror_start_buff_purchase_modal_title",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_purchase_modal_description",
+      "content": "؟ﺓﺭﺎﺘﺨﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺎﺑ ﺔﻌﺑﺎﺘﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "mirror_start_buff_purchase_modal_purchase_description",
+      "content": "ﺔﻔﻠﻜﺗ ﻰﻟﺇ ﺔﻴﺒﺘﻟﺍ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ ﻝﺤﺳ"
+    },
+    {
+      "id": "mirror_start_buff_applied_passive",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻨﻟ ﺔﺒﻠﺴﻟﺍ ﺓﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_start_buff_Panel_title",
+      "content": "<nobr>ﻢﻟﺎﺤﻟﺍ ﻢﺠﻨﻟﺍ ﺔﻤﻌﻧ</nobr>"
+    },
+    {
+      "id": "mirror_shop_purchase_complete",
+      "content": "<nobr>ﺀﺍﺮﺸﻟﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_purchase_modal_not_selected_any_buff",
+      "content": "<nobr>ﺀﻲﺷ ﺮﺘﺨ ﻢﻟ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_heal_title_all_season5",
+      "content": "<nobr>.ﻦﻴﺒﻧﺬﻟﺍ ﻜﻟ ﻂﻮﺘ ﺝﻼﻋ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_heal_title_one_season5",
+      "content": "<nobr>.ﺪﺣﺍﻭ ﺐﻧﺬﻟ ﺮﻴﺒﻛ ﺝﻼﻋ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_revive_title_one_season5",
+      "content": "<nobr>.ﺪﺣﺍﻭ ﺐﻧﺬ ﺀﺎﻴﺣﺇ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_revive_one_select_ask",
+      "content": "<nobr>.ﻩﺅﺎﻴﺣﺇ ﺩﺍﺮﻤﻟﺍ ﺐﻧﺬﻟﺍ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_block_to_click_hard_theme_list",
+      "content": "8 ﺪﻴﺸﻨﻟﺍ ﻞﻤﻛﺃ\nﺢﺘﻔﻠﻟ"
+    },
+    {
+      "id": "mirrordungeon_theme_hard_blocked",
+      "content": "8 ﺪﻴﺸﻨﻟﺍ ﻞﻤﻛﺃ\nﺢﺘﻔﻠﻟ"
+    },
+    {
+      "id": "mirrordungeon_shop_heal_title",
+      "content": "<nobr>ﻦﻴﺒﻧﺬﻟﺍ ﺝﻼﻋ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_shop_title",
+      "content": "ﺮﺠﺘﻤﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_progress_text_5",
+      "content": "<nobr>{0}ﻁ - ﻦﻴﻤﻟﺎﺤﻟﺍ ﺓﺁﺮﻣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_progress_awaiting_reward_claim",
+      "content": "<nobr>ﺔﻤﻠﺘﺴﻤﻟﺍ ﺮﻴﻏ ﺕﺂﻓﺎﻜﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_bonus_gift",
+      "content": "ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ ﻞﻴﻌﻔﺗ ﺗ\nﺔﺒﺴﺘﻜﻟﺍ ﻊﻴﺒﻟﺍﻭ ﺞﻣﺪﻟﺍ ﺎﻳﺍﺪﻬﻟ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_0_1",
+      "content": "ﻱﺩﺎﻋ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_0_2",
+      "content": "ﺐﻌﺻ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_1_1",
+      "content": "%7.5 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n- :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n- :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n- :ﺫﻭﺬﺷ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_1_2",
+      "content": "%7.5 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n- :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n- :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n- :ﺫﻭﺬﺷ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_2_1",
+      "content": "%10 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%20 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%33 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n- :ﺫﻭﺬﺷ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_2_2",
+      "content": "%10 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%20 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%33 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n- :ﺫﻭﺬﺷ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_3_1",
+      "content": "%10 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%20 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%33 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﺫﻭﺬﺷ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_3_2",
+      "content": "%10 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%20 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%33 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﺫﻭﺬﺷ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_4_1",
+      "content": "%12.5 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%25 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%50 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﺫﻭﺬﺷ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_4_2",
+      "content": "%12.5 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%25 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%50 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﺫﻭﺬﺷ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_5_1",
+      "content": "%12.5 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%25 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%50 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﺫﻭﺬﺷ ﺔﻬﺟﺍﻮ\n- :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_5_battle_reward_card_guide_table_1_desc_5_2",
+      "content": "%12.5 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%25 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%50 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﺫﻭﺬﺷ ﺔﻬﺟﺍﻮ\n- :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirrordungeon_additional_cost_by_start_bonus",
+      "content": "ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ ﻞﻴﻌﻔﺗ ﺗ\nﺔﻔﻠﻜﺗ ﻰﻠﻋ ﺖﻠﺼﺣ"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_desc",
+      "content": ".ﺎﻬﺘﺟﺭﺩ ﺐﺴﺤﺑ ﻒﻠﺘﺨﺗ ﺞﻣﺩ \"ﻁﺎﻘﻧ\" E.G.O ﺔﺪﻫ ﻜﻟ"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_tier_header",
+      "content": "<nobr>E.G.O ﺎﻳﺍﺪﻫ ﺕﺎﺟﺭﺩ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_score_header",
+      "content": "ﻁﺎﻘﻨﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_tier_1",
+      "content": "<nobr>1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_tier_1_score",
+      "content": "3"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_tier_2",
+      "content": "<nobr>2 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_tier_2_score",
+      "content": "6"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_tier_3",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_tier_3_score",
+      "content": "10"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_tier_4",
+      "content": "<nobr>4 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_tier_4_score",
+      "content": "15"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_tier_5",
+      "content": "<nobr>5 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_score_tier_5_score",
+      "content": "30"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_label",
+      "content": "ﻉﻮﻤﺠﻤﺑ ﺞﻣﺪﻟﺍ ﻦﻋ ﺔﺠﺗﺎﻨﻟﺍ E.G.O ﺔﺪﻫ ﺔﺟﺭﺩ ﺩﺪﺤﺘﺗ\n.ﺔﻧﻜﻤﻟﺍ ﺎﻳﺍﺪﻬﻟﺍ ﻁﺎﻘﻧ"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_total_header",
+      "content": "<nobr>ﻁﺎﻘﻨﻟﺍ ﻉﻮﻤﺠﻣ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_tier_header",
+      "content": "<nobr>ﺞﻣﺪﻟﺍ ﺔﺪﻫ ﺔﺟﺭﺩ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_total_1",
+      "content": "<nobr>ﻞﻗﺃ ﻭﺃ ﻁﺎﻘﻧ 10</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_tier_1",
+      "content": "<nobr>1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_total_2",
+      "content": "<nobr>ﺔﻄﻘ 16~11</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_tier_2",
+      "content": "<nobr>2 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_total_3",
+      "content": "<nobr>ﺔﻄﻘ 24 ~ 17</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_tier_3",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_total_4",
+      "content": "<nobr>ﻕﻮﻓ ﺎﻤﻓ ﺔﻄﻘ 25</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_tier_4",
+      "content": "<nobr>4 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_season_5_etc_1",
+      "content": "E.G.O ﺔﺪﻫ ﻱﺃ ﻰﻠﻋ ﺞﻣﺪﻟﺍ ﻦﻣ ﻝﻮﺼﺤﻟﺍ ﻦﻜﻤ ﻻ ※\n.ﺎﻟﺎﺣ ﺎﻬﻜﻠﻤﺗ"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_season_5_etc_2",
+      "content": "ﺔﻜﻠﻬﺘﺴﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻦﻜﻤ ﻻ ※\nﻦﻜﻟ ،ﺎﻬﺴﻔﻧ ﺔﻠﻤﻌﻟﺍ ﻦﻣ ﺞﻣﺩ ﺔﻠﻤﻋ ﻲﻓ ﺕﺎﻧﻜﻛ\nﻲﻓ ﺖﻜﻠﻬﺳﺍ ﻲﺘﻟﺍ ﺎﻳﺍﺪﻬﻟﺍ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻦﻜﻤ\n.ﺔﻘﺑﺎﺳ ﺞﻣﺩ ﺕﺎﻠﻤﻋ"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_season_5_etc_3",
+      "content": "ﻲﻓ ﺔﻨﻜﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﻛ ﻰﻠﻋ ﺖﻠﺼﺣ ﺍﺫﺇ ※\n،ﺔﻨﻌﻤﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍﻭ ﺔﺟﺭﺪﻟﺍ ﺔﺒﻴﻛﺮﺗ\nﻲﻓ ﻯﺮﺧﺃ ﺔﺣﺎﺘﻔﻣ ﺔﻤﻠﻛ ﻦﻣ ﺔﺪﻫ ﻰﻠﻋ ﻞﺼﺤﺘﺴﻓ\n.ﺎﻬﺴﻔﻧ ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_season_5_etc_4",
+      "content": "ﻲﻓ ﺔﻨﻜﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﻛ ﻰﻠﻋ ﺖﻠﺼﺣ ﺍﺫﺇ ※\nﺔﺎﺧ E.G.O ﺔﺪﻫ ﻰﻠﻋ ﻞﺼﺤﺘﺴﻓ ،ﺔﺠﺗﺎﻨﻟﺍ ﺔﺟﺭﺪﻟﺍ\n.ﻂﻘﻓ ﻊﻴﺒﻟﺍﻭ ﺞﻣﺪﻟﺎﺑ"
+    },
+    {
+      "id": "mirrordungeon_upgrade_shop_title",
+      "content": "<nobr><color=#990000>ﻖﺋﺎﻔﻟﺍ ﺮﺠﺘﻤﻟﺍ</color></nobr>"
+    },
+    {
+      "id": "mirrordungeon_upgrade_shop_rate_in_next_floor",
+      "content": "ﻖﺋﺎﻓ ﺮﺠﺘﻣ\n؟ﻲﻟﺎﺘﻟﺍ ﻖﺑﺎﻄﻟﺍ ﻲﻓ"
+    },
+    {
+      "id": "mirror_start_buff_unlock_condition_lack_of_current_point",
+      "content": "<nobr>ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "mirror_theme_pack_baton",
+      "content": "<nobr>ﺔﻠﻳﻮﻃ ﺔﻛﺮﻌﻣ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_theme_hard_no_pool",
+      "content": "ﻚﻨﻜﻤ .ﺔﻴﻟﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﺢﺘﻓ ﻁﻭﺮﺷ ﻥﻵﺍ ﺖﻴﻓﻮﺘﺳﺍ\nﺔﻤﺳ ﺔﻣﺰ ﺔﻤﺋﺎﻗ ﻦﻣ ﺍﺪﺘﺑﺍ ﺔﺑﻮﻌﺼﻟﺍ ﺮﻴﻴﻐﺗ\n.ﻲﻟﺎﺘﻟﺍ ﻖﺑﺎﻄﻟﺍ"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_1_desc_3_0",
+      "content": "<nobr>ﺮﺜﻛﺄﻓ ﺎﻳﺍﺪﻫ 4</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_1_desc_3_1",
+      "content": "99%"
+    },
+    {
+      "id": "mirrordungeon_level_up_by_long_battle_theme",
+      "content": "ﺔﻠﻳﻮﻄﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﺓﺄﻓﺎﻜ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺗ\n3+ ﺕﺎﻮﻟﺍ ﻯﻮﺘﺴ"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_title_100",
+      "content": "<nobr>ﺔﻳﺍﺪﺒﻟﺍ ﺔﻤﺠﻧ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_title_101",
+      "content": "<nobr>ﺔﻤﻛﺍﺮﺘ ﺔﻴﻤﺠﻧ ﺔﺑﺎﺤﺳ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_title_102",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﻦﻴﺑ ﺮﻔﺴﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_title_103",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﻞﺑﺍﻭ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_title_104",
+      "content": "<nobr>ﻲﺋﺎﻨﻟﺍ ﻢﺠﻨﻟﺍ ﺮﺠﺘﻣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_title_105",
+      "content": "<nobr>ﺮﻤﻘﻟﺍ ﻢﺠﻧ ﺮﺠﺘﻣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_title_106",
+      "content": "<nobr>ﻡﻟﺍ ﺓﻮﻈ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_title_107",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻱﺪ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_title_108",
+      "content": "ﺤﻟﺍ ﺐﺬ"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_title_109",
+      "content": "<nobr>ﻞﻤﺘﻜ ﻝﺎﻤﺘﺣﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_over10",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ ﻦﻣ +[10] ﺪﻨﻋ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_over20",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ ﻦﻣ +[20] ﺪﻨﻋ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_over30",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ ﻦﻣ +[30] ﺪﻨﻋ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs_over40",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ ﻦﻣ +[40] ﺪﻨﻋ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs__over50",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ ﻦﻣ +[50] ﺪﻨﻋ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_5_buffs__over60",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ ﻦﻣ +[60] ﺪﻨﻋ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_label_upgrade",
+      "content": "ﺎﺎﺧ ﻌﻣ ﻒﻴﻀ ﻖﺋﺎﻔﻟﺍ ﺮﺠﺘﻤﻟﺍ ﻲﻓ ﺞﻣﺪﻟﺍ\nﺎﻳﺍﺪﻬﻟﺍ ﻦﻣ ﺏﻮﻠﻄﻤﻟﺍ ﻁﺎﻘﻨﻟﺍ ﻉﻮﻤﺠﻣ ﻰﻟﺇ\n.ﺔﻧﻜﻤﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_total_1_upgrade",
+      "content": "<nobr>ﻞﻗﺃ ﻭﺃ ﻁﺎﻘﻧ 9</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_total_2_upgrade",
+      "content": "<nobr>ﺔﻄﻘ 14 ~ 10</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_total_3_upgrade",
+      "content": "<nobr>ﺔﻄﻘ 21 ~ 15</nobr>"
+    },
+    {
+      "id": "mirrordungeon_egogift_combine_guide_result_total_4_upgrade",
+      "content": "<nobr>ﻕﻮﻓ ﺎﻤﻓ ﺔﻄﻘ 22</nobr>"
+    },
+    {
+      "id": "mirrordungeon_start_bonus_personality_title",
+      "content": "ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜﺑ ﺔﻈﻔﺘﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_start_bonus_personality_desc",
+      "content": "ﺀﻮﺿ ﺕﺂﻓﺎﻜ ﻖﻨ ﻦﻟ ،ﻅﺎﻔﺘﺣﻻﺍ ﺓ ﻝﺍﻮﻃ\nﺔﻧﺍﺰﻧﺯ ﻲﻓ ﺔﻟﻮﺟ ﻝﺎﻤﻛﺇ ﺪﻨﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻩﺬﻬﻟ ﻡﻮﺠﻨﻟﺍ\n.ﺓﺁﺮﻤﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_start_bonus_personality_label",
+      "content": "<nobr>ﺓﺮﺄﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_start_bonus_personality_button_label",
+      "content": "ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜﺑ ﺔﻈﻔﺘﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_start_bonus_personality_period",
+      "content": "<nobr>{0} ﻰﺣ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_purchase_achievement_level_using_lunacy_desc",
+      "content": "{1} ﻁﺎﻘﺳﻹﺍ ﺔﺒﺴﻧ ﻦﻣ {0} ﺀﺍﺮﺷ ﻒﻜ ※\n.ﻉﻮﻓﺪﻣ ﻲﺳﺎﻧﻮﻟ"
+    },
+    {
+      "id": "mirrordungeon_purchase_achievement_level_ask_using_lunacy",
+      "content": "ﺔﺒﺴﻧ ﺀﺍﺮﺸﻟ ﻉﻮﻓﺪﻣ ﻲﺳﺎﻧﻮﻟ {0} ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﻁﺎﻘﺳﻹﺍ"
+    },
+    {
+      "id": "mirrordungeon_purchase_achievement_title",
+      "content": "<nobr>ﻁﺎﻘﺳﻹﺍ ﺔﺒﺴﻧ ﺀﺍﺮﺷ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_achievement_progress",
+      "content": "ﻡﻘﺘﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_purchase_achievement_block_by_max_level",
+      "content": "ﺀﺍﺮﺸﻠﻟ ﻞﺑﺎﻘﻟﺍ ﺓﺮﻛﺬﺘﻟﺍ ﻯﻮﺘﺴ ﺕﺯﻭﺎﺠﺗ"
+    },
+    {
+      "id": "mirrordungeon_achievement_max_level",
+      "content": "<nobr>ﻰﺼﻗﻷﺍ ﻩﺣ ﺓﺮﻛﺬﺘﻟﺍ ﻯﻮﺘﺴ ﻎﻠﺑ</nobr>"
+    },
+    {
+      "id": "lack_of_point_for_shop_without_new_line",
+      "content": "<nobr>ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_give_up_ego_gift_ask_with_random_category",
+      "content": "؟E.G.O ﺔﺪﻫ ﺭﺎﻴﺘﺧﺍ ﻥﻭﺩ ﺔﻌﺑﺎﺘﻟﺍ ﺪﻳﺮ ﻞﻫ\n\n،E.G.O ﺔﺪﻫ ﺭﺎﻴﺘﺧﺍ ﻥﻭﺩ ﺖﻌﺑﺎﺗ ﺍﺫﺇ\nE.G.O ﺔﺪﻬﻟ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻟﺍ ﺭﺎﺘﺨﺴﻓ\nﺔﺋﺍﺪﺘﺑﻻﺍ\n.ﺎﺋﺍﻮﺸﻋ"
+    },
+    {
+      "id": "mirror_dungeon_block_to_click_extream_theme_list",
+      "content": "8 ﺪﻴﺸﻨﻟﺍ ﻞﻤﻛﺃ\nﺢﺘﻔﻠﻟ"
+    },
+    {
+      "id": "mirror_dungeon_extream_difficulty",
+      "content": "ﻯﻮﺼ"
+    }
+  ]
+}

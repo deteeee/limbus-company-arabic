@@ -1,0 +1,884 @@
+{
+  "dataList": [
+    {
+      "id": "battle_battleunit_guard",
+      "content": "ﺔﻳﺎﻤﺣ"
+    },
+    {
+      "id": "popup_message_ego_seat_lack",
+      "content": "ﻦﻣ ﻖﺤﺘﻟﺍ ﻰﺟﺮ .E.G.Oـﻟﺍ ﺍﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ ﻦﻜﻤ ﻻ\n.ﺔﺣﺎﺘﻟﺍ ﺔﺣﺎﺴﻤﻟﺍ"
+    },
+    {
+      "id": "popup_message_ego_resources_lack",
+      "content": "ﻦﻣ ﻖﺤﺘﻟﺍ ﻰﺟﺮ .E.G.Oـﻟﺍ ﺍﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ ﻦﻜﻤ ﻻ\n.ﻙﺩﺭﺍﻮﻣ"
+    },
+    {
+      "id": "option_title",
+      "content": "ﺕﺍﺩﺍﺪﻋﻹﺍ"
+    },
+    {
+      "id": "option_btn_exit",
+      "content": "<nobr>ﺔﻠﺣﺮﻤﻟﺍ ﺓﺭﺩﺎﻐ</nobr>"
+    },
+    {
+      "id": "option_btn_statistical",
+      "content": "<nobr>ﺔﻛﺮﻌﻤﻟﺍ ﺕﺎﻧﺎﻴﺑ</nobr>"
+    },
+    {
+      "id": "creature_destroy_notice",
+      "content": "<nobr>ﺀﺰﺠﻟﺍ ﻢﺤﺗ</nobr>"
+    },
+    {
+      "id": "oneside_attack",
+      "content": "<nobr>ﺔﻬﺟﺍﻮ ﻼﺑ</nobr>"
+    },
+    {
+      "id": "guard",
+      "content": "ﺔﻳﺎﻤﺣ"
+    },
+    {
+      "id": "power",
+      "content": "ﺓﺸﻟﺍ"
+    },
+    {
+      "id": "require",
+      "content": "ﺏﻮﻠﻄﻤﻟﺍ"
+    },
+    {
+      "id": "battle_log_atk_hp",
+      "content": "<nobr>!{1}ـﺑ ﺍﺮﺿ {2} ﻖﺤﻠ {0}</nobr>"
+    },
+    {
+      "id": "battle_log_atk_mp",
+      "content": "<nobr>!{1} ﻞﻘﻌﺑ ﺍﺮﺿ {2} ﻖﺤﻠ {0}</nobr>"
+    },
+    {
+      "id": "battle_log_recover_hp",
+      "content": ".{1} ﻡﺍﺪﺨﺘﺳﺎﺑ ﺔﺼﻟﺍ ﻦﻣ {2} {0} ﺩﺎﻌﺘﺳﺍ"
+    },
+    {
+      "id": "battle_log_guard",
+      "content": "<nobr>.ﺔﻳﺎﻤﺤﻟﺍ ﺔﻌﺿﻭ ﺬﺨﺘﻳ {0}</nobr>"
+    },
+    {
+      "id": "battle_log_buf_to_other",
+      "content": "<nobr>.{1} ﻰﻠﻋ {2} {3} ﻖﻃ {0}</nobr>"
+    },
+    {
+      "id": "battle_log_buf_to_self",
+      "content": "<nobr>.ﻪﺴﻔﻧ ﻰﻠﻋ {1} {2} ﻖﻃ {0}</nobr>"
+    },
+    {
+      "id": "battle_log_use_ego",
+      "content": "<nobr>!!{1} ﻆﻗﻮ {0}</nobr>"
+    },
+    {
+      "id": "battle_log_use_ego_corrosion",
+      "content": "<nobr>!!{0} ﺪﺴﻔ {1}</nobr>"
+    },
+    {
+      "id": "battle_log_personality_corrosion",
+      "content": "<nobr>!!ﺭﺎﻬﻨﻳ {0}</nobr>"
+    },
+    {
+      "id": "battle_log_low_morale",
+      "content": "<nobr>!ﺔﻀﻔﺨﻨ {0} ﺕﺎﻮﻨﻌﻣ</nobr>"
+    },
+    {
+      "id": "battle_log_panic",
+      "content": "<nobr>!!ﺮﻋ ﺔﻟﺎﺣ ﻲﻓ {0}</nobr>"
+    },
+    {
+      "id": "choice_result_success",
+      "content": "<nobr>ﺭﺎﺒﺘﺧﻻﺍ ﺢﺠﻧ</nobr>"
+    },
+    {
+      "id": "choice_result_fail",
+      "content": "<nobr>ﺭﺎﺒﺘﺧﻻﺍ ﻞﺸﻓ</nobr>"
+    },
+    {
+      "id": "choice_result_skip",
+      "content": "<nobr>ﺭﺎﺒﺘﺧﻻﺍ ﻲﺨﺗ ﺗ</nobr>"
+    },
+    {
+      "id": "info_button_detailinfo",
+      "content": "ﻞﻴﺻﺎﻔﺘﻟﺍ"
+    },
+    {
+      "id": "info_button_skill",
+      "content": "ﺓﺭﺎﻬﻣ"
+    },
+    {
+      "id": "info_button_awakenskill",
+      "content": "ﻅﺎﻘﻳﻹﺍ"
+    },
+    {
+      "id": "info_button_erosionskill",
+      "content": "ﻞﻛﺂﺘﻟﺍ"
+    },
+    {
+      "id": "resonance",
+      "content": "ﺔﻣﻭﺎﻘﻟﺍ"
+    },
+    {
+      "id": "perfect_resonance",
+      "content": "<nobr>ﻡﻮﺠﻬﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "break",
+      "content": "ﺢﺮﺗ"
+    },
+    {
+      "id": "mental_break",
+      "content": "ﺭﺎﻴﻬﻧﺍ"
+    },
+    {
+      "id": "low_morale",
+      "content": "<nobr>ﺔﻀﻔﺨﻨ ﺕﺎﻮﻨﻌﻣ</nobr>"
+    },
+    {
+      "id": "panic",
+      "content": "ﺮﻋ"
+    },
+    {
+      "id": "status",
+      "content": "ﺔﻟﺎﺤﻟﺍ"
+    },
+    {
+      "id": "status_abnormal",
+      "content": "ﺕﺍﺮﻴﺛﺄﺘﻟﺍ"
+    },
+    {
+      "id": "immunity_information",
+      "content": "ﺕﺎﻣﻭﺎﻘﻟﺍ"
+    },
+    {
+      "id": "awaken_ego_skill",
+      "content": "ﻅﺎﻘﻳﻹﺍ"
+    },
+    {
+      "id": "erosion_ego_skill",
+      "content": "ﻞﻛﺂﺘﻟﺍ"
+    },
+    {
+      "id": "turnplace_test_name",
+      "content": "<nobr>LC ﺔﻛﺮﺸﻟ ﺭﻮﺠﻬﻣ ﻉﺮﻓ</nobr>"
+    },
+    {
+      "id": "death",
+      "content": "ﺖﻴﻣ"
+    },
+    {
+      "id": "slash",
+      "content": "ﻊﻄﻗ"
+    },
+    {
+      "id": "penetrate",
+      "content": "ﻦﻌﻃ"
+    },
+    {
+      "id": "hit",
+      "content": "ﻖﺤﺳ"
+    },
+    {
+      "id": "action_disable",
+      "content": "<nobr>ﺔﻛﺮﺤﻟﺍ ﻦﻋ ﺰﺟﺎﻋ</nobr>"
+    },
+    {
+      "id": "ab_event_select_character",
+      "content": "<nobr>ﺎﻧﺬﻣ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "ab_event_select_desc",
+      "content": "ﺕﺎﻣﻮﻠﻌﻣ"
+    },
+    {
+      "id": "ab_event_rate",
+      "content": "<nobr>ﺡﺎﺠﻨﻟﺍ ﺔﺒﺴﻧ</nobr>"
+    },
+    {
+      "id": "formet_event_rate",
+      "content": "<nobr>{0} :ﺡﺎﺠﻨﻟﺍ ﺔﺒﺴﻧ</nobr>"
+    },
+    {
+      "id": "ab_event_decision",
+      "content": "ﺃﺪﺑﺍ"
+    },
+    {
+      "id": "ab_event_need",
+      "content": "ﺏﻮﻠﻄﻤﻟﺍ"
+    },
+    {
+      "id": "ab_battle_resume",
+      "content": "<nobr>ﺔﻛﺮﻌﻤﻟﺍ ﻑﺎﻨﺌﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "info_button_choice_log",
+      "content": "<nobr>ﺕﺍﺭﺍﺮﻘﻟﺍ ﻞﺠﺳ</nobr>"
+    },
+    {
+      "id": "info_button_story",
+      "content": "ﺔﻘﻟﺍ"
+    },
+    {
+      "id": "info_button_ego",
+      "content": "E.G.O"
+    },
+    {
+      "id": "dungeon_encounter_start",
+      "content": "ﺀﺪﺒﻟﺍ"
+    },
+    {
+      "id": "dungeon_encounter_battle",
+      "content": "<nobr>ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_ab_battle",
+      "content": "<nobr>ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_hard_battle",
+      "content": "<nobr>ﺓﺮﻄﺧ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_event",
+      "content": "ﺙﺪﺣ"
+    },
+    {
+      "id": "dungeon_encounter_save",
+      "content": "<nobr>ﺶﻴﺘﻔﺗ ﺔﻄﻘ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_boss",
+      "content": "<nobr>ﻖﺑﺎﻄﻟﺍ ﻢﻴﻋﺯ</nobr>"
+    },
+    {
+      "id": "bottom_winrate",
+      "content": "<nobr>ﺯﻮﻔﻟﺍ ﺔﺒﺴﻧ</nobr>"
+    },
+    {
+      "id": "bottom_dmg",
+      "content": "ﺭﺮﻀﻟﺍ"
+    },
+    {
+      "id": "ab_event_next",
+      "content": "ﻡﻘﺗ"
+    },
+    {
+      "id": "explanatory",
+      "content": "<nobr>ﺯﻮﻣﻟﺍ ﻞﻴﻟﺩ</nobr>"
+    },
+    {
+      "id": "get_ego_gift",
+      "content": "<nobr>E.G.O ﺔﺪﻫ ﻰﻠﻋ ﺖﻠﺼﺣ</nobr>"
+    },
+    {
+      "id": "get_ego_gift_desc",
+      "content": "<nobr>!E.G.O ﺔﺪﻫ ﻰﻠﻋ ﺖﻠﺼﺣ</nobr>"
+    },
+    {
+      "id": "selection",
+      "content": "ﺕﺍﺭﺎﻴﺨﻟﺍ"
+    },
+    {
+      "id": "result",
+      "content": "ﺔﺠﻴﺘﻨﻟﺍ"
+    },
+    {
+      "id": "choice_total_rate",
+      "content": "<nobr>ﺔﻴﻟﺎﻤﺟﻹﺍ ﺡﺎﺠﻨﻟﺍ ﺔﺒﺴﻧ</nobr>"
+    },
+    {
+      "id": "enter",
+      "content": "ﻝﻮﺧﺩ"
+    },
+    {
+      "id": "recommend_level",
+      "content": "<nobr>ﻲﻟﺎﺜﻤﻟﺍ ﻯﻮﺘﺴﻟﺍ</nobr>"
+    },
+    {
+      "id": "enemy_info",
+      "content": "<nobr>ﺪﻌﻟﺍ ﺕﺎﻣﻮﻠﻌﻣ</nobr>"
+    },
+    {
+      "id": "enter_clear_requirement",
+      "content": "<nobr>ﻲﻓﺎﺿﺇ ﻑﺪﻫ</nobr>"
+    },
+    {
+      "id": "choice_event_resume",
+      "content": "ﺔﻌﺑﺎﺘ"
+    },
+    {
+      "id": "crime_state_judgment",
+      "content": "<nobr>{0} ﺭﺎﺒﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "choice_personality",
+      "content": ":ﺭﺎﺒﺘﺧﻻﺍ ﺽﻮﺨﺘﺳ ﻲﺘﻟﺍ ﺔﺼﺨﺸﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "success_result",
+      "content": "ﺔﺒﺘﻌﻟﺍ"
+    },
+    {
+      "id": "expectation_result",
+      "content": "ﻊﻮﺘﻤﻟﺍ"
+    },
+    {
+      "id": "outcome_result",
+      "content": "ﺔﺠﻴﺘﻨﻟﺍ"
+    },
+    {
+      "id": "choice_event_percent",
+      "content": "ﺕﻻﺎﻤﺘﺣﻻﺍ"
+    },
+    {
+      "id": "skill_expectition_value",
+      "content": "<nobr>{1}-{0} :ﻊﻮﺘﻤﻟﺍ ﻕﺎﻄﻨﻟﺍ</nobr>"
+    },
+    {
+      "id": "skill_expectition_or_value",
+      "content": "<nobr>{1} / {0} :ﺔﻌﻮﺘﻤﻟﺍ ﺔﻤﻴﻘﻟﺍ</nobr>"
+    },
+    {
+      "id": "skill_correction_value",
+      "content": "<nobr>{1} :{0} ﻝﻌﻣ</nobr>"
+    },
+    {
+      "id": "correction_based_on_association",
+      "content": "<nobr>( ,){1} :{0} ﻞﻴﺼﻓ ﻝﻌﻣ</nobr>"
+    },
+    {
+      "id": "action_choice_event_result_example_battle",
+      "content": "<nobr>ﺔﻟﺎﺘﻗ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "action_choice_event_result_example_event",
+      "content": "ﺙﺪﺣ"
+    },
+    {
+      "id": "action_choice_event_result_example_resume",
+      "content": "ﺔﻌﺑﺎﺘ"
+    },
+    {
+      "id": "areaatk_attack",
+      "content": "<nobr>ﺔﻘﻄﻨﻤﻟﺍ ﺕﺍﺭﺎﻬﻣ</nobr>"
+    },
+    {
+      "id": "enter_battle",
+      "content": "<nobr>ﺔﻛﺮﻌﻤﻟﺍ ﺃﺪﺑﺍ</nobr>"
+    },
+    {
+      "id": "choice_event_five_percent",
+      "content": "<nobr>%5 ﺔﺻﺮ</nobr>"
+    },
+    {
+      "id": "choice_event_five_percent_success",
+      "content": "<nobr>%5 ﺡﺎﺠﻧ ﺔﺻﺮ</nobr>"
+    },
+    {
+      "id": "skillinfo_passivetitle",
+      "content": "<nobr>ﺔﺒﻠﺴﻟﺍ ﺕﺍﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "skillinfo_coinabilitytitle",
+      "content": "<nobr>ﺓﺭﺎﻬﻤﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ</nobr>"
+    },
+    {
+      "id": "dungeon_save_desc",
+      "content": ".ﺶﻴﺘﻔﺘﻟﺍ ﺔﻄﻘ ﻰﻟﺇ ﻝﻮﺻﻮﻟﺍ ﺗ\n.ﺔﻧﺍﺰﻧﺰﻟﺍ ﻲﻓ ﻚﻣﻘﺗ ﻆﻔ\n.ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ ﻰﻓﺎﻌﺗ"
+    },
+    {
+      "id": "battle_battleunit_evade",
+      "content": "ﺔﻏﻭﺍﺮ"
+    },
+    {
+      "id": "battle_battleunit_counter",
+      "content": "<nobr>ﺎﻀ ﻡﻮﺠﻫ</nobr>"
+    },
+    {
+      "id": "battle_operation_defence",
+      "content": "ﻉﺎﻓﺪﻟﺍ"
+    },
+    {
+      "id": "battle_increase_mp",
+      "content": "<nobr>ﻞﻘﻌﻟﺍ ﻉﺎﻔﺗﺭﺍ</nobr>"
+    },
+    {
+      "id": "battle_decrease_mp",
+      "content": "<nobr>ﻞﻘﻌﻟﺍ ﺽﺎﻔﺨﻧﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_type_start",
+      "content": "ﺀﺪﺒﻟﺍ"
+    },
+    {
+      "id": "dungeon_encounter_type_battle",
+      "content": "<nobr>ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_type_ab_battle",
+      "content": "<nobr>ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_type_hard_battle",
+      "content": "<nobr>ﺓﺮﻄﺧ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_type_event",
+      "content": "ﺙﺪﺣ"
+    },
+    {
+      "id": "dungeon_encounter_type_save",
+      "content": "<nobr>ﺔﻨﻣﻵﺍ ﺔﻓﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_type_boss",
+      "content": "<nobr>ﻢﻴﻋﺰﻟﺍ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "battle_mp",
+      "content": "ﻞﻘﻌﻟﺍ"
+    },
+    {
+      "id": "abnormality_part_hp",
+      "content": "<nobr>ﺀﺰﺠﻟﺍ ﺔﺻ</nobr>"
+    },
+    {
+      "id": "abnormality_research_level",
+      "content": "<nobr>ﺪﺻﺮﻟﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "abnormality_no_research_level",
+      "content": "<nobr>ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺕﺎﻧﺎﻴﺑ</nobr>"
+    },
+    {
+      "id": "Insufficient_conditions",
+      "content": "<nobr>ﺓﺎﻓﻮﺘﺴﻣ ﺮﻴﻏ ﻁﻭﺮﺸﻟﺍ</nobr>"
+    },
+    {
+      "id": "skillinfo_keyword",
+      "content": "<nobr>ﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻟﺍ</nobr>"
+    },
+    {
+      "id": "ability_turn",
+      "content": "ﺩﺪﻌﻟﺍ"
+    },
+    {
+      "id": "ego_erosion",
+      "content": "<nobr>E.G.O ﻞﻛﺂﺗ</nobr>"
+    },
+    {
+      "id": "continuous_turn",
+      "content": "ﺭﺍﻭﺩﻷﺍ"
+    },
+    {
+      "id": "status_buff_list",
+      "content": "ﺕﺍﺮﻴﺛﺄﺘﻟﺍ"
+    },
+    {
+      "id": "stack",
+      "content": "ﻢﻛﺍﺮﺘﻟﺍ"
+    },
+    {
+      "id": "slash_resistance",
+      "content": "<nobr>ﻊﻄﻘﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "penetrate_resistance",
+      "content": "<nobr>ﻦﻌﻄﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "hit_resistance",
+      "content": "<nobr>ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "Lack_Buff",
+      "content": "<nobr>!{0} ﺪﺟﻮﻳ ﻻ</nobr>"
+    },
+    {
+      "id": "received_the_golden_bough",
+      "content": "<nobr>ﻲﺒﻫﺬﻟﺍ ﻦﺼﻟﺍ ﺪﻴﻌﺳﺍ</nobr>"
+    },
+    {
+      "id": "destroyable",
+      "content": "<nobr>ﺮﻴﻣﺪﺘﻠﻟ ﻞﺑﺎﻗ</nobr>"
+    },
+    {
+      "id": "resumption",
+      "content": "ﻑﺎﻨﺌﺘﺳﺍ"
+    },
+    {
+      "id": "stage_GiveUp",
+      "content": "ﻡﻼﺴﺘﺳﺍ"
+    },
+    {
+      "id": "show_skillTool",
+      "content": "<nobr>ﺓﺭﺎﻬﻤﻟﺍ ﺕﺎﺤﻴﻤﻠﺗ ﺭﺎﻬﻇﺇ</nobr>"
+    },
+    {
+      "id": "auto_coinToss",
+      "content": "<nobr>ﺎﺋﺎﻘﻠﺗ ﺕﻼﻤﻟﺍ ﻲﻣﺭ</nobr>"
+    },
+    {
+      "id": "babayaga_alert",
+      "content": "<nobr>.ﺹﺮ {0} ﻚﻳﺪﻟ ﺖﺒﺗ</nobr>"
+    },
+    {
+      "id": "battle_operation_offset",
+      "content": "ﻝﺩﺎﻌﺗ"
+    },
+    {
+      "id": "oneside_defense",
+      "content": "<nobr>ﺪﺣﺍﻭ ﻑﺮﻃ ﻦﻣ ﺔﻳﺎﻤﺣ</nobr>"
+    },
+    {
+      "id": "cantIdentify",
+      "content": "<color=#ff0000>[ﻲﺋﺍﻮﺸﻋ]</color>"
+    },
+    {
+      "id": "popup_message_ego_irrevocable",
+      "content": "ﻲﻓ ﺖﺌﺸﻧ ﻲﺘﻟﺍ E.G.O ﺕﺍﺭﺎﻬﻣ ﺀﺎﻐﻟﺇ ﻦﻜﻤ ﻻ\n.ﺔﻘﺑﺎﺴﻟﺍ ﺭﺍﻭﺩﻷﺍ"
+    },
+    {
+      "id": "stock",
+      "content": "ﻙﻮﻠﻤﻣ"
+    },
+    {
+      "id": "stable",
+      "content": "ﻘﺘﺴ"
+    },
+    {
+      "id": "un_stable",
+      "content": "<nobr>ﻘﺘﺴ ﺮﻴﻏ</nobr>"
+    },
+    {
+      "id": "vibration_explosion",
+      "content": "<nobr>!ﻑﺎﺠﺗﺭﻻﺍ ﺭﺎﺠﻔﻧﺍ</nobr>"
+    },
+    {
+      "id": "sinking_surge",
+      "content": "<nobr>!ﻕﺮﻐﻟﺍ ﻥﺎﻓﻮﻃ</nobr>"
+    },
+    {
+      "id": "targetSlotWeight",
+      "content": "<nobr>ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ</nobr>"
+    },
+    {
+      "id": "EGO_ErodeProbability",
+      "content": "ﻞﻛﺂﺘﻠﻟ"
+    },
+    {
+      "id": "EGOSelectUI_resources_lack",
+      "content": ".ﺔﻴﻓﺎﻛ ﺩﺭﺍﻮﻣ ﻚﻠﻤﺗ ﻻ\n.ﺯﻮﻣﻟﺍ ﻦﻣ ﻖﺤﺘﻟﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "EGOSelectUI_DetailInfo",
+      "content": "ﻞﻴﺻﺎﻔﺘﻟﺍ"
+    },
+    {
+      "id": "ab_part_destroyable",
+      "content": "<nobr>ﺮﻴﻣﺪﺘﻠﻟ ﻞﺑﺎﻗ</nobr>"
+    },
+    {
+      "id": "ab_part_destroyable_and_can_vanish",
+      "content": "<nobr>ﻊﻄﻘﻟﺍﻭ ﺮﻴﻣﺪﺘﻠﻟ ﻞﺑﺎﻗ</nobr>"
+    },
+    {
+      "id": "ab_guidebook_view",
+      "content": "<nobr>ﻞﺠﺴﻟﺍ ﺽﺮﻋ</nobr>"
+    },
+    {
+      "id": "show_BattleAblityUI",
+      "content": "ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﺔﻬﺟﺍﻭ ﺽﺮﻋ\nﻝﺎﺘﻘﻟﺍ ﺔﻠﺣﺮﻣ ﻲﻓ ﺔﻠﻴﺼﻔﺘﻟﺍ"
+    },
+    {
+      "id": "Ahab_NotTarget_Onece",
+      "content": "<nobr>...ﻲﺤﻣﺭ ﺏﺮﻀﻳ ﻥﺃ ﺐﺠﻳ ﺚﻴﺣ</nobr>"
+    },
+    {
+      "id": "Ahab_NotTarget_Twice",
+      "content": "ﻨﻴﻋ ﻡﺎﻣﺃ ﺏﺍﻮﺠﻟﺍ ﻥﻮﻜﻳ ﻻ ،ﺎﺎﻴﺣﺃ ...\n.ﺓﺮﺷﺎﺒ"
+    },
+    {
+      "id": "Ahab_NotTarget_Thrice",
+      "content": "...ﺎﺪﻗ ﻲﻀﻣﺃ ﻲﻛ ،ﺎﺎﻴﺣﺃ\n.ﻲﺒﻧﺎﺟ ﻰﻟﺇ ﺮﻈﻧﺃﻭ ﺖﻔﺘﻟﺃ ﻥﺃ ﻠﻋ ..."
+    },
+    {
+      "id": "show_BattleUnitAblityUI",
+      "content": "ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﺔﻬﺟﺍﻭ ﺽﺮﻋ\nﻝﺎﺘﻘﻟﺍ ﺔﻠﺣﺮﻣ ﻲﻓ ﺔﻄﺸﻨﻟﺍ"
+    },
+    {
+      "id": "LobotomyStartTypo_Title_1",
+      "content": "<nobr>ﺓﺮﻀﻟﺍ ﺮﺠﻓ</nobr>"
+    },
+    {
+      "id": "LobotomyStartTypo_Name_1",
+      "content": "ﺸﻟﺍ"
+    },
+    {
+      "id": "LobotomyStartTypo_Desc_1",
+      "content": "ﺪﻘﻟ ؟ﺎﻨﻴﺗﺃ ﻦﻳﺃ ﻦﻣ :ﻝﺍﺆﺳ ﻲﻟﺎﺑ ﻲﻓ ﺮﻄﺧ ،ﻡﻮﻳ ﺕﺍﺫ\nﻢﻟﺎﻌﻟﺍ ﺍﺬﻫ ﻲﻓ ﺎﻨﺑ ﻲﻘﻟﻭ ﺓﺎﻴﺤﻟﺍ ﺎﻨﺒﻫ\n.ﺎﻋ ﻤﻏﺭ"
+    },
+    {
+      "id": "LobotomyStartTypo_KillCountTitle_1",
+      "content": "<nobr>ﻉﺎﻀﺧﻹﺍ ﺔﻟﺎﺣ</nobr>"
+    },
+    {
+      "id": "LobotomyClearTypo_Title_1",
+      "content": "<nobr>ﺓﺮﻀﻟﺍ ﺮﺠﻓ</nobr>"
+    },
+    {
+      "id": "LobotomyClearTypo_Name_1",
+      "content": "ﺸﻟﺍ"
+    },
+    {
+      "id": "LobotomyClearTypo_Desc_1",
+      "content": "<nobr>.ﻢﻟﻷﺎﺑ ﺔﺌﻴﻠﻣ ﺔﻠﺣﺭ ﺓﺎﻴﺤﻟﺍ ﺖﻧﺎﻛ</nobr>"
+    },
+    {
+      "id": "LobotomyEndTypo_Title",
+      "content": "<nobr>ﺩﺪﺤﻤﻟﺍ ﺖﻗﻮﻟﺍ ﻰﻬﺘﻧﺍ</nobr>"
+    },
+    {
+      "id": "LobotomyEndTypo_Desc",
+      "content": "<nobr>{0} :ﺔﻴﺒﺘﻟﺍ ﺔﻨﺤﻤﻟﺍ ﺕﺎﻧﺎﻴﻛ</nobr>"
+    },
+    {
+      "id": "abnormality_all_part",
+      "content": "<nobr>ﺀﺍﺰﺟﻷﺍ ﻊﻴﻤﺟ</nobr>"
+    },
+    {
+      "id": "applying_buff_format",
+      "content": "<nobr>{0} ﻞﻴﻌﻔﺗ ﺗ</nobr>"
+    },
+    {
+      "id": "level_number_UNDEF",
+      "content": "<nobr>ﺩﺪﺤﻣ ﺮﻴﻏ</nobr>"
+    },
+    {
+      "id": "level_number_HYPHEN",
+      "content": "-"
+    },
+    {
+      "id": "received_the_golden_bough_undecided",
+      "content": "?"
+    },
+    {
+      "id": "vibration_fusion",
+      "content": "<nobr>!ﺔﻌﻟﺍ ﻚﺑﺎﺸﺗ</nobr>"
+    },
+    {
+      "id": "BatonPassUIText",
+      "content": "ﻞﻳﺪﺑ"
+    },
+    {
+      "id": "perfect",
+      "content": "<nobr>ﻡﻮﺠﻬﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "ab_part_destroyed",
+      "content": "ﺮﺪ"
+    },
+    {
+      "id": "ab_part_vanished",
+      "content": "<nobr>ﻉﻮﻄﻘﻣﻭ ﺮﺪ</nobr>"
+    },
+    {
+      "id": "ab_part_cannot_destroy_and_vanish",
+      "content": "<nobr>ﻊﻄﻘﻟﺍ ﻭﺃ ﺮﻴﻣﺪﺘﻠﻟ ﻞﺑﺎﻗ ﺮﻴﻏ</nobr>"
+    },
+    {
+      "id": "current_hp",
+      "content": "<nobr>ﺔﻟﺎﺤﻟﺍ ﺔﺼﻟﺍ</nobr>"
+    },
+    {
+      "id": "break_section_format",
+      "content": "<nobr>[{0}] ﺢﺮﺗ</nobr>"
+    },
+    {
+      "id": "no_break_section",
+      "content": "<nobr>ﺢﺮﺗ ﺔﺒﺘﻋ ﺪﺟﻮ ﻻ</nobr>"
+    },
+    {
+      "id": "correction_based_on_unit_keyword",
+      "content": "<nobr>( ,){1} :{0} ﺔﻮ ﻝﻌﻣ</nobr>"
+    },
+    {
+      "id": "battle_operation_counter",
+      "content": "<nobr>ﺓﻘﻟﺎﺑ ﺎﻀ ﻡﻮﺠﻫ</nobr>"
+    },
+    {
+      "id": "LOBOTOMY_ORDEAL_TIME_TYPE_0",
+      "content": "ﺮﺠﻔﻟﺍ"
+    },
+    {
+      "id": "LOBOTOMY_ORDEAL_TIME_TYPE_1",
+      "content": "ﺓﺮﻴﻬﻈﻟﺍ"
+    },
+    {
+      "id": "LOBOTOMY_ORDEAL_TIME_TYPE_2",
+      "content": "ﻖﺴﻐﻟﺍ"
+    },
+    {
+      "id": "LOBOTOMY_ORDEAL_TIME_TYPE_3",
+      "content": "<nobr>ﻞﻴﻠﻟﺍ ﻒﺼﺘﻨ</nobr>"
+    },
+    {
+      "id": "LobotomyOrdealTypo_QliphothLevel",
+      "content": "<nobr>{0} ﻯﻮﺘﺴﻟﺍ - ﺙﻮﻔﻴﻠﻗ ﺭﺎﻬﺼﻧﺍ</nobr>"
+    },
+    {
+      "id": "SinkingWhite_stack",
+      "content": "ﺀﺎﻴﺣﻷﺍ"
+    },
+    {
+      "id": "SinkingWhite_turn",
+      "content": "ﻥﻮﻠﺣﺍﺮﻟﺍ"
+    },
+    {
+      "id": "BulletLament_stack",
+      "content": "<nobr>(ﺓﺮﻴﺧﺬﻟﺍ) ﺀﺎﻴﺣﻷﺍ</nobr>"
+    },
+    {
+      "id": "BulletLament_turn",
+      "content": "<nobr>(ﺓﺮﻴﺧﺬﻟﺍ) ﻥﻮﻠﺣﺍﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "Retreat_TextAlarm",
+      "content": "!ﺍﻮﻌﺟﺍﺮﺗ!"
+    },
+    {
+      "id": "Retreat_TextPassive",
+      "content": "ﺐﺤﺴﻨﻳ"
+    },
+    {
+      "id": "battle_operation_defense",
+      "content": "<nobr>ﺓﻘﻟﺎﺑ ﺔﻳﺎﻤﺣ</nobr>"
+    },
+    {
+      "id": "battle_operation_defense_TextTypo",
+      "content": "<nobr>!ﻩﺍﻮﻗ ﺕﺭﺎﺧ</nobr>"
+    },
+    {
+      "id": "battle_StageBuffUI_Stackdesc",
+      "content": "<nobr>({0} :ﺔﻟﺎﺤﻟﺍ ﺔﻤﻴﻘﻟﺍ)</nobr>"
+    },
+    {
+      "id": "EGOSelectUI_not_allow",
+      "content": ".ﺎﻟﺎﺣ E.G.Oـﻟﺍ ﺍﺬﻫ ﺰﻴﻬﺠﺗ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "laceration_surge",
+      "content": "<nobr>!ﻒﻳﺰﻨﻟﺍ ﻥﺎﻓﻮﻃ</nobr>"
+    },
+    {
+      "id": "QTE_Notice",
+      "content": "<nobr>!ﺎﻣ ﻖﻠﻄﻨﻨﻟ</nobr>"
+    },
+    {
+      "id": "septempeccata_classification",
+      "content": "<nobr>{0} ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "run_forBattlePortraitStateText",
+      "content": "ﻓ"
+    },
+    {
+      "id": "ReturnPassUIText",
+      "content": "ﺓﺩﻮﻋ"
+    },
+    {
+      "id": "NoHavePassive",
+      "content": "ﺔﻠﻔﻘﻣ ﺔﻤﻋﺍﺪﻟﺍ ﺔﺒﻠﺴﻟﺍ ﺓﺭﺪﻟﺍ\nﺎﻬﺤﺘﻔﻟ ﺔﻮﻟﺍ ﻂﺑﺭﺍ"
+    },
+    {
+      "id": "LocalSetButtonTitle_ImportanceLevel",
+      "content": "ﺕﺎﺤﻴﻤﻠﺗ"
+    },
+    {
+      "id": "Retreat_Command_TextAlarm",
+      "content": "<nobr>!ﺏﺎﺤﺴﻧﻻﺎﺑ ﺮﻣﺃ!</nobr>"
+    },
+    {
+      "id": "Retreat_Quit_TextAlarm",
+      "content": "<nobr>!ﺔﻛﺮﻌﻤﻟﺍ ﺔﺣﺎﺳ ﻦﻣ ﺭﺍﺮﻔﻟﺍ!</nobr>"
+    },
+    {
+      "id": "ab_part_gadget_activated",
+      "content": "ﻞﻴﻐﺸﺗ"
+    },
+    {
+      "id": "ab_part_gadget_deactivated",
+      "content": "ﻑﺎﻘﻳﺇ"
+    },
+    {
+      "id": "UpperSkillInfo_Player_ImportanceLevel_1_Desc",
+      "content": "<nobr>!ﺔﻄﻮﺘ :ﺔﻮﻟﻭﻷﺍ!</nobr>"
+    },
+    {
+      "id": "UpperSkillInfo_Player_ImportanceLevel_2_Desc",
+      "content": "<nobr>!ﺔﻴﻟﺎﻋ :ﺔﻮﻟﻭﻷﺍ!</nobr>"
+    },
+    {
+      "id": "UpperSkillInfo_Player_ImportanceLevel_3_Desc",
+      "content": "<nobr>!ﺍﺟ ﺔﻴﻟﺎﻋ :ﺔﻮﻟﻭﻷﺍ!</nobr>"
+    },
+    {
+      "id": "UpperSkillInfo_Enemy_ImportanceLevel_1_Desc",
+      "content": "<nobr>!ﺔﻄﻮﺘ :ﺔﻮﻟﻭﻷﺍ!</nobr>"
+    },
+    {
+      "id": "UpperSkillInfo_Enemy_ImportanceLevel_2_Desc",
+      "content": "<nobr>!ﺔﻴﻟﺎﻋ :ﺔﻮﻟﻭﻷﺍ!</nobr>"
+    },
+    {
+      "id": "UpperSkillInfo_Enemy_ImportanceLevel_3_Desc",
+      "content": "<nobr>!ﺪﺟ ﺔﻴﻟﺎﻋ :ﺔﻮﻟﻭﻷﺍ!</nobr>"
+    },
+    {
+      "id": "EgoGiftListPopupTabType_CANDIDATE",
+      "content": "ﻁﻭﺮﺸﻣ"
+    },
+    {
+      "id": "EgoGiftListPopupTabType_EXCLUDE_CANDIDATE",
+      "content": "<nobr>ﺎﺋﺍﺩ ﻂﺸﻧ</nobr>"
+    },
+    {
+      "id": "EgoGiftListPopupTabType_active",
+      "content": "ﻞﻔ"
+    },
+    {
+      "id": "UnitInformation_emptySkillList",
+      "content": "<nobr>.ﺔﺌﻔﻟﺍ ﻩﺬﻫ ﻲﻓ ﺕﺍﺭﺎﻬﻣ ﺪﺟﻮ ﻻ</nobr>"
+    },
+    {
+      "id": "retire_forBattlePortraitStateText",
+      "content": "ﺰﺟﺎﻋ"
+    },
+    {
+      "id": "KAA1C9ActivateEffect",
+      "content": "<nobr>K ﺔﻛﺮﺷ ﺔﻟﻮﺒﻣﺃ ﺖﻣﺪﺨﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "contMineInfo_Title",
+      "content": ":ﻡﻘﺘﻟﺍ"
+    },
+    {
+      "id": "contMineInfo_Desc_Valid_Reward",
+      "content": "ﻦﻣ {0} ﻒﻜﺳ ﻥﻵﺍ ﺔﻠﺣﺮﻤﻟﺍ ﻦﻣ ﺏﺎﺤﺴﻧﻻﺍ ※\nﺐﺴﺤﺑ ﺕﺂﻓﺎﻜﻟﺍ ﺢﻨﻤﺳﻭ ،ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﺕﺍﺪﺣﻭ\nﺔﻣﺪﺨﺘﺴﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ"
+    },
+    {
+      "id": "contMineInfo_Desc_Invalid_Reward",
+      "content": "ﺕﺍﺪﺣﻭ ﻒﻜ ﻦﻟ ﻥﻵﺍ ﺔﻠﺣﺮﻤﻟﺍ ﻦﻣ ﺏﺎﺤﺴﻧﻻﺍ ※\nﺕﺂﻓﺎﻜ ﻱﺃ ﺢﻨﻤ ﻦﻟﻭ ،ﻦﻴﻟﺎﻔﻴﻜﻧﺇ"
+    },
+    {
+      "id": "battle_operation_player_support",
+      "content": "ﻢﻋﺩ"
+    },
+    {
+      "id": "PassiveSynergyConditionCount",
+      "content": "{0}"
+    }
+  ]
+}

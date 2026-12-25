@@ -1,0 +1,219 @@
+{
+  "dataList": [
+    {
+      "id": 9233,
+      "name": "<nobr>ﺵﺸﻣ ﻲﻜﻠﺳﻻ</nobr>",
+      "desc": "[Bullet] ﺐﺴﻜﺗ ﺓﺭﺎﻬﻤﺑ ﻡﺍﺪﺨﺘﺳﻻﺍ ﺪﻨﻋ\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﻪﻘﻔﻨ ﻭﺃ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackUp] ﻦﻣ 2ﻭ\n(ﺔﻮ ﻜﻟ ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)\nﺓﺷ ﻖﺤﻠ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻠﻟ -\nﻕﺮﻐﻟﺍ» ﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Sinking]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،«ﺪﻳﺮﻔﻟﺍ\n%(ﺕﻼﻤﻟﺍ ﺩﺪﻋ / 20)+ ﺔﺒﺴﻨﺑ",
+      "simpleDesc": [
+        {
+          "abilityID": 9233,
+          "simpleDesc": "ﻲﻓ [AttackUp]ﻭ [Agility] ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+        },
+        {
+          "abilityID": 92331,
+          "simpleDesc": "<nobr>ﺮﺒﻛﺃ ﺍﺮﺿ ﻖﻠ</nobr>"
+        }
+      ]
+    },
+    {
+      "id": 9234,
+      "name": "<nobr>ﺭﺎﻘﻨﻣ ﻞﻜﺷ ﻰﻠﻋ ﺓﺩﻼﻗ</nobr>",
+      "desc": "[Bullet] ﺐﺴﻜﺗ ﺓﺭﺎﻬﻤﺑ ﻡﺍﺪﺨﺘﺳﻻﺍ ﺪﻨﻋ\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﻪﻘﻔﻨ ﻭﺃ\nﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement] ﻦﻣ 1ﻭ\nﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) ﻲﻟﺎﺘﻟﺍ\n(ﺔﻮ ﻜﻟ\nﺓﺷ ﻖﺤﻠ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻠﻟ -\nﻒﻳﺰﻨﻟﺍ» ﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Laceration]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،«ﺪﻳﺮﻔﻟﺍ\n%(ﺕﻼﻤﻟﺍ ﺩﺪﻋ / 20)+ ﺔﺒﺴﻨﺑ",
+      "simpleDesc": [
+        {
+          "abilityID": 9234,
+          "simpleDesc": "[Enhancement]ﻭ [Agility] ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
+        },
+        {
+          "abilityID": 92341,
+          "simpleDesc": "<nobr>ﺮﺒﻛﺃ ﺍﺮﺿ ﻖﻠ</nobr>"
+        }
+      ]
+    },
+    {
+      "id": 9235,
+      "name": "ﻭﺩﺍﺮﺒﺴﻳﺩ",
+      "desc": "ﺐﺴﺤﺑ ﻩﺬﻫ E.G.O ﺔﺪﻫ ﺕﺍﺮﻴﺛﺄﺗ ﺯﻌﺘﺗ\nﻲﺘﻟﺍ ﻖﻳﺮﻔﻟﺍ ﺔﻠﻴﻜﺸﺗ ﻲﻓ ﺕﺎﻮﻟﺍ ﺩﺪﻋ\n[Bullet] ﺐﺴﻜﺗ ﺔﻣﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻚﻠﻤﺗ\n؛E.G.O ﺕﺍﺭﺎﻬﻣ ﺀﺎﻨﺜﺘﺳﺎﺑ) ﻪﻘﻔﻨ ﻭﺃ\n(ﻖﻳﺮﻔﻟﺍ ﺕﺍﺪﺣﻭ ﻊﻴﻤﺟ ﺐﺴﺘﺤ\n\n...+2 ﺪﻨﻋ -\n[Bullet] ﺐﺴﻜﺗ ﺓﺭﺎﻬﻤﺑ ﻡﺍﺪﺨﺘﺳﻻﺍ ﺪﻨﻋ\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﻪﻘﻔﻨ ﻭﺃ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackUp] ﻦﻣ 4ﻭ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺔﻮ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ)\n\n...+5 ﺪﻨﻋ -\nﺕﺎﻮﻟﺍ ﺎﻬﻣﺪﺨﺘﺴﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ\nﺓﻗ :ﻪﻘﻔﻨ ﻭﺃ [Bullet] ﺐﺴﻜﺗﻭ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ ،1+ ﻙﺎﺒﺘﺷﻻﺍ\n%10+ ﺔﺒﺴﻨﺑ\nﻭﺃ [Bullet] ﺐﺴﻜﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ :ﻪﻘﻔﻨ\n%(ﺕﻼﻤﻟﺍ ﺩﺪﻋ / 100)+\n،ﺓﺮﺄﺘ ﺓﺪﺣﻭ ﻯﺪﻟ [Bullet] ﺕﺪﻔﻧ ﺍﺫﺇ\nﺔﻳﺍﺪﺑ ﺪﻨﻋ [Bullet] ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺤﺘﻓ\nﺔﻮ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n(ﺔﻬﺟﺍﻮ ﻛ ﻲﻓ\n\n...+8 ﺪﻨﻋ -\nﻦﻣ 1 ﻖﻃ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ ﻰﻠﻋ [DesperadoBuff]\nﻪﻘﻔﻨ ﻭﺃ [Bullet] ﺐﺴﻜﺗ\nﺓﺮﺄﺘﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻖﻔﻨ ﻢﻟ ﺍﺫﺇ •\n1 ﻖﻄﻓ ،ﻖﺑﺎﺴﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Bullet]\n[DesperadoBuff] ﻦﻣ ﺎﻓﺎﺿﺇ\nﻉﻮﻤﺠﻣ) ﻖﻟ :ﻝﺎﺘﻘﻟﺍ ﺔﻳﺎﻬﻧ\n× ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻯﺪﻟ [DesperadoBuff]\nﺪﺣﺍﻭ ﻲﺋﺍﻮﺸﻋ ﻭﺪﻌﺑ ﻦﻌﻄﻟﺍ ﺭﺮﺿ ﻦﻣ (3\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﺩﺪﻋ) ﻩﻼﻋﺃ ﺮﻴﺛﺄﺘﻟﺍ ﺭﻛ ﺛ •\nﺐﺴﻜﺗ ﻲﺘﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻲﻓ ﺕﺎﻮﻟﺍ\nﺕﺍﻤﻟﺍ ﻦﻣ (1 - ﻪﻘﻔﻨ ﻭﺃ [Bullet]",
+      "simpleDesc": [
+        {
+          "abilityID": 9235,
+          "simpleDesc": "ﻲﻓ [AttackUp]ﻭ [Agility] ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+        },
+        {
+          "abilityID": 92351,
+          "simpleDesc": "ﻖﻟﻭ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
+        },
+        {
+          "abilityID": 92352,
+          "simpleDesc": "<nobr>ﺮﺒﻛﺃ ﺍﺮﺿ ﻖﻠ</nobr>"
+        },
+        {
+          "abilityID": 92353,
+          "simpleDesc": "<nobr>[Bullet] ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+        },
+        {
+          "abilityID": 92354,
+          "simpleDesc": "ﻖﻟ .[DesperadoBuff] ﻖﻟ\nﺪﻨﻋ ﺎﻓﺎﺿﺇ [DesperadoBuff]\nﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ"
+        },
+        {
+          "abilityID": 92355,
+          "simpleDesc": "ﺪﺣﺍﻭ ﻲﺋﺍﻮﺸﻋ ﻭﺪﻌﺑ ﻦﻌﻄﻟﺍ ﺭﺮﺿ ﻖﻟ"
+        }
+      ]
+    },
+    {
+      "id": 9236,
+      "name": "ﺕﺎﻴﻘﻓﺍﻮﺘﻟﺍ",
+      "desc": "،ﺎﻣ ﺭﻭﺩ ﻲﻓ ﺪﻋ ﻭﺃ ﻒﻴﻠﺣ ﺕﻮﻤﻳ ﺎﻣﺪﻨﻋ\nﻦﻣ 1 ﻰﻠﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﺗ\nﺓﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vulnerable]\n(ﺔﺟﻮﻣ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ\nﺭﻭﺪﻟﺍ ﻲﻓ ﻙﺎﺒﺘﺷﻻﺎﺑ ﻒﻴﻠﺣ ﺯﻮﻓ ﺪﻨﻋ -\nﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﻪﻴﻓ ﺖﻠﺼﺣ ﻱﺬﻟﺍ ﻪﺴﻔﻧ\nﺮﻴﺛﺄﺘﻟﺍ ﺐﺒﺴﺑ [Vulnerable] ﻰﻠﻋ\nﻦﻣ 1 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺮﺴﺨﻳ ،ﻩﻼﻋﺃ\nﻦﻣ 4 ﻥﻮﻘﺤﻠﻭ [Vulnerable]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\nﺓﻣ) ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺠﺑ [Laceration]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ",
+      "simpleDesc": [
+        {
+          "abilityID": 9236,
+          "simpleDesc": "ﻲﻓ [Vulnerable] ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+        },
+        {
+          "abilityID": 92361,
+          "simpleDesc": "ﻊﻴﻤﺟ ﻯﺪﻟ [Vulnerable] ﻢﻛﺍﺮﺗ ﻞﻗ\nﺩﺪﻋﻭ [Laceration] ﻖﻟﻭ ﺀﺎﻔﻠﻟﺍ\nﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺠﺑ [Laceration]"
+        }
+      ]
+    },
+    {
+      "id": 19236,
+      "name": "+ﺕﺎﻴﻘﻓﺍﻮﺘﻟﺍ",
+      "desc": "،ﺎﻣ ﺭﻭﺩ ﻲﻓ ﺪﻋ ﻭﺃ ﻒﻴﻠﺣ ﺕﻮﻤﻳ ﺎﻣﺪﻨﻋ\nﻦﻣ <style=\"upgradeHighlight\">2</style> ﻰﻠﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﺗ\nﺓﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vulnerable]\n(ﺔﺟﻮﻣ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ\nﺭﻭﺪﻟﺍ ﻲﻓ ﻙﺎﺒﺘﺷﻻﺎﺑ ﻒﻴﻠﺣ ﺯﻮﻓ ﺪﻨﻋ -\nﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﻪﻴﻓ ﺖﻠﺼﺣ ﻱﺬﻟﺍ ﻪﺴﻔﻧ\nﺮﻴﺛﺄﺘﻟﺍ ﺐﺒﺴﺑ [Vulnerable] ﻰﻠﻋ\nﻦﻣ 1 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺮﺴﺨﻳ ،ﻩﻼﻋﺃ\nﻦﻣ 4 ﻥﻮﻘﺤﻠﻭ [Vulnerable]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\nﻦﻣ <style=\"upgradeHighlight\">2</style>) ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺠﺑ [Laceration]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻤﻟﺍ",
+      "simpleDesc": [
+        {
+          "abilityID": 19236,
+          "simpleDesc": "ﻲﻓ [Vulnerable] ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+        },
+        {
+          "abilityID": 192361,
+          "simpleDesc": "ﻊﻴﻤﺟ ﻯﺪﻟ [Vulnerable] ﻢﻛﺍﺮﺗ ﻞﻗ\nﺩﺪﻋﻭ [Laceration] ﻖﻟﻭ ﺀﺎﻔﻠﻟﺍ\nﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺠﺑ [Laceration]"
+        }
+      ]
+    },
+    {
+      "id": 29236,
+      "name": "++ﺕﺎﻴﻘﻓﺍﻮﺘﻟﺍ",
+      "desc": "،ﺎﻣ ﺭﻭﺩ ﻲﻓ ﺪﻋ ﻭﺃ ﻒﻴﻠﺣ ﺕﻮﻤﻳ ﺎﻣﺪﻨﻋ\nﻦﻣ <style=\"upgradeHighlight\">3</style> ﻰﻠﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﺗ\nﺓﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vulnerable]\n(ﺔﺟﻮﻣ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ\nﺭﻭﺪﻟﺍ ﻲﻓ ﻙﺎﺒﺘﺷﻻﺎﺑ ﻒﻴﻠﺣ ﺯﻮﻓ ﺪﻨﻋ -\nﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﻪﻴﻓ ﺖﻠﺼﺣ ﻱﺬﻟﺍ ﻪﺴﻔﻧ\nﺮﻴﺛﺄﺘﻟﺍ ﺐﺒﺴﺑ [Vulnerable] ﻰﻠﻋ\nﻦﻣ 1 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺮﺴﺨﻳ ،ﻩﻼﻋﺃ\nﻦﻣ 4 ﻥﻮﻘﺤﻠﻭ [Vulnerable]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\nﺕﺍﻣ <style=\"upgradeHighlight\">3</style>) ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺠﺑ [Laceration]\n(ﺭﻭﺩ ﻛ ﻲﻓ",
+      "simpleDesc": [
+        {
+          "abilityID": 29236,
+          "simpleDesc": "ﻲﻓ [Vulnerable] ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+        },
+        {
+          "abilityID": 292361,
+          "simpleDesc": "ﻊﻴﻤﺟ ﻯﺪﻟ [Vulnerable] ﻢﻛﺍﺮﺗ ﻞﻗ\nﺩﺪﻋﻭ [Laceration] ﻖﻟﻭ ﺀﺎﻔﻠﻟﺍ\nﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺠﺑ [Laceration]"
+        }
+      ]
+    },
+    {
+      "id": 9237,
+      "name": "<nobr>ﻞﻨﺘﻤﻟﺍ ﺹﺎﺒﻟﺍ</nobr>",
+      "desc": "ﺔﻮﻟﺍ ﻰﻠﻋ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻄ]\n[ﻂﻘﻓ 3# ﺓﺭﻮﺸﻨﻤﻟﺍ\n\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[TensionUp]\n\nﻦﻣ 1 ﻖﻃ %25 ﻝﺎﻤﺘﺣﺎﺑ ،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ\nﻰﻠﻋﻭ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [TensionUp]\nﺪﺣﺍﻭ ﻲﺋﺍﻮﺸﻋ ﻒﻴﻠﺣ\nﻖﺤﻠ ﺓﺭﺎﻬﻣ ﺖﻧﺎﻛ ﺍﺫﺇ -\nﻞﻤﺸﺗ) [Combustion] ﻭﺃ [Laceration]\nﻊﻓﺭﺎﻓ ،(«ﺪﻳﺮﻔﻟﺍ» ﻉﺍﻮﻧﺃﻭ ﺩﺪﻋﻭ ﺓﺷ\n%50 ﻰﻟﺇ ﻝﺎﻤﺘﺣﻻﺍ",
+      "simpleDesc": [
+        {
+          "abilityID": 9237,
+          "simpleDesc": "<nobr>[TensionUp] ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+        },
+        {
+          "abilityID": 92371,
+          "simpleDesc": "ﻰﻠﻋﻭ ﻚﺴﻔﻧ ﻰﻠﻋ [TensionUp] ﻖﻃ\nﺪﺣﺍﻭ ﻲﺋﺍﻮﺸﻋ ﻒﻴﻠﺣ"
+        }
+      ]
+    },
+    {
+      "id": 19237,
+      "name": "<nobr>+ﻞﻨﺘﻤﻟﺍ ﺹﺎﺒﻟﺍ</nobr>",
+      "desc": "ﻦﻴﺘﻳﻮﻬﻟﺍ ﻰﻠﻋ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻱﺮﺴﺗ]\n[ﻂﻘﻓ <style=\"upgradeHighlight\">4</style>#ﻭ 3 ﻢﻗﺭ ﻦﻴﺗﺭﻮﺸﻨﻤﻟﺍ\n\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[TensionUp]\n\nﻦﻣ 1 ﻖﻃ %25 ﻝﺎﻤﺘﺣﺎﺑ ،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ\nﻰﻠﻋﻭ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [TensionUp]\nﺪﺣﺍﻭ ﻲﺋﺍﻮﺸﻋ ﻒﻴﻠﺣ\nﻖﺤﻠ ﺓﺭﺎﻬﻣ ﺖﻧﺎﻛ ﺍﺫﺇ -\nﻞﻤﺸﺗ) [Combustion] ﻭﺃ [Laceration]\nﻊﻓﺭﺎﻓ ،(«ﺪﻳﺮﻔﻟﺍ» ﻉﺍﻮﻧﺃﻭ ﺩﺪﻋﻭ ﺓﺷ\n%<style=\"upgradeHighlight\">75</style> ﻰﻟﺇ ﻝﺎﻤﺘﺣﻻﺍ",
+      "simpleDesc": [
+        {
+          "abilityID": 19237,
+          "simpleDesc": "<nobr>[TensionUp] ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+        },
+        {
+          "abilityID": 192371,
+          "simpleDesc": "ﻰﻠﻋﻭ ﻚﺴﻔﻧ ﻰﻠﻋ [TensionUp] ﻖﻃ\nﺪﺣﺍﻭ ﻲﺋﺍﻮﺸﻋ ﻒﻴﻠﺣ"
+        }
+      ]
+    },
+    {
+      "id": 29237,
+      "name": "<nobr>++ﻞﻨﺘﻤﻟﺍ ﺹﺎﺒﻟﺍ</nobr>",
+      "desc": "ﻦﻴﺘﻳﻮﻬﻟﺍ ﻰﻠﻋ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻄ]\n[ﻂﻘﻓ 4#ﻭ 3# ﻦﻴﺗﺭﻮﺸﻨﻤﻟﺍ\n\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[TensionUp]\n\nﻦﻣ 1 ﻖﻃ %25 ﻝﺎﻤﺘﺣﺎﺑ ،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ\n<style=\"upgradeHighlight\">2</style> ﻰﻠﻋﻭ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [TensionUp]\nﻦﻴﻴﺋﺍﻮﺸﻌﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻦﻣ\nﻖﺤﻠ ﺓﺭﺎﻬﻣ ﺖﻧﺎﻛ ﺍﺫﺇ -\nﻞﻤﺸﺗ) [Combustion] ﻭﺃ [Laceration]\nﻊﻓﺭﺎﻓ ،(«ﺪﻳﺮﻔﻟﺍ» ﻉﺍﻮﻧﺃﻭ ﺩﺪﻋﻭ ﺓﺷ\n%<style=\"upgradeHighlight\">100</style> ﻰﻟﺇ ﻝﺎﻤﺘﺣﻻﺍ",
+      "simpleDesc": [
+        {
+          "abilityID": 29237,
+          "simpleDesc": "<nobr>[TensionUp] ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+        },
+        {
+          "abilityID": 292371,
+          "simpleDesc": "ﻰﻠﻋﻭ ﻚﺴﻔﻧ ﻰﻠﻋ [TensionUp] ﻖﻃ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻴﻔﻴﻠﺣ"
+        }
+      ]
+    },
+    {
+      "id": 9238,
+      "name": "<nobr>ﺔﺩﺭﻭ ﺕﻼﺘﺑ</nobr>",
+      "desc": "ﻖﺤﻠ ﺓﺭﺎﻬﻤﺑ ﻒﻴﻠﺣ ﻦﻣ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ\nﻕﺮﻐﻟﺍ» ﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Sinking] ﺓﺷ\n[PinkPetals] ﻦﻣ 1 ﻖﻟ ،«ﺪﻳﺮﻔﻟﺍ\n[PinkPetals] ﻦﻣ ﺎﻓﺎﺿﺇ 1 ﻖﻟ -\nﺤﺑ) ﺪﻌﻟﺍ ﻰﻠﻋ [Sinking] ﻦﻣ 5 ﻜﻟ\n(4 ﻰﺼﻗﺃ",
+      "simpleDesc": [
+        {
+          "abilityID": 9238,
+          "simpleDesc": "<nobr>[PinkPetals] ﻖﻟ</nobr>"
+        }
+      ]
+    },
+    {
+      "id": 9239,
+      "name": "<nobr>ﺔﺩﺭﻭ ﺔﻗﺎﺑ</nobr>",
+      "desc": ":ﺪﻋ ﺿ ﻦﻌﻃ ﺓﺭﺎﻬﻤﺑ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ\nﻦﻣ 1ﻭ [Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻭﺪﻟﺍ ﻲﻓ [PenetrateDamageUp]\n(ﺔﻮ ﻜﻟ ﺭﻭﺩ ﻛ ﻲﻓ ﻥﺎﺗﻣ) ﻲﻟﺎﺘﻟﺍ\n:ﺓﺭﻮﻛﺬﻤﻟﺍ ﺓﺭﺎﻬﻤﻟﺎﺑ ﺪﻋ ﻞﺘﻗ ﺪﻨﻋ -\n2ﻭ [Agility] ﻦﻣ ﻲﻓﺎﺿﺇ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻓ [PenetrateDamageUp] ﻦﻣ ﻦﻴﻴﻓﺎﺿﺇ\nﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n(ﺔﻮ ﻜﻟ\n\nﻖﺤﻠ ﺓﺭﺎﻬﻤﺑ ﻒﻴﻠﺣ ﻦﻣ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ\nﻕﺮﻐﻟﺍ» ﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Sinking] ﺓﺷ\n[PinkPetals] ﻦﻣ 2 ﻖﻟ ،«ﺪﻳﺮﻔﻟﺍ\n[PinkPetals] ﻦﻣ ﺎﻓﺎﺿﺇ 1 ﻖﻟ -\nﺤﺑ) ﺪﻌﻟﺍ ﻰﻠﻋ [Sinking] ﻦﻣ 5 ﻜﻟ\n(4 ﻰﺼﻗﺃ\nﻢﻛﺍﺮﺗ ﻦﻣ +10 ﺪﻌﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ -\nﻦﻣ 2 ﻖﻟﻓ ،[PinkPetals]\nﻲﻓ ﺕﺍﻣ 3) ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ [Vibration]\n(ﺭﻭﺩ ﻛ\n\n[Binding] ﻦﻣ 2 ﻖﻟ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\nﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown] ﻦﻣ 3ﻭ\nﺕﺍﺫﻭﺬﺸﻟﺍﻭ) ﺀﺍﺪﻋﻷﺎﺑ ﻲﻟﺎﺘﻟﺍ\nﻦﻣ +5 ﻥﻮﻜﻠﻤﻳ ﻦﻳﺬﻟﺍ (ﺀﺍﺰﺟﻷﺍﻭ\n([Sinking] + [Vibration])\nﻦﻣ +10 ﻚﻠﻤﻳ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ -\nﻖﻟﻓ ،([Sinking] + [Vibration])\nﻦﻣ 1ﻭ [Binding] ﻦﻣ 2 ﻚﻟﺫ ﻦﻣ ﺪﺑ\n[DefenseDown] ﻦﻣ 4ﻭ [Paralysis]\n\nﻊﻴﻤﺟ ﻯﺪﻟ ﻲﻘﺑ ﺍﺫﺇ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\n،[PinkPetals] ﻦﻣ ﻢﻛﺍﺮﺗ ﺀﺍﺪﻋﻷﺍ\nﻦﻣ 1 ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻴﻓ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]",
+      "simpleDesc": [
+        {
+          "abilityID": 9239,
+          "simpleDesc": "[Agility] ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻓ [PenetrateDamageUp]ﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+        },
+        {
+          "abilityID": 92391,
+          "simpleDesc": "ﻦﻣ 2ﻭ [Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻓ [PenetrateDamageUp]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+        },
+        {
+          "abilityID": 92392,
+          "simpleDesc": "ﻖﻟ .[PinkPetals] ﻖﻟ\nﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ [Vibration]"
+        },
+        {
+          "abilityID": 92393,
+          "simpleDesc": "ﻲﻓ [DefenseDown]ﻭ [Binding] ﻖﻟ\n[Binding] ﻖﻟ .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺪﻨﻋ [DefenseDown]ﻭ [Paralysis]ﻭ\nﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ"
+        },
+        {
+          "abilityID": 92394,
+          "simpleDesc": "ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]"
+        }
+      ]
+    },
+    {
+      "id": 9240,
+      "name": "<nobr>ﻲﻜﻠﻤﻟﺍ ﻡﻼﻬﻟﺍ ﺮﻄﻋ</nobr>",
+      "desc": "ﺔﻮﻟﺍ ﻰﻠﻋ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻄ]\n[ﻂﻘﻓ 6# ﺓﺭﻮﺸﻨﻤﻟﺍ\n\nﻰﻠﻋ ﻞﺼﺣﺍ :ﺔﻬﺟﺍﻮﻟﺍ ﺔﻳﺍﺪﺑ\n[QueenBeepheromone]\n\nﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ ﻦﻣ ﻰﻠﺘﻟﺍ ﺭﺮﻀﻟﺍ\n%15- [Combustion] ﻥﻮﻜﻠﻤﻳ\n\n[QueenBeeMark] ﻖﻟ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\nﻲﻓﻭ) ﺪﻌﻟﺎﺑ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\nﻱﺬﻟﺍ (ﺀﺰﺠﻟﺍ ،ﺓﺰﺮﻤﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻬﺑ ﺭﺮﺿ ﺮﺒﻛﺃ ﻖﺤﻟﺃ\nﻦﻣ ﺭﺮﺿ ﻱﺃ ﺀﺎﻔﻠﻟﺍ ﻠﺘﻳ ﻢﻟ ﺍﺫﺇ -\nﻲﻓ [QueenBeeMark] ﻖﻟﻓ ،ﺀﺍﺪﻋﻷﺍ\nﻲﻓﻭ) ﺪﺣﺍﻭ ﻲﺋﺍﻮﺸﻋ ﻭﺪﻌﺑ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n(ﻲﺋﺍﻮﺸﻋ ﺀﺰﺟ ،ﺓﺰﺮﻤﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ",
+      "simpleDesc": [
+        {
+          "abilityID": 9240,
+          "simpleDesc": "<nobr>[QueenBeepheromone] ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+        },
+        {
+          "abilityID": 92401,
+          "simpleDesc": "<nobr>[QueenBeeMark] ﻖﻟ</nobr>"
+        }
+      ]
+    },
+    {
+      "id": 9241,
+      "name": "<nobr>ﺔﺌﻓﺍﺩ ﻝﺍﺰﺗ ﻻ ﺓﻮﻬﻗ</nobr>",
+      "desc": "ﺔﻮﻟﺍ ﻰﻠﻋ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻄ]\n[ﻂﻘﻓ 1# ﺓﺭﻮﺸﻨﻤﻟﺍ\n\nﺓﺭﺎﻬﻣ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻌﺑ ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\nﻞﻘﻌﻟﺍ ﻦﻣ 5 ﺪﻌﺘﺳﺍ :ﺔﻣﻮﺠﻫ\nﺓﺮﺄﺘﻟﺍ ﺓﺪﺣﻮﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ ،ﺛ -\nﺔﻛﺮﺷ ﻦﻣ ﺔﻮ ﺖﻧﺎﻛﻭ ﻰﺼﻗﻷﺍ ﺎﻫﺪﺣ ﻲﻓ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻲﻣﻮﺗﻮﺑﻮﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [PlusCoinValueUp]",
+      "simpleDesc": [
+        {
+          "abilityID": 9241,
+          "simpleDesc": "ﻰﻠﻋ ﻞﺼﺣﺍﻭ ؛ﻞﻘﻌﻟﺍ ﺪﻌﺘﺳﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [PlusCoinValueUp]\nﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ"
+        }
+      ]
+    }
+  ]
+}

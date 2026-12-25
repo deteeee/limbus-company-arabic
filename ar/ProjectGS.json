@@ -1,0 +1,552 @@
+{
+  "dataList": [
+    {
+      "id": "project_gs_button_label_open_lesson_ui",
+      "content": "ﺱﺭﺪﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "project_gs_button_label_progress_lesson",
+      "content": "ﺱﺭﺪﻟﺍ ﺃﺪﺑﺍ"
+    },
+    {
+      "id": "project_gs_button_label_open_battle",
+      "content": "ﻲﻔﺼﻨﻟﺍ ﺭﺎﺒﺘﺧﻻﺍ"
+    },
+    {
+      "id": "project_gs_stats_wisdom",
+      "content": "ﻲﻫﺯ"
+    },
+    {
+      "id": "project_gs_stats_courage",
+      "content": "ﻎﻧﻮﻳ"
+    },
+    {
+      "id": "project_gs_stats_benevolence",
+      "content": "ﻦﻳﺭ"
+    },
+    {
+      "id": "project_gs_stats_wisdom_with_char",
+      "content": "(智) ﻲﻫﺯ"
+    },
+    {
+      "id": "project_gs_stats_courage_with_char",
+      "content": "(勇) ﻎﻧﻮﻳ"
+    },
+    {
+      "id": "project_gs_stats_benevolence_with_char",
+      "content": "(仁) ﻦﻳﺭ"
+    },
+    {
+      "id": "project_gs_condition",
+      "content": "ﺕﺎﻮﻨﻌﻤﻟﺍ"
+    },
+    {
+      "id": "project_gs_day",
+      "content": "{0} ﻡﻮﻴﻟﺍ"
+    },
+    {
+      "id": "project_gs_schedule_label",
+      "content": "ﺱﻭﺭﺪﻟﺍ ﻝﻭﺪﺟ"
+    },
+    {
+      "id": "project_gs_desc_select_lesson",
+      "content": "ﺔﻨﻣﺰﻟﺍ ﺓﺮﺘﻔﻟﺍ ﻩﺬﻬﻟ ﺎﺭﺩ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "project_gs_condition_highest",
+      "content": "ﺯﺎﺘﻤ"
+    },
+    {
+      "id": "project_gs_condition_high",
+      "content": "ﺪﺟ"
+    },
+    {
+      "id": "project_gs_condition_medium",
+      "content": "ﻝﻮﺒﻘﻣ"
+    },
+    {
+      "id": "project_gs_condition_low",
+      "content": "ﺀﻲﺳ"
+    },
+    {
+      "id": "project_gs_condition_lowest",
+      "content": "ﻊﻴﻈﻓ"
+    },
+    {
+      "id": "project_gs_title_grow_up",
+      "content": "ﺐﻳﺬﻬﺘﻟﺍ"
+    },
+    {
+      "id": "project_gs_title_schedule",
+      "content": "ﻝﻭﺪﺠﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "project_gs_lesson_level_1",
+      "content": "ﺉﺪﺘﺒ"
+    },
+    {
+      "id": "project_gs_lesson_level_2",
+      "content": "ﺮﻴﺒﺧ"
+    },
+    {
+      "id": "project_gs_lesson_level_3",
+      "content": "ﺫﺎﺘﺳﺃ"
+    },
+    {
+      "id": "project_gs_jia_xichun_name",
+      "content": "ﻥﻮﺸﺘﻴﺷ ﺎﻴﺟ"
+    },
+    {
+      "id": "project_gs_sinclair_name",
+      "content": "ﺮﻴﻠﻜﻨﺳ"
+    },
+    {
+      "id": "project_gs_exp",
+      "content": "ﺓﺮﺒﺨﻟﺍ"
+    },
+    {
+      "id": "project_gs_combo",
+      "content": "ﻮﺒﻣﻮﻛ"
+    },
+    {
+      "id": "project_gs_fixed_lesson",
+      "content": "ﻲﻣﺍﺰﻟﺇ ﺱﺭﺩ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_1_critical_success",
+      "content": "ﺔﻔﻴﻛ ﻢﻠﻌﺗ ﻲﻓ ﺍﺟ ﺎﻴﻤﺛ ﺎﻗﻭ ﺖﻴﻀﻗ ﺪﻘﻟ\n!!ﺔﻠﺧﺍﺪﻟﺍ ﻲﺴﻔﻧ ﻊﻣ ﺙﺤﺘﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_1_success",
+      "content": "ﻝﻼﺧ ﻦﻣ ﻲﺴﻔﻧ ﻊﻣ ﺎﺪﺻ ﺮﺜﻛﺃ ﻥﻮﻛﺃ ﻒﻴﻛ ﺖﻤﻌﺗ ﺪﻘﻟ\n!ﺓﺁﺮﻤﻟﺍ ﻲﻓ ﺮﻈﻨﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_1_normal",
+      "content": ".ﻲﺴﻔﻧ ﻲﻓ ﺮﻓ ﺎﺳﻮﺘﻣ ﺎﻗﻭ ﺖﻴﻀﻗ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_1_failure",
+      "content": "ﻥﺄﺑ ﺓﺄﺠﻓ ﺕﺮﻌﺷ ،ﺓﺮﺘﻔﻟ ﺓﺁﺮﻤﻟﺍ ﻰﻟﺇ ﺕﺮﻈﻧ ﻥﺃ ﺪﻌﺑ\n،ﻑﻮﺨﻟﺍ ﻲﻨﺑﺎﺻﺃ .ﺔﻳﺎﻐﻠﻟ ﺎﻳﺮﻏ ﻥﺎﻛ ﻲﺗﺭﻮﺻ ﺱﺎﻜﻌﻧﺍ\n.ﺱﺭﺪﻟﺍ ﻯﻮﺘﺤ ﻲﻗﺎﺑ ﻰﻠﻋ ﺰﻴﻛﺮﺘﻟﺍ ﻊﻄﺘﺳﺃ ﻢﻟﻭ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_1_critical_failure",
+      "content": "ﺮﺧﺁ ﻦﺋﺎﻛ ﻡﺃ ،ﻲﻟ ﺱﺎﻜﻌﻧﺍ ﻲﻫ ﺓﺁﺮﻤﻟﺍ ﻲﻓ ﺕﺍﺬﻟﺍ ﻞﻫ\nﺔﻏﺭﺎﻓﻭ ﺔﻠﻳﻮﻃ ﺓﺮﻈﻧ ﺪﻌﺑ ﺱﺭﺪﻟﺍ ﻰﻬﺘﻧﺍ ؟...ﺎﺎﻤﺗ\n.ﺓﺁﺮﻤﻟﺍ ﻰﻟﺇ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_2_critical_success",
+      "content": "ﺓﺩﺎﻋﺇ ﻦﻣ ﺖﻨﻤﺗ ،ﺎﻬﺘﻤﻌﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﻀﻔﺑ\n!ﻲﻄﻴﻄﺨﺘﻟﺍ ﺖﺳﻭﺎﻓ ﻢﺳﺭ ﻦﻣ ﺔﻟﺁ ﺝﺫﻮﻤﻧ ﺀﺎﺸﻧﺇ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_2_success",
+      "content": "ﺔﻠﺼﻔﻣﻭ ﺔﻔﻠﺘﺨ ﺔﻜﻴﻧﺎﻜﻴﻣ ﺉﺩﺎﺒﻣ ﻢﻠﻌﺗ ﻦﻣ ﺖﻨﻤﺗ\n!ﺔﻤﻳﺪﻘﻟﺍ H ﺔﻛﺮﺷ ﺕﺎﻨﻘﺗ ﻝﻮﺣ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_2_normal",
+      "content": "ﻑﺭﺎﻌﻤﻟﺍ ﻢﻠﻌﺗ ﻲﻓ ﺎﺳﻮﺘﻣ ﺎﻗﻭ ﺖﻴﻀﻗ ﺪﻘﻟ\n.ﺔﻔﻠﺘﺨﻟﺍ ﺔﻴﺳﺪﻨﻬﻟﺍﻭ ﺔﻴﺟﻮﻟﻮﻨﻜﺘﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_2_failure",
+      "content": "ﻚﻟﺫ ﻛ ﻦﻜﻟ ،ﺔﺳﺪﻨﻬﻟﺍ ﻦﻋ ﺔﻔﻠﺘﺨ ﺀﺎﻴﺷﺃ ﺖﻤﻌﺗ ﺪﻘﻟ\nﻩﺬﻫ ﺔﻌﺟﺍﺮ ﻰﻟﺇ ﺝﺎﺘﺣﺄﺳ …ﻲﻟ ﺔﺒﺴﻨﻟﺎﺑ ﺎﻣﺎﻏ ﻭﺪﺒﻳ\n.ﺀﻲﺷ ﻛ ﻰﺴﻧﺄﺴﻓ ﻻﺇﻭ ،ﺎﺣﻻ ﺕﺎﻣﻮﻠﻌﻤﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_2_critical_failure",
+      "content": "ﺗ ﺎﻣ ﻢﻈﻌ ...ﺍﺟ ﺓﺮﻴﺒﻛ ﺔﻋﺮﺑ ﻡﻘﺘﻳ ﺱﺭﺪﻟﺍ\n.ﺎﺎﻤﺗ ﻲﻤﻬﻓ ﺝﺭﺎﺧ ﻥﺎﻛ ﺖﺳﻭﺎﻓ ﺱﺭﺩ ﻲﻓ ﻪﺣﺮﺷ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_3_critical_success",
+      "content": "ﻰﺣ !ﺓﺮﻴﺜﻟﺍ ﻦﻴﺤﺼﻟﺍ ﺺﺼﻗ ﻲﻓ ﻣﺎﻤﺗ ﺴﻤﻐﻧﺍ\n!ﺔﻠﻫﻮﻟ ﺲﻨﺘﻟﺍ ﺖﻴﺴﻧ ﻲﻨﺇ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_3_success",
+      "content": "ﺺﺼﻗ ﻉﺎﻤﺳ ﺪﻨﻋ ﺎﺣ ﺔﻋﺮﺑ ﻤﻳ ﺖﻗﻮﻟﺍ ﻥﺇ\n!ﺓﺮﻴﺜﻟﺍ ﺕﺍﺮﻣﺎﻐﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_3_normal",
+      "content": "ﻰﻟﺇ ﻑﻌﺘﻟﺍ ﻲﻓ ﺎﺳﻮﺘﻣ ﺎﻗﻭ ﺖﻴﻀﻗ ﺪﻘﻟ\n.ﻢﻬﻟﺎﻌﻓﺃﻭ ﻦﻴﺤﺼﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_3_failure",
+      "content": "،ﺀﻲﺸﻟﺍ ﺾﻌﺑ ﺔﻤ ﻡﻮﻴﻟﺍ ﺕﺍﺮﻣﺎﻐﻟﺍ ﺔﻗ ﺖﻧﺎﻛ\n.ﺎﻬﻟﺍﻮﻃ ﺰﻴﻛﺮﺘﻟﺍ ﻦﻣ ﺖﻨﻤﺗ ﻲﻨﻜﻟ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_3_critical_failure",
+      "content": "ﻲﺘﻟﺍ ﺓﺮﻣﺎﻐﻟﺍ ﺲﻔﻧ ﻰﻟﺇ ﻉﺎﻤﺘﺳﻻﺍ ﻦﻣ ﺔﺤﻟﺍ ﺖﻧﻮﻜﺗ\n...ﻲﺿﺎﻤﻟﺍ ﻲﻓ ﺓﺪﻳﺪﻋ ﺕﺍﻣ ﺎﻬﺘﻌﻤ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_4_critical_success",
+      "content": "ﻰﺣ ﺍﺒﺻ ﻖﻴﻃﺃ ﻻ !ﺔﻌﺋﺍﺭ ﺓﺮﻣﺎﻐ ﻦﻣ ﺎﻬﻟ ﺎﻳ\n!!ﻡﺩﺎﻘﻟﺍ ﺱﺭﺪﻟﺍ ﻲﻨﻋﺃ ...ﺔﻣﺩﺎﻘﻟﺍ ﺔﺴﻠﺠﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_4_success",
+      "content": "ﻉﺍﻮﻧﺃ ﻜﻟ ﺔﻴﻋﺍﺪﺑﺇ ﻝﻮﻠ ﺩﺎﺠﻳﻹ ﺮﻴﻠﻜﻨﺳ ﻊﻣ ﻠﻤﻋ\n!ﺓﺮﻣﺎﻐﻟﺍ ﻩﺬﻫ ﻲﻓ ﺎﻫﺎﻨﻬﺟﺍﻭ ﻲﺘﻟﺍ ﻦﺤﻤﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_4_normal",
+      "content": ".ﺔﻄﻮﺘ ﻡﻮﻴﻟﺍ ﺓﺮﻣﺎﻐ ﻲﻓ ﻲﺘﺑﺮﺠﺗ ﺖﻧﺎﻛ ﺪﻘﻟ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_4_failure",
+      "content": "ﺎﻨﻘﻘﺣ ﺩﺎﻜﻟﺎﺑ ﺎﻨﻜﻟ ،ﺔﻌﺘﻤ ﻡﻮﻴﻟﺍ ﺓﺮﻣﺎﻐ ﺖﻧﺎﻛ\n.ﺔﺴﻴﺋﺮﻟﺍ ﺔﻬﻤﻟﺍ ﻲﻓ ﻡﻘﺗ ﻱﺃ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_4_critical_failure",
+      "content": "ﺔﻘﻴﻘﺣ ﺖﻋﺎﺿ ﺍﺬﻜﻫﻭ …ﺎﻬﻠﻤﻛﺄﺑ ﺓﺮﻴﺸﻌﻟﺍ ﺓﺩﺎﺑﺇ\n…ﻡﻼﻈﻟﺍ ﻲﻓ ﻢﻟﺎﻌﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_5_critical_success",
+      "content": "ﻢﻈﻌ ﺎﻬﻬﺟﺍﻮﻳ ﻲﺘﻟﺍ ﻞﻛﺎﺸﻤﻟﺍ ﻢﻬﻓ ﻦﻣ ﺖﻨﻤﺗ\nﺮﻴﺳ ﻞﻀﻓﺃ ﻞﻜﺸﺑ ﻢﻬﻓﺃ ﻒﻴﻛ ﺖﻤﻌﺗ ﺎﻤﻛ ،ﺩﻮﻨﻟﺍ\n!ﺔﻛﺮﻌﻤﻟﺍ ﺔﺣﺎﺳ ﻲﻓ ﺙﺍﺪﺣﻷﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_5_success",
+      "content": "ﺏﻭﺮﺤﻟﺍﻭ ﺔﻳﺮﻀﺤﻟﺍ ﺏﻭﺮﺤﻟﺍ ﻦﻋ ﻲﻔﻜﻳ ﺎﻣ ﻑﺮﻋﺃ ﻥﻵﺍ\n!ﻲﺑ ﺎﺎﺧ ﺍﻴﺴﻔﺗ ﻡﺪﻗﻷ ﻕﺩﺎﻨﺨﻟﺍ ﻲﻓ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_5_normal",
+      "content": ".ﺔﺤﻨﺟﻷﺍ ﺏﺮﺤﻟ ﺎﺳﻮﺘﻣ ﺎﻬﻓ ﺖﺒﺴﺘﻛﺍ ﺪﻘﻟ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_5_failure",
+      "content": "ﺭﻮﻐﻳﺮﻏ ﻲﺿﺎﻣ ﻰﻟﺇ ﻉﺎﻤﺘﺳﻻﺍ ﻲﻓ ﺎﺎﻤﺗ ﺴﻤﻐﻧﺍ\n.ﺔﺤﻨﺟﻷﺍ ﺏﺮﺣ ﻦﻋ ﻪﺗﺍﺮﺿﺎﺤ ﻰﻠﻋ ﺰﻴﻛﺮﺘﻟﺍ ﻦﻣ ﺪﺑ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_5_critical_failure",
+      "content": "ﻊﻴﻄﺘﺳﺃ ﺪﻋﺃ ﻢﻟ ﻰﺣ ﺭﻮﻐﻳﺮﻏ ﻥﺰ ﻊﻣ ﺓﺸﺑ ﺖﻔﻃﺎﻌﺗ\n...ﺱﺭﺪﻟﺍ ﻲﻓ ﺰﻴﻛﺮﺘﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_6_critical_success",
+      "content": "!!ﻮﻟ ﻎﻧﻮﻫ ﺎﻫﻋﺃ ﻝﺎﻴﺘﻏﺍ ﺔﻘﻳﺮﻃ ﻛ ﻔﺸﻛ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_6_success",
+      "content": "ﺕﺍﺭﺎﺷﺇ ﺓﺀﺍﺮﻘﺑ ﺔﻴﻋﻭﻷﺍ ﻦﻴﺑ ﺰﻴﻴﻤﺘﻟﺍ ﻦﻣ ﺖﻨﻤﺗ\n!ﺔﻴﻔﺨﻟﺍ ﻮﻳﺍﺩﻭ ﻮﻟ ﻎﻧﻮﻫ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_6_normal",
+      "content": "ﺓﺭﻜﺘﻟﺍ ﺕﺎﺳﺭﺎﻤﻟﺍ ﻲﻓ ﺎﺳﻮﺘﻣ ﺎﻗﻭ ﺖﻴﻀﻗ ﺪﻘﻟ\n.ﺕﺎﻣﻼﻌﻟﺍ ﻦﻋ ﺚﺤﺒﻠﻟ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_6_failure",
+      "content": "ﺮﻣﻷﺍ ﺍﺬﻫ ﻞﻤﻌﻳ ﻒﻴﻛ ﺎﺎﻤﺗ ﻢﻬﻓﺃ ﻻ ﺖﻟﺯ ﺎﻣ\nﺔﺑﺎﺟﻹﺍ ﻦﻣ ﺖﻨﻤﺗ ،ﻚﻟﺫ ﻊﻣﻭ ...ﺱﺪﺤﻟﺎﺑ ﻖﻌﺘﻟﺍ\n.ﺢﻴﺤﺻ ﻞﻜﺸﺑ ﺎﻬﻔﺼﻧ ﻰﻠﻋ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_6_critical_failure",
+      "content": "ﺎﻤﺭ .ﻢﺳ ﻰﻠﻋ ﻱﻮﺘﺤﻳ ﻥﺎﻛ ﻪﺗﺮﺘﺧﺍ ﺀﺎﻋﻭ ﻛ ،ﻞﻌﻔﻟﺎﺑ\n…ﺐﺳﺎﻨﻟﺍ ﻲﻣﻮﻳ ﺲﻴﻟ ﻡﻮﻴﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_7_critical_success",
+      "content": ".ﺱﺭﺪﻟﺍ ﻰﻬﺘﻧﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_7_success",
+      "content": ".ﺱﺭﺪﻟﺍ ﺕﺮﻀﺣ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_7_normal",
+      "content": ".ﺱﺭﺪﻟﺍ ﻲﻓ ﺎﺳﻮﺘﻣ ﺎﻗﻭ ﺖﻴﻀﻗ ﺪﻘﻟ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_7_failure",
+      "content": "؟...ﺓﺰﺟﻮﻣ ﺭﻮﻣﻷﺍ ﻞﻌﺠﻧ ﻥﺃ ﺍﺟ ﺐﻌﺼﻟﺍ ﻦﻣ ﺍﺫﺎﻤﻟ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_7_critical_failure",
+      "content": "ﻲﺑ ﻰﻬﺘﻧﺍ !ﺓﺪﺋﺍﺰﻟﺍ ﺕﺎﻤﻠﻜﻟﺍ ﺮﻴﻓﻮﺗ ﻦﻣ ﻯﻭﺪﺟ ﻻ\nﻰﻬﺘﻧﺍ ﻰﺣ ﻲﻨﺠﻟﺎﺨﻳ ﺮﻴﻐﺻ ﻖﻴﺿ ﻛ ﻱﻭﺭﺃ ﺮﻣﻷﺍ\nﻪﻟﻮﻗ ﺐﺠﻳ ﺎﻣ ﻝﻮﻗﺄﺳ ﺔﻣﺩﺎﻘﻟﺍ ﺓﻤﻟﺍ ﻲﻓ .ﺱﺭﺪﻟﺍ\n.ﻲﺴﻔﻧ ﻰﻠﻋ ﺪﻋﻮﻟﺍ ﺍﺬﻫ ﺖﻌﻄﻗ ﺪﻘﻟ .ﻂﻘﻓ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_8_critical_success",
+      "content": "ﻒﺸﻜﻟﺎﺑ ﻑﺪﻬﻟﺍ ”ﻉﺎﻨﻗﺇ“ ﻦﻣ ﺖﻨﻤﺗ ،ﻂﻘﻓ ﺕﺎﻤﻠﻛ ﻊﻀﺒﺑ\n!ﺀﻲﺷ ﻛ ﻦﻋ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_8_success",
+      "content": "ﻲﺘﻟﺍ ﺔﻔﻴﺨﻟﺍ ﺕﺍﺭﺎﺒﻌﻟﺍﻭ ﺕﺍﺪﻳﺪﻬﺘﻟﺍ ﺾﻌﺑ ﺖﻤﻌﺗ\n!ﻑﺪﻬﻟﺍ ﺏﺎﻫﺭﻹ ﺎﻬﻣﺍﺪﺨﺘﺳﺍ ﻲﻨﻨﻜﻤ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_8_normal",
+      "content": "ﻦﻣ ﺪﻳﺰﻤﻟﺍ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻲﻓ ﺔﻄﻮﺘ ﺔﺠﻴﺘﻨﻟﺍ ﺖﻧﺎﻛ\n.ﻑﺪﻬﻟﺍ ﻦﻣ ﺕﺎﻣﻮﻠﻌﻤﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_8_failure",
+      "content": "ﻥﺎﻛ ﺓﻣ ﻛ ﻲﻓ ﻦﻜﻟ ،ﺏﻮﺠﺘﺳﺃ ﻒﻴﻛ ﻑﺮﻋﺃ ﻥﻵﺍ ﺎﻧﺃ\nﺖﻨﻛ ،ﻑﺪﻬﺘﺴﻟﺍ ﺺﺨﺸﻠﻟ ﺎﺳﺎﻗ ﺎﻴﺷ ﻝﻮﻗﺃ ﻥﺃ ﻠﻋ\n.ﺩﺩﺮﺗﺃ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_8_critical_failure",
+      "content": "ﺎﻣ ﺔﻘﻳﺮﻄﺑ ﺢﺠﻧ ﻑﺪﻬﻟﺍ ﻦﻜﻟ ،ﻚﻟﺫ ﺙﺪﺣ ﻒﻴﻛ ﻑﺮﻋﺃ ﻻ\n...ﻱﺭﺍﺮﺳﺃ ﻛ ﻦﻋ ﻒﺸﻜﻟﺎﺑ <i>ﺎﻧﺃ</i> ﻲﻋﺎﻨﻗﺇ ﻲﻓ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_9_critical_success",
+      "content": "!!(ﻲﻟﺎﺜﻤﻟﺍ ﺱﺭﺪﻟﺍ) .F.C"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_9_success",
+      "content": "ﺕﺎﻳﺮﻛﺫ ﻲﻨﻫﺫ ﻰﻟﺇ ﺩﺎﻋﺃ ﻝﺎﻔﻃﻷﺍ ﻊﻣ ﺐﻌﻠﻟﺍﻭ ﻚﺤﻀﻟﺍ\n!ﻲﺘﻟﻮﻔ ﻦﻣ ﺔﻠﻴﻤﺟ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_9_normal",
+      "content": "ﺔﻔﻴﻛ ﻝﻮﺣ ﺔﻓﺮﻌﻤﻟﺍ ﻦﻣ ﺎﺳﻮﺘﻣ ﻯﻮﺘﺴ ﺖﺒﺴﺘﻛﺍ\n.ﻝﺎﻔﻃﻷﺍ ﻊﻣ ﺙﺤﺘﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_9_failure",
+      "content": "ﻪﺇ ...ﻦﻜﻟ ،ﺎﺎﻤﺗ ﺪﺟ ﺮﻣﺃ ﻝﺎﻔﻃﻷﺍ ﻊﻣ ﺐﻌﻠﻟﺍ\n.ﺔﻳﺎﻐﻠﻟ ﻖﻫﺮ ﺎﻳﺃ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_9_critical_failure",
+      "content": ".ﻲﻬﻟﺇ ﺎﻳ ...ﻲﻜﺒﻳ ﻞﻔﻄﻟﺍ ﺖﻠﻌﺟ ﺪﻘﻟ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_10_critical_success",
+      "content": "ﺖﻤﻌﺗ ﻞﺑ ...ﻱﺮﻋﺎﺸﻣ ﻲﻔﺧﺃ ﻒﻴﻛ ﻂﻘﻓ ﻢﻠﻌﺗﺃ ﻢﻟ\n،ﺔﻳﺎﻬﻨﻟﺍ ﻲﻓ .ﺎﻫﺪﻳﺭ ﺕﺍﺮﻴﺒﻌﺗ ﻱﺃ ﻊﻨﺻﺃ ﻒﻴﻛ ﺎﻳﺃ\n!ﺎﻳﺩﻭﺭ ﺿ ﺔﻟﻮﺟ ﻲﻓ ﺕﺰﻓ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_10_success",
+      "content": "ﻢﻠﻌﺗﺃ ﻢﻟ ،ﺎﻳﺩﻭﺭ ﻊﻣ ﺔﻔﻠﺘﺨ ﺏﺎﻌﻟﺃ ﺐﻌﻟ ﻝﻼﺧ ﻦﻣ\nﺎﻳﺃ ﺖﻤﻌﺗ ﻞﺑ ...ﻲﻬﺟﻭ ﺮﻴﺑﺎﻌﺗ ﻲﻔﺧﺃ ﻒﻴﻛ ﻂﻘﻓ\n!ﻱﺪﺴﺟ ﺕﺍﺭﺎﺷﺇ ﻲﻔﺧﺃ ﻒﻴﻛ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_10_normal",
+      "content": "ﻊﻨﻣ ﺔﻔﻴﻛ ﻢﻠﻌﺗ ﻲﻓ ﺎﺳﻮﺘﻣ ﺎﻗﻭ ﺖﻴﻀﻗ ﺪﻘﻟ\n.ﺔﻳﺎﻐﻠﻟ ﺔﺤﺿﺍﻭ ﺢﺒﺼﺗ ﻥﺃ ﻦﻣ ﻱﺮﻋﺎﺸﻣ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_10_failure",
+      "content": "،ﺪﻣﺎﺟ ﻪﺟﻭ ﻰﻠﻋ ﻅﺎﻔﺤﻠﻟ ﻱﺪﻬﺟ ﻯﺭﺎﺼﻗ ﺖﻟﺬﺑ ﺪﻘﻟ\nﻥﻭﺩ ﻡﺎﺴﺘﺑﻻﺍ ﻦﻣ ﺘﻔﺷ ﻊﻨﻣ ﻊﻄﺘﺳﺃ ﻢﻟ ﻲﻨﻜﻟ\n.ﺎﻬﺟﺎﺘﺣﺃ ﻲﺘﻟﺍ ﻊﻄﻘﻟﺍ ﻰﻠﻋ ﺖﻠﺼﺣ ﺎﻤﻛ ﻲﺗﺩﺍﺭﺇ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_10_critical_failure",
+      "content": "ﺎﻳﺩﻭﺭ .ﺔﻳﺎﻐﻠﻟ ﺔﺤﺿﺍﻭ ﺖﻧﺎﻛ ﻲﻬﺟﻭ ﺮﻴﺑﺎﻌﺗ ﻥﺃ ﻭﺪﺒﻳ\n…ﺀﻲﺷ ﻛ ﻦﻣ ﻲﻨﺗﺩﺟ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_11_critical_success",
+      "content": "!ﻢﺳﺎﺤﻟﺍ ﻑﺮﺼﺘﻟﺍﻭ ”ﺱﺮﺸﻟﺍ ﻖﻳﺪﺤﺘﻟﺍ“ ﻓ ﺖﻤﻌﺗ ﺪﻘﻟ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_11_success",
+      "content": "!ﺪﻌﻟﺍ ﺕﺎﻮﻨﻌﻣ ﺮﻴﻣﺪﺗ ﻲﻨﻨﻜﻤ ﻒﻴﻛ ﻢﻬﻓﺃ ﺖﺤﺒﺻﺃ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_11_normal",
+      "content": ".ﻞﻛﺎﺸﻤﻟﺍ ﻞﺣ ﻝﻭﺎﺣ ﺎﺳﻮﺘﻣ ﺎﻗﻭ ﺖﻴﻀﻗ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_11_failure",
+      "content": "ﺔﺒﻛﺍﻮﻣ ﻊﻄﺘﺳﺃ ﻢﻟ ﻲﻨﺃ ﺔﺟﺭﺪﻟ ﺍﺟ ﺎﻫﺮﻣ ﺖﻨﻛ\n.ﻞﻣﺎﻛ ﻞﻜﺸﺑ ﺱﻭﺭﺪﻟﺍ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_11_critical_failure",
+      "content": "ﻪﺳﺃﺭ ﻲﻓ ﻒﻴﻠﻜﺜﻴﻫ ﺏﺎﺻﺃﻭ ﻱﺪﻳ ﻦﻣ ﺡﻼﺴﻟﺍ ﻖﻟﺰﻧﺍ\n.ﺭﺍﺬﺘﻋﻻﺍ ﻲﻓ ﺔﺤﻟﺍ ﺖﻗﻭ ﻛ ﺖﻌﺿﺃ ﺪﻘﻟ …ﺓﺮﺷﺎﺒ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_12_critical_success",
+      "content": "ﺭﺎﻴﺘﻟ ﺖﺤﻤﺳﻭ ،ﺔﺘﺘﺸﻤﻟﺍ ﺭﺎﻜﻓﻷﺍ ﻛ ﻦﻣ ﺖﺼﺨﺗ ﺪﻘﻟ\nﺖﺤﺠﻧ ﻲﻨﺃ ﺪﻘﺘﻋﺃ .ﻲﺣﻼﺳ ﺕﺎﻛﺮﺣ ﻪﻮ ﻥﺄﺑ ﺔﻛﺮﻌﻤﻟﺍ\n!!ﻲﺋﺮﻣ ﺮﻴﻏ ﺀﻲﺷ ﻊﻄﻗ ﻲﻓ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_12_success",
+      "content": "ﻲﻓ ﺖﻟﺯ ﺎﻣ .ﺕﺍﺬﻟﺍ ﺀﺎﻨﺜﺘﺳﺎﺑ ﺀﻲﺷ ﻛ ﻍﺮﻓﻷ ﺖﻠﺄﺗ\n!ﺓﺮﻜﻓ ﻰﻟﺇ ﺖﻠﺻﻭ ﻲﻨﺃ ﺪﻘﺘﻋﺃ ﻦﻜﻟ ،ﻖﻴﻘﺤﺘﻟﺍ ﺭﻮﻃ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_12_normal",
+      "content": "ﻢﻴﻟﺎﻌﺘﻟ ﺎﺳﻮﺘﻣ ﺎﻬﻓ ﺖﺒﺴﺘﻛﺍ ﻲﻨﺃ ﺪﻘﺘﻋﺃ\n.”ﻲﻠﻴﻠﻟﺍ ﻝﺍﺠﻟﺍ“"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_12_failure",
+      "content": "ﻦﻋ ﻚﻴﻫﺎﻧ …ﺔﻳﺎﻐﻠﻟ ﺔﻜﺑﺮﻣ ”ﻲﻠﻴﻠﻟﺍ ﻝﺍﺠﻟﺍ“ ﺕﺎﻛﺮﺣ\n.ﺭﺍﻭﺪﻟﺍ ﻲﻟ ﺐﺴﺗ ﻲﺘﻟﺍ ﺓﺫﺎﻔﻨﻟﺍ ﻝﻮﺤﻟﺍ ﺔﺤﺋﺍﺭ"
+    },
+    {
+      "id": "project_gs_lesson_result_desc_12_critical_failure",
+      "content": "ﺎﻳ …”ﻲﻠﻴﻠﻟﺍ ﻝﺍﺠﻟﺍ“ ﻊﻣ ﺕﺎﺑﻭﺮﺸﻤﻟﺍ ﺾﻌﺑ ﺖﻛﺭﺎﺷ\n.ﺎﺋﺍﺭ ﻚﻟﺫ ﻥﺎﻛ ،ﻲﻬﻟﺇ"
+    },
+    {
+      "id": "project_gs_combo_desc_wisdom_up",
+      "content": "[{0}+ ﻲﺟ :ﺔﻤﺴﻟﺍ ﺓﺩﺎﻳﺯ]"
+    },
+    {
+      "id": "project_gs_combo_desc_wisdom_down",
+      "content": "[{0}- ﻲﺟ :ﺔﻤﺴﻟﺍ ﻥﺎﺼﻘﻧ]"
+    },
+    {
+      "id": "project_gs_combo_desc_courage_up",
+      "content": "[{0}+ ﻎﻧﻮﻳ :ﺔﻤﺴﻟﺍ ﺓﺩﺎﻳﺯ]"
+    },
+    {
+      "id": "project_gs_combo_desc_courage_down",
+      "content": "[{0}- ﻎﻧﻮﻳ :ﺔﻤﺴﻟﺍ ﻥﺎﺼﻘﻧ]"
+    },
+    {
+      "id": "project_gs_combo_desc_benevolence_up",
+      "content": "[{0}+ ﻦﻳﺭ :ﺔﻤﺴﻟﺍ ﺓﺩﺎﻳﺯ]"
+    },
+    {
+      "id": "project_gs_combo_desc_benevolence_down",
+      "content": "[{0}- ﻦﻳﺭ :ﺔﻤﺴﻟﺍ ﻥﺎﺼﻘﻧ]"
+    },
+    {
+      "id": "project_gs_combo_desc_all_stats_up",
+      "content": "[{0}+ ﺕﺎﻤﺴﻟﺍ ﻊﻴﻤﺟ]"
+    },
+    {
+      "id": "project_gs_combo_desc_all_stats_down",
+      "content": "[{0}- ﺕﺎﻤﺴﻟﺍ ﻊﻴﻤﺟ]"
+    },
+    {
+      "id": "project_gs_combo_desc_condition_up",
+      "content": "[ﺕﺎﻮﻨﻌﻤﻟﺍ ﻦﻣ {0} ﺓﺩﺎﻌﺘﺳﺍ]"
+    },
+    {
+      "id": "project_gs_combo_desc_condition_down",
+      "content": "[ﺕﺎﻮﻨﻌﻤﻟﺍ ﻦﻣ {0} ﺓﺭﺎﺴﺧ]"
+    },
+    {
+      "id": "project_gs_combo_desc_lesson_critical_success",
+      "content": "[ﺱﺭﺪﻟﺍ ﻲﻓ ﺮﻫﺎﺑ ﺡﺎﺠﻧ]"
+    },
+    {
+      "id": "project_gs_combo_desc_next_lesson_critical_success",
+      "content": "[ﻲﻟﺎﺘﻟﺍ ﺱﺭﺪﻟﺍ ﻲﻓ ﺮﻫﺎﺑ ﺡﺎﺠﻧ]"
+    },
+    {
+      "id": "project_gs_combo_desc_stats_result_ratio_wisdom_up",
+      "content": "[ﺱﺭﺪﻟﺍ ﻦﻣ ﺔﺒﺴﺘﻜﻟﺍ ﻲﺟ ﺔﻤﺴﻟ %{0}+]"
+    },
+    {
+      "id": "project_gs_combo_desc_stats_result_ratio_wisdom_down",
+      "content": "[ﺱﺭﺪﻟﺍ ﻦﻣ ﺔﺒﺴﺘﻜﻟﺍ ﻲﺟ ﺔﻤﺴﻟ %{0}-]"
+    },
+    {
+      "id": "project_gs_combo_desc_stats_result_ratio_courage_up",
+      "content": "[ﺱﺭﺪﻟﺍ ﻦﻣ ﺔﺒﺴﺘﻜﻟﺍ ﻎﻧﻮﻳ ﺔﻤﺴﻟ %{0}+]"
+    },
+    {
+      "id": "project_gs_combo_desc_stats_result_ratio_courage_down",
+      "content": "[ﺱﺭﺪﻟﺍ ﻦﻣ ﺔﺒﺴﺘﻜﻟﺍ ﻎﻧﻮﻳ ﺔﻤﺴﻟ %{0}-]"
+    },
+    {
+      "id": "project_gs_combo_desc_stats_result_ratio_benevolence_up",
+      "content": "[ﺱﺭﺪﻟﺍ ﻦﻣ ﺔﺒﺴﺘﻜﻟﺍ ﻦﻳﺭ ﺔﻤﺴﻟ %{0}+]"
+    },
+    {
+      "id": "project_gs_combo_desc_stats_result_ratio_benevolence_down",
+      "content": "[ﺱﺭﺪﻟﺍ ﻦﻣ ﺔﺒﺴﺘﻜﻟﺍ ﻦﻳﺭ ﺔﻤﺴﻟ %{0}-]"
+    },
+    {
+      "id": "project_gs_combo_desc_stats_result_ratio_all_up",
+      "content": "[ﺱﺭﺪﻟﺍ ﻦﻣ ﺔﺒﺴﺘﻜﻟﺍ ﺕﺎﻤﺴﻟﺍ ﻊﻴﻤﺠﻟ %{0}+]"
+    },
+    {
+      "id": "project_gs_combo_desc_stats_result_ratio_all_down",
+      "content": "[ﺱﺭﺪﻟﺍ ﻦﻣ ﺔﺒﺴﺘﻜﻟﺍ ﺕﺎﻤﺴﻟﺍ ﻊﻴﻤﺠﻟ %{0}-]"
+    },
+    {
+      "id": "project_gs_combo_desc_title",
+      "content": "ﻮﺒﻣﻮﻜﻟﺍ ﺕﺎﺒﻴﻛﺮﺗ"
+    },
+    {
+      "id": "project_gs_restart",
+      "content": "ﺀﺪﺒﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "project_gs_ask_to_restart",
+      "content": "؟ﻝﻷﺍ ﻡﻮﻴﻟﺍ ﻦﻣ ﺀﺪﺒﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "id": "project_gs_finish_to_grow_up",
+      "content": "ﺱﺭﺪﻟﺍ ﻞﻤﺘﻛﺍ"
+    },
+    {
+      "id": "project_gs_combo_desc_lesson_success_rate_up",
+      "content": "[%{0}+ ﺱﺭﺪﻟﺍ ﺡﺎﺠﻧ ﺔﺒﺴﻧ]"
+    },
+    {
+      "id": "project_gs_combo_desc_lesson_success_rate_down",
+      "content": "[%{0}- ﺱﺭﺪﻟﺍ ﺡﺎﺠﻧ ﺔﺒﺴﻧ]"
+    },
+    {
+      "id": "project_gs_combo_desc_lesson_success_rate_changed",
+      "content": "[ﺱﺭﺪﻟﺍ ﺡﺎﺠﻧ ﺔﺒﺴﻧ ﺕﺮﻐﺗ]"
+    },
+    {
+      "id": "project_gs_combo_desc_lesson_critical_success_changed",
+      "content": "%{0} : ﻞﺋﺎﻫ ﺡﺎﺠﻧ -"
+    },
+    {
+      "id": "project_gs_combo_desc_lesson_success_changed",
+      "content": "%{0} : ﺡﺎﺠﻧ -"
+    },
+    {
+      "id": "project_gs_combo_desc_lesson_normal_changed",
+      "content": "%{0} : ﻂﻮﺘ -"
+    },
+    {
+      "id": "project_gs_combo_desc_lesson_failure_changed",
+      "content": "%{0} : ﻞﺸﻓ -"
+    },
+    {
+      "id": "project_gs_combo_desc_lesson_critical_failure_changed",
+      "content": "%{0} : ﻊﻳﺭﺫ ﻞﺸﻓ -"
+    },
+    {
+      "id": "project_gs_lesson_level_up_title",
+      "content": "ﻪﻴﺒﻨﺗ"
+    },
+    {
+      "id": "project_gs_notice_unable_to_release_fixed_lesson",
+      "content": ".ﻲﻣﺍﺰﻟﺇ ﺱﺭﺩ ﺍﺬﻫ"
+    },
+    {
+      "id": "project_gs_combo_text_only_jia_xichun",
+      "content": "(ﻥﻮﺸﺘﻴﺷ ﺎﻴﺟ)"
+    },
+    {
+      "id": "project_gs_combo_text_only_sinclair",
+      "content": "(ﺮﻴﻠﻜﻨﺳ)"
+    },
+    {
+      "id": "project_gs_ask_to_start_lesson",
+      "content": "؟ﺱﻭﺭﺪﻟﺍ ﻑﺎﻨﺌﺘﺳﺍ"
+    },
+    {
+      "id": "project_gs_do_not_see_ask_to_start_lesson_popup",
+      "content": "ﻯﺮﺧﺃ ﺓﻣ ﺔﻟﺎﺳﺮﻟﺍ ﻩﺬﻫ ﺽﺮﻌﺗ ﻻ"
+    },
+    {
+      "id": "project_gs_stats_saved",
+      "content": "ﻮﻤﻨﻟﺍ ﻞﺠﺳ"
+    },
+    {
+      "id": "project_gs_progress_label",
+      "content": "ﺱﻭﺭﺪﻟﺍ ﻡﻘﺗ"
+    },
+    {
+      "id": "project_gs_ask_move_to_main",
+      "content": "ﺱﻭﺭﺪﻟﺍ ﻲﻓ ﻚﻣﻘﺗ ﻆﻔﺣ ﺪﻳﺮ ﻞﻫ\n؟ﺔﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍﻭ"
+    },
+    {
+      "id": "project_gs_exit_title",
+      "content": "ﺔﻠﻤﺘﻜﻟﺍ ﺱﻭﺭﺪﻟﺍ"
+    },
+    {
+      "id": "project_gs_re_enter_warning",
+      "content": ".ﺱﻭﺭﺪﻟﺍ ﻦﻣ ﻥﻮﺛﻼﺜﻟﺍ ﻡﺎﻷﺍ ﺖﻬﺘﻧﺍ\nﻚﻣﻘﺗ ﻂﺒﺿ ﺪﻴﻌﺳ ﺓﺪﻘﻟﺍ ﻩﺬﻫ ﻰﻟﺇ ﻝﻮﺧﺪﻟﺍ ﺓﺩﺎﻋﺇ\nﻞﺠﺳ ﻮﺤﻤﻴﺳ ﺮﻴﺧﻷﺍ ﺱﺭﺪﻟﺍ ﺀﺪﺑﻭ ،ﺱﻭﺭﺪﻟﺍ ﻲﻓ\n.ﺔﻘﺑﺎﺴﻟﺍ ﻚﺘﻟﻭﺎﺤ ﻦﻣ ﺐﻳﺬﻬﺘﻟﺍ\n؟ﻝﺎﺣ ﻱﺃ ﻰﻠﻋ ﻝﻮﺧﺪﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "project_gs_check_growth",
+      "content": "ﻮﻤﻨﻟﺍ ﺽﺮﻋ"
+    },
+    {
+      "id": "project_gs_growth_desc",
+      "content": "!ﻥﻮﺸﺘﻴﺷ ﺎﻴﺟ ﺖﻤﻧ ﺪﻘﻟ\n({2} :ﻦﻳﺭ ،{1} :ﻎﻧﻮﻳ ،{0} :ﻲﻫﺯ)\n!ﺮﻴﻠﻜﻨﺳ ﺎﻤﻧ ﺪﻘﻟ\n({6} :ﻦﻳﺭ ،{5} :ﻎﻧﻮﻳ ،{4} :ﻲﻫﺯ)"
+    },
+    {
+      "id": "project_gs_growth_result_popup_lessons",
+      "content": "ﺓﺰﺠﻨﻤﻟﺍ ﺱﻭﺭﺪﻟﺍ"
+    },
+    {
+      "id": "project_gs_growth_result_popup_check_stats",
+      "content": "ﻥﻮﺸﺘﻴﺷ ﺎﻴﺟ ﺕﺎﻣﻮﻠﻌﻣ ﺽﺮﻋ"
+    },
+    {
+      "id": "project_gs_ask_to_start_lesson_with_warning",
+      "content": "ﻚﺘﻟﻭﺎﺤ ﻦﻣ ﺐﻳﺬﻬﺘﻟﺍ ﻞﺠﺳ ﻮﺤﻤﻴﺳ ﺮﻴﺧﻷﺍ ﺱﺭﺪﻟﺍ ﺀﺪﺑ\n.ﺔﻘﺑﺎﺴﻟﺍ\n؟ﻝﺎﺣ ﻱﺃ ﻰﻠﻋ ﺱﺭﺪﻟﺍ ﺀﺪﺑ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "project_gs_alarm_lesson_level_up",
+      "content": ".”{1}“ ﻰﻟﺇ [{0}] ﺱﺭﺪﻟﺍ ﻯﻮﺘﺴ ﻊﻔﺗﺭﺍ"
+    }
+  ]
+}

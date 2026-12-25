@@ -1,0 +1,128 @@
+{
+  "dataList": [
+    {
+      "id": 2010112,
+      "levelList": [
+        {
+          "level": 4,
+          "name": "<nobr>ﺏﺍﺮﻐﻟﺍ ﺭﻮﻈﻨﻣ</nobr>",
+          "abName": "<nobr>ﻎﻧﺎﺳ ﻲﻳ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ [Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﺢﻨﻣﺍ [OnSucceedAttack]\nﻲﻓ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺠﻟ [Agility]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2030112,
+      "levelList": [
+        {
+          "level": 4,
+          "name": "<nobr>ﻮﺸﻧﺎﺳ ﻱﺩ ﻱﺮﻐﻧﺎﺳ ﻻ</nobr>",
+          "abName": "<nobr>ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 8 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ %50 ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2050112,
+      "levelList": [
+        {
+          "level": 4,
+          "name": "<nobr>ﻦﻳﺮﺧﻵﺍ ﻞﺳﻼﺳ</nobr>",
+          "abName": "ﻮﺳﺮﻴﻣ",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                },
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Protection]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2060112,
+      "levelList": [
+        {
+          "level": 4,
+          "name": "<nobr>ﻢﻫﻮﻟﺍ ﺽﺭﺃ</nobr>",
+          "abName": "<nobr>ﻮﻟ ﻎﻧﻮﻫ</nobr>",
+          "desc": "ﻩﺬﻬﻟ ﻞﻘﻌﻟﺍ ﻦﻣ 15 ﺪﻌﺘﺳﺍ [EndSkill]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺠﻟﻭ ﺓﺪﺣﻮﻟﺍ\nﻩﺬﻫ ﻦﻋ ﻕﺮﺤﻟﺍ ﻝﺃ [EndSkill]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟﻭ ﺓﺪﺣﻮﻟﺍ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2110112,
+      "levelList": [
+        {
+          "level": 4,
+          "name": "<nobr>ﺱﻮﺛﺎﻣ ﺱﻮﺛﺎﺑ ﻮﺗ</nobr>",
+          "abName": "ﺲﻴﺗﻭﺃ",
+          "desc": "،%50 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﺢﻨﻣﺍ [EnemyKill]\nﻲﺋﺍﻮﺸﻋ ﻒﻴﻠﺤﻟ [AttackDmgUp]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

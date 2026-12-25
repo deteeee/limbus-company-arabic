@@ -1,0 +1,372 @@
+{
+  "dataList": [
+    {
+      "id": "loginui_sign_in_with_google",
+      "content": "<nobr>Google ﺮﺒﻋ ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺗ</nobr>"
+    },
+    {
+      "id": "loginui_sign_in_with_apple",
+      "content": "<nobr>Apple ﺮﺒﻋ ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺗ</nobr>"
+    },
+    {
+      "id": "loginui_sign_in_with_steam",
+      "content": "<nobr>Steam ﺮﺒﻋ ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺗ</nobr>"
+    },
+    {
+      "id": "loginui_sign_in_with_guest",
+      "content": "<nobr>ﻒﻴﻀﻛ ﻝﻮﺧﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "loginui_sign_out_current_account",
+      "content": "<nobr>ﺝﻭﺮﺨﻟﺍ ﻞﻴﺠﺴﺗ</nobr>"
+    },
+    {
+      "id": "loginui_sign_out_current_account_desc",
+      "content": "؟ﻲﻟﺎﺤﻟﺍ ﺏﺎﺴﺤﻟﺍ ﻦﻣ ﺝﻭﺮﺨﻟﺍ ﻞﻴﺠﺴﺗ ﺪﻳﺮ ﻞﻫ\n.ﻚﺗﺎﻧﺎﻴﺑ ﺪﻘﻔﺗ ﺪﻘﻓ ،ﻒﻴﻀﻛ ﺐﻌﻠﺗ ﺖﻨﻛ ﻥﺇ"
+    },
+    {
+      "id": "loginui_sign_out_switch_account_desc",
+      "content": "ﻲﻟﺎﺤﻟﺍ ﺏﺎﺴﺤﻟﺍ ﻦﻣ ﺝﻭﺮﺨﻟﺍ ﻞﻴﺠﺴﺗ ﺪﻳﺮ ﻞﻫ\n؟ﺭﺎﺘﺨﻟﺍ ﺏﺎﺴﺤﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍﻭ\n.ﻚﺗﺎﻧﺎﻴﺑ ﺪﻘﻔﺗ ﺪﻘﻓ ،ﻒﻴﻀﻛ ﺐﻌﻠﺗ ﺖﻨﻛ ﻥﺇ"
+    },
+    {
+      "id": "switch_account",
+      "content": "<nobr>ﺏﺎﺴﺤﻟﺍ ﺮﻴﻴﻐﺗ</nobr>"
+    },
+    {
+      "id": "user_agreements",
+      "content": "<nobr>ﺔﻣﺪﺨﻟﺍ ﻁﻭﺮﺷ</nobr>"
+    },
+    {
+      "id": "title_game_data_download",
+      "content": "<nobr>ﺔﺒﻌﻟﺍ ﺕﺎﻧﺎﻴﺑ ﻞﻳﺰﻨﺗ</nobr>"
+    },
+    {
+      "id": "content_game_data_download",
+      "content": "<nobr>.ﺕﺎﻧﺎﻴﺒﻟﺍ ﻦﻣ {0} ﻞﻳﺰﻨﺗ ﺎﺟ</nobr>"
+    },
+    {
+      "id": "content_game_data_download_description",
+      "content": "ﺔﺣﺎﺴﻣ ﻦﻜﺗ ﻢﻟ ﻥﺇ ﻥﺍﻮﻨﻌﻟﺍ ﺔﺷﺎﺷ ﻰﻟﺇ ﺩﻮﻌﺘﺳ\n.ﺔﻴﻓﺎﻛ ﻙﺯﺎﻬﺟ ﻲﻓ ﻦﻳﺰﺨﺘﻟﺍ"
+    },
+    {
+      "id": "content_game_data_download_recommend",
+      "content": ".(Wi-Fi) ﺖﻧﺮﺘﻧﻹﺎﺑ ﺮﺷﺎﺒ ﻝﺎﺼﺍ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺢﺼﻨ"
+    },
+    {
+      "id": "switch_allcacheclear",
+      "content": "<nobr>ﺔﺘﺆﻟﺍ ﺕﺎﻔﻠﻤﻟﺍ ﻊﻴﻤﺟ ﺢﺴﻣ</nobr>"
+    },
+    {
+      "id": "switch_oldcacheclear",
+      "content": "<nobr>ﺔﻤﻳﺪﻘﻟﺍ ﺔﺘﺆﻟﺍ ﺕﺎﻔﻠﻤﻟﺍ ﺢﺴﻣ</nobr>"
+    },
+    {
+      "id": "networkingerror_content",
+      "content": ".ﺓﻘﺘﺴ ﺮﻴﻏ ﺔﻜﺒﺸﻟﺍ\n.ﺖﻧﺮﺘﻧﻹﺎﺑ ﻚﻟﺎﺼﺍ ﻦﻣ ﻖﺤﺘﻟﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "networkingerror_close",
+      "content": "ﻕﻼﻏﺇ"
+    },
+    {
+      "id": "networkingerror_retry",
+      "content": "<nobr>ﺔﻟﻭﺎﺤﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "loginui_ok",
+      "content": "ﺪﻴﻛﺄﺗ"
+    },
+    {
+      "id": "login_cancel",
+      "content": "ﺀﺎﻐﻟﺇ"
+    },
+    {
+      "id": "loginui_loading_battlehint",
+      "content": "<nobr>ﺔﻟﺎﺘﻗ ﺢﺋﺎﺼﻧ</nobr>"
+    },
+    {
+      "id": "servererror_content",
+      "content": ".ﻡﺩﺎﺨﻟﺍ ﻲﻓ ﺄﻄﺧ ﺙﺪﺣ\n.ﻞﻴﻠﻗ ﺪﻌﺑ ﺔﻟﻭﺎﺤﻟﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "serverstate_server_busy",
+      "content": ".ﺎﻟﺎﺣ ﻝﻮﻐﺸﻣ ﻡﺩﺎﺨﻟﺍ\n.ﻞﻴﻠﻗ ﺪﻌﺑ ﺔﻟﻭﺎﺤﻟﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "forcequit_content",
+      "content": ".ﺔﺒﻌﻟﺍ ﻞﻴﻐﺸﺗ ﺭﻌﺗ\n.ﻥﻵﺍ ﻖﻠﻐﺳ"
+    },
+    {
+      "id": "serverstate_openpreparation",
+      "content": "!ﺕﺍﺮﻴﻀﺤﺘﻟﺍ ﻰﻠﻋ ﺎﺭﺎﺟ ﻞﻤﻌﻟﺍ ﻝﺍﺰﻳ ﻻ"
+    },
+    {
+      "id": "serverstate_regularcheck",
+      "content": "<nobr>.ﺎﻟﺎﺣ ﺔﻳﺭﻭﺩ ﺔﻧﺎﻴﺻ ﻲﻓ ﻡﺩﺎﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "serverstate_temporary_check",
+      "content": "<nobr>.ﺎﻟﺎﺣ ﺔﺘﺆ ﺔﻧﺎﻴﺻ ﻲﻓ ﻡﺩﺎﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "serverstate_verify_invaliduser",
+      "content": "<nobr>.ﻪﻗﻼﻏﺇ ﺗ ﻭﺃ ﺩﻮﺟﻮﻣ ﺮﻴﻏ ﺏﺎﺴﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "serverstate_verify_ban",
+      "content": "<nobr>.ﺐﻌﻠﻟﺍ ﻦﻣ ﻉﻮﻨﻤﻣ ﺏﺎﺴﺤﻟﺍ ﺍﺬﻫ</nobr>"
+    },
+    {
+      "id": "serverstate_verify_invalidauth",
+      "content": ".ﺄﻄﺧ ﺙﺪﺣ\n.ﺍﺠ ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺗ ﻰﺟﺮ"
+    },
+    {
+      "id": "guestlogin_failed_try_newguest",
+      "content": ".ﻒﻴﻀﻛ ﻝﻮﺧﺪﻟﺍ ﻞﺸﻓ\nﻒﻴﻀﻟﺍ ﺏﺎﺴﺣ ﻥﺃ ﻭﺃ ،ﺎﺒﺴ ﻂﺒﺗﺮ ﺏﺎﺴﺤﻟﺍ ﻥﺃ ﺎﻣﺇ\n.ﺩﻮﺟﻮﻣ ﺮﻴﻏ\n\n؟ﺪﻳﺪﺟ ﻒﻴﺿ ﺏﺎﺴﺣ ﺀﺎﺸﻧﺇ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "secession_remain_days",
+      "content": ".ﺎﻟﺎﺣ ﻕﻼﻏﺇ ﺓﺮﺘﻓ ﻲﻓ ﺏﺎﺴﺤﻟﺍ\nﺔﻘﻴﻗﺩ {2} ﺔﻋﺎﺳ {1} ﻡﻮﻳ {0} :ﻲﺒﺘﻟﺍ ﺖﻗﻮﻟﺍ\n\n.ﻥﻵﺍ ﻝﻮﺧﺪﻟﺍ ﺖﻠﺳ ﻥﺇ ﺏﺎﺴﺤﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ ﻚﻨﻜﻤ\n؟ﺏﺎﺴﺤﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "secession_canceled",
+      "content": "<nobr>.ﺡﺎﺠﻨﺑ ﺏﺎﺴﺤﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ ﺖﺗ</nobr>"
+    },
+    {
+      "id": "serverstate_verify_invalidclientversion",
+      "content": ".ﺙﺤﻣ ﺮﻴﻏ ﺔﺒﻌﻟﺍ ﺭﺍﺪﺻﺇ\n.ﺭﺍﺪﺻﺇ ﺙﺪﺣﺃ ﻰﻟﺇ ﺚﻳﺪﺤﺘﻟﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "create_guest",
+      "content": "<nobr>ﻒﻴﺿ ﺏﺎﺴﺣ ﺀﺎﺸﻧﺇ</nobr>"
+    },
+    {
+      "id": "ask_to_remove_all_cache",
+      "content": "؟ﺔﺘﺆﻟﺍ ﺕﺎﻔﻠﻤﻟﺍ ﻊﻴﻤﺟ ﺢﺴﻣ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "networkingerror_update",
+      "content": "<nobr>ﺮﺠﺘﻤﻟﺍ ﻰﻟﺇ ﺏﺎﻫﺬﻟﺍ</nobr>"
+    },
+    {
+      "id": "speed_hack_warning",
+      "content": ".ﻪﺑ ﺡﺼﻣ ﺮﻴﻏ ﻲﺟﺭﺎﺧ ﺞﻣﺎﻧﺮﺑ ﻡﺍﺪﺨﺘﺳﺍ ﺪﺻﺭ ﺗ"
+    },
+    {
+      "id": "serverstate_verify_ban_startdate",
+      "content": "ﺦﻳﺭﺎﺘﻟﺍ"
+    },
+    {
+      "id": "serverstate_verify_ban_reason",
+      "content": "ﻒﺻﻮﻟﺍ"
+    },
+    {
+      "id": "serverstate_verify_ban_reason_refund",
+      "content": "ﺮﺠﺘﻤﻟﺍ ﻲﻓ ﺩﺍﺩﺮﺘﺳﻻﺍ ﻡﺎﻈﻧ ﻡﺍﺪﺨﺘﺳﺍ ﺓﺀﺎﺳﺇ"
+    },
+    {
+      "id": "serverstate_verify_ban_reason_cheat",
+      "content": "ﺔﺒﻌﻟﺍ ﻲﻓ ﺔﻌﻴﺒﻃ ﺮﻴﻏ ﻁﺎﺸﻧ ﺕﻼﺠﺳ"
+    },
+    {
+      "id": "serverstate_blocking_endpoint",
+      "content": "<nobr>.ﺎﻟﺎﺣ ﺔﻧﺎﻴﺼﻟﺍ ﺪﻴﻗ ﺓﺰﻴﻤﻟﺍ ﻩﺬﻫ</nobr>"
+    },
+    {
+      "id": "serverstate_verify_invaliduuid",
+      "content": ".ﺎﺒﺴ ﺐﻠﻄﻟﺍ ﺍﺬﻫ ﺔﺠﻟﺎﻌ ﺖﺗ\n.ﺔﻨﻣﺍﺰﻤﻠﻟ ﺔﺒﻌﻟﺍ ﻞﻴﻐﺸﺗ ﺓﺩﺎﻋﺇ ﻰﺟﺮ"
+    },
+    {
+      "id": "login_scene_mini_story_warning_spoiler_format",
+      "content": "ﺔﻘﻟﺍ ﻦﻣ {0} ﻞﺼﻔﻟﺍ ﺪﻌﺑ ﺔﻘﻟﺍ ﻩﺬﻫ ﺙﺍﺪﺣﺃ ﻱﺮﺠﺗ\n؟ﻚﻟﺫ ﻢﻏﺭ ﺎﻬﺗﺪﻫﺎﺸ ﺪﻳﺮ ﻞﻫ .ﺔﺴﻴﺋﺮﻟﺍ"
+    },
+    {
+      "id": "login_scene_mini_story_unlock_code_105",
+      "content": "5"
+    },
+    {
+      "id": "login_scene_mini_story_unlock_code_9105",
+      "content": "5.5"
+    },
+    {
+      "id": "switch_clearcatalog",
+      "content": "<nobr>ﺱﺮﻬﻔﻟﺍ ﻑﺬﺣ</nobr>"
+    },
+    {
+      "id": "panel_clearcatalog",
+      "content": "<nobr>؟ﺱﺮﻬﻔﻟﺍ ﻑﺬﺣ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "serverstate_error_thirdparty_api",
+      "content": "ﺔﻟﻭﺎﺤﻟﺍ ﻰﺟﺮ .ﻲﺟﺭﺎﺧ ﻡﺩﺎﺨﺑ ﻝﺎﺼﻻﺍ ﻲﻓ ﺄﻄﺧ\n.ﺎﺣﻻ"
+    },
+    {
+      "id": "servererror_invalid_purchasing_package",
+      "content": "<nobr>.ﺀﺍﺮﺸﻟﺍ ﺔﻠﻤﻋ ﺖﻠﺸﻓ</nobr>"
+    },
+    {
+      "id": "forcequit_cache_initialize_fail",
+      "content": ".ﺢﻴﺤﺻ ﻞﻜﺸﺑ ﺔﺒﻌﻟﺍ ﻞﺸ ﻢﻟ\n.ﺍﺠ ﺔﻟﻭﺎﺤﻟﺍﻭ ﺔﻜﺒﺸﻟﺍ ﺔﻟﺎﺣ ﻦﻣ ﻖﺤﺘﻟﺍ ﻰﺟﺮ\nlimbussupport+bug@projmoon.com :ﺕﺍﺭﺎﺴﻔﺘﺳﻼﻟ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_default_title",
+      "content": "<nobr>ﻲﻧﺎﺒﻣﻮﻛ ﺱﻮﺒﻤﻴﻟ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_default_text",
+      "content": ".ﻞﻣﺎﻜﻟﺎﺑ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﺓﺩﺎﻋﺇ ﺖﺗ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_1_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_1_text",
+      "content": "ﻲﻟ ﻥﺎﻛ ﻮﻟ .ﺏﺮﻐﺘﺴ ﺎﻣ ﺔﺛ ﻦﻜﻳ ﻢﻟ ﻥﺇﻭ ،ﻪﺒﺘﻧﺍ\nﻚﻏﻼﺑﺇ ﻥﺎﻜﻟ ،ﺪﺣﺍﻭ ﺮﻣﺃ ﻰﻠﻋ ﺎﻨﻫ ﻲﺘﻳﺎﻏ ﺮﺼﻗﺃ ﻥﺃ\nﺪﻟ ﺎﻣ ﻛ ﻚﻟﺫ .ﻸﺘﻣﺍ ﺪﻗ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻥﺄﺑ\n.ﻪﻟﻮﻗﻷ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_2_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_2_text",
+      "content": "ﻰﺻﻮ ،ﺮﻳﺪﻟﺍ ﻱﺰﻳﺰﻋ .ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ\nﻰﻠﻋ ﺎﺮﺣ ﺕﺍﺪﺣﻭ ﻰﻟﺇ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻞﻳﻮﺤﺘﺑ\n.ﺓﺀﺎﻔﻜﻟﺍ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_3_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_3_text",
+      "content": "!!!ﺩﻮﻗﻮﻟﺍ ﻥﺍﺧ ﻸﺘﻣﺍ ﺪﻘﻟ !!!ﺮﻴﻴﻳﺪﻤﻟﺍ ﻱﺪﺳ\n!!!ﻲﻀﻤﺗ ﻥﺃ ﺪﺑ ﻻ ﺎﻨﺗﺍﺮﻣﺎﻐﻓ ،ﻟﺇ ﻫ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_4_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_4_text",
+      "content": "<nobr>(.ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤ) .ﺇ.ﺵ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_5_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_5_text",
+      "content": ".ﺮﻳﺪﻟﺍ ﺎﻬﺃ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_6_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_6_text",
+      "content": "ﻥﺃ ﻮﺗﺃ ~ﻞﻌﻔﻟﺎﺑ ﻸﺘﻣﺍ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ~ﻭﺍﺍﺍﻭ\n؟ﺓﺮﻈﻧ ﻲﻘﻠﺗ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_7_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_7_text",
+      "content": "ﺮﻀﺧﻷﺍ ﺀﻲﺸﻟﺍ ﻚﻟﺫ ... ؟ﺍﺫﺎﻣ ...ﻒﻴﻜﻧﺇ ...ـﻟﺍ\n؟ﺎﻨﻘﻔﺗﺍ ،ﺓﺮﻈﻧ ﻟﺃﻭ ﺐﻫﺫﺍ .ﻸﺘﻣﺍ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_8_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_8_text",
+      "content": "ﺓﺰﻫﺎﺟ ﺔﻠﻓﺎﺤﻟﺍ ،ﻢﻌﻧ .ﻢﻤﻫ ...ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤ\n.ﺎﻨﺑ ﺎﻫ .ﻯﺮﺧﺃ ﺔﻠﺣﺮﻟ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_9_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_9_text",
+      "content": "ﻪﻟﺤﺗ ﻥﺃ ﻨﺗ ﻻ !ﻸﺘﻣﺍ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ~ﻲﺘﻧﺍﺩ\n!ﺕﺍﺪﺣﻭ ﻰﻟﺇ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_11_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_11_text",
+      "content": "ﺲﻴﻟ-ﻝ ؟ﻝﻮﻐﺸﻣ ...ﺖﻧﺃ ﻞﻫ ...ﺮﻳﺪﻟﺍ ﺎﻬﺃ ﺎﺣﺮﻣ\nﻥﺃ ﻚﺷﻭ ﻰﻠﻋ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ...ﻦﻜﻟ ،ﺍﻴﻄﺧ ﺮﻣﻷﺍ\n...ﺾﻴﻔﻳ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_12_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_12_text",
+      "content": "ﺀﻞﻣ ﺓﺩﺎﻋﺇ ﺖﺗ :ﻱﺬﻴﻔﻨﺘﻟﺍ ﺮﻳﺪﻟﺍ ﻰﻟﺇ ﺮﻳﺮﻘﺗ\nﻪﻣﺍﺪﺨﺘﺳﺍ ﺡﺮﺘﻗﺃ ﻥﺃ ﻲﻟ ﻞﻫ .ﻞﻣﺎﻜﻟﺎﺑ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ\n؟ﻪﻠﻳﻮﺤﺗ ﻭﺃ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_13_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_13_text",
+      "content": "ﺩﻮﻗﻭ ﻥﺍﺧ ؟ﺎﻨﻫ ﺖﻧﺃﺃ ؟ﺮﻳﺪﻟﺍ ﻲﻘﻳﺪﺻ ﺎﻳ ،ﻩﺁ\n؟ﻖﺤﺘﺗﻭ ﻲﺗﺄﺗ ﻥﺃ ﻚﻴﻠﻋ ﺎﻤﺭ ...ﺊﻠﺘﻤ ...ﺔﻠﻓﺎﺤﻟﺍ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_14_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_14_text",
+      "content": "ﺒ ﻻ .ﻲﺘﻧﺍﺩ ﺮﻳﺪﻟﺍ ﺎﻬﺃ ﻚﺘﺣﺍﺮﺘﺳﺍ ﺖﻬﺘﻧﺍ\n.ﻳﻮﻃ ﺔﻔﻗﺍﻭ ﺔﻠﻓﺎﺤﻟﺍ"
+    },
+    {
+      "id": "push_notification_message_full_stamina_15_title",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﻦﺤﺷ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "push_notification_message_full_stamina_15_text",
+      "content": "،ﻕﻼﻄﻧﻻﺍ ﺖﻗﻭ ﻥﺎﺣ ،ﻥﻭﺭﺎﻛ .ﻥﺎﻌﺒﺷ ﻲﻔﻴﻣ\n.ﻡﻭﺮﻓ ﻡﻭﺮﻓ"
+    },
+    {
+      "id": "custom_localize_button",
+      "content": "<nobr>ﺔﺼﺨ ﺔﻐ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "custom_localize_title",
+      "content": "<nobr>ﺔﺼﺨ ﺔﻐ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "custom_localize_desc",
+      "content": ".ﺔﻐﻟﺍ ﺮﻴﻴﻐﺗ ﻖﻴﺒﻄﺘﻟ ﺔﺒﻌﻟﺍ ﻞﻴﻐﺸﺗ ﺪﻋﺃ ※"
+    },
+    {
+      "id": "steam_overlay_cannot_activate_title",
+      "content": "<nobr>Steam ﺮﺒﻋ ﺀﺍﺮﺸﻟﺍ ﺔﻠﻤﻋ ﻲﻓ ﺄﻄﺧ</nobr>"
+    },
+    {
+      "id": "steam_overlay_cannot_activate_text",
+      "content": "Enable the Steam Overlay] ﺭﺎﻴﺧ ﻞﻴﻌﻔﺗ ﻰﺟﺮ\n[while in-game\n،ﻡﺎﻋ - Steam ﻲﻓ ﺔﺒﻌﻟﺍ ﺺﺋﺎﺼﺧ ﻦﻣ\n.ﺔﺒﻌﻟﺍ ﻞﻴﻐﺸﺗ ﺪﻋﺃ ﺛ"
+    },
+    {
+      "id": "servererror_remain_restore_purchasing",
+      "content": ".ﺬﻴﻔﻨﺘﻟﺍ ﺪﻴﻗ ﺀﺍﺮﺷ ﺔﻠﻤﻋ ﻙﺎﻨﻫ ﻝﺍﺰﺗ ﻻ\nﺛ [ﺕﺎﻳﺮﺘﺸﻤﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ] ﺭﺯ ﻡﺍﺪﺨﺘﺳﺍ ﻰﺟﺮ\n.ﺍﺠ ﺔﻟﻭﺎﺤﻟﺍ"
+    },
+    {
+      "id": "invalid_login_no_guest_uid",
+      "content": "ﺩﻮﺟﻮﻣ ﺮﻴﻏ ﻒﻴﻀﻟﺍ ﺏﺎﺴﺣ\n.ﻪﻓﺬﺣ ﺗ ﻭﺃ"
+    },
+    {
+      "id": "invalid_login_is_not_guest",
+      "content": ".ﺎﺒﺴ ﺔﺼﻨﻤﺑ ﻂﺒﺗﺮ ﺍﺬﻫ ﻒﻴﻀﻟﺍ ﺏﺎﺴﺣ\nﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺘﻟ [ﺏﺎﺴﺤﻟﺍ ﺮﻴﻴﻐﺗ] ﺭﺯ ﻡﺍﺪﺨﺘﺳﺍ ﻰﺟﺮ\n.ﺔﻄﺒﺗﺮﻟﺍ ﺔﺼﻨﻤﻟﺍ ﺮﺒﻋ"
+    },
+    {
+      "id": "try_new_guest",
+      "content": "<nobr>؟ﺪﻳﺪﺟ ﻒﻴﺿ ﺏﺎﺴﺣ ﺀﺎﺸﻧﺇ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "need_verify_integrity_steam",
+      "content": ".ﺓﺩﻮﻘﻔﻣ ﺕﺎﻔﻠﻣ ﺪﺻﺭ ﺗ\nVerify integrity of game\" ﺔﻴﺻﺎﺧ ﻡﺍﺪﺨﺘﺳﺍ ﻰﺟﺮ\n.Steam ﻲﻓ \"files"
+    }
+  ]
+}

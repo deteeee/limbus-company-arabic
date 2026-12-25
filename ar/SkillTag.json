@@ -1,0 +1,316 @@
+{
+  "dataList": [
+    {
+      "id": "OnSucceedAttack",
+      "name": "<nobr>[ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "WhenUse",
+      "name": "<nobr>[ﻡﺍﺪﺨﺘﺳﻻﺍ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "WinDuel",
+      "name": "<nobr>[ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ]</nobr>"
+    },
+    {
+      "id": "BeforeAttack",
+      "name": "<nobr>[ﻡﻮﺠﻬﻟﺍ ﻞﺒﻗ]</nobr>"
+    },
+    {
+      "id": "Wide",
+      "name": "[ﺔﻘﻄﻨﻣ]"
+    },
+    {
+      "id": "nxPostLine",
+      "name": "<nobr>[ﺔﻣﻘﻟﺍ ﻲﻓ {n}]</nobr>"
+    },
+    {
+      "id": "nxCenterLine",
+      "name": "<nobr>[ﻂﺳﻮﻟﺍ ﻲﻓ {n}]</nobr>"
+    },
+    {
+      "id": "nxBackLine",
+      "name": "<nobr>[ﻒﻠﺨﻟﺍ ﻲﻓ {n}]</nobr>"
+    },
+    {
+      "id": "CantIdentify",
+      "name": "[ﻲﺋﺍﻮﺸﻋ]"
+    },
+    {
+      "id": "CRIMSON",
+      "name": "ﻱﺰﻣﺮﻗ"
+    },
+    {
+      "id": "SCARLET",
+      "name": "<nobr>ﺎﻗ ﺮﻤﺣﺃ</nobr>"
+    },
+    {
+      "id": "AMBER",
+      "name": "ﻲﻧﺎﻣﺮﻬﻛ"
+    },
+    {
+      "id": "SHAMROCK",
+      "name": "<nobr>ﻲﻠﻔﻧ ﺮﻀﺧﺃ</nobr>"
+    },
+    {
+      "id": "AZURE",
+      "name": "ﻱﺩﺭﻭﺯﻻ"
+    },
+    {
+      "id": "INDIGO",
+      "name": "ﻲﻠﻴﻧ"
+    },
+    {
+      "id": "VIOLET",
+      "name": "ﻲﺠﺴﻔﻨﺑ"
+    },
+    {
+      "id": "WHITE",
+      "name": "ﺾﻴﺑﺃ"
+    },
+    {
+      "id": "BLACK",
+      "name": "ﺩﻮﺳﺃ"
+    },
+    {
+      "id": "EndSkill",
+      "name": "<nobr>[ﻡﻮﺠﻬﻟﺍ ﺔﻳﺎﻬﻧ]</nobr>"
+    },
+    {
+      "id": "StartBattle",
+      "name": "<nobr>[ﻝﺎﺘﻘﻟﺍ ﺔﻳﺍﺪﺑ]</nobr>"
+    },
+    {
+      "id": "DefeatDuel",
+      "name": "<nobr>[ﻙﺎﺒﺘﺷﻻﺍ ﺓﺭﺎﺴﺧ]</nobr>"
+    },
+    {
+      "id": "OnSucceedAttackHead",
+      "name": "<nobr>[ﻪﺟﻮﻟﺎﺑ ﺔﺑﺎﺻﺇ]</nobr>"
+    },
+    {
+      "id": "OnSucceedAttackTail",
+      "name": "<nobr>[ﺮﻬﻈﻟﺎﺑ ﺔﺑﺎﺻﺇ]</nobr>"
+    },
+    {
+      "id": "OnSucceedEvade",
+      "name": "<nobr>[ﺔﻏﻭﺍﺮﻟﺍ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "AlwaysUse",
+      "name": "[ﻢﺋﺍﺩ]"
+    },
+    {
+      "id": "CantDuel",
+      "name": "<nobr>[ﻙﺎﺒﺘﺷﻼﻟ ﻞﺑﺎﻗ ﺮﻴﻏ]</nobr>"
+    },
+    {
+      "id": "EnemyKill",
+      "name": "<nobr>[ﻞﺘﻘﻟﺍ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "EnemyKillFail",
+      "name": "<nobr>[ﻞﺘﻘﻟﺍ ﻞﺸﻓ]</nobr>"
+    },
+    {
+      "id": "ReUse",
+      "name": "<nobr>[ﻡﺍﺪﺨﺘﺳﻻﺍ ﺓﺩﺎﻋﺇ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "ReUseOnSucceedAttackHead",
+      "name": "[ﻪﺟﻮﻟﺎﺑ ﺔﺑﺎﺻﺇ - ﻡﺍﺪﺨﺘﺳﻻﺍ ﺓﺩﺎﻋﺇ]"
+    },
+    {
+      "id": "CriticalOnSucceedAttack",
+      "name": "<nobr>[ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "StartDuel",
+      "name": "<nobr>[ﻙﺎﺒﺘﺷﻻﺍ ﺔﻳﺍﺪﺑ]</nobr>"
+    },
+    {
+      "id": "EndBattle",
+      "name": "<nobr>[ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ]</nobr>"
+    },
+    {
+      "id": "OnDefeatEvade",
+      "name": "<nobr>[ﺔﻏﻭﺍﺮﻟﺍ ﻞﺸﻓ]</nobr>"
+    },
+    {
+      "id": "EndSkillHead",
+      "name": "<nobr>[ﻪﺟﻮﻟﺍ ﻡﻮﺠﻫ ﺔﻳﺎﻬﻧ]</nobr>"
+    },
+    {
+      "id": "EndSkillTail",
+      "name": "<nobr>[ﺮﻬﻈﻟﺍ ﻡﻮﺠﻫ ﺔﻳﺎﻬﻧ]</nobr>"
+    },
+    {
+      "id": "WinDuelAttackHead",
+      "name": "[ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻌﺑ ﻪﺟﻮﻟﺎﺑ ﺔﺑﺎﺻﺇ]"
+    },
+    {
+      "id": "WinDuelAttack",
+      "name": "<nobr>[ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻌﺑ ﺔﺑﺎﺻﺇ]</nobr>"
+    },
+    {
+      "id": "CriticalActivated",
+      "name": "<nobr>[ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "CriticalEndSkill",
+      "name": "<nobr>[ﺝﺮﺤﻟﺍ ﻡﻮﺠﻬﻟﺍ ﺔﻳﺎﻬﻧ]</nobr>"
+    },
+    {
+      "id": "CantChangeTarget",
+      "name": "<nobr>[ﺖﺑﺎﺛ ﻑﺪﻫ]</nobr>"
+    },
+    {
+      "id": "TurnStartBattle",
+      "name": "<nobr>[ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ]</nobr>"
+    },
+    {
+      "id": "EndSkillAll",
+      "name": "<nobr>[ﺓﺭﺎﻬﻤﻟﺍ ﺔﻳﺎﻬﻧ]</nobr>"
+    },
+    {
+      "id": "WhenUse_Force",
+      "name": "<nobr><color=#26cfff>[ﻡﺍﺪﺨﺘﺳﻻﺍ ﺪﻨﻋ]</color></nobr>"
+    },
+    {
+      "id": "StartBattle_Force",
+      "name": "<nobr><color=#93f13e>[ﻝﺎﺘﻘﻟﺍ ﺔﻳﺍﺪﺑ]</color></nobr>"
+    },
+    {
+      "id": "TargetKill",
+      "name": "<nobr>[ﻑﺪﻬﻟﺍ ﻞﺘﻗ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "CriticalTargetKill",
+      "name": "<nobr>[ﺔﺟﺮﺣ ﺔﺑﺮﻀﺑ ﻞﺘﻘﻟﺍ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "BeforeUse",
+      "name": "<nobr>[ﻡﺍﺪﺨﺘﺳﻻﺍ ﻞﺒﻗ]</nobr>"
+    },
+    {
+      "id": "DuelCounter",
+      "name": "<nobr>[ﻙﺎﺒﺘﺷﻼﻟ ﻞﺑﺎﻗ ﺎﻀ ﻡﻮﺠﻫ]</nobr>"
+    },
+    {
+      "id": "DuelGuard",
+      "name": "<nobr>[ﻙﺎﺒﺘﺷﻼﻟ ﺔﻠﺑﺎﻗ ﺔﻳﺎﻤﺣ]</nobr>"
+    },
+    {
+      "id": "WhenUseEvade",
+      "name": "<nobr>[ﺔﻏﻭﺍﺮﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "EndCoin",
+      "name": "<nobr>[ﺔﻟﺎﺤﻟﺍ ﺔﻠﻤﻟﺍ ﻡﻮﺠﻫ ﺔﻳﺎﻬﻧ]</nobr>"
+    },
+    {
+      "id": "CriticalEnemyTargetKillFail",
+      "name": "<nobr>[ﺪﻋ ﺿ ﺔﺟﺮﺣ ﺔﺑﺮﻀﺑ ﻞﺘﻘﻟﺍ ﻞﺸﻓ]</nobr>"
+    },
+    {
+      "id": "CriticalEnemyTargetKill",
+      "name": "<nobr>[ﺪﻋ ﺿ ﺔﺟﺮﺣ ﺔﺑﺮﻀﺑ ﻞﺘﻘﻟﺍ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "DefeatDuelAttack",
+      "name": "<nobr>[ﻙﺎﺒﺘﺷﻻﺍ ﺓﺭﺎﺴﺧ ﺪﻌﺑ ﺔﺑﺎﺻﺇ]</nobr>"
+    },
+    {
+      "id": "TargetKillFail",
+      "name": "<nobr>[ﻑﺪﻬﻟﺍ ﻞﺘﻗ ﻞﺸﻓ]</nobr>"
+    },
+    {
+      "id": "AllyKill",
+      "name": "<nobr>[ﻒﻴﻠﺣ ﻞﺘﻗ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "AllyKillFail",
+      "name": "<nobr>[ﻒﻴﻠﺣ ﻞﺘﻗ ﻞﺸﻓ]</nobr>"
+    },
+    {
+      "id": "TabExplain",
+      "name": ""
+    },
+    {
+      "id": "UnBrokenCoinOnSucceedAttack",
+      "name": "<nobr>[ﻖﺸﺗ ﻥﻭﺩ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "BeforeHit",
+      "name": "<nobr>[ﺔﺑﺎﺻﻹﺍ ﻲﻘﻠﺗ ﻞﺒﻗ]</nobr>"
+    },
+    {
+      "id": "OnDirectAttack",
+      "name": "<nobr>[ﺔﻬﺟﺍﻮ ﻼﺑ ﻡﻮﺠﻫ ﺪﻨﻋ]</nobr>"
+    },
+    {
+      "id": "ReUseOnSucceedAttack",
+      "name": "[ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ - ﻡﺍﺪﺨﺘﺳﻻﺍ ﺓﺩﺎﻋﺇ]"
+    },
+    {
+      "id": "CriticalOnSucceedAttackHead",
+      "name": "[ﻪﺟﻮﻟﺎﺑ ﺔﺑﺎﺻﺇ - ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ]"
+    },
+    {
+      "id": "OnStartCoin",
+      "name": "<nobr>[ﺔﻠﻤﻟﺍ ﺔﻳﺍﺪﺑ]</nobr>"
+    },
+    {
+      "id": "BeforeBehavior",
+      "name": "<nobr>[ﻞﻌﻔﻟﺍ ﻞﺒﻗ]</nobr>"
+    },
+    {
+      "id": "AlwaysUseEGOPassive2050911",
+      "name": "ﺪﺷﺮ ﻮﺳﺮﻴﻤﻟ ﻱﺮﺼﺣ ﺮﻴﺛﺄﺗ - ﺎﺋﺍﺩ ﻂﺸﻧ]\n[ﻞﺼﻨﻟﺍ ﺔﻟﻼﺳ"
+    },
+    {
+      "id": "WhenUseEGOPassive",
+      "name": "<nobr>[ﻡﺍﺪﺨﺘﺳﻻﺍ ﺪﻨﻋ ﺮﻴﺛﺄﺗ]</nobr>"
+    },
+    {
+      "id": "WinDuelEndSkill",
+      "name": "[ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻌﺑ ﻡﻮﺠﻬﻟﺍ ﺔﻳﺎﻬﻧ]"
+    },
+    {
+      "id": "WhenUseEGOPassive2010911",
+      "name": "ﻎﻧﺎﺳ ﻲﻴﻟ ﻱﺮﺼﺣ ﺮﻴﺛﺄﺗ - ﻡﺍﺪﺨﺘﺳﻻﺍ ﺪﻨﻋ ﺮﻴﺛﺄﺗ]\n[ﺐﻴﻬﻤﻟﺍ ﺀﺎﺛﺮﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ E.G.O"
+    },
+    {
+      "id": "AlwaysUseEGOPassive2010911",
+      "name": "E.G.O ﻎﻧﺎﺳ ﻲﻴﻟ ﻱﺮﺼﺣ ﺮﻴﺛﺄﺗ - ﺎﺋﺍﺩ ﻂﺸﻧ]\n[ﺐﻴﻬﻤﻟﺍ ﺀﺎﺛﺮﻟﺍ::ﻲﻣﻮﺗﻮﺑﻮﻟ"
+    },
+    {
+      "id": "AlwaysUseEGOPassive",
+      "name": "<nobr>[ﺎﺋﺍﺩ ﻂﺸﻧ]</nobr>"
+    },
+    {
+      "id": "CoinHead",
+      "name": "[ﻪﺟﻭ]"
+    },
+    {
+      "id": "CoinTail",
+      "name": "[ﺮﻬﻇ]"
+    },
+    {
+      "id": "OnBattleEnd",
+      "name": "<nobr>[ﻝﺎﺘﻘﻟﺍ ﺔﻳﺎﻬﻧ]</nobr>"
+    },
+    {
+      "id": "AlwaysUseEGOPassive2081131",
+      "name": "ﺔﺤﺮ ﻞﻴﻋﺎﻤﺳﻹ ﻱﺮﺼﺣ ﺮﻴﺛﺄﺗ - ﺎﺋﺍﺩ ﻂﺸﻧ]\n[ﺔﻠﺋﺎﻌﻟﺍ ﺔﻣﺎﻋﺰﻟ"
+    },
+    {
+      "id": "SynergyActivationConditions",
+      "name": "<nobr>[ﻞﻴﻌﻔﺘﻟﺍ ﻁﻭﺮﺷ]</nobr>"
+    },
+    {
+      "id": "SynergyActivationEffect",
+      "name": "<nobr>[ﻞﻴﻌﻔﺘﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ]</nobr>"
+    }
+  ]
+}

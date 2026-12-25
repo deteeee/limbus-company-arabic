@@ -1,0 +1,1184 @@
+{
+  "dataList": [
+    {
+      "id": "dungeon_selectable",
+      "content": "<nobr>ﺭﺎﻴﺘﺧﻼﻟ ﻞﺑﺎﻗ</nobr>"
+    },
+    {
+      "id": "dungeon_battle_reawrd_card_selection",
+      "content": "<nobr>ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ ﺔﻗﺎﻄﺑ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_opportunity_to_select_rewards_remaining",
+      "content": ".ﺪﻌﺑ ﺓﺄﻓﺎﻜ ﺮﺘﺨﺗ ﻢﻟ\n؟ﺓﺄﻓﺎﻜ ﺭﺎﻴﺘﺧﺍ ﻥﻭﺩ ﺔﻌﺑﺎﺘﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "mirrordungeon_appear_able_theme_pack_title",
+      "content": "<nobr>ﺓﺰﻤﻟﺍ ﺕﺎﻤﺴﻟﺍ ﻡﺰﺣ - {0}</nobr>"
+    },
+    {
+      "id": "mirrordungeon_theme_pack_boss",
+      "content": "<nobr>ﺰﻤﻟﺍ ﻢﻴﻋﺰﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_theme_pack_ego_gift",
+      "content": "<nobr>ﺓﺰﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ</nobr>"
+    },
+    {
+      "id": "mirrordunge_theme_pack_history_button_label",
+      "content": "<nobr>ﺕﺎﻤﺴﻟﺍ ﻡﺰﺣ ﺔﻋﻮﺳﻮﻣ</nobr>"
+    },
+    {
+      "id": "simulation_difficulty",
+      "content": "ﺓﺎﻛﺎﺤ"
+    },
+    {
+      "id": "ritournelle_difficulty",
+      "content": "ﻮﻠﻴﻧﺭﻮﺘﻳﺭ"
+    },
+    {
+      "id": "enter_simulation_difficulty",
+      "content": "<nobr>ﺓﺎﻛﺎﺤﻟﺍ ﻝﻮﺧﺩ</nobr>"
+    },
+    {
+      "id": "enter_ritournelle_difficulty",
+      "content": "<nobr>ﻮﻠﻴﻧﺭﻮﺘﻳﺭ ﻝﻮﺧﺩ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_progress_text_4_normal",
+      "content": "<nobr>{0} ﺓﺎﻛﺎﺤﻟﺍ ﻖﺑﺎﻃ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_progress_text_4_hard",
+      "content": "<nobr>{0} ﻮﻠﻴﻧﺭﻮﺘﻳﺭ ﻖﺑﺎﻃ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_progress_text_before_exploration",
+      "content": "<nobr>ﻝﻮﺧﺪﻟﺍ ﻞﺒﻗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon4_entrance_hard_hint_after_release",
+      "content": "<ﺢﺘﻔﻟﺍ ﻁﻭﺮﺷ>\n36-5 ﻞﻤﻛﺃ\n«ﻒﺻﺍﻮﻌﻟﺍ ﺓﺁﺮﻣ» ﻞﻤﻛﺃ\nﺓﺎﻛﺎﺤﻟﺍ ﺔﺑﻮﻌﺼﺑ"
+    },
+    {
+      "id": "dungeon_encounter_guide_elite_battle",
+      "content": "<nobr>ﺔﺒﺨﻟﺍ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "purchase_ego_gift",
+      "content": "<nobr>E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ</nobr>"
+    },
+    {
+      "id": "purchase_personality_skill_desc",
+      "content": "ﻩﺬﻫ ﻝﺍﺪﺒﺘﺳﻻ ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ <color=#f8c200>{0}</color> ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺓﺭﺎﻬﻤﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_4_start_buff_name",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺏﺭﺩ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_1",
+      "content": "<nobr>ﺔﻔﺻﺎﻌﻟﺍ ﻦﻴﻋ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_2",
+      "content": "ﺪﻋﺮﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_3",
+      "content": "<nobr>ﺔﻌﺳﻼﻟﺍ ﺢﻳﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_4",
+      "content": "<nobr>ﺔﻴﺗﺍﻮﻤﻟﺍ ﺡﺎﻳﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_5",
+      "content": "<nobr>ﻕﺮﺒﻟﺍ ﻝﺷ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_6",
+      "content": "<nobr>ﺔﻌﺠﺘﻤﻟﺍ ﺔﻔﺻﺎﻌﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_7",
+      "content": "ﺭﺎﺼﻋﻹﺍ"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_8",
+      "content": "<nobr>ﺔﻨﺴﻟﺍ ﺱﺃﺭ ﺔﻠﻴﻟ ﺱﺍﺮﺟﺃ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_9",
+      "content": "<nobr>ﺖﻓﺎﺨﻟﺍ ﺏﻭﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_10",
+      "content": "<nobr>ﺩﻮﺳﻷﺍ ﻲﺒﻄﻘﻟﺍ ﻞﻴﻠﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_11",
+      "content": "<nobr>ﻦﻛﺎﺴﻟﺍ ﺮﺠﻔﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_12",
+      "content": "<nobr>ﻱﻮﺘﺸﻟﺍ ﺮﺠﻔﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_13",
+      "content": "<nobr>ﻞﻴﻟ ﻼﺑ ﺔﻨﻳﺪﻣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_14",
+      "content": "<nobr>ﺔﻴﻣﺎﻛﺭ ﺐﺤﺳ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_15",
+      "content": "<nobr>ﻢﻴﻈﻌﻟﺍ ﺐﺤﺴﻟﺍ ﺮﺤﺑ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_16",
+      "content": "<nobr>ﺔﻄﺑﺎﻬﻟﺍ ﺡﺎﻳﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_17",
+      "content": "<nobr>ﺔﻳﺭﺎﻀﻟﺍ ﺔﻔﺼﻌﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_18",
+      "content": "<nobr>ﺔﺑﺮﻐﻟﺍ ﺢﻳﺮﻟﺍ ﺏﺭﺩ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_19",
+      "content": "<nobr>ﺪﻋﺎﺼﻟﺍ ﺭﺎﻴﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_19_1",
+      "content": "<nobr>ﻞﻴﻠﻟﺍ ﺮﻄﻣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_20",
+      "content": "<nobr>ﻕﺮﺒﻟﺍ ﺔﻤﻴﻟﻭ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_21",
+      "content": "<nobr>ﻚﻴﺷﻮﻟﺍ ﺪﻋﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_22",
+      "content": "<nobr>ﻒﻴﺜﻜﻟﺍ ﺏﺎﺒﻀﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_23",
+      "content": "<nobr>ﻝﺎﺮﻟﺍ ﺮﻄﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_24",
+      "content": "<nobr>ﻲﻫﺎﻨﺘﻣﻼﻟﺍ ﺭﺎﻴﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_25",
+      "content": "<nobr>ﺙﺪﺤﻟﺍ ﻖﻓﺃ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_26",
+      "content": "<nobr>ﺔﻧﺎﺘﻟﺍ ﺏﺭﺩ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_4_buffs_title_27",
+      "content": "ﻚﻴﺷﻮﻟﺍ ﺐﺬﻟﺍ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_100",
+      "content": "[ﺩﻭﺪﺤﻣ]\nﺔﻤﺠﻨﻟﺍ ﻩﺬﻫ ﺶﻘﻧ ﺪﻨﻋ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻦﻣ 200 ﻰﻠﻋ ﻞﺼﺣﺍ\n(ﻞﻴﻌﻔﺘﻟﺍ ﺔﻟﺎﺤﺑ ﺮﺄﺘﻳ ﻻﻭ ،ﻂﻘﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_101",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﺎﻳﺍﺪﻫ ﺔﻋﻮﻤﺠﻣ ﻰﻟﺇ ﺓﺪﻳﺪﺟ E.G.O ﺎﻳﺍﺪﻫ 7 ﺔﻓﺎﺿﺇ\nﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1011",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﻕﺮﺤﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺔﺌﻓ ﺢﺘﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1012",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﻒﻳﺰﻨﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺔﺌﻓ ﺢﺘﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1013",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﻑﺎﺠﺗﺭﻼﻟ E.G.O ﺎﻳﺍﺪﻫ ﺔﺌﻓ ﺢﺘﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1014",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﻕﻤﺘﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺔﺌﻓ ﺢﺘﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1015",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﻕﺮﻐﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺔﺌﻓ ﺢﺘﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1016",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﻥﺍﺰﻼﻟ E.G.O ﺎﻳﺍﺪﻫ ﺔﺌﻓ ﺢﺘﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1017",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﻦﺤﺸﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺔﺌﻓ ﺢﺘﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_102",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﺎﻳﺍﺪﻫ ﺔﻋﻮﻤﺠﻣ ﻰﻟﺇ ﺓﺪﻳﺪﺟ E.G.O ﺎﻳﺍﺪﻫ 6 ﺔﻓﺎﺿﺇ\nﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1021",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﻊﻄﻘﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺔﺌﻓ ﺢﺘﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1022",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﻦﻌﻄﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺔﺌﻓ ﺢﺘﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1023",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\nﻖﺤﺴﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺔﺌﻓ ﺢﺘﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1024",
+      "content": "<nobr>(ﻡﺪﺨﺘﺴ ﺮﻴﻏ)</nobr>"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_103",
+      "content": "[ﻡﺎﻋ]\nﺔﺋﺍﺪﺘﺑﻻﺍ ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ 50+ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1031",
+      "content": "[ﻡﺎﻋ]\nﺔﺋﺍﺪﺘﺑﻻﺍ ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ 50+ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1032",
+      "content": "[ﻡﺎﻋ]\nﺔﺋﺍﺪﺘﺑﻻﺍ ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ 50+ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1033",
+      "content": "[ﻡﺎﻋ]\nﺔﺋﺍﺪﺘﺑﻻﺍ ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ 50+ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_104",
+      "content": "[ﻡﺎﻋ]\nﻰﻟﺇ 2 ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺓﺪﻳﺪﺟ E.G.O ﺔﺪﻫ 16 ﺔﻓﺎﺿﺇ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﺕﺂﻓﺎﻜﻭ ﺎﻳﺍﺪﻬﻟﺍ ﺞﻣﺩ ﺞﺋﺎﺘﻧﻭ ﺮﺟﺎﺘﻤﻟﺍ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1041",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\n1+ ﻕﺮﺤﻟﺍ ﺔﺌﻓ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1042",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\n1+ ﻒﻳﺰﻨﻟﺍ ﺔﺌﻓ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1043",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\n1+ ﻑﺎﺠﺗﺭﻻﺍ ﺔﺌﻓ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1044",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\n1+ ﻕﻤﺘﻟﺍ ﺔﺌﻓ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1045",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\n1+ ﻕﺮﻐﻟﺍ ﺔﺌﻓ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1046",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\n1+ ﻥﺍﺰﻻﺍ ﺔﺌﻓ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1047",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\n1+ ﻦﺤﺸﻟﺍ ﺔﺌﻓ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_105",
+      "content": "[ﻡﺎﻋ]\nﻰﻟﺇ 4~3 ﻦﻴﺘﺟﺭﺪﻟﺍ ﻦﻣ ﺓﺪﻳﺪﺟ E.G.O ﺔﺪﻫ 28 ﺔﻓﺎﺿﺇ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﺕﺂﻓﺎﻜﻭ ﺎﻳﺍﺪﻬﻟﺍ ﺞﻣﺩ ﺞﺋﺎﺘﻧﻭ ﺮﺟﺎﺘﻤﻟﺍ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1051",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\n1+ ﻊﻄﻘﻟﺍ ﺔﺌﻓ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1052",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\n1+ ﻦﻌﻄﻟﺍ ﺔﺌﻓ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1053",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\n1+ ﻖﺤﺴﻟﺍ ﺔﺌﻓ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1054",
+      "content": "[ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ]\n1+ ﺔﺋﺍﻮﺸﻌﻟﺍ ﺔﺌﻔﻟﺍ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_106",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n1+ ﺮﺟﺎﺘﻤﻟﺍ ﻲﻓ ﺔﺿﻭﺮﻌﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_111",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\nﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﻊﻴﺒﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1111",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\nﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﻊﻴﺒﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1112",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\nﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﻊﻴﺒﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1113",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\nﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﻊﻴﺒﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_112",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n1+ ﺮﺟﺎﺘﻤﻟﺍ ﻲﻓ ﺔﺿﻭﺮﻌﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1121",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%20- ﺚﻳﺪﺤﺘﻟﺍ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1122",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%20- ﺚﻳﺪﺤﺘﻟﺍ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_113",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\nE.G.O -5% ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1131",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- 1 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1132",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- 2 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1133",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- 3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1134",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\nﺎﻤﻓ 4 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ\n%7.5- ﻕﻮﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_114",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\nE.G.O -5% ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1141",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- ﻕﺮﺤﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1142",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- ﻒﻳﺰﻨﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1143",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- ﻑﺎﺠﺗﺭﻼﻟ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1144",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- ﻕﻤﺘﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1145",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- ﻕﺮﻐﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1146",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- ﻥﺍﺰﻼﻟ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1147",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- ﻦﺤﺸﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_115",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\nE.G.O -5% ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1151",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- ﻊﻄﻘﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1152",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- ﻦﻌﻄﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1153",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- ﻖﺤﺴﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1154",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%7.5- ﺔﺣﺎﺘﻔﻣ ﺔﻤﻠﻛ ﻼﺑ E.G.O ﺎﻳﺍﺪﻫ ﺀﺍﺮﺷ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_116",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n1+ ﺮﺟﺎﺘﻤﻟﺍ ﻲﻓ ﺔﺿﻭﺮﻌﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1161",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%20+ 1 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﻊﻴﺑ ﺪﺋﺎﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1162",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%20+ 2 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﻊﻴﺑ ﺪﺋﺎﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1163",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%20+ 3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﻊﻴﺑ ﺪﺋﺎﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1164",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%20+ ﻕﻮﻓ ﺎﻤﻓ 4 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﻊﻴﺑ ﺪﺋﺎﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1165",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%20- ﺕﺍﺭﺎﻬﻤﻟﺍ ﻝﺍﺪﺒﺘﺳﺍ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1166",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\n%20- ﺕﺍﺭﺎﻬﻤﻟﺍ ﻝﺍﺪﺒﺘﺳﺍ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_121",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\nE.G.O -7.5% ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1211",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- 1 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1212",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- 2 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1213",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- 3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1214",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\nﺎﻤﻓ 4 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ\n%7.5- ﻕﻮﻓ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_122",
+      "content": "[ﺮﺟﺎﺘﻤﻟﺍ]\nﻲﻧﺎﻣ ﺚﻳﺪﺤﺘﻟ %20 ﺔﺻﺮ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_123",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\nE.G.O -7.5% ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1231",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- ﻕﺮﺤﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1232",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- ﻒﻳﺰﻨﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1233",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- ﻑﺎﺠﺗﺭﻼﻟ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1234",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- ﻕﻤﺘﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1235",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- ﻕﺮﻐﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1236",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- ﻥﺍﺰﻼﻟ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1237",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- ﻦﺤﺸﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_124",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\nﺰﻳﺰﻌﺘﻟﺍ ﺔﻔﻠﻜﺗ ﺩﺍﺩﺮﺘﺳﻻ %20 ﺔﺻﺮ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_125",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\nE.G.O -10% ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1251",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- ﻊﻄﻘﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1252",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- ﻦﻌﻄﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1253",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\n%7.5- ﻖﺤﺴﻠﻟ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1254",
+      "content": "[ﺕﺎﺣﺍﺮﺘﺳﻻﺍ]\nﺔﻤﻠﻛ ﻼﺑ E.G.O ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ\n%7.5- ﺔﺣﺎﺘﻔﻣ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_126",
+      "content": "[ﻡﺎﻋ]\nﻲﻓ ﺯﻮﻔﻟﺍ ﺪﻌﺑ %10 ﺔﺒﺴﻨﺑ ﺮﺜﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﻟﺎﺘﻗ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1261",
+      "content": "[ﻡﺎﻋ]\nﻲﻓ ﺯﻮﻔﻟﺍ ﺪﻌﺑ %10 ﺔﺒﺴﻨﺑ ﺮﺜﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1262",
+      "content": "[ﻡﺎﻋ]\nﻲﻓ ﺯﻮﻔﻟﺍ ﺪﻌﺑ %10 ﺔﺒﺴﻨﺑ ﺮﺜﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1263",
+      "content": "[ﻡﺎﻋ]\nﻲﻓ ﺯﻮﻔﻟﺍ ﺪﻌﺑ %10 ﺔﺒﺴﻨﺑ ﺮﺜﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺒﺨ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1264",
+      "content": "[ﻡﺎﻋ]\nﻲﻓ ﺯﻮﻔﻟﺍ ﺪﻌﺑ %10 ﺔﺒﺴﻨﺑ ﺮﺜﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_131",
+      "content": "[ﻖﺑﺎﻄﻟﺍ ﺔﻤﺳ]\n1+ ﻖﺑﺎﻄﻟﺍ ﺔﻤﺳ ﺕﺍﺭﺎﻴﺧ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_132",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n%2.5+ ﻖﻠ ﺭﺮﺿ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1321",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n%2.5+ ﻖﻠ ﺭﺮﺿ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1322",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n%2.5+ ﻖﻠ ﺭﺮﺿ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1323",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n%2.5+ ﻖﻠ ﺭﺮﺿ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1324",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n1+ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1325",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n1+ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_133",
+      "content": "[ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺎﻗﺎﻄﺑ]\n1+ ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺎﻗﺎﻄﺑ ﺕﺍﺭﺎﻴﺧ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_134",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n%2.5- ﻰﻠﺘ ﺭﺮﺿ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1341",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n%2.5- ﻰﻠﺘ ﺭﺮﺿ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1342",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n%2.5- ﻰﻠﺘ ﺭﺮﺿ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1343",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n%2.5- ﻰﻠﺘ ﺭﺮﺿ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1344",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n1+ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1345",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n1+ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1346",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n1+ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_135",
+      "content": "[ﻖﺑﺎﻄﻟﺍ ﺔﻤﺳ]\n1+ ﻖﺑﺎﻄﻟﺍ ﺔﻤﺳ ﺕﺍﺭﺎﻴﺧ ﺩﺪﻋ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_136",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\nﺔﻟﻮﺟ ﺔﻳﺍﺪﺑ ﻲﻓ E.G.O ﺩﺭﺍﻮﻣ ﻊﻴﻤﺠﻟ 1+\nﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1361",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\nﺔﻟﻮﺟ ﺔﻳﺍﺪﺑ ﻲﻓ E.G.O ﺩﺭﺍﻮﻣ ﻊﻴﻤﺠﻟ 1+\nﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1362",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n1+ ﻯﻮﺼﻟﺍ ﺔﻋﺮﻟﺍ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_1363",
+      "content": "[ﺕﺎﻬﺟﺍﻮﻟﺍ]\n1+ ﻯﻮﺼﻟﺍ ﺔﻋﺮﻟﺍ"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_141",
+      "content": "<nobr>E.G.O +1 ﺎﻳﺍﺪﻫ ﺭﺎﻴﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_142",
+      "content": "<nobr>250+ ﺔﺋﺍﺪﺘﺑﻻﺍ ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "md4_buffs_summaryDesc_14",
+      "content": "ﺔﺪﻫ ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺔﺋﺍﺪﺘﺑﺍ E.G.O ﺔﺪﻫ ﺭﺎﻴﺘﺧﺍ ﺪﻌﺑ\n4 ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺔﺋﺍﻮﺸﻋ E.G.O"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_desc_1",
+      "content": "<color=#f8c200>ﺕﺍﺫ E.G.O ﺎﻳﺍﺪﻫ ﺞﻣﺩ</color> ،E.G.O ﺎﻳﺍﺪﻫ ﺞﻣﺩ ﻲﻓ\nﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺔﺻﺮ ﻊﻓﺮﻳ <color=#f8c200>ﺎﻬﺴﻔﻧ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ</color>\n.ﺎﻬﺗﺍﺫ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﻦﻣ E.G.O ﺔﺪﻫ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_desc_2",
+      "content": "ﺞﻣﺩ ﺪﻨﻋ E.G.O ﺔﺪﻫ ﺔﺟﺭﺩ ﺕﺎﻌﻮﺗ ﻲﻠﻳ ﺎﻤﻴﻓ\n.ﺎﻣ ﻦﻴﺘﻳﺪﻫ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_diffrent_keyword",
+      "content": "ﺔﻔﻠﺘﺨ ﺔﺣﺎﺘﻔﻣ ﺕﺎﻤﻠﻜﺑ ﺎﻳﺍﺪﻫ ﺞﻣﺩ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_identical_keyword",
+      "content": "ﺎﻬﺴﻔﻧ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺎﺑ ﺎﻳﺍﺪﻫ ﺞﻣﺩ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_two_same_keywords",
+      "content": "ﺔﻤﻠﻜﻟﺍ ﻲﻓ ﺎﻬﻨﻣ 3 ﻞﺻﺃ ﻦﻣ 2 ﻙﺮﺘﺸﺗ ﺎﻳﺍﺪﻫ ﺞﻣﺩ\nﺔﺣﺎﺘﻔﻤﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_1_0",
+      "content": "1 ﺔﺟﺭﺪﻟﺍ <= 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_1_1",
+      "content": "<color=#f8c200>2 ﺔﺟﺭﺪﻟﺍ</color> <= 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_2_0",
+      "content": "1 ﺔﺟﺭﺪﻟﺍ <= 2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_2_1",
+      "content": "<color=#f8c200>2 ﺔﺟﺭﺪﻟﺍ</color> <= 2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_3_0",
+      "content": "2 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_3_1",
+      "content": "2 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_4_0",
+      "content": "2 ﺔﺟﺭﺪﻟﺍ <= 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_4_1",
+      "content": "2 ﺔﺟﺭﺪﻟﺍ <= 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_5_0",
+      "content": "2 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_5_1",
+      "content": "2 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_6_0",
+      "content": "3 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_1_desc_6_1",
+      "content": "3 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_desc_3",
+      "content": "E.G.O ﺔﺪﻬﻟ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺕﺎﻌﻮﺗ ﻲﻠﻳ ﺎﻤﻴﻓ\n.ﺎﻣ ﻦﻴﺘﻳﺪﻫ ﺞﻣﺩ ﺪﻨﻋ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_2_desc_1_0",
+      "content": "ﺎﻳﺍﺪﻬﻟﺍ ﺕﺎﻤﻠﻛ ﻦﻣ ﺔﺣﺎﺘﻔﻣ ﺔﻤﻠﻛ ﻛ ﺔﺒﺴﻧ\n%37.5 :ﺔﻧﻜﻤﻟﺍ\nﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻟﺍ ﻊﻴﻤﺠﻟ ﺔﻌﺠﻤﻟﺍ ﺔﺒﺴﻨﻟﺍ\n%25 :ﻯﺮﺧﻷﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_2_desc_1_1",
+      "content": "%75 :ﺔﻧﻜﻤﻟﺍ ﺎﻳﺍﺪﻬﻠﻟ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺔﺒﺴﻧ\nﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻟﺍ ﻊﻴﻤﺠﻟ ﺔﻌﺠﻤﻟﺍ ﺔﺒﺴﻨﻟﺍ\n%25 :ﻯﺮﺧﻷﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_desc_4",
+      "content": "3 ﺞﻣﺩ ﺪﻨﻋ E.G.O ﺔﺪﻫ ﺔﺟﺭﺩ ﺕﺎﻌﻮﺗ ﻲﻠﻳ ﺎﻤﻴﻓ\n.ﺎﻣ ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_1_0",
+      "content": "1 ﺔﺟﺭﺪﻟﺍ <= 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_1_1",
+      "content": "<color=#f8c200>2 ﺔﺟﺭﺪﻟﺍ</color> <= 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_2_0",
+      "content": "1 ﺔﺟﺭﺪﻟﺍ <= 2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_2_1",
+      "content": "<color=#f8c200>2 ﺔﺟﺭﺪﻟﺍ</color> <= 2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_3_0",
+      "content": "2 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_3_1",
+      "content": "2 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_4_0",
+      "content": "2 ﺔﺟﺭﺪﻟﺍ <= 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_4_1",
+      "content": "2 ﺔﺟﺭﺪﻟﺍ <= 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_5_0",
+      "content": "2 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_5_1",
+      "content": "<color=#f8c200>3 ﺔﺟﺭﺪﻟﺍ</color> <= 3 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_6_0",
+      "content": "3 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_6_1",
+      "content": "3 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_7_0",
+      "content": "3 ﺔﺟﺭﺪﻟﺍ <= 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_7_1",
+      "content": "3 ﺔﺟﺭﺪﻟﺍ <= 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_8_0",
+      "content": "3 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_8_1",
+      "content": "3 ﺔﺟﺭﺪﻟﺍ <= 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_9_0",
+      "content": "3 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_9_1",
+      "content": "<color=#f8c200>4 ﺔﺟﺭﺪﻟﺍ</color> <= 3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_10_0",
+      "content": "4 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_3_desc_10_1",
+      "content": "4 ﺔﺟﺭﺪﻟﺍ <= 3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_desc_5",
+      "content": "E.G.O ﺔﺪﻬﻟ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺕﺎﻌﻮﺗ ﻲﻠﻳ ﺎﻤﻴﻓ\n.ﺎﻣ ﺎﻳﺍﺪﻫ 3 ﺞﻣﺩ ﺪﻨﻋ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_4_desc_1_0",
+      "content": "ﺎﻳﺍﺪﻬﻟﺍ ﺕﺎﻤﻠﻛ ﻦﻣ ﺔﺣﺎﺘﻔﻣ ﺔﻤﻠﻛ ﻛ ﺔﺒﺴﻧ\n%25 :ﺔﻧﻜﻤﻟﺍ\nﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻟﺍ ﻊﻴﻤﺠﻟ ﺔﻌﺠﻤﻟﺍ ﺔﺒﺴﻨﻟﺍ\n%25 :ﻯﺮﺧﻷﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_4_desc_1_1",
+      "content": "ﺎﻳﺍﺪﻬﻟﺍ ﻦﻴﺑ ﺔﻛﺮﺘﺸﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺔﺒﺴﻧ\n%50 :ﺔﻧﻜﻤﻟﺍ\n\nﺮﻴﻏ ﺔﻧﻜﻤﻟﺍ ﺔﺪﻬﻠﻟ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺔﺒﺴﻧ\n%25 :ﺔﻛﺮﺘﺸﻟﺍ\n\nﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻟﺍ ﻊﻴﻤﺠﻟ ﺔﻌﺠﻤﻟﺍ ﺔﺒﺴﻨﻟﺍ\n%25 :ﻯﺮﺧﻷﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_table_4_desc_1_2",
+      "content": "%75 :ﺔﻧﻜﻤﻟﺍ ﺎﻳﺍﺪﻬﻠﻟ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺔﺒﺴﻧ\n\nﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻟﺍ ﻊﻴﻤﺠﻟ ﺔﻌﺠﻤﻟﺍ ﺔﺒﺴﻨﻟﺍ\n%25 :ﻯﺮﺧﻷﺍ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_desc_6",
+      "content": "ﻝﻮﺼﺤﻟﺍ ﻦﻜﻤ E.G.O ﺎﻳﺍﺪﻫ ﺒﺘﺗ ﻢﻟ ﻥﺇ ﻦﻜﻟ ※\nﺎﻳﺍﺪﻫ ﺞﻣﺪﻟﺍ ﺞﺘﻨ ﺪﻘﻓ ،ﻩﻼﻋﺃ ﻁﻭﺮﺸﻟﺍ ﻖﻓﻭ ﺎﻬﻴﻠﻋ\n.ﺔﻔﻠﺘﺨ ﺔﺣﺎﺘﻔﻣ ﺕﺎﻤﻠﻛ ﻭﺃ ﺕﺎﺟﺭﺩ ﻦﻣ"
+    },
+    {
+      "id": "mirror_ego_gift_combine_guide_popup_title",
+      "content": "<nobr>ﺞﻣﺪﻟﺍ ﻞﻴﻟﺩ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_select_theme_pack_at_floor",
+      "content": "<nobr>{0} ﻖﺑﺎﻄﻟﺍ ﺔﻤﺳ ﺔﻣﺰ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_ego_gift_appear_rate_up",
+      "content": "<nobr>ﺔﺒﺴﻨﻟﺍ ﺓﺩﺎﻳﺯ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_ego_gift_appearable",
+      "content": "ﺰﻤ"
+    },
+    {
+      "id": "mirrordungeon_selected_floor_theme_label",
+      "content": "<nobr>ﺓﺭﺎﺘﺨﻟﺍ ﻖﺑﺎﻄﻟﺍ ﺔﻤﺳ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_ego_gift_sort_by_tier",
+      "content": "<nobr>ﺔﺟﺭﺪﻟﺍ ﺐﺴﺣ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_ego_gift_sort_by_keyword",
+      "content": "<nobr>ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺐﺴﺣ</nobr>"
+    },
+    {
+      "id": "side_content_cannot_acquire_specific_ego_gift",
+      "content": "ﻝﻮﺼﺤﻟﺍ ﻦﻜﻤ {0} ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﺪﺟﻮ ﻻ\n.ﺔﻟﺎﺤﻟﺍ ﻖﺑﺎﻄﻟﺍ ﺔﻤﺳ ﻦﻣ ﺎﻬﻴﻠﻋ"
+    },
+    {
+      "id": "side_content_free_refresh",
+      "content": "[ﺪﻳﺪﺠﻟﺍ ﺭﺍﺪﺻﻹﺍ ﺐﺘ] ﺯﻌ ﻞﻴﻌﻔﺗ ﺗ\nﺚﻳﺪﺤﺘﻟﺍ ﺔﻔﻠﻜﺗ ﺕﺮﺳﺍ"
+    },
+    {
+      "id": "side_content_egogift_free_upgrade",
+      "content": "[ﺩﺍﺩﺮﺘﺳﻻﺍ ﺔﻤﻴﺴﻗ] ﺯﻌ ﻞﻴﻌﻔﺗ ﺗ\nﺰﻳﺰﻌﺘﻟﺍ ﺔﻔﻠﻜﺗ ﺕﺮﺳﺍ"
+    },
+    {
+      "id": "mirror_dungeon_finished_panel_floor_theme",
+      "content": "<nobr>ﻖﺑﺎﻄﻟﺍ ﺔﻤﺳ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_finished_panel_battle_reward",
+      "content": "<nobr>ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺎﻗﺎﻄﺑ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_finished_panel_used",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_appeared_ego_gift",
+      "content": "<nobr>ﺓﺰﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_select_theme_drag",
+      "content": "ﺔﻣﺰ ﺮﺘﺧﺍ\nﺐﺤﺳﺍﻭ"
+    },
+    {
+      "id": "mirror_dungeon_cannot_acquired_ego_gift",
+      "content": "<nobr>E.G.O ﺔﺪﻫ ﻰﻠﻋ ﻞﺼﺤﺗ ﻢﻟ</nobr>"
+    },
+    {
+      "id": "simulation_difficulty_short",
+      "content": "ﺓﺎﻛﺎﺤ"
+    },
+    {
+      "id": "ritournelle_difficulty_short",
+      "content": "ﻮﻠﻴﻧﺭﻮﺘﻳﺭ"
+    },
+    {
+      "id": "easy_difficulty_simple",
+      "content": "ﻞﻬﺳ"
+    },
+    {
+      "id": "refresh_shop_item_by_chip_warning",
+      "content": "؟ﺚﻳﺪﺤﺘﻠﻟ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻙﻼﻬﺘﺳﺍ ﺪﻳﺮ ﻞﻫ\n\n<size=70%><color=#990000>ﻱﺬﻟﺍ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</color> 「ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺚﻳﺪﺤﺗ」 ﻡﺪﺨﺘﺴﻳ ※</size>\n<size=70%><color=#990000>ﻪﻴﻠﻋ ﻞﺼﺤﺗ ﻡﻮﺠﻧ ﺀﻮﺿ ﻱﺃ</color>ﻭ <color=#990000>ﺔﻧﺍﺰﻧﺰﻟﺍ ﺀﺪﺑ ﺪﻨﻋ ﻪﻜﻠﻤﺗ</color></size>\n<size=70%>.<color=#990000>ﺔﻟﻮﺠﻟﺍ ﻝﻼﺧ</color></size>\n</size>.ﻚﻠﻤﺗ ﺎﻣ ﺮﺜﻛﺃ ﻕﺎﻔﻧﺇ ﻚﻨﻜﻤ ﻻ ﻦﻜﻟ\n\n<size=85%>{0} :ﺔﻧﺍﺰﻧﺰﻟﺍ ﺀﺪﺑ ﺪﻨﻋ ﻙﻮﻠﻤﻤﻟﺍ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</size>"
+    },
+    {
+      "id": "mirror_dungeon_theme_ego_gift_popup_valid_atk",
+      "content": "<nobr>ﺔﻟﺎﻔﻟﺍ ﺕﺎﻘﻓﺍﻮﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_shop_keyword_refresh",
+      "content": "<nobr>ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺎﺑ ﺚﻳﺪﺤﺗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_shop_refresh_by_chip",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﻀﺑ ﺚﻳﺪﺤﺗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_shop_keyword_refresh_popup_title",
+      "content": "ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺎﺑ ﺚﻳﺪﺤﺗ - ﺮﺠﺘﻤﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_shop_keyword_refresh_popup_desc",
+      "content": "ﺔﺻﺮ ﻊﻓﺮﻟ \"ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺎﺑ ﺚﻳﺪﺤﺘﻟﺍ\" ﻡﺪﺨﺘﺳﺍ\nﺔﻤﻠﻜﻟﺍ ﺔﺌﻓ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ\n.ﺮﺠﺘﻤﻟﺍ ﻲﻓ ﺓﺭﺎﺘﺨﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ\nﺔﻤﻠﻜﻟﺎﺑ ﺚﻳﺪﺤﺘﻠﻟ ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ {0} ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺔﺣﺎﺘﻔﻤﻟﺍ"
+    },
+    {
+      "id": "ego_gift_combine_ui_plz_select_keyword",
+      "content": "<nobr>.ﺔﺣﺎﺘﻔﻣ ﺔﻤﻠﻛ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "ego_gift_select_keyword_ui_title",
+      "content": "ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺭﺎﻴﺘﺧﺍ - ﺞﻣﺪﻟﺍ"
+    },
+    {
+      "id": "ego_gift_select_keyword_ui_desc",
+      "content": "ﺪﻳﺮ ﻲﺘﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺭﺎﻴﺘﺧﺍ ﻰﺟﺮ\n.ﺎﻫﻮﺤﻧ ﺞﻣﺪﻟﺍ"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_desc_1",
+      "content": "E.G.O ﺔﺪﻬﻟ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺕﺎﻌﻮﺗ ﻲﻠﻳ ﺎﻤﻴﻓ\nﺔﺷﺎﺷ ﻲﻓ ﺔﺑﻮﻠﻄﻤﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﻙﺭﺎﻴﺘﺧﺍ ﺪﻌﺑ\n.<ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺭﺎﻴﺘﺧﺍ - ﺞﻣﺪﻟﺍ>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_1_col_1_title",
+      "content": "ﺞﻣﺪﻟﺍ ﻲﻓ ﺔﻣﺪﺨﺘﺴﻟﺍ ﺔﻧﻜﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺩﺪﻋ"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_1_col_2_title",
+      "content": "ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺎﺑ E.G.O ﺔﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺔﺒﺴﻧ\nﺓﺭﺎﺘﺨﻟﺍ"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_1_desc_1_0",
+      "content": "ﻥﺎﺘﻳﺪﻫ"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_1_desc_1_1",
+      "content": "60%"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_1_desc_2_0",
+      "content": "<nobr>ﺎﻳﺍﺪﻫ 3</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_1_desc_2_1",
+      "content": "90%"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_diffrent_keyword_notice",
+      "content": "ﺔﻧﻜﻤﻟﺍ ﺎﻳﺍﺪﻬﻠﻟ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻟﺍ ﺮﺆ ﻻ ※\n.ﺞﻣﺪﻟﺍ ﺔﺠﻴﺘﻧ ﻰﻠﻋ"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_desc_2",
+      "content": "ﺞﻣﺩ ﺪﻨﻋ E.G.O ﺔﺪﻫ ﺔﺟﺭﺩ ﺕﺎﻌﻮﺗ ﻲﻠﻳ ﺎﻤﻴﻓ\nﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻚﻨﻜﻤ ﻪﺃ ﻢﻠﻌﻟﺍ ﻰﺟﺮ .ﻦﻴﺘﻳﺪﻫ\n.ﺎﻣ ﻦﻴﺘﻳﺪﻫ ﺞﻣﺩ ﺪﻨﻋ 3 ﺔﺟﺭﺪﻟﺍ ﻰﺣ ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_2_col_1_title",
+      "content": "<nobr>ﺔﻧﻜﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺕﺎﺟﺭﺩ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_2_col_2_title",
+      "content": "<nobr>E.G.O ﺔﺪﻫ ﺔﺟﺭﺩ ﻊﻮﺗ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_2_desc_1_0",
+      "content": "<nobr>1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_2_desc_2_0",
+      "content": "<nobr>2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_2_desc_3_0",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_2_desc_4_0",
+      "content": "<nobr>2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_2_desc_5_0",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_2_desc_6_0",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_desc_3",
+      "content": "3 ﺞﻣﺩ ﺪﻨﻋ E.G.O ﺔﺪﻫ ﺔﺟﺭﺩ ﺕﺎﻌﻮﺗ ﻲﻠﻳ ﺎﻤﻴﻓ\nﺎﻳﺍﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻚﻨﻜﻤ ﻪﺃ ﻢﻠﻌﻟﺍ ﻰﺟﺮ .ﺎﻳﺍﺪﻫ\n.ﺎﻣ ﺎﻳﺍﺪﻫ 3 ﺞﻣﺩ ﺪﻨﻋ 4 ﺔﺟﺭﺪﻟﺍ ﻰﺣ"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_col_1_title",
+      "content": "ﺔﻔﻠﺘﺨ ﺔﺣﺎﺘﻔﻣ ﺕﺎﻤﻠﻜﺑ ﺎﻳﺍﺪﻫ ﺞﻣﺩ"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_col_2_title",
+      "content": "<nobr>E.G.O ﺔﺪﻫ ﺔﺟﺭﺩ ﻊﻮﺗ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_desc_1_0",
+      "content": "<nobr>1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_desc_2_0",
+      "content": "<nobr>2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_desc_3_0",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_desc_4_0",
+      "content": "<nobr>2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_desc_5_0",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_desc_6_0",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ + 1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_desc_7_0",
+      "content": "<nobr>2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_desc_8_0",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_desc_9_0",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ + 2 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_table_3_desc_10_0",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ + 3 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_tier_1",
+      "content": "<nobr>1 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_tier_2",
+      "content": "<nobr>2 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_tier_3",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_tier_4",
+      "content": "<nobr>4 ﺔﺟﺭﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_desc_4",
+      "content": "E.G.O ﺎﻳﺍﺪﻫ ﻛ ﻰﻠﻋ ﻞﻌﻔﻟﺎﺑ ﺖﻠﺼﺣ ﺪﻗ ﺖﻨﻛ ﻥﺇ ﻦﻜﻟ\nﻭﺃ ،ﻩﻼﻋﺃ ﺔﺟﺭﺪﻟﺍﻭ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺔﺒﻴﻛﺮﺗ ﻦﻤﺿ\nﺔﻧﺍﺰﻧﺯ ﺙﺍﺪﺣﻷ ﺖﺼﺼ ﺪﻗ ﺎﻳﺍﺪﻬﻟﺍ ﻚﻠﺗ ﺖﻧﺎﻛ\n<u><b>ﻞﺼﺤﺗ ﺪﻘﻓ</b></u> ،ﻖﺑﺎﻄﻟﺍ ﺍﺬﻫ ﻢﻴﻋﺯ ﺕﺂﻓﺎﻜﻟ ﻭﺃ ﺓﺁﺮﻤﻟﺍ\n<u><b>ﺔﺣﺎﺘﻔﻣ ﺔﻤﻠﻛ ﺔﺌﻓ ﻭﺃ ﺔﺟﺭﺩ ﻦﻣ E.G.O ﺔﺪﻫ ﻰﻠﻋ</b></u>\n.ﻩﻼﻋﺃ ﻝﻭﺪﺠﻟﺍ ﻲﻓ ﺎﻋ <b><u>ﺔﻔﻠﺘﺨ</b></u>"
+    },
+    {
+      "id": "new_ego_gift_combine_guide_desc_5",
+      "content": "ﺔﺟﺭﺪﻟﺍ ﻲﻓ E.G.O ﺎﻳﺍﺪﻫ ﻛ ﻰﻠﻋ ﺖﻠﺼﺣ ﺪﻗ ﺖﻨﻛ ﻥﺇ\nﺏﺎﺒﺳﻸﻟ ﺎﻬﻴﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻚﻴﻠﻋ ﺭﻌﺗ ﻭﺃ ﺔﻨﻌﻤﻟﺍ\n.<b><u>ﺞﻣﺪﻟﺍ ﻡﺎﻤﺗﺇ ﻦﻣ ﻦﻤﺘﺗ ﻦﻠﻓ</b></u> ،ﺓﺭﻮﻛﺬﻤﻟﺍ"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_popup_title",
+      "content": "<nobr>ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺎﻗﺎﻄﺑ ﻞﻴﻟﺩ</nobr>"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_text_1",
+      "content": "ﻝﺎﻤﻛﺇ ﺪﻨﻋ ﺔﻬﺟﺍﻮ ﺓﺄﻓﺎﻜ ﺔﻗﺎﻄﺑ ﻰﻠﻋ ﻞﺼﺤﺗ ﺪﻗ\nﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ ﺔﺑﻮﻌﺻ ﻞﺜﻣ ﻞﻣﺍﻮﻋ ﺮﺆﻭ .ﺔﻬﺟﺍﻮ\nﻚﻨﻜﻤ ﻲﺘﻟﺍ ﺕﺎﻗﺎﻄﺒﻟﺍ ﻲﻓ ﻲﻟﺎﺤﻟﺍ ﻖﺑﺎﻄﻟﺍﻭ\n.ﺎﻬﻴﻠﻋ ﻝﻮﺼﺤﻟﺍ"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_text_2",
+      "content": ".ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺎﻗﺎﻄﺑ ﺭﻮﻬﻇ ﺐﺴﻧ ﻲﻠﻳ ﺎﻤﻴﻓ"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_0_1",
+      "content": "<nobr>ﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ ﺓﺎﻛﺎﺤ</nobr>"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_0_2",
+      "content": "<nobr>ﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ ﻮﻠﻴﻧﺭﻮﺘﻳﺭ</nobr>"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_1_0",
+      "content": "<nobr>1 ﻖﺑﺎﻄﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_1_1",
+      "content": "%7.5 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n- :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n- :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_1_2",
+      "content": "%7.5 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n- :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n- :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_2_0",
+      "content": "<nobr>2 ﻖﺑﺎﻄﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_2_1",
+      "content": "%10 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%20 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%33 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_2_2",
+      "content": "%10 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%20 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%33 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_3_0",
+      "content": "<nobr>3 ﻖﺑﺎﻄﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_3_1",
+      "content": "%10 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%20 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%33 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_3_2",
+      "content": "%10 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%20 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%33 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_4_0",
+      "content": "<nobr>4 ﻖﺑﺎﻄﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_4_1",
+      "content": "%12.5 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%25 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%50 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n- :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_4_2",
+      "content": "%12.5 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%25 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%50 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n%100 :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_5_0",
+      "content": "<nobr>ﻕﻮﻓ ﺎﻤﻓ 5 ﻖﺑﺎﻄﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_5_1",
+      "content": "-"
+    },
+    {
+      "id": "mirror_battle_reward_card_guide_table_1_desc_5_2",
+      "content": "%12.5 :ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ\n%25 :ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ\n%50 :ﺔﺒﺨ ﺔﻬﺟﺍﻮ\n- :ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮ"
+    },
+    {
+      "id": "expected_result",
+      "content": "ﺕﺎﻌﻮﺘﻟﺍ"
+    },
+    {
+      "id": "confirmed",
+      "content": "ﻥﻮﻤﻀﻣ"
+    },
+    {
+      "id": "combine_tooltip_title",
+      "content": "ﺔﺪﻫ ﺎﻬﻴﻓ ﻖﺑﺎﻄﺗ ﻻ ﻲﺘﻟﺍ ﺕﻻﺎﺤﻟﺍ ﻲﻠﻳ ﺎﻤﻴﻓ\nﻩﺬﻫ ﻲﻓﻭ .ﺕﺎﻌﻮﺘﻟﺍ ﺞﻣﺪﻟﺍ ﻦﻋ ﺔﺠﺗﺎﻨﻟﺍ E.G.O\nﻰﻠﻋ ﺔﻌﻮﺘﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺮﻬﻈﺗ ﺕﻻﺎﺤﻟﺍ\n.\"(ﻲﺋﺍﻮﺸﻋ) ؟\" ﺎﻬﺃ"
+    },
+    {
+      "id": "combine_tooltip_desc1",
+      "content": "E.G.O ﺎﻳﺍﺪﻫ ﻛ ﻰﻠﻋ ﺎﺒﺴ ﺖﻠﺼﺣ ﺪﻗ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ\nﺓﺭﺎﺘﺨﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺔﺌﻓ ﻲﻓ ﺔﺣﺎﺘﻟﺍ\nﺔﻌﻮﺘﻟﺍ ﺔﺟﺭﺪﻟﺍﻭ"
+    },
+    {
+      "id": "combine_tooltip_desc2",
+      "content": "ﺔﻤﻠﻜﻟﺍ ﺔﺌﻓ ﻲﻓ E.G.O ﺎﻳﺍﺪﻫ ﻛ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ\nﺖﺼﺼ ﺪﻗ ﺔﻌﻮﺘﻟﺍ ﺔﺟﺭﺪﻟﺍﻭ ﺓﺭﺎﺘﺨﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ\nﺕﺂﻓﺎﻜﻟ ﻭﺃ ﻖﺑﺎﻄﻟﺍ ﻚﻟﺫ ﻲﻓ ﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ ﺙﺍﺪﺣﻷ\nﻖﺑﺎﻄﻟﺍ ﻲﻓ ﺎﻬﻴﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻦﻜﻤ) ﻢﻴﻋﺰﻟﺍ ﺔﻬﺟﺍﻮ\n(ﻲﻟﺎﺘﻟﺍ"
+    },
+    {
+      "id": "combine_tooltip_notice",
+      "content": "ﻛ ﺖﻌﻤﺟ ﺪﻗ ﺖﻨﻛ ﺍﺫﺇ ﺞﻣﺪﻟﺍ ﺔﻌﺑﺎﺘ ﻚﻨﻜﻤ ﻻ\n.ﺔﻌﻮﺘﻟﺍ ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ"
+    }
+  ]
+}

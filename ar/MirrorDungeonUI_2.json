@@ -1,0 +1,940 @@
+{
+  "dataList": [
+    {
+      "id": "mirrordungeon_product_list",
+      "content": "<nobr>ﺕﺎﺠﺘﻨﻟﺍ ﺝﻮﻟﺎﺘﻛ</nobr>"
+    },
+    {
+      "id": "ego_gift_list",
+      "content": "<nobr>ﺔﻛﻮﻠﻤﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ</nobr>"
+    },
+    {
+      "id": "normal_difficulty",
+      "content": "ﻱﺩﺎﻋ"
+    },
+    {
+      "id": "hard_difficulty",
+      "content": "ﺐﻌﺻ"
+    },
+    {
+      "id": "start_buffs",
+      "content": "<nobr>ﺔﻄﺸﻨﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "enter_normal_difficulty",
+      "content": "<nobr>ﺔﺩﺎﻌﻟﺍ ﺔﻧﺍﺰﻧﺰﻟﺍ ﻝﻮﺧﺩ</nobr>"
+    },
+    {
+      "id": "enter_hard_difficulty",
+      "content": "<nobr>ﺔﺒﻌﺼﻟﺍ ﺔﻧﺍﺰﻧﺰﻟﺍ ﻝﻮﺧﺩ</nobr>"
+    },
+    {
+      "id": "list_of_applied_effects",
+      "content": "<nobr>ﺔﻄﺸﻨﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "activation_complete",
+      "content": "ﻞﻔ"
+    },
+    {
+      "id": "lack_of_points",
+      "content": "<nobr>.ﺎﻛ ﺮﻴﻏ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</nobr>"
+    },
+    {
+      "id": "require_to_activate_former_buffs",
+      "content": "ﺔﻳﺍﺪﺒﻟﺍ ﺕﺍﺯﻌ ﻰﻠﻋ ﻡﻮﺠﻨﻟﺍ ﺶﻘﻧﺍ\n.ﻭﺃ ﺔﻘﺑﺎﺴﻟﺍ ﺔﻠﺣﺮﻤﻟﺍ ﻲﻓ"
+    },
+    {
+      "id": "weekly_bonus_reward",
+      "content": "<nobr>ﺔﻋﻮﺒﺳﻷﺍ ﺕﺂﻓﺎﻜﻟﺍ</nobr>"
+    },
+    {
+      "id": "hard_dungeon_reward",
+      "content": "<nobr>ﺔﻴﻟﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﺕﺂﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_return_title",
+      "content": "<nobr>.ﺘﺸﺗ ﻻ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_return_desc",
+      "content": "<nobr>ﺮﺠﺘﻤﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_heal_title_one",
+      "content": "<nobr>.ﻲﻟﺎﻐﻟﺍ ﻱﻘﻤﻟﺍ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_heal_desc_one_hp_perc_mp_int",
+      "content": "{1}ﻭ ﻪﺘﺻ ﻦﻣ %{0} ﺭﺎﺘﺨﻟﺍ ﺐﻧﺬﻟﺍ ﺪﻴﻌﺘﺴﻳ\nﻪﻠﻘﻋ ﻦﻣ"
+    },
+    {
+      "id": "dungeon_shop_heal_title_all",
+      "content": "<nobr>.ﺔﻗﺎﻄﻟﺍ ﺕﺎﺑﻭﺮﺸﻣ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_heal_desc_all_hp_perc_mp_int",
+      "content": "{1}ﻭ ﻢﻬﺘﺻ ﻦﻣ %{0} ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ\nﻢﻬﻠﻘﻋ ﻦﻣ"
+    },
+    {
+      "id": "dungeon_shop_purchase_title",
+      "content": ".ﺘﺷﺍ"
+    },
+    {
+      "id": "dungeon_shop_change_formation_title",
+      "content": "<nobr>.ﺕﺎﺘﻟﺍ ﻦﻴﺑ ﻦﻣ ﺓﺁﺮﻣ ﺔﻈﺷ ﻂﻘﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_change_formation_desc",
+      "content": "ﻲﻟﺎﺤﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻰﻟﺇ ﺍﻳﺪﺟ E.G.O ﻭﺃ ﺔﻮ ﻒﺿﺃ"
+    },
+    {
+      "id": "dungeon_shop_heal_character",
+      "content": "<nobr>ﺐﻧﺬ ﺝﻼﻋ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_change_formation",
+      "content": "ﻖﻳﺮﻔﻟﺍ"
+    },
+    {
+      "id": "dungeon_shop_upgrade_personality",
+      "content": "<nobr>{0} ﺓﺭﺎﻬﻣ ﻝﺍﺪﺒﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_upgrade_personality_0_title",
+      "content": "<nobr>.ﺪﺘﻌﻣ ﺎﻤﺛ ﻊﻓﺩﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_upgrade_personality_1_title",
+      "content": "<nobr>.ﺍﻴﺒﻛ ﺎﻠﺒﻣ ﻊﻓﺩﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_upgrade_personality_2_title",
+      "content": "<nobr>.ﺎﻫﺎﺑ ﺎﻤﺛ ﻊﻓﺩﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_upgrade_personality_desc",
+      "content": "ﻰﻟﺇ ﺔﻮﻠﻟ [{0} - {2} ﺕﺍﺭﺎﻬﻣ] ﻯﺪﺣﺇ ﺮﻏ\n[{1} - {3} ﺓﺭﺎﻬﻣ]"
+    },
+    {
+      "id": "dungeon_shop_out",
+      "content": "ﺭﺩﺎﻏ"
+    },
+    {
+      "id": "mirrordungeon_2_hard_open_at",
+      "content": "ﺢﺘﻔﻠﻟ ﺔﺩﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺎﺑ \"ﺎﻳﺍﺮﻤﻟﺍ ﺓﺁﺮﻣ\" ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "mirrordungeon_with_number",
+      "content": "<nobr>{0} ﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_select_buffs_title",
+      "content": "<nobr>ﺙﺪﺤﻟﺍ ﺮﻴﺛﺄﺗ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "acquire_additional_rewards",
+      "content": "<nobr>ﺔﻓﺎﺿﺇ ﺕﺂﻓﺎﻜ ﻰﻠﻋ ﻞﺼﺣﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_using_chance_desc",
+      "content": "ﻡﻼﺘﺳﻻ 「ﺔﻋﻮﺒﺳﻷﺍ ﺕﺂﻓﺎﻜﻟﺍ」 ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺔﻓﺎﺿﻹﺍ ﺕﺂﻓﺎﻜﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_not_using_chance_desc",
+      "content": "ﻞﻫ .ﺔﻋﻮﺒﺳﻷﺍ ﺓﺄﻓﺎﻜﻠﻟ ﻕﺎﻘﺤﺘﺳﺍ ﻚﻳﺪﻟ ﻝﺍﺰﻳ ﻻ\nﻥﻭﺩ ﺔﻟﺎﺤﻟﺍ ﺕﺂﻓﺎﻜﻟﺍ ﻡﻼﺘﺳﺍ ﻦﻣ ﺪﺄﺘ ﺖﻧﺃ\n؟ﻪﻣﺍﺪﺨﺘﺳﺍ"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_no_chance_desc",
+      "content": "<nobr>؟ﺕﺂﻓﺎﻜﻟﺍ ﻡﻼﺘﺳﺍ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_start_buffs_chip_name",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_exit_without_acquire_rewards",
+      "content": "؟ﺕﺂﻓﺎﻜﻟﺍ ﻡﻼﺘﺳﺍ ﻥﻭﺩ ﺔﻠﺣﺮﻟﺍ ﺀﺎﻬﻧﺇ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_1",
+      "content": "<nobr>ﻯﺮﺧﺃ ﺓﻮﻄ ﻒﺼﻧ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_2",
+      "content": "<nobr>ﻝﺎﺘﻘﻟﺍ ﺡﻭﺭ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_3",
+      "content": "<nobr>ﻒﻌﻀﻟﺍ ﻁﺎﻘﻧ ﺪﺻﺭ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_4",
+      "content": "<nobr>ﺎﺪﻗ ﻀﻤﻟﺍ ﺔﻤﻳﺰﻋ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_5",
+      "content": "<nobr>ﻒﻌﻀﻟﺍ ﻁﺎﻘﻧ ﻰﻠﻋ ﺰﻴﻛﺮﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_6",
+      "content": "<nobr>ﻲﻧﺪﺒﻟﺍ ﺐﻳﺭﺪﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_7",
+      "content": "<nobr>ﺔﻳﺠﻟﺍ ﻦﻣ ﺔﺤﻤﻟ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_8",
+      "content": "<nobr>ﻒﻜﻣ ﺐﻳﺭﺪﺗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_9",
+      "content": "<nobr>ﻲﺗﺍﺬﻟﺍ ﺰﻴﻔﺤﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_10",
+      "content": "<nobr>ﺔﻜﺑﺎﺸﺘ ﺕﻻﺎﻤﺘﺣﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_11",
+      "content": "<nobr>ﻂﻘﻓ ﺪﺣﺍﻭ ﺐﻴﺟ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_12",
+      "content": "<nobr>ﺪﻌﺑﺃ ﺓﻮﻄ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_13",
+      "content": "<nobr>ﺔﻇﻮﻈﺤﻣ ﺔﻴﻘ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_14",
+      "content": "<nobr>ﺰﻤ ﺐﻴﺟ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_15",
+      "content": "<nobr>ﻦﻴﺘﻣ ﻉﺎﻓﺩ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_16",
+      "content": "<nobr>ﻥﺎﺘﻌﻳﺮﺳ ﻥﺎﻗﺎﺳ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_17",
+      "content": "<nobr>ﻦﻴﻣﺪﻘﻟﺍ ﻒﻴﻔﺧ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_18",
+      "content": "<nobr>ﺔﻔﻃﺎﺧ ﺔﺑﺮﺿ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_buffs_title_19",
+      "content": "<nobr>ﺓﺪﻣﺎﺻ ﺡﻭﺭ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_unable_to_purchase_buffs_when_running_dungeon",
+      "content": "ﺀﺎﻨﺛﺃ ﺔﻳﺍﺪﺒﻟﺍ ﺕﺍﺯﻌ ﺀﺍﺮﺷ ﻚﻨﻜﻤ ﻻ\n.ﺔﻳﺭﺎﺟ ﺔﻠﺣﺭ"
+    },
+    {
+      "id": "mirrordungeon_resting_open",
+      "content": "!ﺎﻨﻫ ﺔﺣﺍﺮﻟﺎﺑ ﺍﻮﻠﻔﺗ\n\nﻰﻠﻋ ﻚﻟﺫ ﺍﻮﻌﻀﻓ ،ﺔﻓﺩﺎﺼﻣ ﺀﺎﻘﻟ ﻲﻓ ﻢﺘﺒﻏﺭ ﻥﺇ\n.ﺐﺘﻜﻤﻟﺍ\n\nﻦﻋ ﺎﺤﺑ ﺔﻫﺎﺘﻤﻟﺍ ﻒﺸﻜﺘﺴﻳ ﺮﻴﻐﺻ ﺮﺠﺘﻣ ﺐﺣﺎﺻ -\nﻊﻴﺑ ﺔﻟﺁ"
+    },
+    {
+      "id": "mirrordungeon_shop_open",
+      "content": ".ﻥﺎﻜﻤﻟﺍ ﻊﻴﺒﻟﺍ ﺔﻟﺁ ﺰﻳﺯﺃ ﻸﻤﻳ\n\n.ﺪﻳﺮ ﺎﻣ ﻑﺮﻌﺗ ﺎﻬﺇ\n\n.ﺪﻳﺮ ﺎﻣ ﻑﺮﻌﻧ ﺎﻳﺃ ﻦﺤﻧﻭ"
+    },
+    {
+      "id": "mirrordungeon_resting_heal_title",
+      "content": "<nobr>.ﺔﺣﺍﺮﻟﺍ ﻦﻣ ﺎﺴﻗ ﺍﻭﺬﺧ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_resting_heal_desc",
+      "content": "<nobr>ﻢﻬﺘﺻ ﻥﻮﺒﻧﺬﻟﺍ ﺪﻴﻌﺘﺴﻳ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_resting_heal_desc_1",
+      "content": "ﻪﺘﺻ ﻦﻣ %{0} ﺭﺎﺘﺨﻟﺍ ﺐﻧﺬﻟﺍ ﺪﻴﻌﺘﺴﻳ"
+    },
+    {
+      "id": "mirrordungeon_resting_heal_desc_2",
+      "content": "ﻢﻬﺘﺻ ﻦﻣ %{0} ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ"
+    },
+    {
+      "id": "mirrordungeon_resting_change_formation_title",
+      "content": "<nobr>.ﺔﻟﻭﺎﻄﻟﺍ ﻰﻠﻋ ﺕﺎﺘﻟﺍ ﻊﺿ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_resting_change_formation_desc",
+      "content": "ﻲﻟﺎﺤﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻰﻟﺇ ﺍﻳﺪﺟ E.G.O ﻭﺃ ﺔﻮ ﻒﺿﺃ"
+    },
+    {
+      "id": "hard_difficulty_en",
+      "content": "ﺐﻌﺻ"
+    },
+    {
+      "id": "mirrordungeon_2_normal_open_at",
+      "content": "ﺓﺁﺮﻣ\"ﻭ ﺔﺴﻴﺋﺮﻟﺍ ﺔﻘﻟﺍ ﻦﻣ 54-4 ﺔﻠﺣﺮﻤﻟﺍ ﻞﻤﻛﺃ\nﺢﺘﻔﻠﻟ \"ﺔﻳﺍﺪﺒﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_2_shop_stageinfo_title",
+      "content": "<nobr>ﺪ ﻖﻴﻤﻋ ﺰﻳﺯﺃ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_2_shop_stageinfo_desc",
+      "content": "ﻰﻠﻋ ﻲﻟﺎﺨﻟﺍ ﺎﻜﻤﻟﺍ ﺍﺬﻫ ﻊﻴﺒﻟﺍ ﺔﻟﺁ ﻳﺯﺃ ﻸﻤﻳ\n.ﺐﻳﺮ ﻮﺤﻧ\n\n،ﻚﻌﻣ ﻱﺬﻟﺍ ﺕﺎﺘﻟﺍ ﻚﻟﺫ ﻢﺳ\" :ﺕﻮﺼﻟﺍ ﻝﻮﻘﻳ\n\".ﻊﻓﺎﻧ ﺀﻲﺸﺑ ﻝﺎﺒﺳﻭ\n\n.ﺾﻣﺎﻐﻟﺍ ﺀﻲﺸﻟﺍ ﺍﺬﻫ ﻰﻟﺇ ﺎﺬﺠﻨﻣ ﻚﺴﻔﻧ ﺪﺠﺗ"
+    },
+    {
+      "id": "mirrordungeon_2_resting_stageinfo_title",
+      "content": "<nobr>ﻒﻴﺜﻛ ﻥﻮﻜﺳ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_2_resting_stageinfo_desc",
+      "content": "،ﻥﻮﻜﺴﻟﺍ ﺍﺬﻫ ﻲﻓ ﻚﻤﻟﺃ ﻦﻓﺪﺗ ﻥﺃ ﻚﻨﻜﻤ\n.ﻩﺎﺇ ﻚﻛﺭﺎﺸ ﻦﻣ ﺮﻀﺤ ﻥﺃ ﻭﺃ"
+    },
+    {
+      "id": "dungeon_resting_change_formation_title",
+      "content": "<nobr>.ﺕﺎﺘﻟﺍ ﻦﻴﺑ ﻦﻣ ﺓﺁﺮﻣ ﺔﻈﺷ ﻂﻘﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_resting_change_formation_desc",
+      "content": "ﻲﻟﺎﺤﻟﺍ ﻖﻳﺮﻔﻟﺍ ﻰﻟﺇ ﺍﻳﺪﺟ E.G.O ﻭﺃ ﺔﻮ ﻒﺿﺃ"
+    },
+    {
+      "id": "dungeon_resting_heal_title_one",
+      "content": ".ﻲﺳﺮﻟﺍ ﻰﻠﻋ ﺎﺎﻫﺭﺇ ﻦﻴﺒﻧﺬﻟﺍ ﺮﺜﻛﺃ ﺲﺟﺃ"
+    },
+    {
+      "id": "dungeon_resting_heal_title_all",
+      "content": "<nobr>.ﺍﻮﺤﻳﺮﺘﺴﻴﻟ ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ ﺲﻠﺠﻳ</nobr>"
+    },
+    {
+      "id": "ego_gift_info",
+      "content": "<nobr>E.G.O ﺔﺪﻫ ﺕﺎﻣﻮﻠﻌﻣ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_shop_gift_entrance",
+      "content": ".ﻝﻮﻀﻠﻟ ﺓﺮﻴﺜﻟﺍﻭ ﺔﺒﻳﺮﻐﻟﺍ ﺀﺎﻴﺷﻷﺍ ﻚﻫﺎﺒﺘﻧﺍ ﺏﺬﺠﺗ"
+    },
+    {
+      "id": "mirrordungeon_shop_gift_purchase",
+      "content": "<nobr>.ﺎﻴﻧﺭ ﺎﺪﺤﻣ ﻂﻘﺴﻳ ﺎﻴﺷ ﻊﻤﺴﺗ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_reenter",
+      "content": "<nobr>؟ﺮﺧﺁ ﺀﻲﺷ ﺀﺍﺮﺷ ﺪﻳﺮﺗﺃ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_shop_heal_one_who",
+      "content": "ﻦﻴﻤﺜﻟﺍ ﻲﺟﻼﻌﻟﺍ ﺏﻭﺮﺸﻤﻟﺍ ﺍﺬﻫ ﻦﻣ ﺪﺟﻮﻳ ﻻ ،ﻒﺳﻸﻟ\n.ﺓﺪﺣﺍﻭ ﺔﺟﺎﺟ ﻯﻮﺳ\n؟ﺎﻬﺑﺮﺸﻴﺳ ﻦﻣ"
+    },
+    {
+      "id": "mirrordungeon_shop_heal_one_answer",
+      "content": ".ﺎﺎﻤﺗ ﻪﻨﻤﺛ ﺤﺘﺴﻳ ﻥﺎﻛ ﺮﺼﻨﻌﻟﺍ ﻥﺃ ﻭﺪﺒﻳ\nﻁﺮﻓ ﻦﻣ ﺞﻮﺘﻳ ﺐﻧﺬﻟﺍ ﺩﺎﻜﻳ ،ﻱﻘﻤﻟﺍ ﺏﺮﺷ ﺪﻌﺑ\n.ﻁﺎﺸﻨﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_shop_heal_all_answer",
+      "content": ".ﻦﻴﺒﻧﺬﻟﺍ ﻜﻟ ﺔﻗﺎﻃ ﺕﺎﺑﻭﺮﺸﻣ ﺖﻳﺮﺘﺷﺍ\nﺐﻌﺘﻟﺍ ﺍﺪﺑ ،ﺾﻣﺎﺤﻟﺍ ﻮﻠﺤﻟﺍ ﻞﺋﺎﺴﻟﺍ ﻕﺬﺗ ﻊﻣﻭ\n.ﻢﻬﻫﻮﺟﻭ ﻦﻣ ﺐﺤﺴﻨﻳ"
+    },
+    {
+      "id": "mirrordungeon_resting_heal_one_answer",
+      "content": ".ﺓﺮﻴﺼﻗ ﺔﻟﻮﻠﻴﻗ ﺬﺧﺄﻳ ﺐﻧﺬﻟﺍ ﺖﻠﻌﺟ\nﻪﻴﻟﺇ ﺕﺮﻈﻧ ﻦﻴﺣ ﻪﺗﻗ ﺩﺎﻌﺘﺳﺍ ﻪﺃ ﺍﺪﺑ ،ﺤﻟﺍ ﻦﺴﺤﻟﻭ\n.ﺔﺣﺍﺮﺘﺳﻻﺍ ﺔﻳﺎﻬﻧ ﻲﻓ"
+    },
+    {
+      "id": "mirrordungeon_resting_heal_all_answer",
+      "content": "،ﻊﻴﻤﺠﻟﺍ ﻰﻠﻋ ﺀﻲﺸﻟﺍ ﺾﻌﺑ ﺎﻴﺿ ﻥﺎﻜﻤﻟﺍ ﻥﺎﻛ\n.ﻚﻟﺫ ﻢﻏﺭ ﺔﺌﻧﺎﻫ ﺖﻧﺎﻛ ﺔﺣﺍﺮﻟﺍ ﻦﻜﻟ"
+    },
+    {
+      "id": "mirrordungeon_shop_heal_one_after",
+      "content": "،ﻊﻴﻤﺠﻟﺍ ﻰﻠﻋ ﺀﻲﺸﻟﺍ ﺾﻌﺑ ﺎﻴﺿ ﻥﺎﻜﻤﻟﺍ ﻥﺎﻛ\n.ﻚﻟﺫ ﻢﻏﺭ ﺔﺌﻧﺎﻫ ﺖﻧﺎﻛ ﺔﺣﺍﺮﻟﺍ ﻦﻜﻟ"
+    },
+    {
+      "id": "mirrordungeon_shop_heal_one_who_right",
+      "content": "<nobr>.ﺎﻌﺘﻣ ﻭﺪﺒﻳ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_shop_upgrade_start_left",
+      "content": "ﻞﺧﺍﺩ ﺔﺋﺎﻬﻧ ﻻ ﺕﻻﺎﻤﺘﺣﺍ ﻦﻜﺴﺗ ﻥﺃ ﺎﺣ ﻦﻜﻤﻳﺃ\n؟ﻩﺬﻫ ﻊﻴﺒﻟﺍ ﺔﻟﺁ"
+    },
+    {
+      "id": "dungeon_encounter_guide_mirror_shop",
+      "content": "ﺮﺠﺘﻤﻟﺍ"
+    },
+    {
+      "id": "dungeon_encounter_guide_mirror_select_event",
+      "content": "ﺔﺣﺍﺮﺘﺳﺍ"
+    },
+    {
+      "id": "dungeon_explore_floor",
+      "content": "<nobr>{0} ﻖﺑﺎﻄﻟﺍ ﻑﺎﺸﻜﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "lack_of_point_for_shop",
+      "content": "<nobr>ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_select_less_character_at_start",
+      "content": "ﻰﺼﻗﻷﺍ ﺤﻟﺍ ﻦﻣ ﻞﻗﺃ ﻦﻴﺒﻧﺬﻟﺍ ﻦﻣ ﺍﺪﻋ ﺕﺮﺸﻧ\n.ﻖﻳﺮﻔﻠﻟ\n؟ﺔﻌﺑﺎﺘﻟﺍ ﻦﻣ ﺪﺄﺘ ﺖﻧﺃ ﻞﻫ"
+    },
+    {
+      "id": "list_of_applied_effects_is_empty",
+      "content": "<nobr>.ﺔﻄﺸﻧ ﺕﺍﺮﻴﺛﺄﺗ ﺪﺟﻮ ﻻ</nobr>"
+    },
+    {
+      "id": "give_up_rewards",
+      "content": "<nobr>ﺕﺂﻓﺎﻜﻟﺍ ﻦﻋ ﻲﺨﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_rewards_back_to_lobby_button",
+      "content": "<nobr>ﺓﺬﻓﺎﻨﻟﺍ ﻰﻟﺇ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_rewards_back_to_lobby_desc",
+      "content": "؟ﺓﺬﻓﺎﻨﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍ ﺪﻳﺮ ﻞﻫ\nﻚﺗﺩﻮﻋ ﺪﻨﻋ ﺍﺠ ﺔﻠﺣﺮﻟﺍ ﺕﺂﻓﺎﻜ ﺓﺬﻓﺎﻧ ﺮﻬﻈﺘﺳ\n.ﺓﺁﺮﻤﻟﺍ ﺕﺎﻧﺍﺰﻧﺯ ﺔﻤﺋﺎﻗ ﻰﻟﺇ"
+    },
+    {
+      "id": "mirror_dungeon_rewards_back_to_lobby_button_lobby",
+      "content": "<nobr>ﺔﻤﺋﺎﻘﻟﺍ ﻰﻟﺇ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_resting_heal_one_who",
+      "content": ".ﺍﻴﺜﻛ ﺎﺳﺍﻭ ﺲﻴﻟ ﻥﺎﻜﻤﻟﺍ\n؟ﺔﺣﺍﺮﻟﺍ ﻦﻣ ﺎﺴﻗ ﺬﺧﺄﻴﺳ ﻦﻣ"
+    },
+    {
+      "id": "mirrordungeon_resting_heal_one_who_right",
+      "content": "<nobr>.ﺎﻌﺘﻣ ﻭﺪﺒﻳ ﻱﺬﻟﺍ ﺐﻧﺬﻟﺍ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_change_formation_release_character",
+      "content": "<nobr>ﺩﺪﺤﻤﻟﺍ ﻛ ﺀﺎﻐﻟﺇ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_exit_shop",
+      "content": "<nobr>؟ﺮﺠﺘﻤﻟﺍ ﺓﺭﺩﺎﻐ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_exit_resting",
+      "content": "<nobr>؟ﺔﺣﺍﺮﺘﺳﻻﺍ ﺓﺭﺩﺎﻐ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_change_formation_confirm_less_participants",
+      "content": ".ﺔﻴﺒﺘ ﺕﺍﺭﺎﻴﺘﺧﺍ ﻚﻳﺪﻟ ﻝﺍﺰﺗ ﻻ\n؟ﺩﺍﺪﻋﻹﺍ ﺀﺎﻬﻧﺇ ﻦﻣ ﺪﺄﺘ ﺖﻧﺃ ﻞﻫ"
+    },
+    {
+      "id": "mirrordungeon_change_formation_confirm_exact_participants",
+      "content": "E.G.Oﻭ ﺕﺎﻮﻟﺍ ﺮﺸﻨﻟ ﺔﻔﻠﻜﺘﻟﺍ ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺓﺭﺎﺘﺨﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_clear_battle_reward_label",
+      "content": "<nobr>ﻝﺎﻤﻛﻹﺍ ﺕﺂﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_start_change_formation_but_button",
+      "content": "ﺀﺍﺮﺷ"
+    },
+    {
+      "id": "mirror_dungeon_give_up_ego_gift",
+      "content": "<nobr>ﺔﺪﻬﻟﺍ ﺾﻓﺭ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_give_up_ego_gift_ask",
+      "content": "؟E.G.O ﺔﺪﻫ ﺭﺎﻴﺘﺧﺍ ﻥﻭﺩ ﺔﻌﺑﺎﺘﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "mirror_dungeon_challenge_mode_description",
+      "content": "ﻖﻳﺮﻔﻟﺍ ﻞﺸ ،ﻱﺤﺘﻟﺍ ﻊﺿﻭ ﻞﻴﻌﻔﺗ ﺀﺎﻨﺛﺃ\n.ﺎﺋﺍﻮﺸﻋ\nﺎﻬﺘﻀﺧ ﺔﻠﺣﺭ ﺕﺂﻓﺎﻜ ﻢﻠﺘﺴﺗ ﻰﺣ ﺩﺍﺪﻋﻹﺍ ﺮﻐﺘﻳ ﻦﻟ\n.ﻖﻳﺮﻔﻟﺍ ﺍﺬﻬﺑ\nﻲﻓ ﻝﺎﻤﻛﻹﺍ ﺪﻨﻋ ﺮﺜﻛﺃ ﺕﺂﻓﺎﻜ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻚﻨﻜﻤ\n.ﻱﺤﺘﻟﺍ ﻊﺿﻭ"
+    },
+    {
+      "id": "mirror_dungeon_challenge_mode_ask",
+      "content": "<nobr>؟ﻱﺤﺘﻟﺍ ﻊﺿﻭ ﻞﻴﻌﻔﺗ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_challenge_mode",
+      "content": "<nobr>ﻱﺤﺘﻟﺍ ﻊﺿﻭ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_hard_require_condition_title",
+      "content": "ﺕﺎﻴﺻﻮﺘﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_hard_require_condition_level",
+      "content": "<nobr>45 ﺕﺎﻮﻟﺍ ﻯﻮﺘﺴ -</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_hard_require_condition_ego_gacksung",
+      "content": "<nobr>E.G.O 3 ﻁﻮﻴﺧ ﻝﺰﻏ ﺔﺟﺭﺩ -</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_hard_require_condition_personality_gacksung",
+      "content": "<nobr>3 ﺕﺎﻮﻟﺍ ﻂﺑﺭ ﺔﺟﺭﺩ -</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_hard_require_condition_start_buf",
+      "content": "<nobr>ﺔﻳﺍﺪﺒﻟﺍ ﺕﺍﺯﻌ ﻊﻴﻤﺟ ﻞﻴﻌﻔﺗ -</nobr>"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_using_hard_using_chance_desc",
+      "content": "<color=#a16a3b>ﺕﺂﻓﺎﻜﻟﺍ</color> ﻦﻣ ﻰﻘﺒﺗ ﺎﻣ ﻛ ﻙﻼﻬﺘﺳﺍ ﺪﻳﺮ ﻞﻫ\n<color=#ff0000>ﺔﻴﻟﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺍﻣ</color>ﻭ <color=#a16a3b>ﺔﻋﻮﺒﺳﻷﺍ</color>\n؟ﺕﺂﻓﺎﻜﻟﺍ ﻡﻼﺘﺳﻻ"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_using_hard_not_using_chance_desc",
+      "content": ".<color=#a16a3b>ﺔﻋﻮﺒﺳﺃ ﺕﺂﻓﺎﻜ</color> ﻚﻳﺪﻟ ﻝﺍﺰﺗ ﻻ\n\n<color=#ff0000>ﺔﻴﻟﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺍﻣ</color> ﻙﻼﻬﺘﺳﺍ ﺪﻳﺮ ﻞﻫ\n؟ﺕﺂﻓﺎﻜﻟﺍ ﺢﺘﻔﻟ ﻂﻘﻓ"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_using_hard_no_chance_desc",
+      "content": "<color=#ff0000>ﺔﻴﻟﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺍﻣ</color> ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺕﺂﻓﺎﻜﻟﺍ ﺢﺘﻔﻟ"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_not_using_hard_chance_using_chance_desc",
+      "content": ".<color=#ff0000>ﺔﻴﻟﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺍﻣ</color> ﻚﻳﺪﻟ ﻝﺍﺰﺗ ﻻ\n\nﺢﺘﻔﻟ ﻂﻘﻓ <color=#a16a3b>ﺔﻋﻮﺒﺳﻷﺍ ﺕﺂﻓﺎﻜﻟﺍ</color> ﻙﻼﻬﺘﺳﺍ ﺪﻳﺮ ﻞﻫ\n؟ﺕﺂﻓﺎﻜﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_not_using_hard_chance_not_using_chance_desc",
+      "content": "<color=#ff0000>ﺓﺄﻓﺎﻜ ﺕﺍﻣ</color>ﻭ <color=#a16a3b>ﺔﻋﻮﺒﺳﺃ ﺕﺂﻓﺎﻜ</color> ﻚﻳﺪﻟ ﻝﺍﺰﺗ ﻻ\n.<color=#ff0000>ﺔﻴﻟﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ</color>\n\n؟ﺎﻬﻗﺎﻔﻧﺇ ﻥﻭﺩ ﺕﺂﻓﺎﻜﻟﺍ ﺢﺘﻓ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_not_using_hard_chance_no_chance_desc",
+      "content": ".<color=#ff0000>ﺔﻴﻟﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺍﻣ</color> ﻚﻳﺪﻟ ﻝﺍﺰﺗ ﻻ\n\n؟ﺎﻬﻗﺎﻔﻧﺇ ﻥﻭﺩ ﺕﺂﻓﺎﻜﻟﺍ ﺢﺘﻓ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_no_hard_chance_using_chance_desc",
+      "content": "ﺢﺘﻔﻟ <color=#a16a3b>ﺔﻋﻮﺒﺳﻷﺍ ﺕﺂﻓﺎﻜﻟﺍ</color> ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺕﺂﻓﺎﻜﻟﺍ"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_no_hard_chance_not_using_chance_desc",
+      "content": ".<color=#a16a3b>ﺔﻋﻮﺒﺳﺃ ﺕﺂﻓﺎﻜ</color> ﻚﻳﺪﻟ ﻝﺍﺰﺗ ﻻ\n\n؟ﺎﻬﻗﺎﻔﻧﺇ ﻥﻭﺩ ﺕﺂﻓﺎﻜﻟﺍ ﺢﺘﻓ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards_no_hard_chance_no_chance_desc",
+      "content": "<nobr>؟ﺕﺂﻓﺎﻜﻟﺍ ﻡﻼﺘﺳﺍ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_hard_no_reward_desc",
+      "content": "<color=#ff0000>.ﺎﺒﺴ ﻯﻮﺘﺤﻟﺍ ﺍﺬﻫ ﺕﺂﻓﺎﻜ ﻡﻼﺘﺳﺍ ﺗ</color>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_1",
+      "content": "<nobr>ﺔﻠﺣﺮﻟﺍ ﺔﻳﺍﺪﺑ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_2",
+      "content": "<nobr>ﺔﺻﺮﻟﺍ ﻢﻨﺘﻏﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_3",
+      "content": "ﺎﺴﺤﺗ"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_4",
+      "content": "<nobr>ﺪﻬﺠﻟﺍ ﺭﺎﻤﺛ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_5",
+      "content": "<nobr>ﺔﻘﺤﺘﺴﻣ ﺓﺰﺋﺎﺟ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_6",
+      "content": "<nobr>ﺪﻳﺪﺟ ﻑﺎﺸﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_7",
+      "content": "<nobr>ﺏﺮﺤﻟﺍ ﻢﺋﺎﻨﻏ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_8",
+      "content": "<nobr>ﻞﻀﻓﺃ ﻥﺎﻛ ﺩﺍﺯ ﺎﻤﻛ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_9",
+      "content": "<nobr>ﺔﺨﺳﺍﺭ ﺔﻘﺛ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_10",
+      "content": "ﺓﺮﺑﺎﺜﻤﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_11",
+      "content": "<nobr>ﻪﻤﺳﺍ ﻰﻠﻋ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_12",
+      "content": "<nobr>ﺮﺛﺂﻤﻟﺍﻭ ﺓﺮﻬﺸﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_13",
+      "content": "ﻕﻮﻘﺤﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_14",
+      "content": "<nobr>ﺮﻓﺎﻈﻟﺍ ﺓﺩﻮﻋ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_15",
+      "content": "ﻑﺍﺪﻫﻷﺍ"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_16",
+      "content": "ﺩﺍﺪﻌﺘﺳﻻﺍ"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_17",
+      "content": "<nobr>ﺎﺪﻗ ﻀﻤﻟﺍ ﺔﻤﻳﺰﻋ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_3_buffs_title_18",
+      "content": "<nobr>ﻲﻧﺪﺒﻟﺍ ﺐﻳﺭﺪﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_101",
+      "content": "<nobr>3 ﺔﺟﺭﺪﻟﺍ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1011",
+      "content": "<nobr>ﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ ﻕﺮﺣ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1012",
+      "content": "<nobr>ﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ ﻒﻳﺰﻧ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1013",
+      "content": "ﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ ﻑﺎﺠﺗﺭﺍ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1014",
+      "content": "<nobr>ﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ ﻕﻤﺗ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1015",
+      "content": "<nobr>ﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ ﻕﺮﻏ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1016",
+      "content": "<nobr>ﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ ﻥﺍﺰﺍ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1017",
+      "content": "<nobr>ﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ ﻦﺤﺷ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1018",
+      "content": "ﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ ﺔﺋﺍﻮﺸﻋ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_102",
+      "content": "ﻦﻣ ﺎﻳﺍﺪﻫﻭ ﻕﻮﻓ ﺎﻤﻓ 4 ﺔﺟﺭﺪﻟﺍ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ\nﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1021",
+      "content": "<nobr>ﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1022",
+      "content": "<nobr>ﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1023",
+      "content": "<nobr>ﻰﻠﻋﺃ ﺕﺎﺟﺭﺩ ﻦﻣ ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_103",
+      "content": "1+ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1031",
+      "content": "1+ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_104",
+      "content": "1+ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1041",
+      "content": "1+ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ ﻕﺮﺣ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1042",
+      "content": "1+ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ ﻒﻳﺰﻧ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1043",
+      "content": "1+ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ ﻑﺎﺠﺗﺭﺍ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1044",
+      "content": "1+ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ ﻕﻤﺗ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1045",
+      "content": "1+ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ ﻕﺮﻏ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1046",
+      "content": "1+ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ ﻥﺍﺰﺍ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1047",
+      "content": "1+ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ ﻦﺤﺷ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1048",
+      "content": "1+ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ ﺔﺋﺍﻮﺸﻋ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_105",
+      "content": "ﺔﺋﺍﺪﺘﺑﻻﺍ ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ 50+ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1051",
+      "content": "<nobr>50+ ﺔﺋﺍﺪﺘﺑﻻﺍ ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1052",
+      "content": "<nobr>50+ ﺔﺋﺍﺪﺘﺑﻻﺍ ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1053",
+      "content": "<nobr>50+ ﺔﺋﺍﺪﺘﺑﻻﺍ ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_106",
+      "content": "<nobr>ﺓﺪﻳﺪﺟ ﺎﻳﺍﺪﻫ 3 ﺔﻓﺎﺿﺇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1061",
+      "content": "<nobr>ﻦﻴﺗﺪﻳﺪﺟ ﻕﺮﺣ ﻲﻳﺪﻫ ﺔﻓﺎﺿﺇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1062",
+      "content": "<nobr>ﻦﻴﺗﺪﻳﺪﺟ ﻒﻳﺰﻧ ﻲﻳﺪﻫ ﺔﻓﺎﺿﺇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1063",
+      "content": "<nobr>ﻦﻴﺗﺪﻳﺪﺟ ﻑﺎﺠﺗﺭﺍ ﻲﻳﺪﻫ ﺔﻓﺎﺿﺇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1064",
+      "content": "<nobr>ﻦﻴﺗﺪﻳﺪﺟ ﻕﻤﺗ ﻲﻳﺪﻫ ﺔﻓﺎﺿﺇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1065",
+      "content": "<nobr>ﻦﻴﺗﺪﻳﺪﺟ ﻕﺮﻏ ﻲﻳﺪﻫ ﺔﻓﺎﺿﺇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1066",
+      "content": "<nobr>ﻦﻴﺗﺪﻳﺪﺟ ﻥﺍﺰﺍ ﻲﻳﺪﻫ ﺔﻓﺎﺿﺇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1067",
+      "content": "<nobr>ﻦﻴﺗﺪﻳﺪﺟ ﻦﺤﺷ ﻲﻳﺪﻫ ﺔﻓﺎﺿﺇ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_107",
+      "content": "ﺔﻟﺎﺘﻘﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻦﻣ ﺮﺒﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1071",
+      "content": "ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻦﻣ ﺮﺒﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1072",
+      "content": "ﺓﺰﺮﻤﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻦﻣ ﺮﺒﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1073",
+      "content": "ﺓﺮﻄﺨﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻦﻣ ﺮﺒﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1074",
+      "content": "ﻖﺑﺎﻄﻟﺍ ﻢﻴﻋﺯ ﺕﺎﻬﺟﺍﻮ ﻦﻣ ﺮﺒﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_108",
+      "content": "<nobr>1+ ﺎﻳﺍﺪﻬﻟﺍ ﺕﺍﺭﺎﻴﺧ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_109",
+      "content": "<nobr>ﺺﺧﺭﺃ ﺚﻳﺪﺤﺗ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1091",
+      "content": "<nobr>ﺺﺧﺭﺃ ﺚﻳﺪﺤﺗ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1092",
+      "content": "<nobr>ﻲﻧﺎﻣ ﺚﻳﺪﺤﺘﻟ ﺔﻠﻴﺌﺿ ﺔﺻﺮ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1093",
+      "content": "ﺕﺍﺭﺎﻬﻤﻟﺍ ﻝﺍﺪﺒﺘﺳﻻ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ [ﺮﺟﺎﺘﻤﻟﺍ]"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1094",
+      "content": "ﺕﺍﺭﺎﻬﻤﻟﺍ ﻝﺍﺪﺒﺘﺳﻻ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ [ﺮﺟﺎﺘﻤﻟﺍ]"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_110",
+      "content": "<nobr>ﺺﺧﺭﺃ ﺰﻳﺰﻌﺗ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1101",
+      "content": "<nobr>ﻲﻧﺎﻣ ﺰﻳﺰﻌﺘﻟ ﺔﻠﻴﺌﺿ ﺔﺻﺮ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1102",
+      "content": "<nobr>ﻕﺮﺤﻟﺍ ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺘﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1103",
+      "content": "<nobr>ﻒﻳﺰﻨﻟﺍ ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺘﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1104",
+      "content": "ﻑﺎﺠﺗﺭﻻﺍ ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺘﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1105",
+      "content": "<nobr>ﻕﻤﺘﻟﺍ ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺘﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1106",
+      "content": "<nobr>ﻕﺮﻐﻟﺍ ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺘﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1107",
+      "content": "ﻥﺍﺰﻻﺍ ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺘﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1108",
+      "content": "<nobr>ﻦﺤﺸﻟﺍ ﺎﻳﺍﺪﻫ ﺰﻳﺰﻌﺘﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_111",
+      "content": "ﺎﻳﺍﺪﻬﻟﺍ ﻊﻴﺑ ﻦﻣ ﺮﺒﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1111",
+      "content": "ﺎﻳﺍﺪﻬﻟﺍ ﻊﻴﺑ ﻦﻣ ﺮﺒﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_112",
+      "content": "<nobr>ﺎﻳﺍﺪﻬﻟﺍ ﺀﺍﺮﺸﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1121",
+      "content": "<nobr>ﻕﺮﺤﻟﺍ ﺎﻳﺍﺪﻫ ﺀﺍﺮﺸﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1122",
+      "content": "<nobr>ﻒﻳﺰﻨﻟﺍ ﺎﻳﺍﺪﻫ ﺀﺍﺮﺸﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1123",
+      "content": "ﻑﺎﺠﺗﺭﻻﺍ ﺎﻳﺍﺪﻫ ﺀﺍﺮﺸﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1124",
+      "content": "<nobr>ﻕﻤﺘﻟﺍ ﺎﻳﺍﺪﻫ ﺀﺍﺮﺸﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1125",
+      "content": "<nobr>ﻕﺮﻐﻟﺍ ﺎﻳﺍﺪﻫ ﺀﺍﺮﺸﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1126",
+      "content": "<nobr>ﻥﺍﺰﻻﺍ ﺎﻳﺍﺪﻫ ﺀﺍﺮﺸﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1127",
+      "content": "<nobr>ﻦﺤﺸﻟﺍ ﺎﻳﺍﺪﻫ ﺀﺍﺮﺸﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1128",
+      "content": "ﺔﺣﺎﺘﻔﻣ ﺔﻤﻠﻛ ﻼﺑ ﺎﻳﺍﺪﻬﻟﺍ ﺀﺍﺮﺸﻟ ﺺﺧﺭﺃ ﺔﻔﻠﻜﺗ"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_151",
+      "content": "<nobr>E.G.O +1 ﺎﻳﺍﺪﻫ ﺭﺎﻴﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_152",
+      "content": "<nobr>250+ ﺔﺋﺍﺪﺘﺑﻻﺍ ﺔﻔﻠﻜﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_153",
+      "content": "ﺔﺪﻫ ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺔﺋﺍﺪﺘﺑﺍ E.G.O ﺔﺪﻫ ﺭﺎﻴﺘﺧﺍ ﺪﻌﺑ\n4 ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺔﺋﺍﻮﺸﻋ E.G.O"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_121",
+      "content": "ﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻊﻴﻤﺠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1211",
+      "content": "ﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻊﻴﻤﺠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1212",
+      "content": "<nobr>1+ ﻯﻮﺼﻟﺍ ﺔﻋﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1213",
+      "content": "<nobr>1+ ﻯﻮﺼﻟﺍ ﺔﻋﺮﻟﺍ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_122",
+      "content": "<nobr>%3+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1221",
+      "content": "<nobr>%3+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1222",
+      "content": "<nobr>1+ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1223",
+      "content": "<nobr>1+ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1224",
+      "content": "<nobr>%4+ ﻖﻠ ﻊﻄﻗ ﺭﺮﺿ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1225",
+      "content": "<nobr>%4+ ﻖﻠ ﻦﻌﻃ ﺭﺮﺿ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1226",
+      "content": "<nobr>%4+ ﻖﻠ ﻖﺤﺳ ﺭﺮﺿ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_123",
+      "content": "<nobr>%3- ﻰﻠﺘ ﺭﺮﺿ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1231",
+      "content": "<nobr>%3- ﻰﻠﺘ ﺭﺮﺿ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1232",
+      "content": "<nobr>1+ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1233",
+      "content": "<nobr>2+ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1234",
+      "content": "<nobr>0.1- ﻊﻄﻘﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1235",
+      "content": "<nobr>0.1- ﻦﻌﻄﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    },
+    {
+      "id": "md3_buffs_summaryDesc_1236",
+      "content": "<nobr>0.1- ﻖﺤﺴﻟﺍ ﺔﻣﻭﺎﻘ</nobr>"
+    }
+  ]
+}

@@ -1,0 +1,1541 @@
+{
+  "dataList": [
+    {
+      "id": 123901,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻲﺋﺎﻬﻧﻼﻟﺍ ﺐﻛﻮﻤﻟﺍ</nobr>",
+          "desc": "[CantDuel]\nﻼﻓ ،ﺔﻋﺎﻓﺩ ﺓﺭﺎﻬﻣ ﻑﺪﻬﻟﺍ ﻡﺪﺨﺘﺳﺍ ﺍﺫﺇ\nﺍﺮﺿ ﻑﺪﻬﻟﺍ ﻰﻠﺘﻳ\nﻲﻓ ﻝﻭﺪﻨﺠﻟﺍ ﻦﻣ 1 ﺊﺸﻧﺃ [WhenUse]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 123902,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻱﺪﺑﻷﺍ ﻥﺎﺟﺮﻬﻤﻟﺍ</nobr>",
+          "desc": "[CantDuel]\nﻼﻓ ،ﺔﻋﺎﻓﺩ ﺓﺭﺎﻬﻣ ﻑﺪﻬﻟﺍ ﻡﺪﺨﺘﺳﺍ ﺍﺫﺇ\nﺍﺮﺿ ﻑﺪﻬﻟﺍ ﻰﻠﺘﻳ\nﻲﻓ ﻝﻭﺪﻨﺠﻟﺍ ﻦﻣ 4 ﺊﺸﻧﺃ [WhenUse]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {}
+              ]
+            },
+            {
+              "coindescs": [
+                {}
+              ]
+            },
+            {
+              "coindescs": [
+                {}
+              ]
+            },
+            {
+              "coindescs": [
+                {}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124001,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻕﺭﺎﺣ ﺶﻄﻋ</nobr>",
+          "desc": "ﻦﻣ 100 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺎﻬﺘﻜﻠﻬﺘﺳﺍ [BloodDinner]\n(5 ﻰﺼﻗﺃ ﺤﺑ)\n5 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﻦﻣ\n(3 ﻰﺼﻗﺃ\nﻦﻣ 30 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :[BloodDinner]\nﻦﻣ 10 ﻜﻟ [RegainedStrength]\nﺔﻜﻠﻬﺘﺴﻟﺍ [BloodDinner]\nﻞﻘﻌﻟﺍ ﻦﻣ 3 ﺮﺴﺧﺍ [DefeatDuel]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124002,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻕﻮﻠﻓ",
+          "desc": "ﻦﻣ 40 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :[BloodDinner]\nﻦﻣ 3 ﺪﻌﺘﺳﺍﻭ [RegainedStrength]\n[BloodDinner] ﻦﻣ 10 ﻜﻟ ﻞﻘﻌﻟﺍ\nﺔﻜﻠﻬﺘﺴﻟﺍ\n\nﻞﻘﻌﻟﺍ ﻦﻣ 3 ﺮﺴﺧﺍ [DefeatDuel]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\nﻰﺼﻗﺃ ﻦﻣ %20 ﺭﺍﺪﻘﻤﺑ ﺓﻮﻬﺸﻟﺍ\nﻑﺪﻬﻟﺍ ﺔﺻ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\nﻰﺼﻗﺃ ﻦﻣ %20 ﺭﺍﺪﻘﻤﺑ ﺓﻮﻬﺸﻟﺍ\nﻑﺪﻬﻟﺍ ﺔﺻ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124003,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "2 ﻲﺗﻮﺨﻴﻛ ﻥﻭﺪﻟ ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻥﻮﻨﻓ\nﺪﺗﻮﻟﺍ -",
+          "desc": "ﻦﻣ ﺭﺪﻗ ﺮﺒﻛﺃ ﻚﻠﻤﻳ ﻱﺬﻟﺍ ﻑﺪﻬﻟﺍ ﻢﺟﺎﻬ\n[Laceration]\nﻦﻣ 100 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺎﻬﺘﻜﻠﻬﺘﺳﺍ [BloodDinner]\n(5 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 5 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(2 ﻰﺼﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺓﺷ) ﺭﺍﺪﻘﻤﺑ ﺓﻮﻬﺸﻟﺍ\n(ﺩﺪﻌﻟﺍ ×"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124004,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻦﻴﻔﺳﺇ</nobr>",
+          "desc": "ﻦﻣ 100 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺎﻬﺘﻜﻠﻬﺘﺳﺍ [BloodDinner]\n(5 ﻰﺼﻗﺃ ﺤﺑ)\n3 ﻜﻟ 1+ ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ [StartBattle]\nﻩﺬﻫ ﻰﻠﻋ [RegainedStrength] ﻦﻣ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺪﺣﻮﻟﺍ\nﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [EndSkill]\n[RegainedStrength]\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Laceration]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [WinDuelAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [DefeatDuelAttack]\n[RegainedStrength]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [WinDuelAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124005,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻡﺪﻟﺍ ﻰﻟﺇ ﻕﻮﺗ</nobr>",
+          "desc": "ﻦﻣ 40 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :[BloodDinner]\nﻦﻣ 5 ﺪﻌﺘﺳﺍﻭ [RegainedStrength]\n[BloodDinner] ﻦﻣ 10 ﻜﻟ ﻞﻘﻌﻟﺍ\nﺔﻜﻠﻬﺘﺴﻟﺍ\nﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﻖﻟ [WhenUse]\nﻦﻣ 5 ﻜﻟ [Laceration]\n(2 ﻰﺼﻗﺃ ﺤﺑ) [RegainedStrength]\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124006,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻡﺪﻟﺍ ﺔﻤﻴﻟﻭ ﺔﻈﺤﻟ</nobr>",
+          "desc": "[CantIdentify]\nﻦﻣ 300 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :[BloodDinner]\nﻦﻣ 3 ﺪﻌﺘﺳﺍﻭ [RegainedStrength]\n[BloodDinner] ﻦﻣ 10 ﻜﻟ ﻞﻘﻌﻟﺍ\nﺔﻜﻠﻬﺘﺴﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﻬﺘﺳﺍ ﺍﺫﺇ [WhenUse]\nﻞﻘﻌﻟﺍ ﻦﻣ 30 ﺪﻌﺘﺳﺎﻓ ،[BloodDinner]\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124007,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "4 ﻲﺗﻮﺨﻴﻛ ﻥﻭﺪﻟ ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻥﻮﻨﻓ\nﺮﻄﺸﻟﺍ -",
+          "desc": "ﻩﺬﻫ ﻡﺪﺨﺘﺴﻳ ﻥﺃ ﻰﻟﺇ ﻪﺤﻴﻧﺮﺗ ﻦﻜﻤ ﻻ\n.ﺓﺭﺎﻬﻤﻟﺍ\nﻦﻣ 100 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :[BloodDinner]\nﻦﻣ 15 ﺪﻌﺘﺳﺍﻭ [RegainedStrength]\n[BloodDinner] ﻦﻣ 10 ﻜﻟ ﻞﻘﻌﻟﺍ\nﺔﻜﻠﻬﺘﺴﻟﺍ\n30 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻯﺪﻟ [BloodDinner_Accumulation] ﻦﻣ\n(15 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻱﺬﻟﺍ ﺮﻀﻟﺍ ﺢﺮ ﻻﻭ ،%50 ﺔﺒﺴﻨﺑ\n.ﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻪﻘﺤﻠ\nﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ [EndSkill]\n[AttackDown] ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻲﻟﺎﺘﻟﺍ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﺭﺪﻘﺑ [DefenseDown]ﻭ\nﺤﺑ) .ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻦﻣ ﺔﺒﺴﺘﻜﻟﺍ\n(15 ﻰﺼﻗﺃ\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 8 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\n[RegainedStrength]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124008,
+      "levelList": [
+        {
+          "level": 1,
+          "name": ":14 ﻲﺗﻮﺨﻴﻛ ﻥﻭﺪﻟ ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻥﻮﻨﻓ\nﺓﺀﺎﺒﻌﻟﺍ",
+          "desc": "ﻦﻣ 100 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺎﻬﺘﻜﻠﻬﺘﺳﺍ [BloodDinner]\n(10 ﻰﺼﻗﺃ ﺤﺑ)\n[DuelGuard]\n[Laceration] ﻦﻣ 4 ﻖﻟ [WinDuel]\n[Burst]ﻭ\nﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ [DefeatDuel]\n[RegainedStrength]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124009,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻳﺎﻐﻠﻟ ﻫ ،ﻫ</nobr>",
+          "desc": "[DuelCounter]\nﻦﻣ 5 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\n[RegainedStrength]\nﻦﻣ 5 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(2 ﻰﺼﻗﺃ\nﻞﻘﻌﻟﺍ ﻦﻣ 3 ﺮﺴﺧﺍ [DefeatDuel]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124010,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻴﻣﺍﺪﻟﺍ ﻞﻴﺨﻟﺍ ﺔﻣﺍﺩ</nobr>",
+          "desc": "[CantDuel]\nﺭﺮﺿ ﻱﺃ ﻖﺤﻠ ﻻ [WhenUse]\nﺮﺜﺨﺘﻤﻟﺍ ﻢﻠﻟﺍ ﺕﺍﺪﺣﻭ ﺊﺸﻧﺃ ؛ﺀﺍﺪﻋﻷﺎﺑ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\nﻦﻣ 5 ﻜﻟ [WhenUse]\n1+ ﻖﻟ ،[RegainedStrength]\nﺤﺑ) [Laceration] ﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ\n(2 ﻰﺼﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124011,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻕﻮﻠﻓ",
+          "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 3 ﺮﺴﺧﺍ [DefeatDuel]\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {}
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﺛ ،ﻑﺪﻬﻟﺍ ﺢﺮﺘﻳ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Penetration] ﺢﺒﺼﻳ"
+                },
+                {
+                  "desc": "ﺓﺷ ﻦﻣ 25 ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [EndCoin]\nﻰﻠﻋ ﻞﺼﺣﺍ .[Laceration]\n[BloodDinner] ﺩﻭ [Laceration]\nﺔﻤﻴﻘﻟﺍ ﻚﻠﺗ ﺭﺪﻘﺑ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124012,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻲﺗﻮﺨﻴﻛ ﻥﻭﺪﻟ ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻥﻮﻨﻓ\nﺓﺮﻟﺍ - ﻲﻣﺎﺴﺘﻤﻟﺍ",
+          "desc": "ﻩﺬﻫ ﻡﺪﺨﺘﺴﻳ ﻥﺃ ﻰﻟﺇ ﻪﺤﻴﻧﺮﺗ ﻦﻜﻤ ﻻ\n.ﺓﺭﺎﻬﻤﻟﺍ\nﺭﺪﻘﺑ ﺮﺒﻛﺃ ﺍﺮﺿ ﻖﻟ\n.[BloodDinner_Common_Accumulation]\n(%300 ﻰﺼﻗﺃ ﺤﺑ)\nﻞﻘﻌﻟﺍ ﻦﻣ 30 ﺪﻌﺘﺳﺍ [WhenUse]\n10 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n[RegainedStrength] ﻦﻣ\nﻛ ﻚﻠﻬﺘﺳﺍ [EndSkill]\nﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ .[RegainedStrength]\nﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ [Vulnerable]\nﻲﻓ [Binding] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ .ﻲﻟﺎﺘﻟﺍ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺪﻴﻨﻋ ﺡﺮﺟ</nobr>",
+          "desc": "ﺓﺷ ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﺔﻠﻤ ﺓﻗ ﺐﺴﺘﻛﺎﻓ ،[Laceration]\n[Laceration] ﺓﺷ ﻰﻠﻋ 1+ ﺐﺴﺘﻛﺍﻭ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺎﻤﻬﻘﺤﻠ ﻦﻳﺬﻠﻟﺍ ﺎﻫﺩﺪﻋﻭ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117502,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺡﺮ",
+          "desc": "ﺓﺷ ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﺔﻠﻤ ﺓﻗ ﺐﺴﺘﻛﺎﻓ ،[Laceration]\n[Laceration] ﺓﺷ ﻰﻠﻋ 1+ ﺐﺴﺘﻛﺍﻭ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺎﻤﻬﻘﺤﻠ ﻦﻳﺬﻠﻟﺍ ﺎﻫﺩﺪﻋﻭ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117503,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻘﻧﺎﺧ ﻙﺍﻮﺷﺃ</nobr>",
+          "desc": "ﺓﺷ ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻖﻠﻓ ،[Laceration]\n[Laceration] ﺓﺷ ﻦﻣ ﺎﻓﺎﺿﺇ 1+\nﻦﻣ +15 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n،([Laceration] ﺩﺪﻋ + [Laceration])\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺎﻓ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 2+ﻭ [Laceration] ﻦﻣ 3 ﻖﻟ\n[Laceration] ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117511,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻰﺸﻄﻋ ﺕﻼﺘﺑ</nobr>",
+          "desc": "ﺓﺸﻟ ﻉﻮﻤﺠﻣ ﻰﻠﻋﺃ ﺍﺫ ﻑﺪﻬﻟﺍ ﻢﺟﺎﻬ\nﺎﻫﺩﺪﻋ + [Laceration]\nﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﺓﺷ\n(2 ﻰﺼﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[ScarletTakeDamageUp]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺓﺪﺣﺍﻭ ﺓﻣ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(1 ﺭﺍﺪﻘﻤﺑ [Laceration] ﺩﺪﻋ ﻞﻗ)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117512,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺮﻔﺘ ﺕﻼﺘﺑ</nobr>",
+          "desc": "ﺓﺸﻟ ﻉﻮﻤﺠﻣ ﻰﻠﻋﺃ ﺍﺫ ﻑﺪﻬﻟﺍ ﻢﺟﺎﻬ\nﺎﻫﺩﺪﻋ + [Laceration]\nﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﺓﺷ\n(2 ﻰﺼﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[ScarletTakeDamageUp]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻛ ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﺪﻔﻨﺘﺳﺍ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(ﻞﻣﺎﻜﻟﺎﺑ [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117513,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻙﺍﻮﺷﻷﺍ ﺔﻔﺻﺎﻋ</nobr>",
+          "desc": "ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻘﻟﺍ ،[Laceration] ﺓﺷ\n2+ ﺔﺋﺎﻬﻨﻟﺍ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺓﺪﺣﺍﻭ ﺓﻣ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(1 ﺭﺍﺪﻘﻤﺑ [Laceration] ﺩﺪﻋ ﻞﻗ)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117514,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻰﺸﻄﻋ ﺔﻛﻮﺷ</nobr>",
+          "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Vulnerable] ﻦﻣ 2ﻭ [AttackDmgUp]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117515,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻱﺪﺑﻷﺍ ﻡﺪﻟﺍ ﻉﻮﺒﻨﻳ</nobr>",
+          "desc": "[DuelCounter]\nﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﺮﺴﺨﺗ ﻻ [WhenUse]\nﺩﺪﻋ ﻦﻣ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻊﻣ ﻚﺒﺘﺸﺗ\nﻙﺎﺒﺘﺷﻻﺍ ﺀﺎﻨﺛﺃ [Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻞﻓ [OnSucceedAttack]\n،ﺓﺪﺣﺍﻭ ﺓﻣ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\nﺞﺗﺎﻨﻟﺍ [BloodDinner] ﺍﻮﻓ ﻚﻠﻬﺘﺳﺍﻭ\n[Laceration] ﺭﺮﺿ ﻦﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻞﻓ [OnSucceedAttack]\n،ﺓﺪﺣﺍﻭ ﺓﻣ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\nﺞﺗﺎﻨﻟﺍ [BloodDinner] ﺍﻮﻓ ﻚﻠﻬﺘﺳﺍﻭ\n[Laceration] ﺭﺮﺿ ﻦﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻞﻓ [OnSucceedAttack]\n،ﺓﺪﺣﺍﻭ ﺓﻣ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\nﺞﺗﺎﻨﻟﺍ [BloodDinner] ﺍﻮﻓ ﻚﻠﻬﺘﺳﺍﻭ\n[Laceration] ﺭﺮﺿ ﻦﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117516,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺀﺍﺬﻐﻟﺍ ﻰﻟﺇ ﻕﻮﺗ</nobr>",
+          "desc": "ﻦﻣ +100 ﻙﻼﺘﻣﺍ ﺪﻨﻋ ﻞﻔ\n[BloodDinner]\nﻦﻣ 100 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [EndBattle]\nﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻞﻴﻌﻔﺘﻟ [BloodDinner]\n:ﺔﻴﻟﺎﺘﻟﺍ\nﺪﺴﺠﻟﺍ ﺀﺍﺰﺟﺃﻭ ﺓﺍﻮﻨﻟﺍ ﺔﺻ ﺩﺎﻌﺘﺴﺗ -\nﻚﻠﻬﺘﺴﻟﺍ [BloodDinner] ﺭﺪﻘﺑ\nﻲﻓ [AttackUp] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ -\nﻦﻣ 20 ﻜﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺔﻜﻠﻬﺘﺴﻟﺍ [BloodDinner]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117517,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻔﻠﺘﻣ ﻙﺍﻮﺷﺃ</nobr>",
+          "desc": "ﻦﻣ 100 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻞﻴﻌﻔﺘﻟ [BloodDinner]\n:ﺔﻴﻟﺎﺘﻟﺍ\nﺪﺴﺠﻟﺍ ﺀﺍﺰﺟﺃﻭ ﺓﺍﻮﻨﻟﺍ ﺔﺻ ﺩﺎﻌﺘﺴﺗ -\nﻚﻠﻬﺘﺴﻟﺍ [BloodDinner] ﺭﺪﻘﺑ\n1+ ﺔﺋﺎﻬﻧ ﺓﻗ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺐﺴﺘﻜﺗ -\nﺔﻜﻠﻬﺘﺴﻟﺍ [BloodDinner] ﻦﻣ 20 ﻜﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺖﻜﻠﻬﺘﺳﺍ ﺍﺫﺇ [EndSkill]\nﻞﺼﺤﺘﻓ ،[BloodDinner] ﻦﻣ 30 ﻦﻣ ﻞﻗﺃ\nﻲﻓ [Vulnerable] ﻦﻣ 2 ﻰﻠﻋ ﺓﺪﺣﻮﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 118308,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻮﻳﻭﺎﺑ ﺎﻴﺟ ﺎﻳ ،ﻲﻨﺒﺟﺃ</nobr>",
+          "desc": "[CantChangeTarget]\nﻡﺪﻗﺃ ﺐﺣﺎﺻ ﻑﺪﻬﻠﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\nﺮﺸﻧ ﺐﻴﺗﺮﺗ\n[Burst] ﺩﺪﻋ ﻦﻣ 4+ ﻖﻟ [WinDuel]\nﺐﺣﺎﺻ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ [DefeatDuel]\nﻦﻣ 1 ﻖﻟﻓ ،ﺮﺸﻧ ﺐﻴﺗﺮﺗ ﻡﺪﻗﺃ\n[Teaching]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Burst] ﻦﻣ 2 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Burst] ﻦﻣ 2 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Burst] ﻦﻣ 2 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Burst] ﻦﻣ 2 ﻖﻟ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 118309,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>(格) ﺔﺌﻴﻬﻟﺍ - ﻎﻧﺎﻐﻧﺎﻴﺗ ﺔﻤﺠﻧ</nobr>",
+          "desc": "ﻡﺪﻗﺃ ﺐﺣﺎﺻ ﻑﺪﻬﻠﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\nﺮﺸﻧ ﺐﻴﺗﺮﺗ\n[Teaching] ﻜﻟ 2- ﺔﻠﻤﻟﺍ ﺓﻗ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﺍﺬﻬﺑ ﺡﺎﻧﺭﻹﺍ ﻦﻜﻤ ﻻ [DefeatDuel]\nﻦﻣ 24 ﻰﻠﻋ ﺓﺪﺣﻮﻟﺍ ﻞﺼﺤﺗ .ﻡﻮﺠﻬﻟﺍ\nﺔﻬﺟﺍﻮﻟﺍ ﻝﺍﻮﻃ [DefenseDown]\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%50 ﺔﺒﺴﻨﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Burst] ﻦﻣ 2 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Burst] ﻦﻣ 2 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Burst] ﻦﻣ 2 ﻖﻟ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺩﺪﻋ + ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Burst] ﺓﺷ)\nﺲﻘﻃ ﻉﺍﻮﻧﺃ ﺩﺪﻋ + ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Burst]\n(%100 ﻰﺼﻗﺃ ﺤﺑ) (ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﺕﻮﻤﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 118701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>[寶玉搖籃] ﺲﻴﻔﻨﻟﺍ ﻢﺸﻴﻟﺍ ﺪﻬﻣ</nobr>",
+          "desc": "[CantChangeTarget]\nﻡﺪﻗﺃ ﺐﺣﺎﺻ ﻑﺪﻬﻠﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\nﺮﺸﻧ ﺐﻴﺗﺮﺗ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻑﺪﻬﺘﺴﺗ ﺎﻣﺪﻨﻋ\nﻻ ،ﺮﺸﻧ ﺐﻴﺗﺮﺗ ﻡﺪﻗﺃ ﺐﺣﺎﺻ\nﺭﺮﺿ ﻱﺃ ﻖﺤﻠﺗ\nﻩﺬﻫ ﻑﺪﻬﺘﺴﺗ ﺎﻣﺪﻨﻋ [EndSkill]\nﺐﻴﺗﺮﺗ ﻡﺪﻗﺃ ﺔﺒﺣﺎﺻ ﺓﺪﺣﻮﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ\nﻰﻟﺇ ﺎﻬﻟﺣ ﺛ ،ﺎﻬﺤﺭﻓ ،ﺮﺸﻧ\n؛ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [ExpensiveJade]\nﺭﻭﺪﻟﺍ ﻧﺃ ﺛ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 118310,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺓﺭﺩﺎﻫ ﺔﻔﺻﺎﻌﻛ</nobr>",
+          "desc": "[CantDuel]\n[CantChangeTarget]\nﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻢﺟﺎﻬ\nﺮﺸﻧ ﺐﻴﺗﺮﺗ ﻡﺪﻗﺃ ﺔﺒﺣﺎﺻ ﺖﺴﻴﻟ\nﺢﻴﻧﺮﺘﻟ ﻭﺎﻣ ﻉﺮﻓ - ﻮﺸﻴﻫ ﻊﻴﻄﻗ ﻡﺪﺨﺘﺴﺗ\nﻡﺪﻗﺃ ﺔﺒﺣﺎﺻ ﺔﻮﻟﺍ ﺍﺪﻋ ،ﺔﻮ ﻛ\n؛ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ،ﺮﺸﻧ ﺐﻴﺗﺮﺗ\nﺢﺮﺘﻟﺍ ﻦﻣ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻓﺎﻌﺘﺗﻭ\nﺭﻭﺪﻟﺍ ﻲﻬﻨ [EndSkill]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 118703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻻﻭ ﻦﻴﻌﻟﺍ ﻯﻮﻗ ﺭﺍﻮﻏﺃ ﻙﺭﺪﺗ ﻻ ﺖﻧﺃ\nﺓﺪﻳﺮﻔﻟﺍ ﺎﻬﺘﻌﻴﺒﻃ",
+          "desc": "ﻡﺪﻗﺃ ﺐﺣﺎﺻ ﻑﺪﻬﻠﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\nﺮﺸﻧ ﺐﻴﺗﺮﺗ\nﺐﺸﻴﻟﺍ ،ﻮﻳﻭﺎﺑ ﺩﻮﺟﻭ ﺪﻨﻋ [WhenUse]\nﻩﺬﻫ ﻲﻓ ﺕﻼﻤﻟﺍ ﻊﻴﻤﺟ ﻝﺤﺘﺗ ،ﻦﻴﻤﺜﻟﺍ\n[SuperCoin] ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ\nﻦﻣ 5 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ([Laceration] + [Burst])\n(2 ﻰﺼﻗﺃ ﺤﺑ)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Burst] ﺩﺪﻋ ﻦﻣ 3+ﻭ [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ 1ﻭ [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ 1ﻭ [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 118704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "!...ﻦﻳﺮﻧﺎﻴﺷ ﺎﻳ ،ﻙﻮﺟﺭﺃ ﻟﺇ ﺮﻈﻧﺍ",
+          "desc": "ﻡﺪﻗﺃ ﺐﺣﺎﺻ ﻑﺪﻬﻠﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\nﺮﺸﻧ ﺐﻴﺗﺮﺗ\n[Breath] ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuel]\n[Breath] ﺩﺪﻋ ﻦﻣ 2+ﻭ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\nﻲﻓ [DefenseDown] ﻦﻣ 2ﻭ [AttackUp]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻓ [Vulnerable] ﻦﻣ 2ﻭ [Binding]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst] ﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 118707,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻚﻟ ﺔﻠﻴﺣ ﻻ ،ﻚﻟﺫ ﻊﻣﻭ</nobr>",
+          "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 8 ﺪﻌﺘﺳﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ [WhenUse]\nﻚﻠﺘﻣﺍ ﺍﺫﺇ ﻭﺃ ،%50 ﻦﻣ ﻞﻗﺃ ﻲﺴﻴﺋﺮﻟﺍ\n+ [Burst]) ﻦﻣ +10 ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ\nﻩﺬﻫ ﺕﻼﻤ ﻝﺤﺘﺘﻓ ،([Laceration]\n[SuperCoin] ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\n[Vulnerable]\n،ﻮﻟ ﻎﻧﻮﻫ ﻡﺎﻣﺃ ﻙﺎﺒﺘﺷﻻﺍ ﺓﺭﺎﺴﺧ ﺪﻨﻋ -\nﻦﻣ 2 ﻰﻠﻋ ﻚﻟﺫ ﻦﻣ ﺪﺑ ﺓﺪﺣﻮﻟﺍ ﻞﺼﺤﺗ\n[Vulnerable]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ 4ﻭ [Laceration]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﺭﺮﺿ ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\nﺔﺒﺴﻨﺑ ﻑﺪﻬﻟﺍ ﺢﺮﺗ ﺔﺒﺘﻋ ﻊﻓﺭﺍﻭ ﻞﻘﻌﻟﺍ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ 50%"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                },
+                {
+                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 8 ﺪﻌﺘﺳﺍ [OnSucceedAttack]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>[爆碎斬] ﺮﻔﺘﻟﺍ ﻢﺤﻤﻟﺍ ﻊﻄﻘﻟﺍ</nobr>",
+          "desc": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[Prey] ﺎﻬﻳﺪﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻊﻣ ﻙﺎﺒﺘﺷﻻﺍ ﺽﻮﺧ ﺎﻬﻨﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ ﻐﺑ\nﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﻰﻠﻋ ([Combustion] + [Vibration])\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<nobr>[BulletPropellant] ﻦﻣ 1 ﻖﻔﻧﺃ</nobr>"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 4+ﻭ [Vibration] ﻦﻣ 4 ﻖﻟ\n[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<nobr>[BulletPropellant] ﻦﻣ 1 ﻖﻔﻧﺃ</nobr>"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻰﻟﺇ [Switch_Vibration] ﻝﺣ\n[VibrationIgnition]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<nobr>[BulletPropellant] ﻦﻣ 1 ﻖﻔﻧﺃ</nobr>"
+                },
+                {
+                  "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﻬﺘﺳﺍ ﺍﺫﺇ\nﻩﺬﻫ ﺮﻴﺛﺄﺗ ﺐﺒﺴﺑ [BulletPropellant]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،ﺔﻠﻤﻟﺍ\n%50+ ﺔﺒﺴﻨﺑ"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Combustion]\n[Combustion]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n؛ﻦﻴﺗﻣ [VibrationExplosion] ﻞﻓ\nﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration] ﺩﺪﻋ ﻞﻗ ﺛ\n2 ﺭﺍﺪﻘﻤﺑ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>[快刀亂麻] ﻚﺑﺎﺸﺘﻟﺍ ﻊﻃﺎﻗ</nobr>",
+          "desc": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[Prey] ﺎﻬﻳﺪﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻊﻣ ﻙﺎﺒﺘﺷﻻﺍ ﺽﻮﺧ ﺎﻬﻨﻜﻤ\nﺢﺮﺘﺗ ﻻﻭ ؛ﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ ﻐﺑ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ ﻞﺒﻗ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻢﻛﺍﺮﺗ ﻛ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﺍﺫﺇ .ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [BattleSense]\n...ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﻬﺘﺳﺍ\nﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻢﻛﺍﺮﺘﻟﺍ ﻦﻣ +10 ... -\nﻢﻛﺍﺮﺘﻟﺍ ﻦﻣ 10 ﻜﻟ 1+ ﻡﻮﺠﻫ ﻥﺯﻭ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻚﻠﻬﺘﺴﻟﺍ\nﺓﻘﻟﺍ ،ﻢﻛﺍﺮﺘﻟﺍ ﻦﻣ 25 ... -\nﻉﻮﻤﺠﻣ) ﻦﻣ 4 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ\nﻰﻠﻋ [Vibration]ﻭ [Combustion]\n(5 ﻰﺼﻗﺃ ﺤﺑ) (ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻩﺬﻫ ﺮﺿ ﺢﺮ ﻻﻭ ؛%80 ﺔﺒﺴﻨﺑ\nﺓﺸﻟﺍ ﻒﺼﻧ ﻖﺤﻠﺗﻭ ؛ﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ\n[Combustion] ﻦﻣ ﻛ ﻦﻣ ﻂﻘﻓ ﺩﺪﻌﻟﺍﻭ\nﻩﺬﻫ ﺎﻤﻬﻘﺤﻠ ﻦﻳﺬﻠﻟﺍ [Vibration]ﻭ\nﻊﻓﺮ ﻢﻟ ﺎﻣ) ﺓﺭﺎﻬﻤﻟﺍ\n(ﻯﺮﺧﺃ ﺕﺍﺮﻴﺛﺄﺘﺑ\nﺓﺪﺣﺍﻭ ﺓﻣ) [FullReload] [EndSkill]\n(ﺭﻭﺩ ﻛ ﻲﻓ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﺘﻣﺍ ﺍﺫﺇ -\n،[BulletPropellantSpecial]\nﻚﻟﺫ ﻦﻣ ﺪﺑ [ReloadKeepAmmo]ـﻓ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻬﺘﻨﻳ [EndSkill]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<nobr>[BulletPropellant] ﻛ ﻚﻠﻬﺘﺳﺍ</nobr>"
+                },
+                {
+                  "desc": "ﻖﻟ [OnSucceedAttack]\n[Combustion] ﺩﺪﻋﻭ [Combustion]\n[Vibration] ﺩﺪﻋﻭ [Vibration]ﻭ\nﻚﻠﻬﺘﺴﻟﺍ [BulletPropellant] ﺭﺍﺪﻘﻤﺑ"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻰﻟﺇ [Switch_Vibration] ﻝﺣ\n[VibrationIgnition]"
+                },
+                {
+                  "desc": "ﻞﻌﻔﺗ [UnBrokenCoinOnSucceedAttack]\nﺛ ؛ﺕﺍﻣ 3 [VibrationExplosion]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﺺﻘﻨﻳ\n3 ﺭﺍﺪﻘﻤﺑ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺭﻮﻤﻨﻟﺍ ﻞﺗﺎﻘﻟ ﻦﺘﻟﺍ ﻝﺎﺼﻨﻟﺍ ﻞﺑﺍﻭ\n[超絕猛虎殺擊亂斬] ﻱﺭﺎﻀﻟﺍ",
+          "desc": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[Prey] ﺎﻬﻳﺪﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻊﻣ ﻙﺎﺒﺘﺷﻻﺍ ﺽﻮﺧ ﺎﻬﻨﻜﻤ\nﺢﺮﺘﺗ ﻻﻭ ؛ﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ ﻐﺑ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ ﻞﺒﻗ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻢﻛﺍﺮﺗ ﻛ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﺍﺫﺇ .ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [BattleSense]\n...ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﻬﺘﺳﺍ\nﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻢﻛﺍﺮﺘﻟﺍ ﻦﻣ +10 ... -\nﻢﻛﺍﺮﺘﻟﺍ ﻦﻣ 10 ﻜﻟ 1+ ﻡﻮﺠﻫ ﻥﺯﻭ\n(4 ﻰﺼﻗﺃ ﺤﺑ) ﻚﻠﻬﺘﺴﻟﺍ\nﺓﻘﻟﺍ ،ﻢﻛﺍﺮﺘﻟﺍ ﻦﻣ 25 ... -\nﻉﻮﻤﺠﻣ) ﻦﻣ 4 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ\nﻰﻠﻋ [Vibration]ﻭ [Combustion]\n(6 ﻰﺼﻗﺃ ﺤﺑ) (ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻢﻛﺍﺮﺘﻟﺍ ﻦﻣ 50 ... -\n%50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻩﺬﻫ ﺮﺿ ﺢﺮ ﻻﻭ ؛%80 ﺔﺒﺴﻨﺑ\nﺓﺸﻟﺍ ﻒﺼﻧ ﻖﺤﻠﺗﻭ ؛ﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ\n[Combustion] ﻦﻣ ﻛ ﻦﻣ ﻂﻘﻓ ﺩﺪﻌﻟﺍﻭ\nﻩﺬﻫ ﺎﻤﻬﻘﺤﻠ ﻦﻳﺬﻠﻟﺍ [Vibration]ﻭ\nﻊﻓﺮ ﻢﻟ ﺎﻣ) ﺓﺭﺎﻬﻤﻟﺍ\n(ﻯﺮﺧﺃ ﺕﺍﺮﻴﺛﺄﺘﺑ\nﺓﺪﺣﺍﻭ ﺓﻣ) [FullReload] [EndSkill]\n(ﺭﻭﺩ ﻛ ﻲﻓ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﺘﻣﺍ ﺍﺫﺇ -\n،[BulletPropellantSpecial]\nﻚﻟﺫ ﻦﻣ ﺪﺑ [ReloadKeepAmmo]ـﻓ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻬﺘﻨﻳ [EndSkill]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<nobr>[BulletPropellant] ﻦﻣ 1 ﻖﻔﻧﺃ</nobr>"
+                },
+                {
+                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<nobr>[BulletPropellant] ﻦﻣ 1 ﻖﻔﻧﺃ</nobr>"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 6+ ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<nobr>[BulletPropellant] ﻦﻣ 1 ﻖﻔﻧﺃ</nobr>"
+                },
+                {
+                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<nobr>[BulletPropellant] ﻦﻣ 1 ﻖﻔﻧﺃ</nobr>"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 6+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<nobr>[BulletPropellant] ﻦﻣ 1 ﻖﻔﻧﺃ</nobr>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻰﻟﺇ [Switch_Vibration] ﻝﺣ\n[VibrationIgnition]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<nobr>[BulletPropellant] ﻦﻣ 1 ﻖﻔﻧﺃ</nobr>"
+                },
+                {
+                  "desc": "ﻞﻌﻔﺗ [UnBrokenCoinOnSucceedAttack]\nﺛ ؛ﺕﺍﻣ 5 [VibrationExplosion]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﺺﻘﻨﻳ\n5 ﺭﺍﺪﻘﻤﺑ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124108,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻱﻮﺘﻧﺎﻴﺗ ﻢﺠﻧ ﻞﺼﻧ ﻢﻴﻘﻠﺗ ﺓﺩﺎﻋﺇ</nobr>",
+          "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺪﻌﺘﺳﺍ [WhenUse]\n5 ﺪﻌﺘﺳﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ 0 ﻦﻣ ﻞﻗﺃ ﺪﻨﻋ -\nﻞﻘﻌﻟﺍ ﻦﻣ ﺔﻓﺎﺿﺇ\n[DuelCounter]\nﻦﻣ 1 ﺮﺴﺧﺍ [DefeatDuel]\n[BulletPropellant]\nﺓﺪﺣﺍﻭ ﺓﻣ) [FullReload] [EndSkill]\n(ﺭﻭﺩ ﻛ ﻲﻓ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﺘﻣﺍ ﺍﺫﺇ -\nﺬﻨﻓ ،[BulletPropellantSpecial]\nﺓﻣ) ﻚﻟﺫ ﻦﻣ ﺪﺑ [ReloadKeepAmmo]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>.ﻯﻮﻠﺣ ﻲﻨﻄﻋﺃ</nobr>",
+          "desc": "ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[GiveMeCandy]\nﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [GiveMeCandy]\n(5 ﻰﺼﻗﺃ\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WinDuelAttack]\nﻲﻓ ﻑﺪﻬﻟﺍ ﺢﺮﺘﻳ ،[GiveMeCandy]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                },
+                {
+                  "desc": "ﺭﺍﺪﻘﻤﺑ ﺲﻤﻐﻨﻣ ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\n.ﻑﺪﻬﻟﺍ ﻰﻠﻋ [GiveMeCandy]"
+                },
+                {
+                  "desc": "[GiveMeCandy] ﻝﺃ [EndSkill]\nﻪﻌﻣ ﺖﻜﺒﺘﺷﺍ ﻱﺬﻟﺍ ﻑﺪﻬﻟﺍ ﻦﻣ ﻞﻣﺎﻜﻟﺎﺑ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>.ﻯﻮﻠﺣ ﻻ</nobr>",
+          "desc": "ﺩﺪﻋ)+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n([GiveMeCandy] ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [WhenUse]\nﺎﻬﻳﺪﻟ ﺔﻮ ﻜﻟ %10+ ﺔﺒﺴﻨﺑ\n(%50 ﻰﺼﻗﺃ ﺤﺑ) [GiveMeCandy]\nﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [GiveMeCandy]\n(5 ﻰﺼﻗﺃ ﺤﺑ)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "...ﻢﻜﻠﻛ",
+          "desc": "ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [GiveMeCandy]\n(5 ﻰﺼﻗﺃ\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻡﻭﺮﺑ-ﻡﻭﺮﺑ",
+          "desc": "[CantDuel]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [WhenUse]\nﺎﻬﻳﺪﻟ ﺔﻮ ﻜﻟ %20+ ﺔﺒﺴﻨﺑ\n(%100 ﻰﺼﻗﺃ ﺤﺑ) [GiveMeCandy]",
+          "coindescs": [
+            {
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>.ﺎﻣ .ﻞﻛﺄﻧ</nobr>",
+          "desc": "[GiveMeCandy] ﻦﻣ 1 ﻖﻃ [WhenUse]\nﻭﺃ ﻑﺪﻬﺘﺴﺗ) ﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻳﺪﻋ ﻰﻠﻋ\nﻢﻬﻳﺪﻟ ﺲﻴﻟ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ\n([GiveMeCandy]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>.ﺔﺒﺿﺎﻏ ﻲﻣﻮﻛ ...</nobr>",
+          "desc": "ﺩﺪﻋ)+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n([GiveMeCandy] ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [WhenUse]\nﺎﻬﻳﺪﻟ ﺔﻮ ﻜﻟ %10+ ﺔﺒﺴﻨﺑ\n(%50 ﻰﺼﻗﺃ ﺤﺑ) [GiveMeCandy]\nﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ ﺩﺪﻋ ﻱﻭﺎﺴﺗ\n(5 ﻰﺼﻗﺃ ﺤﺑ) [GiveMeCandy]\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124307,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>.ﻲﻣﻮﻛ ﺖﺑﺮﺿ</nobr>",
+          "desc": "[DuelCounter]\n2 ﻰﻠﻋ ﺀﺍﺰﺟﻷﺍ ﻊﻴﻤﺟ ﻞﺼﺤﺗ [WhenUse]\nﻲﻓ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n2 ﻰﻠﻋ ﺀﺍﺰﺟﻷﺍ ﻊﻴﻤﺟ ﻞﺼﺤﺗ [WhenUse]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻉﺭﺎﺴﺘﻟﺍ ﻦﻣ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻢﻜﻟ",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻓﺎﺿﻹﺍ ﻲﻘﺤﺴﻟﺍ ﺭﺮﻀﻟﺍ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻓﺎﺿﻹﺍ ﻲﻘﺤﺴﻟﺍ ﺭﺮﻀﻟﺍ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻞﻠﺸﻟﺍ ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﻞﻛﺭ",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\nﻲﻓﺎﺿﻹﺍ ﻲﻘﺤﺴﻟﺍ ﺭﺮﻀﻟﺍ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\nﻲﻓﺎﺿﻹﺍ ﻲﻘﺤﺴﻟﺍ ﺭﺮﻀﻟﺍ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻞﻠﺸﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻉﺎﺼﻟﺍ ﺭ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "5 ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﻚﻔﻠﺧ ﻦﻣ ﺱﺮﺘﺣﺍ</nobr>",
+          "desc": "ﺓﻗ ،0 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﻞﻘﻋ ﻥﺎﻛ ﺍﺫﺇ\n3+ ﺔﻠﻤﻟﺍ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 10 ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻬﻟ ﻞﻘﻌﻟﺍ"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻓ ﻡﻮﺠﻬﻟﺍ ﺓﻗ ﺽﺎﻔﺨﻧﺍ ﻦﻣ 2ﻭ ﺪﻴﻴﻘﺘﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "20 ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺍﻭﺪﺸﺘﺣﺍ",
+          "desc": "ﺀﺎﻔﻠﻟﺍ ﻦﻣ 2 ﺪﺘﺳﺍ [StartBattle]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124206,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺕﺍﺭﺎﺒﺘﺧﺍ ﻰﻔﻛ</nobr>",
+          "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [HitDamageUp]\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻝﺤﺘﺗ ،[MiddleFingerBook] ﻦﻣ +3\nﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻲﻓ ﺕﻼﻤﻟﺍ ﻊﻴﻤﺟ\n[SuperCoin]\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻰﻠﻋ ﻞﺼﺣﺍ ،[MiddleFingerBook] ﻦﻣ +5\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 1+\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124207,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺩﻮﻋﻮﻤﻟﺍ ﺏﺍﺬﻌﻟﺍ</nobr>",
+          "desc": "ﻢﻛﺍﺮﺗ ﻰﻠﻋﺃ ﻢﻬﻳﺪﻟ ﻦﻣ ﻭﺃ ﻑﺪﻬﺘﺴﺗ\n[MiddleFingerBook] ﻦﻣ\nﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻊﻴﻤﺟ ﻝﺤﺘﺗ ،[MiddleFingerBook]\nﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻲﻓ ﺕﻼﻤﻟﺍ\n[SuperCoin]\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ [Vulnerable]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ [Vulnerable]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﻱﻭﺎﺴﻳ ﻖﺤﺴﻟﺍ ﻉﻮﻧ ﻦﻣ ﺎﻓﺎﺿﺇ\n(3 × ﻑﺪﻬﻟﺍ ﻰﻠﻋ [MiddleFingerBook])"
+                },
+                {
+                  "desc": "ﻛ ﻝﺃ [OnSucceedAttack]\nﻑﺪﻬﻟﺍ ﻦﻋ [MiddleFingerBook]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124208,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺎﻌﻟ ﻰﻔﻛ</nobr>",
+          "desc": "ﻊﻴﻤﺟ ﻞﻘﻋ ﻦﻣ 10 ﺪﻌﺘﺳﺍ [StartBattle]\nﺀﺎﻔﻠﻟﺍ\nﻲﻓ ﺀﺎﻔﻠ ﻙﺎﻨﻫ ﻥﺎﻛ ﺍﺫﺇ [EndBattle]\nﺪﻨﻋ ﺮﻋﻟﺍ ﻦﻣ ﻢﻫﺬﻧﺄﻓ ،ﺮﻋ ﺔﻟﺎﺣ\nﺪﺃﻭ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n0 ﻰﻟﺇ ﻢﻬﻠﻘﻋ\nﻦﻣ 1 ﻖﻃ [EndBattle]\n،ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [HitResultUp]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻢﻬﻴﻓ ﻦﻤﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124209,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!!!ﺔﻠﻣﺎﺷﻭ ﺔﻠﻣﺎﻛ ﺩﺎﺑﺇ</nobr>",
+          "desc": "ﻐﺑ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ\nﻦﻣ +5 ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\nﺓﻘﻟﺍ ،[MiddleFingerBook]\n5+ ﺔﺋﺎﻬﻨﻟﺍ\nﺎﺋﺎﻬﻧ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\n[MiddleFingerBook] ﻝﺃ [EndSkill]\nﺖﺒﻴﺻ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻦﻣ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﻱﻭﺎﺴﻳ ﻖﺤﺴﻟﺍ ﻉﻮﻧ ﻦﻣ ﺎﻓﺎﺿﺇ\nﻰﻠﻋ [MiddleFingerBook])\n(10 × ﻑﺪﻬﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

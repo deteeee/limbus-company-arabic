@@ -1,0 +1,172 @@
+{
+  "dataList": [
+    {
+      "id": "mirrordungeonui_level_up",
+      "content": "<nobr>ﺎﻫﺍﻮﺘﺴﻣ ﻊﻓﺭ ﺩﺍﺮﻤﻟﺍ ﺔﻮﻟﺍ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeonui_ask_level_up",
+      "content": "<nobr>؟ﺓﺭﺎﺘﺨﻟﺍ ﺔﻮﻟﺍ ﺰﻳﺰﻌﺗ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "mirrordungeonui_warning_stop_dungeon",
+      "content": "ﺐﺴﺤﺑ ﺕﺂﻓﺎﻜﻟﺎﺑ ﺩﻮﻌﺘﺴﻓ ،ﻑﺎﺸﻜﺘﺳﻻﺍ ﺖﻴﻬﻧﺃ ﺍﺫﺇ ※\n.ﺎﻬﺘﻠﻤﻛﺃ ﻲﺘﻟﺍ ﻖﺑﺍﻮﻄﻟﺍ"
+    },
+    {
+      "id": "mirrordungeonui_current_reward",
+      "content": "<nobr>ﺔﻟﺎﺤﻟﺍ ﺕﺂﻓﺎﻜﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeonui_acquire_new_character",
+      "content": "<nobr>ﺔﻮ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "mirrordungeonui_level_up_complete",
+      "content": "<nobr>ﺔﻮﻟﺍ ﺔﻴﻗﺮﺗ ﺖﺗ</nobr>"
+    },
+    {
+      "id": "mirrordungeonui_continue",
+      "content": "<nobr>؟ﻑﺎﺸﻜﺘﺳﻻﺍ ﺔﻠﺻﺍﻮ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "mirrordungeonui_select_character",
+      "content": "<nobr>ﺎﻧﺬﻣ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeonui_able_to_equip",
+      "content": "<nobr>ﺰﻴﻬﺠﺘﻠﻟ ﻞﺑﺎﻗ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_success_to_levelup",
+      "content": "<nobr>!ﺔﻮﻟﺍ ﺔﻳﻮﻘﺗ ﺖﺗ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_additional_exp",
+      "content": "<nobr>ﺔﻣﻮﻴﻟﺍ ﺓﺮﻛﺬﺘﻟﺍ ﺓﺮﺒﺧ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_already_in_member",
+      "content": "<nobr>ﻖﻳﺮﻔﻟﺍ ﻲﻓ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_select_start_character",
+      "content": "<nobr>ﺓﺁﺮﻤﻟﺍ ﻢﻟﺎﻋ ﻝﻮﺧﺩ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_acquire_ego_gift_popup",
+      "content": "<nobr>!E.G.O ﺔﺪﻫ ﻰﻠﻋ ﺖﻠﺼﺣ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_additional_exp_weekly",
+      "content": "<nobr>ﺔﻋﻮﺒﺳﻷﺍ ﺓﺮﻛﺬﺘﻟﺍ ﺓﺮﺒﺧ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_daily_free",
+      "content": "<nobr>ﻲﻣﻮﻳ ﻲﻧﺎﻣ ﻝﻮﺧﺩ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_entrance_quit_former_simulation",
+      "content": "؟ﺔﻳﺭﺎﺠﻟﺍ ﺓﺎﻛﺎﺤﻟﺍ ﺀﺎﻬﻧﺇ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "mirrordungeon_progress_rate_simulation",
+      "content": "<nobr>{0} ﺓﺎﻛﺎﺤ ﻡﻘﺗ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_resume_simulation",
+      "content": "<nobr>ﺓﺎﻛﺎﺤﻟﺍ ﻑﺎﻨﺌﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_stop_simulation",
+      "content": "<nobr>ﺓﺎﻛﺎﺤﻟﺍ ﻑﺎﻘﻳﺇ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_simulation_info_1",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﺇ ﺔﻔﻠﻜﺗ ﻼﺑ ◆</nobr>"
+    },
+    {
+      "id": "mirrordungeon_simulation_info_2",
+      "content": "<nobr>ﺕﺂﻓﺎﻜ ﻼﺑ ◆</nobr>"
+    },
+    {
+      "id": "mirrordungeon_progress",
+      "content": "ﻑﺎﻨﺌﺘﺳﺍ"
+    },
+    {
+      "id": "mirrordungeon_stop",
+      "content": "<nobr>ﻑﺎﺸﻜﺘﺳﻻﺍ ﻑﺎﻘﻳﺇ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_dungeon_name_simulation",
+      "content": "<nobr>{0} ﺓﺎﻛﺎﺤ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_warning_not_equip_ego",
+      "content": ".E.G.O ﻱﺃ ﺰﺠ ﻢﻟ\n؟ﺔﻌﺑﺎﺘﻟﺍ ﻦﻣ ﺪﺄﺘ ﺖﻧﺃ ﻞﻫ"
+    },
+    {
+      "id": "mirrordungeon_acquire_rewards",
+      "content": "<nobr>ﺕﺂﻓﺎﻜﻟﺍ ﻡﻼﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_ask_select_character_level_up",
+      "content": "<nobr>ﺔﻣﺪﺨﺘﺴﻟﺍ ﺕﺍﺰﻳﺰﻌﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_simulation_info_no_use_module",
+      "content": "<nobr>ﻦﻴﻟﺎﻔﻴﻜﻧﺇ ﺕﺍﺪﺣﻭ ﺔﻔﻠﻜﺗ ﻼﺑ ◆</nobr>"
+    },
+    {
+      "id": "mirrordungeon_after_levelup",
+      "content": "<nobr>{0}# ﻯﻮﺘﺴﻟﺍ ﻊﻓﺭ</nobr>"
+    },
+    {
+      "id": "mirrordunge_ego_gift_history_button_label",
+      "content": "<nobr>E.G.O ﺎﻳﺍﺪﻫ ﺔﻋﻮﺳﻮﻣ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_weekly_reset_description",
+      "content": ".ﻲﻋﻮﺒﺳﻷﺍ ﻞﺠﺴﻟﺍ ﻂﺒﺿ ﺓﺩﺎﻋﺇ ﺖﺗ\n.ﺓﺬﻓﺎﻨﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍ ﺎﺟ"
+    },
+    {
+      "id": "mirrordungeon_simulation_on",
+      "content": "<nobr>! …ﺓﺎﻛﺎﺤﻟﺍ ﺎﺟ !</nobr>"
+    },
+    {
+      "id": "mirrordungeon_participated",
+      "content": "ﻙﺭﺎﺸﻣ"
+    },
+    {
+      "id": "select_ego_gift",
+      "content": "<nobr>E.G.O ﺔﺪﻫ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "explore_dungeon_finished",
+      "content": "<nobr>ﻑﺎﺸﻜﺘﺳﻻﺍ ﻞﻤﺘﻛﺍ</nobr>"
+    },
+    {
+      "id": "participated_personality",
+      "content": "ﺕﺎﻮﻟﺍ"
+    },
+    {
+      "id": "dungeon_final_area",
+      "content": "<nobr>ﻪﺘﻐﺑ ﺎﻣ ﺮﺧﺁ</nobr>"
+    },
+    {
+      "id": "total_progress_rate",
+      "content": "<nobr>ﻡﻘﺘﻟﺍ ﻲﻟﺎﻤﺟﺇ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_weekly_reset",
+      "content": ".ﺔﻘﺑﺎﺴﻟﺍ ﺔﺴﻠﺠﻟﺍ ﺔﻴﺣﻼﺻ ﺖﻬﺘﻧﺍ\n.ﻚﺗﺂﻓﺎﻜ ﻡﻼﺘﺳﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "mirror_dungeon_error_desc",
+      "content": ".ﻡﺩﺎﺨﻟﺍ ﻲﻓ ﺄﻄﺧ ﺐﺒﺴﺑ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺕﺪﻘ"
+    },
+    {
+      "id": "mirrordunge_achievement_history_button_label",
+      "content": "<nobr>ﺕﺍﺯﺎﺠﻧﻹﺍ / ﺓﺁﺮﻤﻟﺍ ﻁﺎﻘﺳﺇ</nobr>"
+    }
+  ]
+}

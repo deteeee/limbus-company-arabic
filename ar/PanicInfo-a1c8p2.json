@@ -1,0 +1,58 @@
+{
+  "dataList": [
+    {
+      "id": 1043,
+      "panicName": "<nobr>ﻝﺯﻷﺍ ﺓﺮﺠﺷ ﺓﺮﻔﻃ</nobr>",
+      "lowMoraleDescription": "ﻦﻣ 1ﻭ [AttackDmgUp] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﻣ 1ﻭ [Vulnerable]\n[BurstVulnerable]",
+      "panicDescription": "ﻦﻣ 2ﻭ [AttackDmgUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﻣ 2ﻭ [Vulnerable]\n[BurstVulnerable]"
+    },
+    {
+      "id": 1044,
+      "panicName": "<nobr>ﺸﻟﺍ ﺐﻠﻗ</nobr>",
+      "lowMoraleDescription": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﺿ 2+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n[OminousTalisman] ﻚﻠﻤﺗ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Vulnerable] ﻦﻣ 1ﻭ [AttackDmgUp]",
+      "panicDescription": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﺿ 3+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n[OminousTalisman] ﻚﻠﻤﺗ\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Vulnerable] ﻦﻣ 2ﻭ [AttackDmgUp]"
+    },
+    {
+      "id": 1045,
+      "panicName": "<nobr>ﺮﺋﺎﺠﻟﺍ ﺸﻟﺍ ﺐﻠﻗ</nobr>",
+      "lowMoraleDescription": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﺿ 2+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n[OminousTalisman] ﻚﻠﻤﺗ\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Vulnerable] ﻦﻣ 1ﻭ [AttackDmgUp]",
+      "panicDescription": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﺿ 3+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n[OminousTalisman] ﻚﻠﻤﺗ\nﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Vulnerable] ﻦﻣ 2ﻭ [AttackDmgUp]"
+    },
+    {
+      "id": 1047,
+      "panicName": "<nobr>ﻮﻴﺸﺗ ﺎﻴﺟ</nobr>",
+      "lowMoraleDescription": "%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻮﻟ ﻎﻧﻮﻫ ﺍﺪﻋ ﻑﺍﺪﻫﻷﺎﺑ",
+      "panicDescription": "%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻮﻟ ﻎﻧﻮﻫ ﺍﺪﻋ ﻑﺍﺪﻫﻷﺎﺑ"
+    },
+    {
+      "id": 1042,
+      "panicName": "<nobr>ﻦﺤﺸﻟﺍ ﺓﺭﺍﺩ ﻲﻓ ﺲﻛﺎﻌ ﺎﻴﺗ</nobr>",
+      "lowMoraleDescription": "ﻚﻠﻤﺗ ﻑﺍﺪﻫﺃ ﻊﻣ ﻙﺎﺒﺘﺷﻻﺍ ﺪﻨﻋ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ ،[Burst]\nﻥﺎﺗﻣ) [Vulnerable] ﻦﻣ 1ﻭ [Charge]\n(ﺭﻭﺩ ﻛ ﻲﻓ",
+      "panicDescription": "ﻚﻠﻤﺗ ﻑﺍﺪﻫﺃ ﻊﻣ ﻙﺎﺒﺘﺷﻻﺍ ﺪﻨﻋ\nﺩﺪﻋ ﻦﻣ 5+ ﻰﻠﻋ ﻞﺼﺣﺍ ،[Burst]\nﻦﻣ 2ﻭ [AttackDmgUp] ﻦﻣ 1ﻭ [Charge]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﻥﺎﺗﻣ) [Vulnerable]"
+    },
+    {
+      "id": 9995,
+      "panicName": "<nobr>ﺱﺎﻔﻧﻷﺍ ﻁﺎﻘﺘﻟﺍ</nobr>",
+      "lowMoraleDescription": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺓﺷ ﻦﻣ 2 ﺮﺴﺧﺍﻭ [DefenseUp]\n[Breath]",
+      "panicDescription": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺓﺷ ﻦﻣ 5 ﺮﺴﺧﺍﻭ [DefenseUp]\n[Breath]"
+    },
+    {
+      "id": 1055,
+      "panicName": "<nobr>ﻦﻳﺣ ﺕﺍﺫ ﺸﻳﺭ</nobr>",
+      "lowMoraleDescription": "ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺪﻨﻋ .ﺔﺼﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ ﺰﻳﺰﻌﺗ ﻦﻣ 1ﻭ\n1ﻭ ﻕﻤﺘﻟﺍ ﻦﻣ 1 ﻖﻟ ،ﺔﺑﺎﺻﻹﺍ\nﻒﻳﺰﻨﻟﺍ ﻦﻣ",
+      "panicDescription": "ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺪﻨﻋ .ﺔﺼﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ ﺰﻳﺰﻌﺗ ﻦﻣ 2ﻭ\n1ﻭ ﻕﻤﺘﻟﺍ ﻦﻣ 1 ﻖﻟ ،ﺔﺑﺎﺻﻹﺍ\nﻒﻳﺰﻨﻟﺍ ﻦﻣ"
+    },
+    {
+      "id": 1056,
+      "panicName": "ﺏﺮﻛ",
+      "lowMoraleDescription": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﺿ 2+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n[OminousTalisman] ﻚﻠﻤﺗ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Vulnerable] ﻦﻣ 1ﻭ [AttackDmgUp]",
+      "panicDescription": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﺿ 3+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n[OminousTalisman] ﻚﻠﻤﺗ\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Vulnerable] ﻦﻣ 2ﻭ [AttackDmgUp]"
+    },
+    {
+      "id": 1058,
+      "panicName": "<nobr>ﻡﻮﺠﻬﻟﺍ ﺮﻣﺃ</nobr>",
+      "lowMoraleDescription": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n1 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍﻭ [Vulnerable]\n[AttackDmgUp] ﻦﻣ",
+      "panicDescription": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n2 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍﻭ [Vulnerable]\n[AttackDmgUp] ﻦﻣ"
+    }
+  ]
+}

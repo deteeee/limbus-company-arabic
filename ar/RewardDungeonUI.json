@@ -1,0 +1,100 @@
+{
+  "dataList": [
+    {
+      "id": "enter_exp_dungeon",
+      "content": "<nobr>(ﺓﺮﺒﺨﻟﺍ) ﺀﻮﻀﻟﺍ ﺝﺍﺮﺨﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "enter_mirror_dungeon",
+      "content": "<nobr>ﺓﺁﺮﻤﻟﺍ ﺕﺎﻧﺍﺰﻧﺯ</nobr>"
+    },
+    {
+      "id": "enter_thread_dungeon",
+      "content": "<nobr>(ﻁﻮﻴﺨﻟﺍ) ﺀﻮﻀﻟﺍ ﺝﺍﺮﺨﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "enter_count",
+      "content": "<nobr>ﻝﻮﺧﺪﻟﺍ ﺕﺍﻣ</nobr>"
+    },
+    {
+      "id": "remain_time",
+      "content": "<nobr>ﻲﺒﺘﻟﺍ ﺖﻗﻮﻟﺍ</nobr>"
+    },
+    {
+      "id": "open_at_day_of_the_week",
+      "content": "<nobr>{0} ﺢﺘﻔ</nobr>"
+    },
+    {
+      "id": "recommended_level",
+      "content": "ﺔﺑﻮﻌﺼﻟﺍ"
+    },
+    {
+      "id": "equal_or_more",
+      "content": "<nobr>ﻰﻠﻋﺃ ﻭﺃ</nobr>"
+    },
+    {
+      "id": "valid_attack_type",
+      "content": "<nobr>ﺓﺪﻴﻔﻟﺍ ﻉﺍﻮﻧﻷﺍ</nobr>"
+    },
+    {
+      "id": "exp_dungeon_index",
+      "content": "<nobr>{0}# (ﺓﺮﺒﺨﻟﺍ) ﺀﻮﻀﻟﺍ ﺝﺍﺮﺨﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "Monday",
+      "content": "ﻦﻴﻨﺛﻻﺍ"
+    },
+    {
+      "id": "Tuesday",
+      "content": "ﺀﺎﺛﻼﺜﻟﺍ"
+    },
+    {
+      "id": "Wednesday",
+      "content": "ﺀﺎﻌﺑﺭﻷﺍ"
+    },
+    {
+      "id": "Thursday",
+      "content": "ﺲﻴﻤﺨﻟﺍ"
+    },
+    {
+      "id": "Friday",
+      "content": "ﺔﻌﻤﺠﻟﺍ"
+    },
+    {
+      "id": "Saturday",
+      "content": "ﺖﺒﺴﻟﺍ"
+    },
+    {
+      "id": "Sunday",
+      "content": "ﺪﺣﻷﺍ"
+    },
+    {
+      "id": "select_level",
+      "content": "<nobr>ﻯﻮﺘﺴﻟﺍ ﺭﺎﻴﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "require_clear_story_stage",
+      "content": "<nobr>{1}-{0} ﺔﺴﻴﺋﺮﻟﺍ ﺔﻘﻟﺍ ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "daily_bonus_count",
+      "content": "<nobr>ﺔﻣﻮﻴﻟﺍ ﺕﺂﻓﺎﻜﻟﺍ</nobr>"
+    },
+    {
+      "id": "reward_dungeon_exp",
+      "content": "ﺓﺮﺒﺨﻟﺍ"
+    },
+    {
+      "id": "reward_dungeon_thread",
+      "content": "ﻂﻴﺨﻟﺍ"
+    },
+    {
+      "id": "reward_dungeon_mining",
+      "content": "<nobr>ﺀﻮﻀﻟﺍ ﺝﺍﺮﺨﺘﺳﺍ</nobr>"
+    },
+    {
+      "id": "thread_dungeon_stage_name_with_attribute",
+      "content": "<nobr>({0}) (ﻁﻮﻴﺨﻟﺍ) ﺀﻮﻀﻟﺍ ﺝﺍﺮﺨﺘﺳﺍ</nobr>"
+    }
+  ]
+}

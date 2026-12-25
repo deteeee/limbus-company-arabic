@@ -1,0 +1,1186 @@
+{
+  "dataList": [
+    {
+      "id": 9015801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻖﺤﺳ</nobr>",
+          "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺮﻴﺛﺄﺗ ﻥﺎﻛ ﺍﺫﺇﻭ ،[HardenedBlood]\n،[Burst] ﻖﻠ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺔﻠﻤ\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ\nﺎﻳﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9015802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻑﺪﻫ ﻼﺑ ﺐﻀﻏ</nobr>",
+          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]\n+3 ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺮﻴﺛﺄﺗ ﻥﺎﻛ ﺍﺫﺇﻭ ،[HardenedBlood] ﻦﻣ\n،[Burst] ﻖﻠ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺔﻠﻤ\nﺎﻳﺃ [Laceration] ﻦﻣ 2 ﻖﻟ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،[Laceration] ﻑﺪﻬﻟﺍ\n[HardenedBlood]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9015803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺤﻣﺎﺟ ﺔﺑﺮﺿ</nobr>",
+          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Vulnerable]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺍﺮﺿ ﻖﻟ ،[Laceration] ﻦﻣ +10\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9015804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺔﻳﺎﻤﺣ",
+          "desc": "ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،[Laceration]\n[HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9015901,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻖﺤﺳ</nobr>",
+          "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺮﻴﺛﺄﺗ ﻥﺎﻛ ﺍﺫﺇﻭ ،[HardenedBlood]\n،[Burst] ﻖﻠ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺔﻠﻤ\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ\nﺎﻳﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9015902,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻑﺪﻫ ﻼﺑ ﺐﻀﻏ</nobr>",
+          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]\n+3 ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻜﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺮﻴﺛﺄﺗ ﻥﺎﻛ ﺍﺫﺇﻭ ،[HardenedBlood] ﻦﻣ\n،[Burst] ﻖﻠ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺔﻠﻤ\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ\nﺎﻳﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،[Laceration] ﻑﺪﻬﻟﺍ\n[HardenedBlood]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9015903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺤﻣﺎﺟ ﺔﺑﺮﺿ</nobr>",
+          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Vulnerable]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺍﺮﺿ ﻖﻟ ،[Laceration] ﻦﻣ +10\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9015904,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺔﻳﺎﻤﺣ",
+          "desc": "ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،[Laceration]\n[HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9016901,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺪﻠ</nobr>",
+          "desc": "ﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\nﺩﺪﻋ ﻦﻣ 1+ﻭ [Laceration]\n[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[BloodyHand] ﻦﻣ 1ﻭ [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9016902,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻁﻮﺳ</nobr>",
+          "desc": "ﻦﻣ +8 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،[Laceration]\n%20+ ﺔﺒﺴﻨﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،[Laceration] ﻦﻣ +6\n[HardenedBlood]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 20 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[BloodyHand] ﻦﻣ 2ﻭ [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9016903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺔﺑﺮﺿ</nobr>",
+          "desc": "ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Laceration]\n[Laceration] ﻕﺎﺤﻟﺇ ﺪﻨﻋ [WhenUse]\n[Burst] ﺎﻳﺃ ﻖﻟ ،ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ\nﻰﻠﻋ [HardenedBlood] ﻱﻭﺎﺴﻳ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻛ ﻚﻠﻬﺘﺳﺍ [EndSkill]\n[BloodyHand]ﻭ [HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Laceration]) ﻱﻭﺎﺴﺗ ﺔﺒﺴﻧ\n(%20 ﻰﺼﻗﺃ ﺤﺑ) %(ﻑﺪﻬﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9016904,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺎﻀ ﻡﻮﺠﻫ</nobr>",
+          "desc": "ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017001,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺪﻠ</nobr>",
+          "desc": "ﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\nﺩﺪﻋ ﻦﻣ 1+ﻭ [Laceration]\n[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[BloodyHand] ﻦﻣ 1ﻭ [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017002,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻁﻮﺳ</nobr>",
+          "desc": "ﻦﻣ +4 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،[Laceration]\n%10+ ﺔﺒﺴﻨﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،[Laceration] ﻦﻣ +6\n[HardenedBlood]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 20 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[BloodyHand] ﻦﻣ 2ﻭ [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017003,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺔﺑﺮﺿ</nobr>",
+          "desc": "ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Laceration]\n[Laceration] ﻕﺎﺤﻟﺇ ﺪﻨﻋ [WhenUse]\n[Burst] ﺎﻳﺃ ﻖﻟ ،ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ\nﻰﻠﻋ [HardenedBlood] ﻱﻭﺎﺴﻳ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻛ ﻚﻠﻬﺘﺳﺍ [EndSkill]\n[BloodyHand]ﻭ [HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Laceration]) ﻱﻭﺎﺴﺗ ﺔﺒﺴﻧ\n(%20 ﻰﺼﻗﺃ ﺤﺑ) %(ﻑﺪﻬﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017004,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺎﻀ ﻡﻮﺠﻫ</nobr>",
+          "desc": "ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>.ﻥﺎﻴﺒﺘﺳﻻﺍ ﻦﻋ ﺔﺑﺎﺟﻹﺍ ﻰﺟﺮﻳ</nobr>",
+          "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 1+ﻭ [Laceration]\n[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﻲﻨﻌﻃﺎﻘﺗ ﻻ !ﻻ</nobr>",
+          "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 1+ﻭ [Laceration]\n[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،[Laceration] ﻦﻣ +5\n[BloodyHand]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺖﻫﺎﺑ ﺒﺻ</nobr>",
+          "desc": "ﻦﻣ 50 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍﻭ ؛[BloodDinner]\nﻦﻣ 10 ﻜﻟ [BloodyHand]\nﺔﻜﻠﻬﺘﺴﻟﺍ [BloodDinner]\nﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻦﻤﺘﺗ ﻢﻟ ﺍﺫﺇ [EndSkill]\nﻩﺬﻬﺑ [BloodDinner] ﻙﻼﻬﺘﺳﺍ ﻦﻣ\nﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺓﺭﺎﻬﻤﻟﺍ\n.[BloodyHand] ﻦﻣ 1ﻭ [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻲﻬﺘﻨﻳ ﻻ ﺮﻴﻔﻜﺗ</nobr>",
+          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]\nﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [HardenedBlood]\nﻦﻣ 2 ﺮﺴﺧﺍ [DefeatDuel]\n[BloodyHand]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻛ ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻦﻣ 3+ ﻕﺎﺤﻟﻹ [BloodyHand]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻛ ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [HardenedBlood]\nﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ [BloodDinner] ﺓﺩﺎﻳﺰﻟ\n،(3 × ﺔﻜﻠﻬﺘﺴﻟﺍ [HardenedBlood]\n[Laceration] ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍﻭ"
+                },
+                {
+                  "desc": "ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Laceration]) ﻱﻭﺎﺴﺗ ﺔﺒﺴﻧ\n(%30 ﻰﺼﻗﺃ ﺤﺑ) %(ﻑﺪﻬﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺎﻀ ﻡﻮﺠﻫ</nobr>",
+          "desc": "ﻦﻣ +1 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[BloodyHand]\nﻦﻣ +3 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>.ﻥﺎﻴﺒﺘﺳﻻﺍ ﻦﻋ ﺔﺑﺎﺟﻹﺍ ﻰﺟﺮﻳ</nobr>",
+          "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 1+ﻭ [Laceration]\n[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﻲﻨﻌﻃﺎﻘﺗ ﻻ !ﻻ</nobr>",
+          "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 1+ﻭ [Laceration]\n[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،[Laceration] ﻦﻣ +5\n[BloodyHand]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺖﻫﺎﺑ ﺒﺻ</nobr>",
+          "desc": "ﻦﻣ 50 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍﻭ ؛[BloodDinner]\nﻦﻣ 10 ﻜﻟ [BloodyHand]\nﺔﻜﻠﻬﺘﺴﻟﺍ [BloodDinner]\nﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻦﻤﺘﺗ ﻢﻟ ﺍﺫﺇ [EndSkill]\nﻩﺬﻬﺑ [BloodDinner] ﻙﻼﻬﺘﺳﺍ ﻦﻣ\nﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺓﺭﺎﻬﻤﻟﺍ\n.[BloodyHand] ﻦﻣ 1ﻭ [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻲﻬﺘﻨﻳ ﻻ ﺮﻴﻔﻜﺗ</nobr>",
+          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]\nﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [HardenedBlood]\nﻦﻣ 2 ﺮﺴﺧﺍ [DefeatDuel]\n[BloodyHand]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻛ ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻦﻣ 3+ ﻕﺎﺤﻟﻹ [BloodyHand]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻛ ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [HardenedBlood]\nﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ [BloodDinner] ﺓﺩﺎﻳﺰﻟ\n،(3 × ﺔﻜﻠﻬﺘﺴﻟﺍ [HardenedBlood]\n[Laceration] ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍﻭ"
+                },
+                {
+                  "desc": "ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Laceration]) ﻱﻭﺎﺴﺗ ﺔﺒﺴﻧ\n(%30 ﻰﺼﻗﺃ ﺤﺑ) %(ﻑﺪﻬﻟﺍ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺎﻀ ﻡﻮﺠﻫ</nobr>",
+          "desc": "ﻦﻣ +1 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[BloodyHand]\nﻦﻣ +3 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻂﺑﺎﻬﻟﺍ ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻊﻄﻗ</nobr>",
+          "desc": "ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[FestivalFever]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺖﺤﻧ</nobr>",
+          "desc": "5 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [FestivalFever] ﻦﻣ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﻦﻣ 6 ﻜﻟ ﻭﺃ\n(2 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 15 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺓﻣ ﺍﻮﻓ ﺎﻬﻠﻓﻭ ،[Laceration]\n[Laceration] ﺩﺪﻋ ﻞﻗ ﺛ ،ﺓﺪﺣﺍﻭ\n1 ﺭﺍﺪﻘﻤﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،[Laceration] ﻦﻣ +6\n[HardenedBlood]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[BloomingThorns]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺓﻗ ﻁﺎﺴﺒﻧﺍ</nobr>",
+          "desc": "ﻦﻣ 15 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n،ﻦﻴﺗﻣ ﺍﻮﻓ ﺎﻬﻠﻓﻭ ،[Laceration]\n2 ﺭﺍﺪﻘﻤﺑ [Laceration] ﺩﺪﻋ ﻞﻗ ﺛ\nﻛ ﻚﻠﻬﺘﺳﺍ [EndBattle]\n[FestivalFever]ﻭ [HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﻱﻭﺎﺴﻳ ﺭﺍﺪﻘﻤﺑ [Burst]ﻭ [Laceration]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [HardenedBlood]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\n× [FestivalFever]) ﻱﻭﺎﺴﺗ ﺔﺒﺴﻧ\n(%20 ﻰﺼﻗﺃ ﺤﺑ) %(2.5"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[FestivalFever]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺔﻏﻭﺍﺮ",
+          "desc": "ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[FestivalFever]\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[FestivalFever]\nﻦﻣ 2 ﺮﺴﺧﺍ [OnDefeatEvade]\n[FestivalFever]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻁﻮﺳ</nobr>",
+          "desc": "ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[FestivalFever]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺢﻣﺎﺠﻟﺍ ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺀﻮﺘﻧ</nobr>",
+          "desc": "5 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [FestivalFever] ﻦﻣ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﻦﻣ 6 ﻜﻟ ﻭﺃ\n(2 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 15 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺓﻣ ﺍﻮﻓ ﺎﻬﻠﻓﻭ ،[Laceration]\n[Laceration] ﺩﺪﻋ ﻞﻗ ﺛ ،ﺓﺪﺣﺍﻭ\n1 ﺭﺍﺪﻘﻤﺑ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،[Laceration] ﻦﻣ +6\n[HardenedBlood]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[BloomingThorns]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺓﻗ ﻁﺎﺴﺒﻧﺍ</nobr>",
+          "desc": "ﻦﻣ 15 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n،ﻦﻴﺗﻣ ﺍﻮﻓ ﺎﻬﻠﻓﻭ ،[Laceration]\n2 ﺭﺍﺪﻘﻤﺑ [Laceration] ﺩﺪﻋ ﻞﻗ ﺛ\nﻛ ﻚﻠﻬﺘﺳﺍ [EndBattle]\n[FestivalFever]ﻭ [HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﻱﻭﺎﺴﻳ ﺭﺍﺪﻘﻤﺑ [Burst]ﻭ [Laceration]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [HardenedBlood]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\n× [FestivalFever]) ﻱﻭﺎﺴﺗ ﺔﺒﺴﻧ\n(%20 ﻰﺼﻗﺃ ﺤﺑ) %(2.5"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[FestivalFever]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺔﻏﻭﺍﺮ",
+          "desc": "ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[FestivalFever]\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[FestivalFever]\nﻦﻣ 2 ﺮﺴﺧﺍ [OnDefeatEvade]\n[FestivalFever]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﺐﺋﺎﺠﻌﻟﺍ ﻥﺎﺟﺮﻬﻣ ﻲﻓ ﻢﻜﺑ ﻫﺃ</nobr>",
+          "desc": "ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n2+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[FestivalFever]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017502,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﺞﻴﻬﺒﻟﺍ ﺐﻛﻮﻤﻟﺍ ﻰﻟﺇ ﺍﻮﻀﻧﺍ</nobr>",
+          "desc": "5 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [FestivalFever] ﻦﻣ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﻦﻣ 6 ﻜﻟ ﻭﺃ\n(3 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 20 ﻦﻣ ﻞﻗﺃ ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻦﻣ 20 ﻰﻠﻋ ﻞﺼﺣﺍ ،[BloodDinner]\nﺓﻣ ﺍﻮﻓ ﺎﻬﻠﻓﻭ [Laceration]\n[Laceration] ﺩﺪﻋ ﻞﻗ ﺛ ،ﺓﺪﺣﺍﻭ\n1 ﺭﺍﺪﻘﻤﺑ\nﻦﻣ 20 ﻚﻠﻬﺘﺳﺍ [EndSkill]\n[BloodDinner]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 6 ﻜﻟ [HardenedBlood]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(2 ﻰﺼﻗﺃ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [WinDuelAttack]\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Laceration]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 3~2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[BloomingThorns]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017503,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﺡﺮﻔﻟﺍ ﺕﺎﻣﺎﺴﺘﺑﺍ ﺍﻭﺮﺯﺃ</nobr>",
+          "desc": "ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[FestivalFever]\nﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuelAttack]\n[FestivalFever]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017504,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "،ﺔﺪﺑﻷﺍ ﺓﺩﺎﻌﺴﻟﺍ ﺔﻜﻠﻤﻣ\n!ﺪﻧﻻﺎﺸﻧﺎﻣﻻ",
+          "desc": "ﻦﻣ 40 ﻦﻣ ﻞﻗﺃ ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻦﻣ 20 ﻰﻠﻋ ﻞﺼﺣﺍ ،[BloodDinner]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n،ﻦﻴﺗﻣ ﺍﻮﻓ ﺎﻬﻠﻓﻭ ،[Laceration]\n2 ﺭﺍﺪﻘﻤﺑ [Laceration] ﺩﺪﻋ ﻞﻗ ﺛ\nﻦﻣ 40 ﻚﻠﻬﺘﺳﺍ [EndSkill]\n[BloodDinner]\nﻛ ﻚﻠﻬﺘﺳﺍ [EndBattle]\n[FestivalFever]ﻭ [HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﻱﻭﺎﺴﻳ ﺭﺍﺪﻘﻤﺑ [Burst]ﻭ [Laceration]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [HardenedBlood]"
+                },
+                {
+                  "desc": "ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\n%(4 × [FestivalFever]) ﻱﻭﺎﺴﺗ ﺔﺒﺴﻧ\n(%40 ﻰﺼﻗﺃ ﺤﺑ)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[BloomingThorns]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017505,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺔﻏﻭﺍﺮ",
+          "desc": "ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n2+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[FestivalFever]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[FestivalFever]\nﻦﻣ 3 ﺮﺴﺧﺍ [OnDefeatEvade]\n[FestivalFever]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﺐﺋﺎﺠﻌﻟﺍ ﻥﺎﺟﺮﻬﻣ ﻲﻓ ﻢﻜﺑ ﻫﺃ</nobr>",
+          "desc": "ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n2+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[FestivalFever]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Laceration]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﺺﻗﺮﻧﻭ ،ﺎﻴﻤﺟ ﺎﻨﺗﺍﻮﻄ ﺪﻮﻨﻟ</nobr>",
+          "desc": "5 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [FestivalFever] ﻦﻣ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﻦﻣ 6 ﻜﻟ ﻭﺃ\n(3 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 20 ﻦﻣ ﻞﻗﺃ ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻦﻣ 20 ﻰﻠﻋ ﻞﺼﺣﺍ ،[BloodDinner]\nﺓﻣ ﺍﻮﻓ ﺎﻬﻠﻓﻭ [Laceration]\n[Laceration] ﺩﺪﻋ ﻞﻗ ﺛ ،ﺓﺪﺣﺍﻭ\n1 ﺭﺍﺪﻘﻤﺑ\nﻦﻣ 20 ﻚﻠﻬﺘﺳﺍ [EndSkill]\n[BloodDinner]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 6 ﻜﻟ [HardenedBlood]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(2 ﻰﺼﻗﺃ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 4 ﻖﻟ [WinDuelAttack]\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Laceration]\n[Laceration]"
+                },
+                {
+                  "desc": "ﻦﻣ 3~2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[BloomingThorns]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017603,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!ﺀﺎﻨﻐﻟﺍ ﻲﻓ ﺍﻮﺠﻣﺪﻧﺍ</nobr>",
+          "desc": "ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[FestivalFever]\nﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Laceration]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                }
+              ]
+            },
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [WinDuelAttack]\n[FestivalFever]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "،ﺔﺪﺑﻷﺍ ﺓﺩﺎﻌﺴﻟﺍ ﺔﻜﻠﻤﻣ\n!ﺪﻧﻻﺎﺸﻧﺎﻣﻻ",
+          "desc": "ﻦﻣ 40 ﻦﻣ ﻞﻗﺃ ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻦﻣ 20 ﻰﻠﻋ ﻞﺼﺣﺍ ،[BloodDinner]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Laceration]\n،ﻦﻴﺗﻣ ﺍﻮﻓ ﺎﻬﻠﻓﻭ ،[Laceration]\n2 ﺭﺍﺪﻘﻤﺑ [Laceration] ﺩﺪﻋ ﻞﻗ ﺛ\nﻦﻣ 40 ﻚﻠﻬﺘﺳﺍ [EndSkill]\n[BloodDinner]\nﻛ ﻚﻠﻬﺘﺳﺍ [EndBattle]\n[FestivalFever]ﻭ [HardenedBlood]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﻱﻭﺎﺴﻳ ﺭﺍﺪﻘﻤﺑ [Burst]ﻭ [Laceration]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [HardenedBlood]"
+                },
+                {
+                  "desc": "ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\n%(4 × [FestivalFever]) ﻱﻭﺎﺴﺗ ﺔﺒﺴﻧ\n(%40 ﻰﺼﻗﺃ ﺤﺑ)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[BloomingThorns]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9017605,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺔﻏﻭﺍﺮ",
+          "desc": "ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n2+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[FestivalFever]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[FestivalFever]\nﻦﻣ 3 ﺮﺴﺧﺍ [OnDefeatEvade]\n[FestivalFever]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "dataList": [
+    {
+      "id": "servererror_content",
+      "content": ".ﻡﺩﺎﺨﻟﺍ ﻲﻓ ﺄﻄﺧ ﺙﺪﺣ\n.ﻞﻴﻠﻗ ﺪﻌﺑ ﺔﻟﻭﺎﺤﻟﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "serverstate_blocking_endpoint",
+      "content": "<nobr>.ﺎﻟﺎﺣ ﺔﻧﺎﻴﺼﻟﺍ ﺪﻴﻗ ﺓﺰﻴﻤﻟﺍ ﻩﺬﻫ</nobr>"
+    },
+    {
+      "id": "networkingerror_content",
+      "content": ".ﺓﻘﺘﺴ ﺮﻴﻏ ﺔﻜﺒﺸﻟﺍ\n.ﺖﻧﺮﺘﻧﻹﺎﺑ ﻚﻟﺎﺼﺍ ﻦﻣ ﻖﺤﺘﻟﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "serverstate_temporary_check",
+      "content": "<nobr>.ﺎﻟﺎﺣ ﺔﺘﺆ ﺔﻧﺎﻴﺻ ﻲﻓ ﻡﺩﺎﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "serverstate_regularcheck",
+      "content": "<nobr>.ﺎﻟﺎﺣ ﺔﻳﺭﻭﺩ ﺔﻧﺎﻴﺻ ﻲﻓ ﻡﺩﺎﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "serverstate_openpreparation",
+      "content": "!ﺕﺍﺮﻴﻀﺤﺘﻟﺍ ﻰﻠﻋ ﺎﺭﺎﺟ ﻞﻤﻌﻟﺍ ﻝﺍﺰﻳ ﻻ"
+    },
+    {
+      "id": "serverstate_verify_invaliduser",
+      "content": "<nobr>.ﻪﻗﻼﻏﺇ ﺗ ﻭﺃ ﺩﻮﺟﻮﻣ ﺮﻴﻏ ﺏﺎﺴﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "serverstate_verify_ban",
+      "content": "<nobr>.ﺐﻌﻠﻟﺍ ﻦﻣ ﻉﻮﻨﻤﻣ ﺏﺎﺴﺤﻟﺍ ﺍﺬﻫ</nobr>"
+    },
+    {
+      "id": "serverstate_verify_invalidauth",
+      "content": ".ﺄﻄﺧ ﺙﺪﺣ\n.ﺍﺠ ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺗ ﻰﺟﺮ"
+    },
+    {
+      "id": "serverstate_verify_invalidclientversion",
+      "content": ".ﺙﺤﻣ ﺮﻴﻏ ﺔﺒﻌﻟﺍ ﺭﺍﺪﺻﺇ\n.ﺭﺍﺪﺻﺇ ﺙﺪﺣﺃ ﻰﻟﺇ ﺚﻳﺪﺤﺘﻟﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "serverstate_verify_invaliduuid",
+      "content": ".ﺎﺒﺴ ﺐﻠﻄﻟﺍ ﺍﺬﻫ ﺔﺠﻟﺎﻌ ﺖﺗ\n.ﺔﻨﻣﺍﺰﻤﻠﻟ ﺔﺒﻌﻟﺍ ﻞﻴﻐﺸﺗ ﺓﺩﺎﻋﺇ ﻰﺟﺮ"
+    },
+    {
+      "id": "serverstate_error_thirdparty_api",
+      "content": "ﺔﻟﻭﺎﺤﻟﺍ ﻰﺟﺮ .ﻲﺟﺭﺎﺧ ﻡﺩﺎﺨﺑ ﻝﺎﺼﻻﺍ ﻲﻓ ﺄﻄﺧ\n.ﺎﺣﻻ"
+    },
+    {
+      "id": "servererror_invalid_purchasing_package",
+      "content": "<nobr>.ﺀﺍﺮﺸﻟﺍ ﺔﻠﻤﻋ ﺖﻠﺸﻓ</nobr>"
+    },
+    {
+      "id": "servererror_remain_restore_purchasing",
+      "content": ".ﺬﻴﻔﻨﺘﻟﺍ ﺪﻴﻗ ﺀﺍﺮﺷ ﺔﻠﻤﻋ ﻙﺎﻨﻫ ﻝﺍﺰﺗ ﻻ\nﺛ [ﺕﺎﻳﺮﺘﺸﻤﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ] ﺭﺯ ﻡﺍﺪﺨﺘﺳﺍ ﻰﺟﺮ\n.ﺍﺠ ﺔﻟﻭﺎﺤﻟﺍ"
+    },
+    {
+      "id": "servererror_invalid_battle_version",
+      "content": ".ﺪﻳﺪﺟ ﺚﻳﺪﺤﺗ ﺮﻓﻮﺘﻳ\n.ﺍﺠ ﺔﻟﻭﺎﺤﻟﺍﻭ ﺓﺪﻳﺪﺠﻟﺍ ﺩﺭﺍﻮﻤﻟﺍ ﻞﻳﺰﻨﺗ ﻰﺟﺮ"
+    },
+    {
+      "id": "servererror_steam_auth_error",
+      "content": ".Steam ﺮﺒﻋ ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺗ ﻞﺸﻓ\nSteam ﻰﻟﺇ ﻚﻟﻮﺧﺩ ﻞﻴﺠﺴﺗ ﺔﻟﺎﺣ ﻦﻣ ﻖﺤﺘﻟﺍ ﻰﺟﺮ\n.ﺎﺣﻻ ﺔﻟﻭﺎﺤﻟﺍﻭ"
+    },
+    {
+      "id": "servererror_invalid_date",
+      "content": ".ﻖﺑﺎﻄﺘﻣ ﺮﻴﻏ ﺯﺎﻬﺠﻟﺍ ﺖﻗﻭ\nﺖﻴﻗﻮﺗ ﻊﻣ ﻙﺯﺎﻬﺟ ﺔﻋﺎﺳ ﺔﻨﻣﺍﺰﻣ ﻦﻣ ﺪﺄﺘﻟﺍ ﻰﺟﺮ\n.ﺍﺠ ﺔﻟﻭﺎﺤﻟﺍ ﺛ ﺖﻧﺮﺘﻧﻹﺍ"
+    },
+    {
+      "id": "servererror_lack_of_stamina",
+      "content": ".ﻪﻜﻠﻤﺗ ﻱﺬﻟﺍ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﺔﻨﻣﺍﺰﻣ ﺖﻠﺸﻓ\nﻲﻓ ﺎﺋﺎﻘﻠﺗ ﺖﻗﻮﻟﺍ ﻂﺒﺿ ﻦﻣ ﻖﺤﺘﻟﺍ ﻰﺟﺮ\n.ﻙﺯﺎﻬﺟ ﺕﺍﺩﺍﺪﻋﺇ"
+    },
+    {
+      "id": "servererror_egogift_not_exist",
+      "content": ".ﺎﻬﻜﻠﻤﺗ ﻲﺘﻟﺍ E.G.O ﺎﻳﺍﺪﻫ ﺔﻤﺋﺎﻗ ﺔﻨﻣﺍﺰﻣ ﺖﻠﺸﻓ\n.ﺔﻬﻤﻟﺍ ﻝﺎﻤﻛﺇ ﺭﻌﺗ"
+    },
+    {
+      "id": "servererror_already_entered_stage",
+      "content": ".ﻞﻌﻔﻟﺎﺑ ﺔﻳﺭﺎﺟ ﺔﻠﺣﺮﻣ ﻙﺎﻨﻫ\n.ﻚﻣﻘﺗ ﺔﻨﻣﺍﺰﻤﻟ ﺍﺠ ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺗ ﻰﺟﺮ"
+    }
+  ]
+}

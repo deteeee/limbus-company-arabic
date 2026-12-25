@@ -1,0 +1,524 @@
+{
+  "dataList": [
+    {
+      "id": "mirror_dungeon_detect_theme_pack_button",
+      "content": "<nobr>ﺔﻣﺰ ﻦﻋ ﺚﺤﺒﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_detect_theme_pack_list_popup_title_format",
+      "content": "<nobr>{0} ﻖﺑﺎﻄﻠﻟ ﺕﺎﻤﺴﻟﺍ ﻡﺰﺣ ﻦﻋ ﺚﺤﺑﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_detect_theme_pack_comfirm_modal_desc_format",
+      "content": ".'{1}' ﺔﻣﺰﺑ '{0}' ﺔﻣﺰ ﻝﺪﺒﺘﺴﺳ"
+    },
+    {
+      "id": "combineUI_enableStarlight",
+      "content": "<nobr>ﺕﺎﻨﻣﻷﺍ ﻊﻨ</nobr>"
+    },
+    {
+      "id": "combineUI_enableStarlight_confirm_desc",
+      "content": "ﻦﻴﺴﺤﺘﻟ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻦﻣ 5 ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺞﻣﺪﻟﺍ ﺔﺻﺮ"
+    },
+    {
+      "id": "side_title_not_enough_starlight",
+      "content": "<nobr>.ﺎﻛ ﺮﻴﻏ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</nobr>"
+    },
+    {
+      "id": "side_title_not_use_starlight",
+      "content": "<nobr>.ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻕﺎﻔﻧﺇ ﻦﻜﻤ ﻻ</nobr>"
+    },
+    {
+      "id": "side_desc_is_fixed_combine_egogift",
+      "content": ".E.G.O ﺔﺪﻬﻟ ﺔﻧﻮﻤﻀﻣ ﺞﻣﺩ ﺔﻔﺻﻭ ﻩﺬﻫ"
+    },
+    {
+      "id": "mirror_dungeon_detect_theme_pack_side_popup_already_in_pool",
+      "content": "<nobr>.ﺎﺒﺴ ﺔﺣﺎﺘ ﻩﺬﻫ ﺔﻤﺴﻟﺍ ﺔﻣﺰ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_detect_theme_pack_side_popup_locked_by_unlockcode_1",
+      "content": ".ﻭﺃ ﻩﺬﻫ ﺔﻤﺴﻟﺍ ﺔﻣﺰ ﺢﺘﻓ ﻁﻭﺮﺷ ﺀﺎﻔﻴﺘﺳﺍ ﺐﺠﻳ"
+    },
+    {
+      "id": "mirror_dungeon_detect_theme_pack_side_popup_locked_by_unlockcode_2_format",
+      "content": "ﻁﺮﺷ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ ﺔﺣﺎﺘ ﻩﺬﻫ ﺔﻤﺴﻟﺍ ﺔﻣﺰ ﺢﺒﺼﺘﺳ\n.{0} ﻞﺼﻔﻟﺍ ﻝﺎﻤﻛﺇ :ﺢﺘﻔﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_detect_theme_pack_side_popup_passed_pack",
+      "content": "ﺔﻘﺑﺎﺴﻟﺍ ﻖﺑﺍﻮﻄﻟﺍ ﻲﻓ ﻩﺬﻫ ﺔﻤﺴﻟﺍ ﺔﻣﺰ ﺕﺮﻴﺘﺧﺍ\n.ﻞﻌﻔﻟﺎﺑ"
+    },
+    {
+      "id": "mirror_dungeon_detect_theme_pack_not_enough_point",
+      "content": ".ﺕﺎﻤﺴﻟﺍ ﻡﺰﺣ ﺪﺻﺮﻟ ﺎﻛ ﺮﻴﻏ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ"
+    },
+    {
+      "id": "mirrordungeon_theme_hard_blocked_6",
+      "content": "<nobr>.ﺢﺘﻔﻠﻟ 7 ﺪﻴﺸﻨﻟﺍ ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_theme_difficulty_button_no_hard_data",
+      "content": ".ﻖﺣﻻ ﺚﻳﺪﺤﺗ ﻲﻓ ﺔﻴﻟﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﻑﺎﻀﺳ"
+    },
+    {
+      "id": "on_click_mirrordungeon_theme_list_hard_button",
+      "content": "<nobr>ﻖﺣﻻ ﺚﻳﺪﺤﺗ ﻲﻓ ﻑﺎﻀﺳ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_unavailable_purchase",
+      "content": "<nobr>.ﺎﻛ ﺮﻴﻏ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_unavailable_purchase_modal_title",
+      "content": "<nobr>ﺎﻛ ﺮﻴﻏ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_purchase_modal_left_cost",
+      "content": "<nobr>ﻲﺒﺘﻟﺍ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</nobr>"
+    },
+    {
+      "id": "mirror_start_buff_purchase_modal_desc_md6_toggle_on",
+      "content": "ﺒﺘﻣ ﻡﻮﺠﻧ ﺀﻮﺿ ﻱﺃ ﻝﺤ\n.ﺔﻔﻠﻜﺗ ﻰﻟﺇ ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ ﺀﺍﺮﺷ ﺪﻌﺑ\n\n\"ﻙﻮﻠﻤﻤﻟﺍ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ\" ﻝﺤ ﻦﻟ ※\n.ﺔﻔﻠﻜﺗ ﻰﻟﺇ"
+    },
+    {
+      "id": "mirror_start_buff_purchase_modal_desc_md6_toggle_off",
+      "content": "ﻖﻨ ﺮﻴﻏ ﻡﻮﺠﻧ ﺀﻮﺿ ﻱﺃ ﻑﺎﻀﺳ\n.ﺔﻧﺍﺰﻧﺰﻟﺍ ﻝﺎﻤﻛﺇ ﺕﺂﻓﺎﻜ ﻰﻟﺇ"
+    },
+    {
+      "id": "mirror_theme_list_pack_tag_not_selectable",
+      "content": "<nobr>ﺭﺎﻴﺘﺧﻼﻟ ﻞﺑﺎﻗ ﺮﻴﻏ</nobr>"
+    },
+    {
+      "id": "mirror_theme_list_pack_tag_required_extra_point",
+      "content": "<nobr>ﺔﻓﺎﺿﺇ ﺔﻨﺤﺷ</nobr>"
+    },
+    {
+      "id": "side_desc_is_already_success_percent",
+      "content": ".%100 ﺞﻣﺪﻟﺍ ﻊﻗﻮﺗ ﺯﻭﺎﺠﺘﻳ ﻥﺃ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "side_desc_is_all_collect_egogift",
+      "content": "<nobr>.ﺔﺋﺍﻮﺸﻋ ﺔﺣﺎﺘﻔﻣ ﺔﻤﻠﻛ ﺔﺻﺮ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_infinity_open_condition_no_have_infinity_data",
+      "content": "<nobr>ﺀﺎﺸﻧﻹﺍ ﺪﻴﻗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_progress_text_6",
+      "content": "<nobr>{0}ﻁ - ﺩﻮﻠﻟﺍ ﺓﺁﺮﻣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_available_starlight",
+      "content": "ﺡﺎﺘﻣ"
+    },
+    {
+      "id": "mirrordungeon_starlight_personality_button_label",
+      "content": "ﺔﻈﻔﺘﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ\nﻡﻮﺠﻨﻟﺍ ﺀﻮﻀﺑ"
+    },
+    {
+      "id": "mirrordungeon_starlight_personality_title",
+      "content": "ﺔﻈﻔﺘﺤﻤﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ\nﻡﻮﺠﻨﻟﺍ ﺀﻮﻀﺑ"
+    },
+    {
+      "id": "mirrordungeon_starlight_personality_desc",
+      "content": "ﺀﻮﺿ ﺕﺂﻓﺎﻜ ﻖﻨ ﻦﻟ ،ﻅﺎﻔﺘﺣﻻﺍ ﺓ ﻝﺍﻮﻃ\nﺔﻧﺍﺰﻧﺯ ﻲﻓ ﺔﻟﻮﺟ ﻝﺎﻤﻛﺇ ﺪﻨﻋ ﺕﺍﺪﺣﻮﻟﺍ ﻩﺬﻬﻟ ﻡﻮﺠﻨﻟﺍ\n.ﺓﺁﺮﻤﻟﺍ"
+    },
+    {
+      "id": "combine_egogift_not_allow",
+      "content": "<nobr>ﺭﺎﻴﺘﺧﻼﻟ ﻞﺑﺎﻗ ﺮﻴﻏ</nobr>"
+    },
+    {
+      "id": "number_of_cleared_hard_floors",
+      "content": "<nobr>ﺔﻠﻤﺘﻜﻟﺍ ﺔﺒﻌﺼﻟﺍ ﻡﺰﺤﻟﺍ ﻖﺑﺍﻮﻃ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_unlock_condition_lack_of_current_point",
+      "content": "<nobr>ﺎﻛ ﺮﻴﻏ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_unlock_condition_needs_held_buff_points",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻦﻣ +{0} ﺪﻨﻋ</nobr>"
+    },
+    {
+      "id": "mirror_cleared_floor_count_over_6",
+      "content": "ﺔﻠﻤﺘﻜﻟﺍ ﻱﺯﺍﻮﺘﻟﺍ ﺐﻛﺍﺮﺘﻟﺍ ﻖﺑﺍﻮﻃ"
+    },
+    {
+      "id": "mirror_cleared_railway_theme_pack_count",
+      "content": "<nobr>ﺔﻠﻤﺘﻜﻟﺍ ﺭﺎﺴﻜﻧﻻﺍ ﺔﺳ ﻡﺰﺣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_start_buff_Panel_title_md6",
+      "content": "<nobr>ﺪﻟﺎﺨﻟﺍ ﻢﺠﻨﻟﺍ ﺔﻤﻌﻧ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_start_buff_card_enhancement",
+      "content": "ﺰﻳﺰﻌﺗ"
+    },
+    {
+      "id": "mirror_user_starlight_buff",
+      "content": "<nobr>ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ</nobr>"
+    },
+    {
+      "id": "mirror_unobservable_egogift_reason",
+      "content": "<nobr>ﺪﺻﺮﻠﻟ ﻞﺑﺎﻗ ﺮﻴﻏ</nobr>"
+    },
+    {
+      "id": "mirror_unobservable_egogift_reason_is_owned",
+      "content": "ﻙﻮﻠﻤﻣ"
+    },
+    {
+      "id": "mirror_start_buff_purchase_modal_check_box",
+      "content": "<nobr>ﺔﻔﻠﻜﺗ ﻰﻟﺇ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻞﻳﻮﺤﺗ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_additional_reserved_starlight_from_startBuff",
+      "content": "ﺕﺂﻓﺎﻜ ﻰﻟﺇ ﻡﺪﺨﺘﺴﻟﺍ ﺮﻴﻏ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻒﻴﺿ\n.ﻝﺎﻤﻛﻹﺍ"
+    },
+    {
+      "id": "mirror_starlight_result_base_point",
+      "content": "ﻲﺿﺍﺮﺘﻓﺍ"
+    },
+    {
+      "id": "mirror_starlight_result_formation_bonus",
+      "content": "<nobr>ﺔﻠﻴﻜﺸﺘﻟﺍ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_battle_reward_card",
+      "content": "<nobr>ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺎﻗﺎﻄﺑ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_consumed_points_on_start",
+      "content": "<nobr>ﻖﻨﻟﺍ ﻲﺋﺍﺪﺘﺑﻻﺍ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_dungeon_play_point",
+      "content": "<nobr>ﻑﺎﺸﻜﺘﺳﻻﺍ ﺔﺠﻴﺘﻧ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_formation_bonus_multiplier",
+      "content": "<nobr>ﺔﻠﻴﻜﺸﺘﻟﺍ ﺓﺄﻓﺎﻜ ﻒﻋﺎﻀ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_consumed_during_dungeon_play",
+      "content": "<nobr>ﺔﻧﺍﺰﻧﺰﻟﺍ ﻲﻓ ﻖﻨﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_owned_before_enter_dungeon",
+      "content": "<nobr>ﺔﻧﺍﺰﻧﺰﻟﺍ ﻞﺒﻗ ﻲﻃﺎﻴﺘﺣﻻﺍ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_reward_point",
+      "content": "ﺓﺄﻓﺎﻜﻟﺍ"
+    },
+    {
+      "id": "mirror_starlight_result_total_owned_point_after_dungeon_play",
+      "content": "ﻲﻓﺎﺼﻟﺍ"
+    },
+    {
+      "id": "mirror_starlight_result_tooltip_button",
+      "content": "ﻞﻴﺻﺎﻔﺘﻟﺍ"
+    },
+    {
+      "id": "mirror_starlight_result_consumed_points_on_start_tooltip_title",
+      "content": "<nobr>ﻖﻨﻟﺍ ﻲﺋﺍﺪﺘﺑﻻﺍ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_consumed_points_on_start_tooltip_item_purchased",
+      "content": "<nobr>ﺓﺍﺮﺘﺸﻤﻟﺍ ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_consumed_points_on_start_tooltip_item_converted_to_cost",
+      "content": "<nobr>ﺔﻔﻠﻜﺗ ﻰﻟﺇ ﻝﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_dungeon_play_point_tooltip_title",
+      "content": "<nobr>ﻑﺎﺸﻜﺘﺳﻻﺍ ﺔﺠﻴﺘﻧ ﻞﻴﺻﺎﻔﺗ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_dungeon_play_point_tooltip_item_cleared_floor",
+      "content": "<nobr>ﺔﻠﻤﺘﻜﻟﺍ ﻖﺑﺍﻮﻄﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_dungeon_play_point_tooltip_item_hard_difficulty",
+      "content": "<nobr>ﺔﻴﻟﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_dungeon_play_point_tooltip_item_railway_theme_pack",
+      "content": "<nobr>ﺭﺎﺴﻜﻧﻻﺍ ﺔﺳ ﺔﻤﺳ ﺔﻣﺰ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_formation_bonus_multiplier_tooltip_title",
+      "content": "ﺔﻠﻴﻜﺸﺘﻠﻟ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﺓﺄﻓﺎﻜ ﻒﻋﺎﻀ"
+    },
+    {
+      "id": "mirror_starlight_result_formation_bonus_multiplier_tooltip_item_desc",
+      "content": "<nobr>.ﻞﻔﺳﻸﻟ ﺏﻘ ※</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_consumed_during_dungeon_play_tooltip_title",
+      "content": "<nobr>ﺔﻧﺍﺰﻧﺰﻟﺍ ﻲﻓ ﻖﻨﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_formation_bonus_multiplier_tooltip_item_detect_theme_pack",
+      "content": "<nobr>ﺕﺎﻤﺴﻟﺍ ﻡﺰﺣ ﺪﺻﺭ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_formation_bonus_multiplier_tooltip_item_combine_ego_gift",
+      "content": "<nobr>ﺕﺎﻨﻣﻷﺍ ﻊﻨ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_formation_total_consumed_point",
+      "content": "<nobr>ﻕﺎﻔﻧﻹﺍ ﻲﻟﺎﻤﺟﺇ</nobr>"
+    },
+    {
+      "id": "mirror_hard_recommended_level_popup_desctiption",
+      "content": "ﻦﻣ <color=#990000>ﻞﻗﺃ</color> ﺎﻟﺎﺣ ﻚﺘﻠﻴﻜﺸﺗ ﻲﻓ ﺕﺎﻮﻟﺍ ﻯﻮﺘﺴ ﻂﻮﺘ\n.ﻪﺑ ﻰﺻﻮﻤﻟﺍ ﻯﻮﺘﺴﻟﺍ\n؟ﻚﻟﺫ ﻢﻏﺭ ﺔﻌﺑﺎﺘﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "mirror_hard_recommended_level_popup_detail_desctiption",
+      "content": "{0} :ﻲﻟﺎﺤﻟﺍ ﻯﻮﺘﺴﻟﺍ ﻂﻮﺘ\n<color=#f8c200>{1} :ﻪﺑ ﻰﺻﻮﻤﻟﺍ ﻯﻮﺘﺴﻟﺍ</color>"
+    },
+    {
+      "id": "mirror_observation_ego_gift_select_list",
+      "content": "<nobr>ﺓﺭﺎﺘﺨﻟﺍ E.G.O ﺔﺪﻫ</nobr>"
+    },
+    {
+      "id": "mirror_observation_ego_gift_title",
+      "content": "<nobr>E.G.O ﺎﻳﺍﺪﻫ ﻦﻋ ﺚﺤﺒﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_observation_ego_gift_confirm",
+      "content": "ﺭﺎﻴﺘﺧﺍ"
+    },
+    {
+      "id": "mirror_observation_have_starlight",
+      "content": "ﻙﻮﻠﻤﻣ"
+    },
+    {
+      "id": "mirror_dungeon_ask_give_up_ego_gift_observation",
+      "content": "؟E.G.O ﺎﻳﺍﺪﻫ ﻦﻋ ﺚﺤﺒﻟﺍ ﻦﻋ ﻲﺨﺘﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "mirror_dungeon_ask_confirm_ego_gift_observation",
+      "content": "ﻦﻋ ﺚﺤﺒﻠﻟ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻦﻣ {0} ﻙﻼﻬﺘﺳﺍ ﺪﻳﺮ ﻞﻫ\n؟ﺎﻬﻴﻠﻋ ﻝﻮﺼﺤﻟﺍﻭ ﻩﺬﻫ E.G.O ﺎﻳﺍﺪﻫ"
+    },
+    {
+      "id": "mirror_dungeon_observation_filter_reset",
+      "content": "<nobr>ﻂﺒﻀﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "mirror_starlight_result_formation_bonus_multiplier_tooltip_item_detect_egogift",
+      "content": "<nobr>E.G.O ﺎﻳﺍﺪﻫ ﻦﻋ ﺚﺤﺒﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_observation_ego_gift_title_toggle",
+      "content": "ﺚﺤﺒﻟﺍ ﻞﻴﻌﻔﺗ\nﺎﻳﺍﺪﻬﻟﺍ ﻦﻋ"
+    },
+    {
+      "id": "mirror_observation_lack_starlight_title",
+      "content": "ﺚﺤﺒﻟﺍ ﻦﻜﻤ ﻻ\nﺎﻳﺍﺪﻬﻟﺍ ﻦﻋ"
+    },
+    {
+      "id": "mirror_observation_lack_starlight_desc",
+      "content": ".ﺚﺤﺒﻟﺍ ﺍﺬﻬﻟ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻦﻣ ﻲﻔﻜﻳ ﺎﻣ ﻚﻠﻤﺗ ﻻ"
+    },
+    {
+      "id": "mirror_dungeon_finished_panel_selected_startBuff",
+      "content": "<nobr>ﺓﺭﺎﺘﺨﻟﺍ ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_finished_panel_not_selected_startBuff",
+      "content": "<nobr>ﻡﻮﺠﻧ ﺔﻤﻌﻧ ﻱﺃ ﺮﺘﺨ ﻢﻟ</nobr>"
+    },
+    {
+      "id": "InfinityFloor_Extreme_CheckEnter_Modal_Title",
+      "content": "<nobr>ﻯﻮﺼ - ﻱﺯﺍﻮﺘﻟﺍ ﺐﻛﺍﺮﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "InfinityFloor_Extreme_CheckEnter_Modal_Desc",
+      "content": ".ﻰﺼﻗﻷﺍ ﻊﺿﻮﻟﺍ ﻝﻮﺧﺩ ﻚﻨﻜﻤ\n\nﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍﻭ ﻰﺼﻗﻷﺍ ﻊﺿﻮﻟﺍ ﻝﻮﺧﺩ ﺪﻳﺮ ﻞﻫ\n؟ﻲﻟﺎﺘﻟﺍ ﻖﺑﺎﻄﻟﺍ"
+    },
+    {
+      "id": "mirror_constrain_buff",
+      "content": "ﺪﺋﺍﺪﺸﻟﺍ"
+    },
+    {
+      "id": "mirror_constraint_button",
+      "content": "ﻱﺤﺘﻟﺍ"
+    },
+    {
+      "id": "mirror_select_constraint_title",
+      "content": "<nobr>ﺪﺋﺍﺪﺸﻟﺍ ﺪﻳﺪﺤﺗ</nobr>"
+    },
+    {
+      "id": "mirror_select_constraint_slot_achievement",
+      "content": "ﻞﻤﺘﻜ"
+    },
+    {
+      "id": "mirror_select_constraint_slot_unachieved",
+      "content": "<nobr>ﻞﻤﺘﻜ ﺮﻴﻏ</nobr>"
+    },
+    {
+      "id": "mirror_select_constraint_slot_reward_title",
+      "content": "<nobr>ﺪﺋﺍﺪﺸﻟﺍ ﺕﺂﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "mirror_hidden_stage_information_quit_button",
+      "content": "ﻲﺨﺗ"
+    },
+    {
+      "id": "mirror_hidden_stage_information_enter_button",
+      "content": "ﻝﻮﺧﺩ"
+    },
+    {
+      "id": "mirror_finished_panel_battle_pass_exp_label_name_format",
+      "content": "<nobr>{0} ﻢﺳﻮﻤﻠﻟ ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ</nobr>"
+    },
+    {
+      "id": "mirror_finished_panel_exp_reward_label",
+      "content": "ﺓﺄﻓﺎﻜﻟﺍ"
+    },
+    {
+      "id": "mirror_finished_panel_mirror_pass_exp_reward_label_name_format",
+      "content": "<nobr>ﺩﻮﻠﻟﺍ ﺓﺁﺮﻣ ﻁﺎﻘﺳﺇ</nobr>"
+    },
+    {
+      "id": "mirror_finished_panel_constraint_bonus_starlight",
+      "content": "<nobr>ﺪﺋﺍﺪﺸﻟﺍ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "mirror_finished_panel_constraint_bonus_starlight_tooltip_title",
+      "content": "<nobr>ﺪﺋﺍﺪﺸﻟﺍ ﺓﺄﻓﺎﻜ ﻒﻋﺎﻀ</nobr>"
+    },
+    {
+      "id": "mirror_finished_panel_constraint_bonus_starlight_tooltip_desc",
+      "content": "<nobr>ﺪﺋﺍﺪﺸﻟﺍ ﺔﺠﻴﺘﻧ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_reward_popup_exp_limit",
+      "content": "<nobr>ﻁﺎﻘﺳﻺﻟ ﻲﻋﻮﺒﺳﻷﺍ ﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_reward_popup_mirror_pass_exp",
+      "content": "<nobr>ﻁﺎﻘﺳﻹﺍ ﺔﺒﺴﻧ</nobr>"
+    },
+    {
+      "id": "mirror_finished_panel_mirror_pass_detail_default",
+      "content": "ﻲﺿﺍﺮﺘﻓﺍ"
+    },
+    {
+      "id": "mirror_finished_panel_mirror_pass_detail_infinite",
+      "content": "<nobr>ﻱﺯﺍﻮﺘﻟﺍ ﺐﻛﺍﺮﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_finished_panel_mirror_pass_detail_constraint_bonus",
+      "content": "<nobr>ﺪﺋﺍﺪﺸﻟﺍ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "mirror_finished_panel_mirror_pass_detail_weekly_limit",
+      "content": "<nobr>ﻲﻋﻮﺒﺳﻷﺍ ﺤﻟﺍ ﺖﻐﻠﺑ</nobr>"
+    },
+    {
+      "id": "mirror_finished_panel_mirror_pass_detail_total",
+      "content": "ﻉﻮﻤﺠﻤﻟﺍ"
+    },
+    {
+      "id": "mirror_finished_panel_mirror_pass_detail_weekly_limit_tag",
+      "content": "<nobr>ﻲﻋﻮﺒﺳﻷﺍ ﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_finished_panel_constraint_section_title",
+      "content": "<nobr>ﺓﺭﺎﺘﺨﻟﺍ ﺪﺋﺍﺪﺸﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_finished_panel_enemy_buff_section_title",
+      "content": "<nobr>ﺓﺭﺎﺘﺨﻟﺍ ﻦﺤﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_select_constraint_accumulated_score",
+      "content": "<nobr>ﺔﻴﻤﻛﺍﺮﺘﻟﺍ ﺪﺋﺍﺪﺸﻟﺍ ﺔﺠﻴﺘﻧ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_progress_popup_reward_preview_button",
+      "content": "ﻡﻘﺘﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_finished_panel_preview_version_confirm_button",
+      "content": "ﻕﻼﻏﺇ"
+    },
+    {
+      "id": "mirror_dungeon_finished_panel_preview_version_title",
+      "content": "<nobr>ﻑﺎﺸﻜﺘﺳﻻﺍ ﺪﻴﻗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_finished_panel_preview_version_last_sector_label",
+      "content": "<nobr>ﺔﻟﺎﺤﻟﺍ ﺔﻘﻄﻨﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_finished_panel_preview_version_progress_percent_label",
+      "content": "<nobr>ﻲﻟﺎﺤﻟﺍ ﻡﻘﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ask_after_defeat_return_title",
+      "content": "<nobr>ﺔﻠﺣﺮﻤﻟﺍ ﺭﺎﻴﺘﺧﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ask_after_defeat_return_desc",
+      "content": ".ﺔﻠﺣﺮﻤﻟﺍ ﺭﺎﻴﺘﺧﺍ ﺔﻤﺋﺎﻗ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ\nﻢﺴﻘﻟﺍ ﺍﺬﻫ ﻝﻮﺧﺩ ﻞﺒﻗ ﺮﺸﻨﻟﺍ ﺐﻴﺗﺮﺗ ﻞﻳﺪﻌﺗ ﻚﻨﻜﻤ\n.ﺍﺠ"
+    },
+    {
+      "id": "mirror_dungeon_ask_after_defeat_retry_title",
+      "content": "<nobr>ﺔﻠﺣﺮﻤﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ask_after_defeat_retry_desc",
+      "content": ".ﻰﻟﻭﻷﺍ ﺔﺟﻮﻤﻟﺍ ﻦﻣ ﺃﺪﺑﺍﻭ ﺔﻠﺣﺮﻤﻟﺍ ﺪﻋﺃ\n.ﺮﺸﻨﻟﺍ ﺐﻴﺗﺮﺗ ﺮﻐﺘﻳ ﻦﻟ"
+    },
+    {
+      "id": "mirror_dungeon_ask_after_defeat_accept_title",
+      "content": "ﺔﻠﺣﺮﻤﻟﺍ ﺭﺎﻴﺘﺧﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍﻭ ﺞﺋﺎﺘﻨﻟﺍ ﻝﻮﺒﻗ"
+    },
+    {
+      "id": "mirror_dungeon_ask_after_defeat_accept_desc",
+      "content": "،ﻦﻴﺒﻧﺬﻟﺍ ﺕﻮﻣ ﻞﺜﻣ ،ﺔﻟﺎﺤﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﺞﺋﺎﺘﻧ ﻞﺒﻗﺍ\n.ﺔﻠﺣﺮﻤﻟﺍ ﺭﺎﻴﺘﺧﺍ ﺔﻤﺋﺎﻗ ﻰﻟﺇ ﺪﻭ"
+    },
+    {
+      "id": "mirror_dungeon_ask_after_defeat_current_floor",
+      "content": "<nobr>ﻡﻘﺘﻟﺍ ﺪﻴﻗ ﻖﺑﺎﻄﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ask_after_defeat_desc",
+      "content": "<nobr>.ﻦﻴﻛﺭﺎﺸﻟﺍ ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ ﻞﺘ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ask_after_defeat_remain_unit_desc",
+      "content": "<nobr>:ﺔﻴﺒﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_hidden_stage_title",
+      "content": "ﻙﺍﺭﺩﻹﺍ ﻲﻓ ﺄﻄﺧ :ﺮﻳﺬﺤﺗ - ﺩﺎﻌﺑﻷﺍ ﺱﺎﻜﻌﻧﺍ ﺔﻘﻄﻨﻣ"
+    },
+    {
+      "id": "mirror_dungeon_hidden_stage_description",
+      "content": "ﻰﺣ ﺔﻠﺣﺮﻤﻟﺍ ﺓﺭﺩﺎﻐ ﻦﻣ ﻦﻤﺘﺗ ﻦﻟ ،ﻝﻮﺧﺪﻟﺍ ﺪﻌﺑ\n.ﺔﻟﺎﺘﻘﻟﺍ ﺎﻬﺘﻬﺟﺍﻮ ﻞﻤﻜ\n\n؟ﻚﻟﺫ ﻢﻏﺭ ﻝﻮﺧﺪﻟﺍ ﺪﻳﺮ ﻞﻫ\nﻰﻟﺇ ﺀﺎﻔﻠﻟﺍ ﺔﺻ ﺪﻴﻌﺳ ﺔﻠﺣﺮﻤﻟﺍ ﻩﺬﻫ ﻝﺎﻤﻛﺇ ※\n.ﻡﻭﺰﻬﻣ ﻒﻴﻠﺣ ﻱﺃ ﻲﻴﺤﻭ ﺎﻫﺎﺼﻗﺃ"
+    },
+    {
+      "id": "mirror_dungeon_revive_after_hidden_boss_alarm",
+      "content": "ﺀﺎﻴﺣﺇ ﺪﻴﻋﻭ ،ﻞﻣﺎﻜﻟﺎﺑ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻰﻓﺎﻌﺗ\nﻦﻴﻣﻭﺰﻬﻤﻟﺍ ﺀﺎﻔﻠﻟﺍ"
+    },
+    {
+      "id": "mirror_finished_panel_floor_format",
+      "content": "{0}ﻁ"
+    },
+    {
+      "id": "mirror_dungeon_auto_participate_order_adjustment_notice",
+      "content": ".ﺀﺎﻔﻠﻟﺍ ﺀﺎﻴﺣﺈﺑ ﺮﺸﻨﻟﺍ ﺐﻴﺗﺮﺗ ﺪﻴﻌﺳﺍ"
+    },
+    {
+      "id": "mirror_dungeon_option_participation_modification",
+      "content": "ﻲﻓ ﺮﺸﻨﻟﺍ ﺐﻴﺗﺮﺗ ﺓﺩﺎﻌﺘﺳﺍ\nﺎﺋﺎﻘﻠﺗ ﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ"
+    }
+  ]
+}

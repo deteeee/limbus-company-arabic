@@ -1,0 +1,160 @@
+{
+  "dataList": [
+    {
+      "id": 1001,
+      "panicName": "ﺮﻬﻘﻟﺍ",
+      "lowMoraleDescription": "<u><link=\"Agility\"><color=#f8c200>ﻉﺭﺎﺴﺘﻟﺍ</link></u></color><sprite name=\"Agility\"> ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<u><link=\"Vulnerable\"><color=#e30000>ﺔﺷﺎﺸﻬﻟﺍ</link></u></color><sprite name=\"Vulnerable\"> ﻦﻣ 2ﻭ",
+      "panicDescription": "<nobr>.ﺔﺼﻟﺍ ﻦﻣ 10 ﺮﺴﺧﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ</nobr>"
+    },
+    {
+      "id": 1002,
+      "panicName": "<nobr>ﺐﺿﺎﻐﻟﺍ ﺭﺎﺠﻔﻧﻻﺍ</nobr>",
+      "lowMoraleDescription": "<color=#f8c200><u><link=\"Enhancement\">ﺓﺩﺎﻳﺯ</link></u></color><sprite name=\"Enhancement\"> ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<u><link=\"Vulnerable\"><color=#e30000>ﺔﺷﺎﺸﻬﻟﺍ</link></u></color><sprite name=\"Vulnerable\"> ﻦﻣ 2ﻭ <u><link=\"Enhancement\"><color=#f8c200>ﻡﻮﺠﻬﻟﺍ ﺓﻗ</link></u></color>",
+      "panicDescription": "20 ﻲﺋﺍﻮﺸﻋ ﻒﻴﻠﺣ ﺮﺴﺨﻳ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n.ﻞﻘﻌﻟﺍ ﻦﻣ"
+    },
+    {
+      "id": 1003,
+      "panicName": "ﻚﻨ",
+      "lowMoraleDescription": "<color=#e30000><u><link=\"Reduction\">ﺽﺎﻔﺨﻧﺍ</link></u></color><sprite name=\"Reduction\"> ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<u><link=\"Reduction\"><color=#e30000>ﻡﻮﺠﻬﻟﺍ ﺓﻗ</link></u></color>",
+      "panicDescription": "<nobr>.ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﻙﺤﺘﺗ ﻻ</nobr>"
+    },
+    {
+      "id": 1004,
+      "panicName": "ﺮﻣﺎﺿ",
+      "lowMoraleDescription": "<color=#e30000><u><link=\"Reduction\">ﺽﺎﻔﺨﻧﺍ</link></u></color><sprite name=\"Reduction\"> ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<u><link=\"Reduction\"><color=#e30000>ﻡﻮﺠﻬﻟﺍ ﺓﻗ</link></u></color>",
+      "panicDescription": "<color=#e30000><u><link=\"Reduction\">ﺽﺎﻔﺨﻧﺍ</link></u></color><sprite name=\"Reduction\"> ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<u><link=\"Reduction\"><color=#e30000>ﻡﻮﺠﻬﻟﺍ ﺓﻗ</link></u></color>"
+    },
+    {
+      "id": 1005,
+      "panicName": "ﺝﺎﺘﻬﻣ",
+      "lowMoraleDescription": "<color=#f8c200><u><link=\"AttackDmgUp\">ﺓﺩﺎﻳﺯ</link></u></color><sprite name=\"AttackDmgUp\"> ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<u><link=\"Vulnerable\"><color=#e30000>ﺔﺷﺎﺸﻬﻟﺍ</link></u></color><sprite name=\"Vulnerable\"> ﻦﻣ 2ﻭ <u><link=\"AttackDmgUp\"><color=#f8c200>ﺭﺮﻀﻟﺍ</link></u></color>",
+      "panicDescription": "<color=#f8c200><u><link=\"AttackDmgUp\">ﺓﺩﺎﻳﺯ</link></u></color><sprite name=\"AttackDmgUp\"> ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<u><link=\"Vulnerable\"><color=#e30000>ﺔﺷﺎﺸﻬﻟﺍ</link></u></color><sprite name=\"Vulnerable\"> ﻦﻣ 5ﻭ <u><link=\"AttackDmgUp\"><color=#f8c200>ﺭﺮﻀﻟﺍ</link></u></color>"
+    },
+    {
+      "id": 1006,
+      "panicName": "ﺏﺭﺎﻫ",
+      "lowMoraleDescription": "،ﺔﺑﺎﺻﻺﻟ ﺽﺮﻌﺘﻟﺍ ﺪﻨﻋ .ﻙﺤﺘﺗ ﻻ\nﺀﺎﻬﺘﻧﺍ ﺪﻌﺑ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻡﺰﻬ\n.ﺓﺭﺎﻬﻤﻟﺍ",
+      "panicDescription": ""
+    },
+    {
+      "id": 1007,
+      "panicName": "ﻥﺰ",
+      "lowMoraleDescription": "<u><link=\"AttackDmgDown\"><color=#e30000>ﺭﺮﻀﻟﺍ ﺽﺎﻔﺨﻧﺍ</link></u></color><sprite name=\"AttackDmgDown\"> ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻭﺩ ﻛ ﻲﻓ",
+      "panicDescription": "ﻦﻣ 2ﻭ <u><link=\"AttackDmgDown\"><color=#e30000>ﺭﺮﻀﻟﺍ ﺽﺎﻔﺨﻧﺍ</link></u></color><sprite name=\"AttackDmgDown\"> ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻭﺩ ﻛ ﻲﻓ <u><link=\"Vulnerable\"><color=#e30000>ﺔﺷﺎﺸﻬﻟﺍ</link></u></color><sprite name=\"Vulnerable\">"
+    },
+    {
+      "id": 1008,
+      "panicName": "ﺭﻮﻌﺴﻣ",
+      "lowMoraleDescription": "،ﺓﻣ ﻝﻷ ﺕﺎﻮﻨﻌﻤﻟﺍ ﺽﺎﻔﺨﻧﺍ ﺪﻨﻋ\nﺰﻴﻴﻤﺗ ﻼﺑ ﺕﺍﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ",
+      "panicDescription": "،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ؛ﺰﻴﻴﻤﺗ ﻼﺑ ﻑﺪﻬﺘﺴﻳ\n<u><link=\"AttackDmgUp\"><color=#f8c200>ﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺯ</link></u></color><sprite name=\"AttackDmgUp\"> ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ"
+    },
+    {
+      "id": 1009,
+      "panicName": "ﻱﺭﺎﺤﺘﻧﺍ",
+      "lowMoraleDescription": "،ﺓﻣ ﻝﻷ ﺕﺎﻮﻨﻌﻤﻟﺍ ﺽﺎﻔﺨﻧﺍ ﺪﻨﻋ\nﻙﺤﺘﻟﺍ ﻦﻋ ﺓﺪﺣﻮﻟﺍ ﺰﺠﻌﺗ",
+      "panicDescription": "ﺪﻌﺑ .ﺭﺍﻭﺩﺃ 3 ﺓﻟ ﻙﺤﺘﻟﺍ ﻦﻋ ﺓﺰﺟﺎﻋ\nﺔﻳﺍﺪﺑ ﻲﻓ ﺓﺪﺣﻮﻟﺍ ﺕﻮﻤﺗ ،ﺭﺍﻭﺩﺃ 3 ﺭﻭﺮ\n10 ﺎﻬﺋﺎﻔﻠﺣ ﻊﻴﻤﺟ ﺮﺴﺨﻳﻭ ؛ﺭﻭﺪﻟﺍ\nﻁﺮﺷ ﻛ ﻊﻣ ﻞﻘﻌﻟﺍ ﻦﻣ ﺔﻓﺎﺿﺇ\nﻞﻘﻌﻟﺍ ﺓﺭﺎﺴﺨﻟ"
+    },
+    {
+      "id": 1010,
+      "panicName": "ﻝﺠﺘﻟﺍ",
+      "lowMoraleDescription": "ﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ 2 ﻖﻟ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\nﺀﺎﻔﻠﻟﺎﺑ",
+      "panicDescription": "ﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ 5 ﻖﻟ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\nﺔﻛﺮﻌﻤﻟﺍ ﻦﻣ ﺓﺪﺣﻮﻟﺍ ﻔﺗ .ﺀﺎﻔﻠﻟﺎﺑ\nﺭﺍﻭﺩﺃ 3 ﺭﻭﺮ ﺪﻌﺑ"
+    },
+    {
+      "id": 1011,
+      "panicName": "<nobr>ﻘﺘﺴ ﺮﻴﻏ</nobr>",
+      "lowMoraleDescription": "<color=#f8c200><u><link=\"Enhancement\">ﺓﺩﺎﻳﺯ</link></u></color><sprite name=\"Enhancement\"> ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<u><link=\"Binding\"><color=#e30000>ﺪﻴﻴﻘﺘﻟﺍ</link></u></color><sprite name=\"Binding\"> ﻦﻣ 3ﻭ <u><link=\"Enhancement\"><color=#f8c200>ﻡﻮﺠﻬﻟﺍ ﺓﻗ</link></u></color>",
+      "panicDescription": "<nobr>ﺔﺤﺮﺘ ﺢﺒﺼﺗ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ</nobr>"
+    },
+    {
+      "id": 1012,
+      "panicName": "ﻁﻮﻨﻘﻟﺍ",
+      "lowMoraleDescription": "ﻲﻓ ؛<u><link=\"Vulnerable\"><color=#e30000>ﺔﺷﺎﺸﻬﻟﺍ</link></u></color><sprite name=\"Vulnerable\"> ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻰﻠﻋ ﺔﻠﻤ ﻱﺃ ﺖﻄﻘﺳ ﺍﺫﺇ ،ﻙﺎﺒﺘﺷﻻﺍ\nﻚﻟﺫ ﻲﻓ 1- ﻙﺎﺒﺘﺷﻻﺍ ﺓﻘﻓ ،ﺔﺑﺎﺘﻜﻟﺍ\n.ﻙﺎﺒﺘﺷﻻﺍ",
+      "panicDescription": "ﻲﻓ ؛<u><link=\"Vulnerable\"><color=#e30000>ﺔﺷﺎﺸﻬﻟﺍ</link></u></color><sprite name=\"Vulnerable\"> ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻰﻠﻋ ﺔﻠﻤ ﻱﺃ ﺖﻄﻘﺳ ﺍﺫﺇ ،ﻙﺎﺒﺘﺷﻻﺍ\nﻚﻟﺫ ﻲﻓ 3- ﻙﺎﺒﺘﺷﻻﺍ ﺓﻘﻓ ،ﺔﺑﺎﺘﻜﻟﺍ\n.ﻙﺎﺒﺘﺷﻻﺍ"
+    },
+    {
+      "id": 9999,
+      "panicName": "ﺮﻋ",
+      "lowMoraleDescription": "",
+      "panicDescription": "<nobr>.ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﻙﺤﺘﺗ ﻻ</nobr>"
+    },
+    {
+      "id": 1013,
+      "panicName": "ﺲﻟﺍ",
+      "lowMoraleDescription": "ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ .<u><link=\"Vulnerable\"><color=#e30000>ﺔﺷﺎﺸﻬﻟﺍ</link></u></color><sprite name=\"Vulnerable\"> ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺕﺮﺴﺧ ﺍﺫﺇ ﻞﻘﻌﻟﺍ ﻦﻣ 2\nﻙﺎﺒﺘﺷﻻﺍ",
+      "panicDescription": "ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ .<u><link=\"Vulnerable\"><color=#e30000>ﺔﺷﺎﺸﻬﻟﺍ</link></u></color><sprite name=\"Vulnerable\"> ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺕﺮﺴﺧ ﺍﺫﺇ ﻞﻘﻌﻟﺍ ﻦﻣ 5\nﻙﺎﺒﺘﺷﻻﺍ"
+    },
+    {
+      "id": 1014,
+      "panicName": "ﻡﺎﻘﺘﻧﻻﺍ",
+      "lowMoraleDescription": "<color=#f8c200><u><link=\"Enhancement\">ﺓﺩﺎﻳﺯ</link></u></color><sprite name=\"Enhancement\"> ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<color=#e30000><u><link=\"DefenseDown\">ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ</link></u></color><sprite name=\"DefenseDown\"> ﻦﻣ 3ﻭ <u><link=\"Enhancement\"><color=#f8c200>ﻡﻮﺠﻬﻟﺍ ﺓﻗ</link></u></color>\nﺐﺴﺤﺑ <u><link=\"AttackDmgUp\"><color=#f8c200>ﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺯ</link></u></color><sprite name=\"AttackDmgUp\"> ﻰﻠﻋ ﻞﺼﺣﺍ .<u><link=\"DefenseDown\"><color=#e30000>ﻉﺎﻓﺪﻟﺍ</link></u></color>\n1) ﻲﺿﺎﻤﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻰﻠﺘﻟﺍ ﺭﺮﻀﻟﺍ\nﻦﻣ ﺎﻬﺗﺮﺴﺧ %3 ﻜﻟ <u><link=\"AttackDmgUp\"><color=#f8c200>ﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺯ</link></u></color><sprite name=\"AttackDmgUp\"> ﻦﻣ\n(ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻰﺼﻗﺃ",
+      "panicDescription": "<color=#f8c200><u><link=\"Enhancement\">ﺓﺩﺎﻳﺯ</link></u></color><sprite name=\"Enhancement\"> ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<color=#e30000><u><link=\"DefenseDown\">ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ</link></u></color><sprite name=\"DefenseDown\"> ﻦﻣ 6ﻭ <u><link=\"Enhancement\"><color=#f8c200>ﻡﻮﺠﻬﻟﺍ ﺓﻗ</link></u></color>\nﺐﺴﺤﺑ <u><link=\"AttackDmgUp\"><color=#f8c200>ﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺯ</link></u></color><sprite name=\"AttackDmgUp\"> ﻰﻠﻋ ﻞﺼﺣﺍ .<u><link=\"DefenseDown\"><color=#e30000>ﻉﺎﻓﺪﻟﺍ</link></u></color>\n1) ﻲﺿﺎﻤﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻰﻠﺘﻟﺍ ﺭﺮﻀﻟﺍ\nﻦﻣ ﺎﻬﺗﺮﺴﺧ %3 ﻜﻟ <u><link=\"AttackDmgUp\"><color=#f8c200>ﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺯ</link></u></color><sprite name=\"AttackDmgUp\"> ﻦﻣ\n(ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻰﺼﻗﺃ"
+    },
+    {
+      "id": 1015,
+      "panicName": "<nobr>ﺐﺣﺎﺸﻟﺍ ﺮﻋﻟﺍ</nobr>",
+      "lowMoraleDescription": "[MentalSystemResultDecrease_Typo] +2",
+      "panicDescription": ".<u><link=\"Binding\"><color=#f8c200>ﺪﻴﻴﻘﺘﻟﺍ</link></u></color><sprite name=\"Binding\"> ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺩ ﻛ ﺔﻳﺎﻬﻧ ﻲﻓ\n.ﺮﻬﻈﻟﺍ ﻰﻠﻋ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺎﻬﺒﻠﻘﺗ ﺔﻠﻤ ﻛ ﻘﺘﺴﺗ"
+    },
+    {
+      "id": 1016,
+      "panicName": "ﺀﺎﻴﺘﺳﻻﺍ",
+      "lowMoraleDescription": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[DefenseDown] ﻦﻣ 3ﻭ [AttackDmgUp]",
+      "panicDescription": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[DefenseDown] ﻦﻣ 5ﻭ [Enhancement]"
+    },
+    {
+      "id": 1026,
+      "panicName": "ﺏﺍﺮﺨﻟﺍ",
+      "lowMoraleDescription": "ﺔﻳﺎﻬﻧ ﻲﻓ [Sinking] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n1- ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ؛ﺭﻭﺩ ﻛ",
+      "panicDescription": "ﺩﺪﻋ ﻦﻣ 3+ﻭ [Sinking] ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺓﻗ ؛ﺭﻭﺩ ﻛ ﺔﻳﺎﻬﻧ ﻲﻓ [Sinking]\n2- ﻙﺎﺒﺘﺷﻻﺍ"
+    },
+    {
+      "id": 9994,
+      "panicName": "<nobr>ﺔﻫﺍﺮﻜﻟﺍﻭ ﻟﺍ</nobr>",
+      "lowMoraleDescription": "",
+      "panicDescription": "<nobr>.ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﻙﺤﺘﺗ ﻻ</nobr>"
+    },
+    {
+      "id": 1065,
+      "panicName": "<nobr>ﻢﻴﻄﺤﺘﻟﺍ ﻢﺳﻭ</nobr>",
+      "lowMoraleDescription": "2- ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ،1- ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ",
+      "panicDescription": "3- ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ،2- ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ"
+    },
+    {
+      "id": 1085,
+      "panicName": "<nobr>ﻕﺭﺯﻷﺍ ﻞﻣﺮﻟﺍ</nobr>",
+      "lowMoraleDescription": "1- ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n1- ﻯﻮﺼﻟﺍﻭ ﺎﻴﻧﺪﻟﺍ ﺔﻋﺮﻟﺍ",
+      "panicDescription": "2- ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n1- ﻯﻮﺼﻟﺍﻭ ﺎﻴﻧﺪﻟﺍ ﺔﻋﺮﻟﺍ"
+    },
+    {
+      "id": 1086,
+      "panicName": "ﺭﺎﻬﺑﻹﺍ",
+      "lowMoraleDescription": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\nﻲﻓ [AttackDown] ﻦﻣ 2ﻭ [Binding]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+      "panicDescription": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\nﻲﻓ [AttackDown] ﻦﻣ 4ﻭ [Binding]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+    },
+    {
+      "id": 1087,
+      "panicName": "ﺔﻟﺰﻟﺍ",
+      "lowMoraleDescription": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\n[Sinking]",
+      "panicDescription": "ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\n[Sinking]"
+    },
+    {
+      "id": 1091,
+      "panicName": "<nobr>ﻥﺎﺗﺮﺴﻜﻨﻣ ﺔﻨﻴﻐﺿﻭ ﺓﻮﻣ</nobr>",
+      "lowMoraleDescription": "<nobr>%10+ ﻰﻠﺘﻟﺍﻭ ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ</nobr>",
+      "panicDescription": "<nobr>%20+ ﻰﻠﺘﻟﺍﻭ ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ</nobr>"
+    },
+    {
+      "id": 1097,
+      "panicName": "<nobr>ﺏﺃ ﺓﺎﻛﺎﺤ</nobr>",
+      "lowMoraleDescription": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ -\n[Laceration] ﻦﻣ 5ﻭ [Combustion]",
+      "panicDescription": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ -\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Combustion]\n[Laceration] ﻦﻣ 5ﻭ [Combustion]\n[Laceration] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
+    },
+    {
+      "id": 1127,
+      "panicName": "<nobr>ﺔﻠﻤﺜﻟﺍ ﻜﻟﺍ ﻭﺫ ﻲﻠﻴﻠﻟﺍ ﻝﺍﺠﻟﺍ</nobr>",
+      "lowMoraleDescription": "ﻖﺤﻠﺗﻭ ؛%10+ ﺔﺒﺴﻨﺑ ﺮﺒﻛﺃ ﺍﺮﺿ ﻰﻠﺘﺗ\nﺕﺎﻤﺠﻬﻟﺎﺑ %30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﺓﺎﻀﻟﺍ",
+      "panicDescription": "ﺍﺮﺿ ﻰﻠﺘﺗ ؛1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺍﺮﺿ ﻖﺤﻠﺗﻭ ؛%20+ ﺔﺒﺴﻨﺑ ﺮﺒﻛﺃ\nﺕﺎﻤﺠﻬﻟﺎﺑ %50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺓﺎﻀﻟﺍ"
+    }
+  ]
+}

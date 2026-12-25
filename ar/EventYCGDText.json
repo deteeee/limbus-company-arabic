@@ -1,0 +1,80 @@
+{
+  "dataList": [
+    {
+      "id": "ycgd_stagebutton_not_clear",
+      "content": "ﺢﺘﻔﻠﻟ 12-5.5 ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "ycgd_stagebutton_normal",
+      "content": "ﻞﺣﺍﺮﻣ"
+    },
+    {
+      "id": "ycgd_stagebutton_end_event",
+      "content": "ﺖﻬﺘﻧﺍ ﺔﻟﺎﻌﻔﻟﺍ"
+    },
+    {
+      "id": "ycgd_storybutton_before_start",
+      "content": "<size=75%>ﺢﺘﻔﻠﻟ ﺔﻟﺎﻌﻔﻟﺍ ﻦﻣ ﻰﻟﻭﻷﺍ ﺔﻘﻟﺍ ﺔﻠﺣﺮﻣ ﺪﻫﺎﺷ</size>"
+    },
+    {
+      "id": "ycgd_storybutton_normal",
+      "content": "ﺡﺮﺴﻤﻟﺍ ﻰﻟﺇ"
+    },
+    {
+      "id": "ycgd_rewardShopButton",
+      "content": "ﺕﺂﻓﺎﻜﻟﺍ ﻝﺩﺎﺒﺗ"
+    },
+    {
+      "id": "ycgd_scrap_guide_title",
+      "content": "ﺕﺎﻟﺎﻌﻔﻟﺍ ﺕﻼﻤ ﻞﻴﻟﺩ"
+    },
+    {
+      "id": "ycgd_scrap_guide_desc",
+      "content": "ﻡﺎﻤﺗﺇ ﺪﻨﻋ <color=#1998fe>[ﺪﻗﺎﺤﻟﺍ ﺪﻤﻐﻟﺍ]</color> ﻰﻠﻋ ﻞﺼﺤﺗ ﺎﻣ ﺍﺩﺎﻧ\nﻭﺃ ﺔﺴﻴﺋﺮﻟﺍ ﺔﻘﻟﺍ ﻞﺣﺍﺮﻣ ﻭﺃ ﺔﻟﺎﻌﻔﻟﺍ ﻞﺣﺍﺮﻣ\n.ﺓﺁﺮﻤﻟﺍ ﺕﺎﻧﺍﺰﻧﺯ\n\n<color=#008d0d>ﺦﻠﻟﺍ ﺪﻤﻐﻟﺍ]</color> 20 ﻰﻟﺇ <color=#1998fe>[ﺪﻗﺎﺤﻟﺍ ﺪﻤﻐﻟﺍ]</color> ﻝﺤﺘﻳ\n.<color=#008d0d>[ﺀﺎﻣﺪﻟﺎﺑ</color>"
+    },
+    {
+      "id": "ycgd_rewardpage_desc",
+      "content": "ﻦﻣ <color=#1998fe>[ﺀﺎﻣﺪﻟﺎﺑ ﺦﻠﻟﺍ ﺪﻤﻐﻟﺍ]</color> ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻚﻨﻜﻤ\n.ﺎﻬﺗﺎﻧﺍﺰﻧﺯﻭ ﺔﻟﺎﻌﻔﻟﺍ ﻞﺣﺍﺮﻣ\n<color=#7fc6ff>[ﺪﻗﺎﺤﻟﺍ ﺪﻤﻐﻟﺍ]</color> ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﺔﻠﻴﺌﺿ ﺔﺻﺮ ﻚﻠﻤﺗ ﺎﻤﻛ\n.ﻚﻟﺫ ﺀﺎﻨﺛﺃ\n\n20 ﻰﻟﺇ ﻪﻴﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺭﻮﻓ <color=#7fc6ff>[ﺪﻗﺎﺤﻟﺍ ﺪﻤﻐﻟﺍ]</color> ﻝﺤﺘﻳ\n.<color=#1998fe>[ﺀﺎﻣﺪﻟﺎﺑ ﺦﻠﻟﺍ ﺪﻤﻐﻟﺍ]</color>"
+    },
+    {
+      "id": "ycgd_reward_popup_desc",
+      "content": ":ﺔﻴﻟﺎﺘﻟﺍ ﻕﺮﻄﻟﺎﺑ <color=#1998fe>[ﺀﺎﻣﺪﻟﺎﺑ ﺦﻠﻟﺍ ﺪﻤﻐﻟﺍ]</color> ﺐﺴﻛﺍ\n،ﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ ﻡﺎﻤﺗﺇﻭ ،ﺔﻟﺎﻌﻔﻟﺍ ﻞﺣﺍﺮﻣ ﻡﺎﻤﺗﺇ\n.ﺓﻣ ﻝﻷ ﺔﺴﻴﺋﺮﻟﺍ ﺔﻘﻟﺍ ﻞﺣﺍﺮﻣ ﻡﺎﻤﺗﺇﻭ\n\nﺕﺂﻓﺎﻜ ﺀﺍﺮﺷ ﻚﻨﻜﻤ <color=#1998fe>[ﺕﺂﻓﺎﻜﻟﺍ ﻝﺩﺎﺒﺗ]</color> ﺓﺬﻓﺎﻧ ﻲﻓ\nﺔﻋﻨﺘ\nﻲﺘﻟﺍ <color=#1998fe>[ﺀﺎﻣﺪﻟﺎﺑ ﺦﻠﻟﺍ ﺪﻤﻐﻟﺍ]</color> ﻕﺎﻔﻧﺇ ﻞﺑﺎﻘ\n.ﺎﻬﺘﻌﻤﺟ"
+    },
+    {
+      "id": "ycgd_reward_popup_num_of_owned_items",
+      "content": "ﺔﻋﻮﻤﺠﻤﻟﺍ ﺩﺎﻤﻏﻷﺍ"
+    },
+    {
+      "id": "ycgd_bonusUI_Title",
+      "content": "ﺓﺩﺎﻳﺰﻟﺍ"
+    },
+    {
+      "id": "ycgd_bonusUI_Title_contain_false",
+      "content": "ﻙﻮﻠﻤﻣ ﺮﻴﻏ"
+    },
+    {
+      "id": "ycgd_bonusUI_Desc",
+      "content": "ﺔﻴﻟﺎﺘﻟﺍ ﺕﺎﻮﻟﺍ ﺮﺸﻧ ﻱﺆﺳ ،ﺔﻟﺎﻌﻔﻟﺍ ﺓﺮﺘﻓ ﻝﻼﺧ\nﻰﻟﺇ ﻚﻘﻳﺮﻓ ﻲﻓ\n.ﺔﺒﺴﺘﻜﻟﺍ <color=#1998fe>[ﺀﺎﻣﺪﻟﺎﺑ ﺦﻠﻟﺍ ﺪﻤﻐﻟﺍ]</color> ﺔﻤﻛ ﺓﺩﺎﻳﺯ\nﺔﻤﻛ ﻲﻓ <color=#1998fe>%120</color> ﻰﻟﺇ ﻞﺼﺗ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻚﻨﻜﻤ\n.ﺔﺒﺴﺘﻜﻟﺍ ﺔﻟﺎﻌﻔﻟﺍ ﺔﻠﻤ"
+    },
+    {
+      "id": "ycgd_bonus_popup_title",
+      "content": "ﺔﻟﺎﻌﻔﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺍﺪﺣﻭ"
+    },
+    {
+      "id": "ycgd_bonus_preview",
+      "content": "ﺔﻟﺎﻌﻔﻟﺍ ﺓﺄﻓﺎﻜ ﺕﺍﺪﺣﻭ"
+    },
+    {
+      "id": "ycgd_chapter_map_difficulty_ui_9107",
+      "content": "ﻱﺩﺎﻋ"
+    },
+    {
+      "id": "ycgd_chapter_map_difficulty_ui_9115",
+      "content": "ﺐﻌﺻ"
+    },
+    {
+      "id": "ycgd_chapter_map_difficulty_ui_unlock_condition",
+      "content": "ﺔﻴﻟﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﻯﻮﺘﺴ ﺢﺘﻔﻟ {1}-{0} ﻞﻤﻛﺃ"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "dataList": [
+    {
+      "id": "12880101_succeed_1",
+      "content": "%/[{1} {2}] % ﻰﻠﻋ ﻞﺼﺤﻳ <color=#ebcaa2>{0}</color>"
+    },
+    {
+      "id": "12880101_failure_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>{0}</color>"
+    },
+    {
+      "id": "12880201_succeed_1",
+      "content": "<color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color> ﻦﻣ <color=#16849f>[{0}]</color> ﻝﺯﺃ"
+    },
+    {
+      "id": "12880301_succeed_1",
+      "content": "ﻙﺎﺒﺘﺷﻼﻟ ﺔﻠﺑﺎﻗ ﺢﺒﺼﺗ <color=#ebcaa2>ﺓﺭﺎﻬﻤﻟﺍ</color> <color=#185188>[{0}]</color>"
+    },
+    {
+      "id": "128803_2_1",
+      "content": "%/[{1} {2}] % ﻰﻠﻋ ﻞﺼﺤﻳ <color=#ebcaa2>{0}</color>"
+    },
+    {
+      "id": "12880302_succeed_1",
+      "content": "ﺔﻠﻌ <color=#ebcaa2>ﺔﺒﻠﺴﻟﺍ ﺓﺭﺪﻟﺍ</color> <color=#e46324>[{0}]</color>"
+    },
+    {
+      "id": "12880302_succeed_2",
+      "content": "%/[{1}]% ﻰﻠﻋ ﻞﺼﺤﻳ <color=#ebcaa2>{0}</color>"
+    },
+    {
+      "id": "12880302_failure_2",
+      "content": "<color=#ebcaa2>{0}</color> ﻰﻠﻋ %/[{1} {2}]% ﻖﻃ"
+    },
+    {
+      "id": "129701",
+      "content": "ﻩﺬﻫ ﻝﺍﻮﻃ %/[{0}]% ﻰﻠﻋ ﻥﻮﻠﺼﺤﻳ <color=#ebcaa2>ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ</color>\nﺔﻬﺟﺍﻮﻟﺍ"
+    }
+  ]
+}

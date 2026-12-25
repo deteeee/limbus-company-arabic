@@ -1,0 +1,176 @@
+{
+  "dataList": [
+    {
+      "id": "clear_turn",
+      "content": "<nobr>ﻝﺎﻤﻛﻹﺍ ﺭﺍﻭﺩﺃ</nobr>"
+    },
+    {
+      "id": "accumulated_turn",
+      "content": "<nobr>ﺭﺍﻭﺩﻷﺍ ﻲﻟﺎﻤﺟﺇ</nobr>"
+    },
+    {
+      "id": "final_accumulated_turn",
+      "content": "<nobr>ﻲﺋﺎﻬﻨﻟﺍ ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ</nobr>"
+    },
+    {
+      "id": "reward_after_clear",
+      "content": "<nobr>ﻝﺎﻤﻛﻹﺍ ﺕﺂﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "lost_and_found",
+      "content": "ﺕﺍﺩﻮﻘﻔﻤﻟﺍ"
+    },
+    {
+      "id": "railway_line",
+      "content": "<nobr>{0} ﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "progressing_railway_line",
+      "content": "<nobr>{0} :ﻖﻳﺮﻄﻟﺍ ﻲﻓ</nobr>"
+    },
+    {
+      "id": "select_railway_line",
+      "content": "<nobr>؟ﻚﻠﺴﺘﺳ ﻂﺧ ﻱﺃ</nobr>"
+    },
+    {
+      "id": "stage_info",
+      "content": "<nobr>ﺔﺤﻤﻟﺍ ﺕﺎﻧﺎﻴﺑ</nobr>"
+    },
+    {
+      "id": "stage_number",
+      "content": "<nobr>{0} ﺔﺤﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_refraction_railway",
+      "content": "<nobr>ﺭﺎﺴﻜﻧﻻﺍ ﺔﺳ</nobr>"
+    },
+    {
+      "id": "mirror_refraction_railway_with_dungeon_name",
+      "content": "<nobr>{0} ﺭﺎﺴﻜﻧﻻﺍ ﺔﺳ</nobr>"
+    },
+    {
+      "id": "accumulated_records",
+      "content": "<nobr>ﺕﻼﺣﺮﻟﺍ ﺔﻋﻮﻤﺠﻣ</nobr>"
+    },
+    {
+      "id": "rank_with_number",
+      "content": "<nobr>{0}# ﺔﺒﺗﺮﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "open_railway_dungeon_records",
+      "content": "ﺕﻼﺠﺴﻟﺍ"
+    },
+    {
+      "id": "no_more_rewards_remains_desc",
+      "content": "<nobr>.ﺎﻬﻣﻼﺘﺳﻻ ﺕﺂﻓﺎﻜ ﺪﺟﻮ ﻻ</nobr>"
+    },
+    {
+      "id": "use_enkephalin_module_to_acquire_rewards",
+      "content": "<color=#990000>ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﺕﺍﺪﺣﻭ ﻦﻣ {0}</color> ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺕﺂﻓﺎﻜﻟﺍ ﺢﺘﻔﻟ"
+    },
+    {
+      "id": "able_to_acquire_rewards_without_using_enkephalin_module",
+      "content": "ﻲﺘﻟﺍ ﺕﺂﻓﺎﻜﻟﺍ ﻡﻼﺘﺳﺍ ﻚﻨﻜﻤ ،ﺢﺘﻔﻟﺍ ﺪﻌﺑ ※\n.ﺔﻓﺎﺿﺇ ﺔﻔﻠﻜﺗ ﻱﺃ ﻥﻭﺩ ﺔﺮﺤﺑ ﺙﺪﺤﻟﺍ ﻝﻼﺧ ﺎﻬﺘﺒﺴﻛ"
+    },
+    {
+      "id": "railway_dungeon_ask_for_re_enter",
+      "content": ".<color=#990000>{1} ﺔﺤﻤﻟﺍ ﻮﺤﻧ {0}</color> ﻲﻓ ﺎﻟﺎﺣ ﺖﻧﺃ\n؟ﻚﺘﻠﺣﺭ ﻑﺎﻨﺌﺘﺳﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "railway_dungeon_current_running",
+      "content": "<nobr>ﻡﻘﺘﻟﺍ ﺪﻴﻗ {0}-{1}</nobr>"
+    },
+    {
+      "id": "final_clear_accumulated_turn",
+      "content": "<nobr>ﻲﺋﺎﻬﻨﻟﺍ ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_detailed_info",
+      "content": "ﻞﻴﺻﺎﻔﺘﻟﺍ"
+    },
+    {
+      "id": "railway_dungeon_1_banner_reward_condition_1",
+      "content": "<nobr>{0} ﺔﺤﻤﻟﺍ ﻞﻤﻛﺃ - ﺭﺎﺴﻜﻧﻻﺍ ﺔﺳ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_1_banner_reward_condition_2",
+      "content": "{1} ﻦﻣ ﻞﻗﺄﺑ {0} ﺔﺤﻤﻟﺍ ﻞﻤﻛﺃ - ﺭﺎﺴﻜﻧﻻﺍ ﺔﺳ\nﺎﻤﺟﺇ ﺍﻭﺩ"
+    },
+    {
+      "id": "railway_dungeon_1_banner_reward_condition_3",
+      "content": "<nobr>({0} ﻞﺒﻗ ﻞﻤﻛﺃ)</nobr>"
+    },
+    {
+      "id": "railway_dungeon_banner_reward_condition_title",
+      "content": "<nobr>ﺔﺘﻓﻼﻟﺍ ﺕﺎﺒﻄﺘ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_banner_reward_unable_over",
+      "content": "ﺍﻭﺩ {0} ﺯﻭﺎﺠﺗ ﺪﻌﺑ ﺎﻬﻴﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻦﻜﻤ ﻻ)\n(ﺎﻤﺟﺇ"
+    },
+    {
+      "id": "no_records_description",
+      "content": "<nobr>.ﺎﻟﺎﺣ ﻍﺭﺎﻓ ﺕﻼﺣﺮﻟﺍ ﻞﺠﺳ</nobr>"
+    },
+    {
+      "id": "recover_after_resting_battle",
+      "content": "ﻞﻣﺎﻜﻟﺎﺑ ﻰﻓﺎﻌﺘﻳ\nﺔﺣﺍﺮﺘﺳﻻﺍ ﺪﻌﺑ\nﺔﻛﺮﻌﻤﻟﺍ ﻩﺬﻫ ﻝﻼﺧ"
+    },
+    {
+      "id": "railway_dungeon_try_last_node",
+      "content": ".ﺓﺮﻴﺧﻷﺍ ﺔﺤﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻌﺑ ﺓﺩﻮﻌﻟﺍ ﻚﻨﻜﻤ ﻻ\n\n؟ﺓﺮﻴﺧﻷﺍ ﺔﺤﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "railway_dungeon_ask_stop_desc",
+      "content": "؟ﺭﺎﺴﻜﻧﻻﺍ ﺔﺳ ﻦﻣ ﻝﻭﺰﻨﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "railway_dungeon_finished_description",
+      "content": "،ﺭﺍﻭﺩﻷﺍ ﻲﻟﺎﻤﺟﺇ ﻲﻓ ﻥﻼﺠﺳ ﻯﻭﺎﺴﺗ ﺍﺫﺇ ※\n.ﻰﻠﻋﻷﺍ ﺕﺎﻴﻓﻮﻟﺍ ﺩﺪﻋ ﻭﺫ ﻞﺠﺴﻟﺍ ﻝﺪﺒﺘﺴﺴﻓ\nﻞﺠﺴﻟﺍ ﻝﺪﺒﺘﺴﺴﻓ ،ﺎﻳﺃ ﺕﺎﻴﻓﻮﻟﺍ ﺩﺪﻋ ﻯﻭﺎﺴﺗ ﺍﺫﺇﻭ\n.ﻡﺪﻗﻷﺍ"
+    },
+    {
+      "id": "railway_dungeon_open_duration",
+      "content": "<nobr>ﻞﻴﻐﺸﺘﻟﺍ ﺓﺮﺘﻓ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_current_station",
+      "content": "{0}"
+    },
+    {
+      "id": "railway_dungeon_route_map",
+      "content": "<nobr>ﺨﻟﺍ ﻂﺨ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_resume_operation",
+      "content": "<nobr>ﺔﻠﺣﺮﻟﺍ ﺔﻠﺻﺍﻮ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_stop_operation",
+      "content": "ﻝﻭﺰﻨﻟﺍ"
+    },
+    {
+      "id": "railway_dungeon_station_info",
+      "content": "<nobr>ﺨﻟﺍ ﺕﺎﻣﻮﻠﻌﻣ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_operation_closed",
+      "content": "<nobr>ﺨﻟﺍ ﻕﻼﻏﺇ</nobr>"
+    },
+    {
+      "id": "final_clear_accumulated_round",
+      "content": "<nobr>ﻲﺋﺎﻬﻨﻟﺍ ﺕﺍﺭﻭﺪﻟﺍ ﺩﺪﻋ</nobr>"
+    },
+    {
+      "id": "railway_clear_date",
+      "content": "<nobr>ﻞﺠﺴﻟﺍ ﺦﻳﺭﺎﺗ</nobr>"
+    },
+    {
+      "id": "railway_clear_turn_count",
+      "content": "<nobr>ﻝﺎﻤﻛﻹﺍ ﺭﺍﻭﺩﺃ ﻲﻟﺎﻤﺟﺇ</nobr>"
+    },
+    {
+      "id": "railway_clear_turn_count_by_stage",
+      "content": "<nobr>ﻢﺴﻗ ﻜﻟ ﻝﺎﻤﻛﻹﺍ ﺭﺍﻭﺩﺃ</nobr>"
+    }
+  ]
+}

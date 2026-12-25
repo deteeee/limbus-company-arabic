@@ -1,0 +1,524 @@
+{
+  "dataList": [
+    {
+      "id": "800101_whitesnow_success_1_1",
+      "content": "<color=#e30000>.ﺖﻬﺘﻧﺍ ﺪﻗ </color> <color=#ebcaa2>[{0}] ﺕﺍﺮﻴﺛﺄﺗ</color>"
+    },
+    {
+      "id": "800101_whitesnow_failure_1_1",
+      "content": "<color=#ebcaa2>.ﺀﻲﺷ ﺙﺪﺤﻳ ﻢﻟ</color>"
+    },
+    {
+      "id": "800105_whitesnow_success_1_1",
+      "content": "<color=#f8c200>!ﻢﺤﺗ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800105_whitesnow_success_1_2",
+      "content": "<color=#ebcaa2>!ﺢﺮﺘ [{0}]</color>"
+    },
+    {
+      "id": "800105_whitesnow_failure_1_1",
+      "content": "<color=#ebcaa2>.ﺀﻲﺷ ﺙﺪﺤﻳ ﻢﻟ</color>"
+    },
+    {
+      "id": "800801_muckwormedapple_success_1_1",
+      "content": "<color=#ebcaa2>!ﺍﻳﺪﺟ ﺍﺴﺟ ﺔﺒﻫﺬﻟﺍ ﺔﺣﺎﻟﺍ ﺖﻠﺷ</color>"
+    },
+    {
+      "id": "800801_muckwormedapple_failure_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ [{1}] ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800801_muckwormedapple_failure_1_2",
+      "content": "{1} ﺓﻟ {2} {3}% ﻰﻠﻋ [{0}] ﺀﺍﺰﺟﺃ ﻊﻴﻤﺟ ﻞﺼﺤﺗ\n.%/ﺭﻭﺩ"
+    },
+    {
+      "id": "800801_muckwormedapple_failure_1_3",
+      "content": "<color=#ebcaa2>!ﺍﻳﺪﺟ ﺍﺴﺟ ﺔﺒﻫﺬﻟﺍ ﺔﺣﺎﻟﺍ ﺖﻠﺷ</color>"
+    },
+    {
+      "id": "800201_aztec_circle_1_1",
+      "content": ".%/[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﺗ</color> <color=#ebcaa2>[{0}] ﺀﺍﺰﺟﺃ ﻛ</color>"
+    },
+    {
+      "id": "800202_aztec_circle_success_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800202_aztec_circle_success_1_2",
+      "content": ".%/[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﺗ</color> <color=#ebcaa2>[{0}] ﺀﺍﺰﺟﺃ ﻛ</color>"
+    },
+    {
+      "id": "800202_aztec_circle_failure_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800202_aztec_circle_failure_1_2",
+      "content": "<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800202_aztec_circle_failure_1_3",
+      "content": "{4}ﻭ [{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﺗ</color> <color=#ebcaa2>[{0}] ﺀﺍﺰﺟﺃ ﻊﻴﻤﺟ</color>\n.%/[{3}]"
+    },
+    {
+      "id": "800203_aztec_circle_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800203_aztec_circle_1_2",
+      "content": "<color=#e30000>.ﻰﻬﺘﻧﺍ</color> <color=#ebcaa2>[{0}] ﻦﻣ [{1}]</color>"
+    },
+    {
+      "id": "800204_aztec_circle_success_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800204_aztec_circle_success_1_2",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800204_aztec_circle_success_1_3",
+      "content": "<color=#e30000>.ﻰﻬﺘﻧﺍ</color> <color=#ebcaa2>[{0}] ﻦﻣ [{1}]</color>"
+    },
+    {
+      "id": "800204_aztec_circle_failure_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800204_aztec_circle_failure_1_2",
+      "content": "<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800204_aztec_circle_failure_1_3",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800204_aztec_circle_failure_1_4",
+      "content": "<color=#ebcaa2>.ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ</color> ﻰﻠﻋ <color=#ebcaa2>ﻖ</color> %/[{0}] {1}%"
+    },
+    {
+      "id": "800206_aztec_circle_success_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800206_aztec_circle_success_1_2",
+      "content": "<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {0} ﻥﻭﺮﺴﺨﻳ</color> <color=#ebcaa2>ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "800206_aztec_circle_success_1_3",
+      "content": "<color=#ebcaa2>!ﺫﻭﺬﺸﻟﺍ ﺢ</color>"
+    },
+    {
+      "id": "800206_aztec_circle_failure_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "800206_aztec_circle_failure_1_2",
+      "content": "<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {0} ﻥﻭﺮﺴﺨﻳ</color> <color=#ebcaa2>ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "800206_aztec_circle_failure_1_3",
+      "content": "{4}ﻭ [{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﺗ</color> <color=#ebcaa2>[{0}] ﺀﺍﺰﺟﺃ ﻊﻴﻤﺟ</color>\n.%/[{3}]"
+    },
+    {
+      "id": "801201_reinforcedHuman_1_1",
+      "content": "<color=#ebcaa2>...ﻊﻨﺼﻤﻟﺍ ﻲﻓ ﻖﻴﻘﺤﺘﻟﺍ</color>"
+    },
+    {
+      "id": "801201_reinforcedHuman_1_2",
+      "content": "<color=#ebcaa2>.ﻊﻨﺼﻤﻟﺍ ﻲﻓ ﻖﻴﻘﺤﺘﻟﺍ ﻡﺪﻋ ﺎﻧﺭﺮﻗ</color>"
+    },
+    {
+      "id": "801202_reinforcedHuman_1_1",
+      "content": "<color=#ebcaa2>.”ﻢﻌﻧ“ ﻰﻠﻋ ﺎﻨﻄﻐﺿ</color>"
+    },
+    {
+      "id": "801202_reinforcedHuman_2_1",
+      "content": "<color=#ebcaa2>.”ﻻ“ ﻰﻠﻋ ﺎﻨﻄﻐﺿ</color>"
+    },
+    {
+      "id": "801202_reinforcedHuman_1_2_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {0} ﺮﺴﺨﺗ</color> <color=#ebcaa2>ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "801202_reinforcedHuman_1_2_2",
+      "content": "<color=#ebcaa2>ﻊﻨﺼﻣ] ﺔﺒﻠﺴﻟﺍ ﺎﻬﺗﺍﺭﺪ</color> <color=#e30000>ﺕﺪﻘﻓ</color> <color=#ebcaa2>ﺕﺎﻏﺭﻮﺒﻳﺎﺴﻟﺍ ﻊﻴﻤﺟ</color>\n<color=#ebcaa2>![ﻞﻤﻌﻟﺍ ﺪﻴﻗ ﺔﻴﻗﺮﺘﻟﺍ</color>"
+    },
+    {
+      "id": "801202_reinforcedHuman_2_2",
+      "content": "<color=#ebcaa2>ﻊﻨﺼﻣ] ﺔﺒﻠﺴﻟﺍ ﻢﻬﺗﺍﺭﺪ</color> <color=#e30000>ﺍﻭﺪﻘﻓ</color> <color=#ebcaa2>ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ</color>\n<color=#ebcaa2>![ﻞﻤﻌﻟﺍ ﺪﻴﻗ ﺔﻴﻗﺮﺘﻟﺍ</color>"
+    },
+    {
+      "id": "801502_pinkshoe_success_1_1",
+      "content": "<color=#ebcaa2>ﻰﻠﻋ</color> <color=#ebcaa2>ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ ،ﺔﻴﺒﺘﻟﺍ ﺭﺍﻭﺩﻷﺍ ﻝﺍﻮﻃ</color>\n.%/[{2}] ﻦﻣ {3}ﻭ [{0}] ﻦﻣ {1}%"
+    },
+    {
+      "id": "801502_pinkshoe_success_1_2",
+      "content": "<color=#ebcaa2>.[{0}] ﻰﻟﺇ ﻥﻵﺍ ﺪﻌﺑ ﺪﻋ ﻱﺃ ﻝﺤﺘﻳ ﻦﻟ</color>"
+    },
+    {
+      "id": "801502_pinkshoe_failure_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {0} ﻥﻭﺮﺴﺨﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "801502_pinkshoe_failure_1_2",
+      "content": ".%/[{0}] {1}% <color=#ebcaa2>ﻥﻮﺒﺴﻜﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "801502_pinkshoe_failure_1_3",
+      "content": "<color=#ebcaa2>.%/[{0}]% ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﺢﺒﺼﻳ</color>"
+    },
+    {
+      "id": "102001_action_4_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {0} ﻥﻭﺮﺴﺨﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "102001_action_4_2",
+      "content": "<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {0} ﻥﻭﺮﺴﺨﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "102002_action_1_1",
+      "content": "<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {0} ﺪﻴﻌﺘﺴﺗ</color> <color=#ebcaa2>[ﻥﻮﻳﺩﻭﺭ]</color>"
+    },
+    {
+      "id": "102002_action_1_2",
+      "content": "<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {0} ﺮﺴﺨﺗ</color> <color=#ebcaa2>[ﻥﻮﻳﺩﻭﺭ]</color>"
+    },
+    {
+      "id": "102002_action_2_2",
+      "content": "<color=#ff8000>!ﺔﻟﺎﺘﻗ ﺔﻬﺟﺍﻮ</color>"
+    },
+    {
+      "id": "1020201_success_1_1",
+      "content": "<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "1020201_failure_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "1020203_success_1_1",
+      "content": "<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {0} ﻥﻭﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "1020203_success_1_2",
+      "content": "<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {0} ﺪﻴﻌﺘﺴﺗ</color> <color=#ebcaa2>[ﻥﻮﻳﺩﻭﺭ]</color>"
+    },
+    {
+      "id": "1020203_failure_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "acquire_ego_gift",
+      "content": "<color=#ebcaa2>!E.G.O ﺔﺪﻫ ﻰﻠﻋ ﺖﻠﺼﺣ</color>"
+    },
+    {
+      "id": "disappear_ego_gift",
+      "content": "<color=#e30000>.ﺎﻬﺘﻴﺣﻼﺻ ﺖﻬﺘﻧﺍ</color> <color=#ebcaa2>’E.G.O ‘{0} ﺔﺪﻫ</color>"
+    },
+    {
+      "id": "acquire_ego_gift_if_win",
+      "content": "<color=#ebcaa2>!E.G.O ﺔﺪﻬﺑ ﺯﻮﻔﻠﻟ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺮﺼﺘﻧﺍ</color>"
+    },
+    {
+      "id": "chracter_mp_decrease",
+      "content": "<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "chracter_mp_increase",
+      "content": "<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "chracter_hp_increase",
+      "content": "<color=#00ff9c>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "chracter_hp_decrease",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "chracter_hp_mp_decrease",
+      "content": "<color=#e30000><color=#ebcaa2><color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ</color>ﻭ </color>ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "all_ally_hp_decrease",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {0} ﻥﻭﺮﺴﺨﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "all_ally_hp_increase",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {0} ﻥﻭﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "all_ally_mp_decrease",
+      "content": "<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {0} ﻥﻭﺮﺴﺨﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "all_ally_hp_mp_decrease",
+      "content": "<color=#e30000><color=#ebcaa2><color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ</color>ﻭ </color>ﺔﺼﻟﺍ ﻦﻣ {0} ﻥﻭﺮﺴﺨﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "all_ally_add_buff",
+      "content": "!%/{0} {1}% <color=#ebcaa2>ﻥﻮﺒﺴﻜﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "all_ally_add_buff_during_next_n_battle",
+      "content": "ـﻟﺍ ﻙﺭﺎﻌﻤﻟﺍ ﻲﻓ %/{1} {2}% <color=#ebcaa2>ﻥﻮﺒﺴﻜﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>\n.ﺔﻴﻟﺎﺘﻟﺍ {0}"
+    },
+    {
+      "id": "all_enemy_apply_buff",
+      "content": "<color=#ebcaa2>!ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ</color> <color=#ebcaa2>ﻖ</color> %/{0} {1}%"
+    },
+    {
+      "id": "character_apply_buff_during_next_n_battle",
+      "content": "<color=#ebcaa2>{1} ـﻟﺍ ﻙﺭﺎﻌﻤﻟﺍ ﻲﻓ</color> %/{2} {3}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ [{0}]</color>\n<color=#ebcaa2>.ﺔﻴﻟﺎﺘﻟﺍ</color>"
+    },
+    {
+      "id": "battle_occurrence",
+      "content": "<color=#ebcaa2>!ﺔﻟﺎﺘﻗ ﺔﻬﺟﺍﻮ</color>"
+    },
+    {
+      "id": "nothing_happend",
+      "content": "<color=#ebcaa2>.ﺀﻲﺷ ﺙﺪﺤﻳ ﻢﻟ</color>"
+    },
+    {
+      "id": "unlock_hidden_node",
+      "content": "<color=#ebcaa2>!ﺔﻄﻳﺮﺨﻟﺍ ﻰﻠﻋ ﺪﻳﺪﺟ ﺭﺎﺴﻣ ﻙﺎﻨﻫ</color>"
+    },
+    {
+      "id": "enemy_wave_decrease",
+      "content": "<color=#ebcaa2>!{0} ﺭﺍﺪﻘﻤﺑ ﺀﺍﺪﻋﻷﺍ ﺕﺎﺟﻮﻣ ﺩﺪﻋ ﺾﻔﺨﻧﺍ</color>"
+    },
+    {
+      "id": "803001_cromer_success_1_1",
+      "content": "<color=#ebcaa2>!ﺢﺮﺘ [{0}]</color>"
+    },
+    {
+      "id": "803001_cromer_failure_1_1",
+      "content": "<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "all_ally_mp_increase",
+      "content": "<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {0} ﻥﻭﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "ally_own_skill_attribute_hp_increase",
+      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#00ff9c>.ﺔﺼﻟﺍ ﻦﻣ {1}</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color>"
+    },
+    {
+      "id": "ally_not_own_skill_attribute_hp_increase",
+      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#00ff9c>.ﺔﺼﻟﺍ ﻦﻣ {1}</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color>"
+    },
+    {
+      "id": "ally_own_skill_attribute_hp_decrease",
+      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#e30000>.ﺔﺼﻟﺍ ﺭﺮﺿ ﻦﻣ {1}</color> <color=#ebcaa2>ﻰﻠﺘﺗ</color>"
+    },
+    {
+      "id": "ally_not_own_skill_attribute_hp_decrease",
+      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#e30000>.ﺔﺼﻟﺍ ﺭﺮﺿ ﻦﻣ {1}</color> <color=#ebcaa2>ﻰﻠﺘﺗ</color>"
+    },
+    {
+      "id": "ally_own_skill_attribute_mp_increase",
+      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1}</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color>"
+    },
+    {
+      "id": "ally_not_own_skill_attribute_mp_increase",
+      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1}</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color>"
+    },
+    {
+      "id": "ally_own_skill_attribute_mp_decrease",
+      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ {1}</color> <color=#ebcaa2>ﻰﻠﺘﺗ</color>"
+    },
+    {
+      "id": "ally_not_own_skill_attribute_mp_decrease",
+      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ {1}</color> <color=#ebcaa2>ﻰﻠﺘﺗ</color>"
+    },
+    {
+      "id": "852701_statue_success_1_1",
+      "content": "<color=#ebcaa2>!ﺢﺮﺘ [{0}]</color>"
+    },
+    {
+      "id": "852701_statue_failure_1_1",
+      "content": "<color=#ebcaa2>.[{0}]</color> ﺎﻣﺭﺎﻛ ﺖ"
+    },
+    {
+      "id": "852701_statue_failure_1_2",
+      "content": "!ﻲﺋﺍﻮﺸﻋ ﻞﻜﺸﺑ ﺐﻧﺬ ﻛ ﺐﻴﺼﺗ ﺎﻣﺭﺎﻜﻟﺍ"
+    },
+    {
+      "id": "852701_statue_failure_1_3",
+      "content": "<color=#ebcaa2>!ﺢﺮﺘ [{0}]</color>"
+    },
+    {
+      "id": "851901_kqe_success_1_1",
+      "content": ".[{1}] <color=#ebcaa2>ﻛ ﻚﻠﻬﺘﺴﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "851901_kqe_success_1_2",
+      "content": "<color=#ebcaa2>!ﺢﺮﺘ [{0}]</color>"
+    },
+    {
+      "id": "851901_kqe_success_1_3",
+      "content": ".%/[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "851901_kqe_failure_1_1",
+      "content": ".%/[{3}] {4}ﻭ [{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "851901_kqe_failure_1_2",
+      "content": ".%/[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "851001_cryingtoad_success_1_1",
+      "content": "<color=#ebcaa2>!ﺢﺮﺘ [{0}]</color>"
+    },
+    {
+      "id": "851001_cryingtoad_success_1_2",
+      "content": "<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "851001_cryingtoad_failure_1_1",
+      "content": "<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "803101_waterFish_success_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}] ﺪﺴﺟ</color>"
+    },
+    {
+      "id": "803101_waterFish_failure_1_1",
+      "content": "!<color=#e30000>[{1}]</color> <color=#ebcaa2> ﺓﺭﺎﻬﻤﻟﺍ ﻡﺪﺨﺘﺴﻳ [{0}]</color>"
+    },
+    {
+      "id": "803201_lightningBeast_success_1_1",
+      "content": ".<color=#e30000>[{1}]</color> {2} <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "803201_lightningBeast_failure_1_1",
+      "content": "!<color=#e30000>[{1}]</color> ﺓﺭﺎﻬﻤﻟﺍ <color=#ebcaa2> ﻡﺪﺨﺘﺴﻳ [{0}]</color>"
+    },
+    {
+      "id": "804501_electriccentipede_success_1_1",
+      "content": "<color=#ebcaa2>%/[{1}] {2}% ﺮﺴﺨﻳ [{0}]</color>"
+    },
+    {
+      "id": "804501_electriccentipede_success_1_2",
+      "content": "%/[{1}] {2}% <color=#ebcaa2>ﺐﺴﻜﺗ</color> <color=#ebcaa2>[{0}] ﺀﺍﺰﺟﺃ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "804501_electriccentipede_failure_1_1",
+      "content": "<color=#ebcaa2>%/[{1}] {2}% ﻰﻠﻋ ﻞﺼﺤﻳ [{0}]</color>"
+    },
+    {
+      "id": "804501_electriccentipede_failure_1_2",
+      "content": "%/[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "804801_gentlefairy_success_1_1",
+      "content": "<color=#00ff9c>ﺔﺼﻟﺍ ﻦﻣ {1} ﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "804801_gentlefairy_success_1_2",
+      "content": "{6}ﻭ ،[{3}] {4}ﻭ ،[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>\n%/[{5}]"
+    },
+    {
+      "id": "804801_gentlefairy_failure_1_1",
+      "content": "<color=#00ff9c>ﺔﺼﻟﺍ ﻦﻣ {1} ﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "804801_gentlefairy_failure_1_2",
+      "content": "{6}ﻭ ،[{3}] {4}ﻭ ،[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>\n%/[{5}]"
+    },
+    {
+      "id": "804601_umbrellafox_success_1_1",
+      "content": "<color=#00ff9c>ﻰﺼﻗﺃ ﻦﻣ {1} ﺭﺍﺪﻘﻤﺑ ﺍﺮﺿ ﻰﻠﺘﻳ</color> <color=#ebcaa2>[{0}] ﻛ</color>\n<color=#00ff9c>ﺔﺼﻟﺍ ﻁﺎﻘﻧ</color>"
+    },
+    {
+      "id": "804601_umbrellafox_success_1_2",
+      "content": "<color=#00ff9c>(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "804601_umbrellafox_failure_1_1",
+      "content": "<color=#00ff9c>(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "804701_nobodygonnacry_success_1_1",
+      "content": "ﺔﻨﻌﻠﻟﺍ ﺓﺬﻳﻮﻌﺗ ﻦﻣ 5 <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ \"ﺪﺣﺃ ﻲﻜﺒﻳ ﻻ ﻰﺣ\"</color>\nﺎﻬﻘﺼﻟ ﺩﺎﻌﻟﺍ"
+    },
+    {
+      "id": "804701_nobodygonnacry_success_1_2",
+      "content": "ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ <color=#00ff9c>{1} {2}</color> ﻰﻠﻋ ﻞﺼﺤﻳ [{0}]"
+    },
+    {
+      "id": "804701_nobodygonnacry_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> ﻦﻣ <color=#ebcaa2>{1} ﻛ ﻞﻳﺯ</color>"
+    },
+    {
+      "id": "805002_egoawakendongrang_success_1_1",
+      "content": ".<color=#e30000>[{1}]</color> {2} <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "805002_egoawakendongrang_success_1_2",
+      "content": ".<color=#e30000>[{1}]</color> {2} <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "805002_egoawakendongrang_failure_1_1",
+      "content": "<color=#fe4b48>ﻞﻘﻌﻟﺍ ﻦﻣ {2}</color>ﻭ <color=#e30000>ﺔﺼﻟﺍ ﻦﻣ {1}</color> <color=#ebcaa2>ﺮﺴﺨﻳ [{0}]</color>"
+    },
+    {
+      "id": "805002_egoawakendongrang_failure_1_2",
+      "content": "<color=#e30000>[{0}]</color> {1} <color=#ebcaa2>ﻥﻮﺒﺴﻜﻳ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "805004_egoawakendongrang_success_2_1",
+      "content": ".<color=#e30000>[{1}]</color> {2} <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "805004_egoawakendongrang_success_2_2",
+      "content": "<color=#e30000>[{0}]</color> {1} <color=#ebcaa2>ﻥﻮﺒﺴﻜﻳ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "805004_egoawakendongrang_success_2_3",
+      "content": ".<color=#e30000>[{1}]</color> {2} <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "805004_egoawakendongrang_failure_2_1",
+      "content": "<color=#fe4b48>ﻞﻘﻌﻟﺍ ﻦﻣ {2}</color>ﻭ <color=#e30000>ﺔﺼﻟﺍ ﻦﻣ {1}</color> <color=#ebcaa2>ﺮﺴﺨﻳ [{0}]</color>"
+    },
+    {
+      "id": "805004_egoawakendongrang_failure_2_2",
+      "content": ".<color=#e30000>[{1}]</color> {2} <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "805006_egoawakendongrang_success_3_1",
+      "content": "ﻎﻧﺍﺮﻐﻧﻭﺩ ﺔﻬﺟﺍﻮ ﺕﺮﺟ"
+    },
+    {
+      "id": "805006_egoawakendongrang_failure_3_1",
+      "content": "ﻎﻧﺍﺮﻐﻧﻭﺩ ﺔﻬﺟﺍﻮ ﺕﺮﺟ"
+    },
+    {
+      "id": "805801_success_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "805801_failure_1_1",
+      "content": ".<color=#e30000>[{1}]</color> {2} <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "805801_failure_1_2",
+      "content": ".<color=#e30000>[{1}]</color> {2} <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "805901_success_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "805901_success_1_2",
+      "content": ".<color=#e30000>[{1}]</color> {2} <color=#ebcaa2> ﺐﺴﻜﻳ [{0}]</color>"
+    },
+    {
+      "id": "805901_failure_1_1",
+      "content": "<color=#e30000>.ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    }
+  ]
+}

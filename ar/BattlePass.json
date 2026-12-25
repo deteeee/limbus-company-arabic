@@ -1,0 +1,268 @@
+{
+  "dataList": [
+    {
+      "id": "battlepass_battlepass",
+      "content": "<nobr>ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ</nobr>"
+    },
+    {
+      "id": "battlepass_passmission",
+      "content": "<nobr>ﺓﺮﻛﺬﺘﻟﺍ ﺎﻬﻣ</nobr>"
+    },
+    {
+      "id": "battlepass_dailymission",
+      "content": "ﺔﻣﻮﻳ"
+    },
+    {
+      "id": "battlepass_weeklymission",
+      "content": "ﺔﻋﻮﺒﺳﺃ"
+    },
+    {
+      "id": "battlepass_seasonmission",
+      "content": "ﺔﻴﻤﺳﻮﻣ"
+    },
+    {
+      "id": "battlepass_freeandpaid",
+      "content": "<nobr>{1} ﻲﻧﺎﻣ {0} ﻉﻮﻓﺪﻣ</nobr>"
+    },
+    {
+      "id": "battlepass_mission_tag_normal",
+      "content": "ﺔﺩﺎﻋ"
+    },
+    {
+      "id": "battlepass_mission_tag_battle",
+      "content": "ﻝﺎﺘﻘﻟﺍ"
+    },
+    {
+      "id": "battlepass_remain_time",
+      "content": "<nobr>ﺔﻋﺎﺳ {1}ﻭ ﻡﻮﻳ {0} ﺒﺘﻣ</nobr>"
+    },
+    {
+      "id": "battlepass_ask_purchase_limbus_pass",
+      "content": "ﺎﻳﺍﺰﻤﻟﺍ ﻰﻠﻋ ﻞﺼﺤﺘﺳ ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﺀﺍﺮﺷ ﺪﻨﻋ\n:{0} ﻝﻼﺧ ﺔﻴﻟﺎﺘﻟﺍ"
+    },
+    {
+      "id": "battlepass_limbus_pass_benefit_reward",
+      "content": "<nobr>ﺔﺣﺎﺘ ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﺕﺂﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "battlepass_limbus_pass_benefit_ex_reward",
+      "content": "ﺓﺮﻛﺬﺘﻠﻟ ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻟﺍ ﺓﺄﻓﺎﻜ ﺔﻴﻗﺮﺗ ﺖﺗ"
+    },
+    {
+      "id": "battlepass_level_up",
+      "content": "<nobr>ﺓﺮﻛﺬﺘﻟﺍ ﻯﻮﺘﺴ ﻊﻓﺭ</nobr>"
+    },
+    {
+      "id": "battlepass_level_up_ask",
+      "content": "ﻲﺳﺎﻧﻮﻟ] ﻡﺍﺪﺨﺘﺳﺎﺑ ﺓﺮﻛﺬﺘﻟﺍ ﻯﻮﺘﺴ ﻊﻓﺭ ﺪﻳﺮ ﻞﻫ\n؟[ﻉﻮﻓﺪﻣ"
+    },
+    {
+      "id": "battlepass_level_upgrade",
+      "content": "<nobr>ﺓﺮﻛﺬﺘﻟﺍ ﻯﻮﺘﺴ ﻊﻓﺭ</nobr>"
+    },
+    {
+      "id": "battlepass_level_max",
+      "content": ".<color=#f8c200>ﺓﺮﻛﺬﺘﻠﻟ ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻟﺍ</color> ﺖﻐﻠﺑ ﺪﻘﻟ"
+    },
+    {
+      "id": "battlepass_purchase_level_up_failed",
+      "content": "<nobr>ﺓﺮﻛﺬﺘﻠﻟ ﻯﻮﺘﺴ ﺀﺍﺮﺷ ﻦﻜﻤ ﻻ</nobr>"
+    },
+    {
+      "id": "lack_if_paid_lunacy",
+      "content": "<nobr>ﻉﻮﻓﺪﻤﻟﺍ ﻲﺳﺎﻧﻮﻠﻟﺍ ﻲﻔﻜﻳ ﻻ</nobr>"
+    },
+    {
+      "id": "remain_days_with_label",
+      "content": "<nobr>ﻡﻮﻳ {0} ﺒﺘﻣ</nobr>"
+    },
+    {
+      "id": "remain_hours_with_label",
+      "content": "<nobr>ﺔﻋﺎﺳ {0} ﺒﺘﻣ</nobr>"
+    },
+    {
+      "id": "remain_minutes_with_label",
+      "content": "<nobr>ﺔﻘﻴﻗﺩ {0} ﺒﺘﻣ</nobr>"
+    },
+    {
+      "id": "update_progress",
+      "content": "<nobr>ﻡﻘﺘﻟﺍ ﺚﻳﺪﺤﺗ ﺗ</nobr>"
+    },
+    {
+      "id": "able_to_acquire_ex_pass_level_reward",
+      "content": "ﺓﺮﻛﺬﺘﻠﻟ ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻟﺍ ﺕﺂﻓﺎﻜﻟ ﻞﺆﻣ"
+    },
+    {
+      "id": "ask_to_use_paid_lunacy_to_level_up_pass",
+      "content": "ﺕﺎﻳﻮﺘﺴ ﺀﺍﺮﺸﻟ ﻉﻮﻓﺪﻣ ﻲﺳﺎﻧﻮﻟ {0} ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺓﺮﻛﺬﺘﻠﻟ"
+    },
+    {
+      "id": "battlepass_purchase_level_up",
+      "content": "<nobr>ﺓﺮﻛﺬﺘﻟﺍ ﺕﺎﻳﻮﺘﺴ ﺀﺍﺮﺷ</nobr>"
+    },
+    {
+      "id": "lack_of_paid_lunacy",
+      "content": ".ﻉﻮﻓﺪﻤﻟﺍ ﻲﺳﺎﻧﻮﻠﻟﺍ ﻦﻣ ﻲﻔﻜﻳ ﺎﻣ ﻚﻠﻤﺗ ﻻ"
+    },
+    {
+      "id": "only_paid_lunacy_for_battlepass_levelup",
+      "content": "300 ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺘﻟ ﺪﺣﺍﻭ ﻯﻮﺘﺴ ﺀﺍﺮﺷ ﻒﻜ ※\n.ﻉﻮﻓﺪﻣ ﻲﺳﺎﻧﻮﻟ"
+    },
+    {
+      "id": "buy_battlepass_word",
+      "content": "ﺀﺍﺮﺷ"
+    },
+    {
+      "id": "battlepass_level_ex_reward",
+      "content": "<nobr>ﺓﺮﻛﺬﺘﻠﻟ ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻟﺍ ﺓﺄﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "battlepass_progress",
+      "content": "<nobr>ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﺓﺮﺒﺧ</nobr>"
+    },
+    {
+      "id": "battlepass_free",
+      "content": "ﻲﻧﺎﻣ"
+    },
+    {
+      "id": "battlepass_limbuspass",
+      "content": "<nobr>ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ</nobr>"
+    },
+    {
+      "id": "battlepass_unable_levelup_by_level",
+      "content": "<nobr>ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻟﺍ ﺖﻐﻠﺑ</nobr>"
+    },
+    {
+      "id": "battlepass_reward_opened_at",
+      "content": "<nobr>{0} ﺚﻳﺪﺤﺗ</nobr>"
+    },
+    {
+      "id": "battlepass_package_purchase",
+      "content": "<nobr><font=\"BebasKai SDF\">LIMBUS PASS</font> ﺔﻗﺎﺑ</nobr>"
+    },
+    {
+      "id": "battlepass_package_desc_level",
+      "content": "ﺔﻗﺎﺑ ﺔﺘﻓﻻ» ﺎﻬﻨﻣ ،ﺔﻋﻨﺘ ﺕﺂﻓﺎﻜ ﻰﻠﻋ ﻱﻮﺘﺤﺗ\n«ﺔﺎﺨﻟﺍ ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ"
+    },
+    {
+      "id": "battlepass_package_desc_banner",
+      "content": "<nobr>[LIMBUS PASS] ﻞﻴﻌﻔﺗ +</nobr>"
+    },
+    {
+      "id": "battlepass_package_ask_purchase",
+      "content": "ﻩﺬﻫ ﺀﺍﺮﺸﻟ ﻉﻮﻓﺪﻣ ﻲﺳﺎﻧﻮﻟ {0} ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺔﻗﺎﺒﻟﺍ"
+    },
+    {
+      "id": "battlepass_package_warning",
+      "content": "ﺭﻌﺘﻳ ﺪﻗﻭ ،ﻪﺋﺍﺮﺷ ﺭﻮﻓ ﺮﺼﻨﻌﻟﺍ ﺍﺬﻫ ﻡﺪﺨﺘﺴ ※\n.ﻪﺘﻤﻴﻗ ﺩﺍﺩﺮﺘﺳﺍ"
+    },
+    {
+      "id": "battlepass_limbus_pass_benefit_ex_box_reward",
+      "content": "ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻠﻟ ﺔﻴﻟﺎﺘﻟﺍ EX ﺕﺂﻓﺎﻜ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺀﺍﺮﺸﻟﺍ ﺪﻨﻋ ﺓﺮﻛﺬﺘﻠﻟ"
+    },
+    {
+      "id": "battlepass_limbus_pass_benefit_ex_box_reward_count",
+      "content": "<size=75%><style=\"highlightConverted\">{1}</style> ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻚﻨﻜﻤ ،ﻲﻟﺎﺤﻟﺍ ﻚﺗﺮﻛﺬﺗ ﻯﻮﺘﺴﺑ)</size>\n<size=75%>ﻢﺳﻮﻤﻠﻟ ﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ E.G.O ﺎﻳﺎﻈﺷ ﻖﻳﺩﺎﻨﺻ ﻦﻣ</size>\n<size=75%>(ﺀﺍﺮﺸﻟﺍ ﺪﻨﻋ {0}</size>"
+    },
+    {
+      "id": "battlepass_select_product_popup_title",
+      "content": "<nobr>ﺔﻗﺎﺒﻟﺍ ﻭﺃ ﺓﺮﻛﺬﺘﻟﺍ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "only_paid_lunacy_for_battlepass_levelup_with_number",
+      "content": "{0} ﺓﺮﻛﺬﺘﻠﻟ ﺪﺣﺍﻭ ﻯﻮﺘﺴ ﺀﺍﺮﺷ ﻒﻜ ※\n.ﻉﻮﻓﺪﻣ ﻲﺳﺎﻧﻮﻟ"
+    },
+    {
+      "id": "battle_pass_package_button_desc",
+      "content": "ﺔﻋﻨﺘ ﺕﺂﻓﺎﻜ\nﺔﺎﺨﻟﺍ ﺔﺘﻓﻼﻟﺍ ﺎﻬﻨﻣ"
+    },
+    {
+      "id": "battle_pass_select_popup_package_desc",
+      "content": "ﺔﻋﻨﺘ ﺕﺂﻓﺎﻜ\nﺔﺎﺨﻟﺍ ﺔﺘﻓﻼﻟﺍ ﺎﻬﻨﻣ"
+    },
+    {
+      "id": "battle_pass_select_popup_limbus_desc",
+      "content": "ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﺕﺂﻓﺎﻜ ﺢﺘﻔﻳ ◆\nﺓﺮﻛﺬﺘﻠﻟ ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻠﻟ EX ﺕﺂﻓﺎﻜ ﻲﺮﻳ ◆"
+    },
+    {
+      "id": "battle_pass_package_purchase_popup_desc",
+      "content": "ﺪﻨﻋ ﺓﺮﻛﺬﺘﻠﻟ ﺕﺎﻳﻮﺘﺴ 10 ﻰﻠﻋ ﺍﻮﻓ ﻞﺼﺣﺍ ◆\n.ﺀﺍﺮﺸﻟﺍ\n.ﺔﻴﻟﺎﺘﻟﺍ ﺕﺎﻳﻮﺘﺤﻟﺍ ﻦﻀﺘﺗ ◆"
+    },
+    {
+      "id": "battle_pass_limbus_purchase_popup_desc",
+      "content": ".ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﻦﻣ ﺔﻋﻨﺘ ﺕﺂﻓﺎﻜ ﻰﻠﻋ ﻞﺼﺣﺍ ◆\nﺭﺎﻴﺘﺧﻼﻟ ﺔﻠﺑﺎﻗ E.G.O ﺎﻳﺎﻈﺷ ﻖﻳﺩﺎﻨﺻ 3 ﻰﻠﻋ ﻞﺼﺣﺍ ◆\nEX ﺕﺂﻓﺎﻜ ﻦﻣ ﺪﺣﺍﻭ ﻕﻭﺪﻨﺻ ﻦﻣ ﺪﺑ [3 ﻢﺳﻮﻤﻟﺍ]\n.ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻠﻟ"
+    },
+    {
+      "id": "battle_pass_package_button_desc_with_limbus",
+      "content": "ﺔﻋﻨﺘ ﺕﺂﻓﺎﻜ\nﺔﺎﺨﻟﺍ ﺔﺘﻓﻼﻟﺍ ﺎﻬﻨﻣ\n[LIMBUS PASS] +"
+    },
+    {
+      "id": "battle_pass_package_purchase_popup_desc_in_box",
+      "content": "ﺔﺎﺨﻟﺍ ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﺔﻗﺎﺑ ﺔﺘﻓﻻ -\nIV ﻯﻮﺘﺴﻟﺍ ﺰﻳﺰﻌﺗ ﺓﺮﻛﺬﺗ -"
+    },
+    {
+      "id": "until_season_4_start",
+      "content": "<nobr>4 ﻢﺳﻮﻤﻟﺍ ﺚﻳﺪﺤﺗ ﻰﺣ ~</nobr>"
+    },
+    {
+      "id": "until_season_5_start",
+      "content": "<nobr>6 ﻢﺳﻮﻤﻟﺍ ﺚﻳﺪﺤﺗ ﻰﺣ</nobr>"
+    },
+    {
+      "id": "battlepass_ask_purchase_limbus_pass_package",
+      "content": "ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﺔﻗﺎﺑ ﺀﺍﺮﺷ ﺪﻨﻋ\n:{0} ﻝﻼﺧ ﺔﻴﻟﺎﺘﻟﺍ ﺎﻳﺍﺰﻤﻟﺍ ﻰﻠﻋ ﻞﺼﺤﺘﺳ"
+    },
+    {
+      "id": "battlepass_purchase_desc_pass",
+      "content": "<nobr>ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﻦﻤﺿ ﺔﻋﻨﺘ ﺕﺂﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "battlepass_purchase_desc_ex",
+      "content": "ﺔﻠﺑﺎﻘﻟﺍ E.G.O ﺎﻳﺎﻈﺷ ﻖﻳﺩﺎﻨﺻ ﻦﻣ <style=\"highlightConverted\">{1}</style> ﻰﻠﻋ ﻞﺼﺣﺍ\n+ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻟﺍ ﺕﺂﻓﺎﻜ ﻦﻣ 8 ﻢﺳﻮﻤﻠﻟ ﺭﺎﻴﺘﺧﻼﻟ\n<style=\"highlightConverted\">{0}</style> ﻦﻣ ﺪﺑ"
+    },
+    {
+      "id": "battlepass_purchase_desc_pass_level",
+      "content": "ﺀﺍﺮﺸﻟﺍ ﺪﻨﻋ ﺓﺮﻛﺬﺘﻠﻟ ﺕﺎﻳﻮﺘﺴ 10 ﻰﻠﻋ ﺍﻮﻓ ﻞﺼﺣﺍ"
+    },
+    {
+      "id": "battlepass_purchase_desc_level_ticket",
+      "content": "VI ﻯﻮﺘﺴﻟﺍ ﻊﻓﺭ ﺓﺮﻛﺬﺗ"
+    },
+    {
+      "id": "battlepass_purchase_desc_special_banner",
+      "content": "<nobr>ﺔﺎﺨﻟﺍ ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﺔﻗﺎﺑ ﺔﺘﻓﻻ</nobr>"
+    },
+    {
+      "id": "battlepass_purchase_desc_policy",
+      "content": "ﻦﻜﻤ ﻻﻭ ،ﻪﺋﺍﺮﺷ ﺭﻮﻓ ﺮﺼﻨﻌﻟﺍ ﺍﺬﻫ ﻡﺪﺨﺘﺴ ※\n.ﻪﺘﻤﻴﻗ ﺩﺍﺩﺮﺘﺳﺍ\n\nﻦﻣ ﻗﻷﺍ ﻰﻠﻋ ﺎﻮﻳ 90] ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﻤﺘﺴﺗ ※\n.ﻥﻮﻤﻀﻣ ﻞﻜﺸﺑ [ﻢﺳﻮﻤﻟﺍ ﺔﻳﺍﺪﺑ\nﺮﺸﻧ ﺪﻨﻋ ﻖﻴﻗﺪﻟﺍ ﺎﻬﺋﺎﻬﺘﻧﺍ ﺦﻳﺭﺎﺗ ﻦﻋ ﻦﻌﺳ\n.[ﻡﺩﺎﻘﻟﺍ ﻢﺳﻮﻤﻟﺍ ﻞﻴﻟﺩ]\nﻲﻓ ﺮﺆ ﻻ ﺓﺮﻛﺬﺘﻠﻟ ﻚﺋﺍﺮﺷ ﺦﻳﺭﺎﺗ ﻥﺃ ﻢﻠﻌﻟﺍ ﻰﺟﺮ\n.ﺎﻬﻧﺎﻳﺮﺳ ﺓ"
+    },
+    {
+      "id": "owned_count",
+      "content": "<nobr>{0} ﻚﻠﻤﺗ</nobr>"
+    },
+    {
+      "id": "battle_pass_package_button_desc_with_limbus_2",
+      "content": "ﺓﺮﻛﺬﺘﻠﻟ ﺕﺎﻳﻮﺘﺴ 10 ﻰﻠﻋ ﺍﻮﻓ ﻞﺼﺣﺍ ◆\nﺀﺍﺮﺸﻟﺍ ﺪﻨﻋ\nﺔﺎﺧ ﺔﺘﻓﻻ ﻰﻠﻋ ﻞﺼﺣﺍ ◆\nVI ﻯﻮﺘﺴﻟﺍ ﺰﻳﺰﻌﺗ ﺓﺮﻛﺬﺗ ◆"
+    },
+    {
+      "id": "battle_pass_product_limbus_desc_summary",
+      "content": "ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ﺕﺂﻓﺎﻜ ﺢﺘﻔﻳ ◆\nﺓﺮﻛﺬﺘﻠﻟ ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻠﻟ EX ﺕﺂﻓﺎﻜ ﻲﺮﻳ ◆"
+    },
+    {
+      "id": "battle_pass_product_package_with_limbus_desc_summary",
+      "content": "6 ﻢﺳﻮﻤﻠﻟ ﺱﻮﺒﻤﻴﻟ ﺓﺮﻛﺬﺗ ◆\nﺓﺮﻛﺬﺘﻠﻟ ﺕﺎﻳﻮﺘﺴ 10 ﻰﻠﻋ ﺍﻮﻓ ﻞﺼﺣﺍ ◆\nﺀﺍﺮﺸﻟﺍ ﺪﻨﻋ\nV ﻯﻮﺘﺴﻟﺍ ﺰﻳﺰﻌﺗ ﺓﺮﻛﺬﺗ ◆\nﺔﺎﺨﻟﺍ ﺱﻮﺒﻤﻴﻟ ﺔﻗﺎﺑ ﺔﺘﻓﻻ ◆"
+    },
+    {
+      "id": "battle_pass_product_package_without_limbus_desc_summary",
+      "content": "ﺓﺮﻛﺬﺘﻠﻟ ﺕﺎﻳﻮﺘﺴ 10 ﻰﻠﻋ ﺍﻮﻓ ﻞﺼﺣﺍ ◆\nﺀﺍﺮﺸﻟﺍ ﺪﻨﻋ\nV ﻯﻮﺘﺴﻟﺍ ﺰﻳﺰﻌﺗ ﺓﺮﻛﺬﺗ ◆\n2× ﺔﺎﺨﻟﺍ ﺱﻮﺒﻤﻴﻟ ﺔﻗﺎﺑ ﺔﺘﻓﻻ ◆"
+    },
+    {
+      "id": "battle_pass_sale_10",
+      "content": "<nobr>%10 ﻢﺼﺧ</nobr>"
+    },
+    {
+      "id": "until_season_6_start",
+      "content": "<nobr>7 ﻢﺳﻮﻤﻟﺍ ﺚﻳﺪﺤﺗ ﻰﺣ -</nobr>"
+    }
+  ]
+}

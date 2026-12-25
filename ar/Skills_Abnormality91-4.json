@@ -1,0 +1,149 @@
+{
+  "dataList": [
+    {
+      "id": 806301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﺸﺣﻭ ﺕﺎﻤﻜﻟ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻕﻤﺘﻟﺍ ﻦﻣ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻕﻤﺘﻟﺍ ﻦﻣ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻕﻤﺘﻟﺍ ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 806302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺔﻤﻜﻟ !ﺓﻗ</nobr>",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]\nﻕﻤﺘﻟﺍ ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 806303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ﺪ",
+          "desc": "[CantIdentify]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 5+ ﻖﻟ [OnSucceedAttack]\nﻕﻤﺘﻟﺍ ﺩﺪﻋ"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "ﻦﻣ 5+ ﻖﻟ [OnSucceedAttack]\nﻕﻤﺘﻟﺍ ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 806304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>!!!ﺔﻓﻟﺍ ﻡﻮﺠﻫ</nobr>",
+          "desc": "[CantIdentify]\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻕﻤﺘﻟﺍ ﺩﺪﻋ ﻦﻣ 5 ﻜﻟ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\nﻕﻤﺘﻟﺍ ﻦﻣ"
+                },
+                {
+                  "desc": "ﻦﻣ 5+ ﻖﻟ [OnSucceedAttack]\nﻕﻤﺘﻟﺍ ﺩﺪﻋ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 806305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﻥﻮﻌﻄﻠﺴﻟﺍ ﺔﺼﻗﺭ</nobr>",
+          "desc": "ﻦﻣ 5 ﻜﻟ %20+ ﺭﺮﻀﻟﺍ [CantIdentify]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻕﻤﺘﻟﺍ ﺩﺪﻋ\nﺍﺫﺇ ﺕﺎﻧﻮﻌﻄﻠﺳ 3 ﺪﺘﺳﺍ [EndSkill]\nﻲﻓ ﻯﺮﺧﺃ ﺕﺎﻧﻮﻌﻄﻠﺳ 5 ﻦﻣ ﻞﻗﺃ ﺪﺟ\nﺤﺑ) ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ ﺪﻨﻋ ﻥﺍﺪﻴﻤﻟﺍ\n(5 ﻰﺼﻗﺃ",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\nﻕﻤﺘﻟﺍ ﻦﻣ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 806306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺪﻟﺍ ﻉﺭﺩ</nobr>",
+          "desc": "ﻡﻮﺠﻬﻟ ﺽﺮﻌﺘﻟﺍ ﺪﻨﻋ [StartBattle]\n،ﻉﺭﺩ ﻁﺎﻘﻧ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻚﻠﻤﺗ ﺎﻤﻨﻴﺑ\nﺍﺭ ﻢﺟﺎﻬﻟﺎﺑ ﺭﺮﻀﻟﺍ ﻦﻣ 7 ﻖﻟ\nﻕﻤﺘﻟﺍ ﻦﻣ 1 ﻖﻟﻭ ،ﻪﻴﻠﻋ",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 806307,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<nobr>ﺪﻟﺍ ﻉﺭﺩ</nobr>",
+          "desc": "ﻡﻮﺠﻬﻟ ﺽﺮﻌﺘﻟﺍ ﺪﻨﻋ [StartBattle]\n،ﻉﺭﺩ ﻁﺎﻘﻧ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻚﻠﻤﺗ ﺎﻤﻨﻴﺑ\nﺍﺭ ﻢﺟﺎﻬﻟﺎﺑ ﺭﺮﻀﻟﺍ ﻦﻣ 7 ﻖﻟ\nﻕﻤﺘﻟﺍ ﻦﻣ 1 ﻖﻟﻭ ،ﻪﻴﻠﻋ",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    }
+  ]
+}

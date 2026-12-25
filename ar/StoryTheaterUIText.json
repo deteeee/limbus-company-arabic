@@ -1,0 +1,372 @@
+{
+  "dataList": [
+    {
+      "id": "MAINSTORY",
+      "content": "<nobr>ﺔﺴﻴﺋﺮﻟﺍ ﺔﻘﻟﺍ</nobr>"
+    },
+    {
+      "id": "PERSONALITYSTORY",
+      "content": "<nobr>ﺕﺎﻮﻟﺍ ﻒﻴﺷﺭﺃ</nobr>"
+    },
+    {
+      "id": "NOTE_OF_DANTE",
+      "content": "<nobr>ﻲﺘﻧﺍﺩ ﺕﺎﻈﺣﻼ</nobr>"
+    },
+    {
+      "id": "EPISODE",
+      "content": "<nobr>{0} ﺔﻘﻠﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "PAGE",
+      "content": "<nobr>{0} ﺔﺤﻔﺻ</nobr>"
+    },
+    {
+      "id": "PROGRESS",
+      "content": "ﻡﻘﺘﻟﺍ"
+    },
+    {
+      "id": "Before",
+      "content": "<nobr>ﺔﻛﺮﻌﻤﻟﺍ ﻞﺒﻗ</nobr>"
+    },
+    {
+      "id": "After",
+      "content": "<nobr>ﺔﻛﺮﻌﻤﻟﺍ ﺪﻌﺑ</nobr>"
+    },
+    {
+      "id": "None",
+      "content": ""
+    },
+    {
+      "id": "ENTER",
+      "content": "ﻝﻮﺧﺩ"
+    },
+    {
+      "id": "CLOSE",
+      "content": "ﻕﻼﻏﺇ"
+    },
+    {
+      "id": "MIRRORWOLDS",
+      "content": "<nobr>ﺓﺁﺮﻤﻟﺍ ﻢﻟﺍﻮﻋ</nobr>"
+    },
+    {
+      "id": "STORY",
+      "content": "ﺔﻘﻟﺍ"
+    },
+    {
+      "id": "SECURITY_MATERIAL",
+      "content": "<nobr>ﺔﺮﺳ ﺕﻼﺠﺳ</nobr>"
+    },
+    {
+      "id": "SPEECH",
+      "content": "ﺭﺍﻮﺤﻟﺍ"
+    },
+    {
+      "id": "OPEN_CONDITION",
+      "content": "<nobr>:ﺢﺘﻔﻟﺍ ﻁﺮﺷ</nobr>"
+    },
+    {
+      "id": "DEEP_ANALYSIS",
+      "content": ":ﻞﻴﺼﻔﺘﻟﺎﺑ"
+    },
+    {
+      "id": "DATA_DOWNLOAD",
+      "content": "<nobr>ﺕﺎﻧﺎﻴﺒﻟﺍ ﻞﻳﺰﻨﺗ</nobr>"
+    },
+    {
+      "id": "DATA_DOWNLOAD_DESC",
+      "content": "؟ﻉﻮﻤﺴﻤﻟﺍ ﺭﺍﻮﺤﻠﻟ ﺔﺗﻮﺼﻟﺍ ﺕﺎﻔﻠﻤﻟﺍ ﻞﻴﻐﺸﺗ ﺪﻳﺮ ﻞﻫ\n.ﺔﻓﺎﺿﺇ ﺕﺎﻧﺎﻴﺑ ﻞﻳﺰﻨﺗ ﺘﻴﺳ"
+    },
+    {
+      "id": "DATA_DOWNLOAD_NO",
+      "content": "ﺕﻮﺻ ﻥﻭﺪﺑ\n(MB 0.00)"
+    },
+    {
+      "id": "DATA_DOWNLOAD_YES",
+      "content": "ﺕﻮﺼﻟﺎﺑ\n(MB {0})"
+    },
+    {
+      "id": "CV_1",
+      "content": "<nobr>ﻭﻭ-ﻎﻧﻮﺳ ﻦﻴﻣ</nobr>"
+    },
+    {
+      "id": "CV_2",
+      "content": "<nobr>ﻥﻮﻳ-ﻲﺟ ﻙﺭﺎﺑ</nobr>"
+    },
+    {
+      "id": "CV_3",
+      "content": "<nobr>ﻢﻴﻟ-ﻲﻳ ﻢﻴﻛ</nobr>"
+    },
+    {
+      "id": "CV_4",
+      "content": "<nobr>ﻩﺁ-ﻲﺳ ﻲﻳ</nobr>"
+    },
+    {
+      "id": "CV_5",
+      "content": "<nobr>ﻙﻮﻴﻫ-ﻎﻧﻮﺳ ﻥﻭﻮﻛ</nobr>"
+    },
+    {
+      "id": "CV_6",
+      "content": "<nobr>ﻭﻭ-ﻦﻴﺷ ﻢﻴﻛ</nobr>"
+    },
+    {
+      "id": "CV_7",
+      "content": "<nobr>ﻮﻴﻫ-ﻎﻧﻮﺳ ﻎﻧﻮﻫ</nobr>"
+    },
+    {
+      "id": "CV_8",
+      "content": "<nobr>ﺎﻧ-ﻲﻳ ﻎﻧﺎﺟ</nobr>"
+    },
+    {
+      "id": "CV_9",
+      "content": "<nobr>ﻎﻧﻮﻳ-ﺁ ﻥﻮﻳ</nobr>"
+    },
+    {
+      "id": "CV_10",
+      "content": "<nobr>ﻝﺃ-ﺍﺩ ﻢﻴﻛ</nobr>"
+    },
+    {
+      "id": "CV_11",
+      "content": "<nobr>ﺎﻧ-ﻮﺑ ﻢﻴﻛ</nobr>"
+    },
+    {
+      "id": "CV_12",
+      "content": "<nobr>ﻥﺎﻫ ﻱﻮﺸﺗ</nobr>"
+    },
+    {
+      "id": "gacksung",
+      "content": "ﻂﺑﺮﻟﺍ"
+    },
+    {
+      "id": "EnterStoryPopupDesc",
+      "content": "ﻝﻮﺧﺩ ﺪﻳﺮ ﻞﻫ\n؟{0}"
+    },
+    {
+      "id": "No",
+      "content": "ﺀﺎﻐﻟﺇ"
+    },
+    {
+      "id": "DetailStoryDungeon",
+      "content": "<nobr>ﺔﻘﻟﺍ ﺔﻧﺍﺰﻧﺯ ﻞﺧﺍﺩ</nobr>"
+    },
+    {
+      "id": "NeedsPersonality",
+      "content": "<nobr>ﺔﺑﻮﻠﻄﻣ ﺔﻮ</nobr>"
+    },
+    {
+      "id": "NeedsPersonalityButton",
+      "content": "<nobr>ﺕﺎﺒﻄﺘﻟﺍ ﺽﺮﻋ</nobr>"
+    },
+    {
+      "id": "MainStoryOpenCondition_101",
+      "content": "<nobr>1-1 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "MainStoryOpenCondition_102",
+      "content": "<nobr>1-2 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "MainStoryOpenCondition_103",
+      "content": "<nobr>1-3 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "PersonalityStory_OpenCodition",
+      "content": "<nobr>{0} ﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ ﺪﻨﻋ ﺢﺘﻔ</nobr>"
+    },
+    {
+      "id": "OTHERSTORY",
+      "content": "<nobr>ﺔﺒﻧﺎﺟ ﺕﺎﻳﺎﻜﺣ</nobr>"
+    },
+    {
+      "id": "DanteNote_Record",
+      "content": "ﻞﺠﺴﻟﺍ"
+    },
+    {
+      "id": "DanteNote_Time",
+      "content": "ﺖﻗﻮﻟﺍ"
+    },
+    {
+      "id": "DanteNote_Update",
+      "content": "ﺚﻳﺪﺤﺗ"
+    },
+    {
+      "id": "DanteNote_Main",
+      "content": ".ﺃﺪﺑﺃ ﻦﻳﺃ ﻦﻣ ﻰﺣ ﺍﻛﺄﺘﻣ ﺖﺴﻟ\nﺭﺍﺪﻘﻣ ﺻﺃ ﻑﺮﻋﺃ ﻻ ﺎﻧﺄﻓ ،ﻲﻌﻴﺒﻃ ﺍﺬﻫ ﻥﺃ ﻇﺃ\n.ﻪﺘﻴﺴﻧ ﺎﻣ\nﺎﻴﺷ ﺖﻓﺩﺎﺻ ﺎﻤﻛ ﺕﺎﻈﺣﻼﻟﺍ ﻦﻳﻭﺪﺘﺑ ﺃﺪﺑﺃ ﺎﻤﺭ\n.ﻩﺮﺬﺗﺃ ﻻ"
+    },
+    {
+      "id": "MINI",
+      "content": "ﺓﺮﺼﻣ"
+    },
+    {
+      "id": "DetailStoryMini",
+      "content": "<nobr>ﺓﺮﺼﻣ ﺕﺎﻘﻠﺣ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9103",
+      "content": "<nobr>1-3.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9010",
+      "content": "<nobr>9-3.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "MainStoryOpenCondition_104",
+      "content": "<nobr>1-4 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9104",
+      "content": "<nobr>1-4.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9011",
+      "content": "<nobr>11-4.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "MainStoryOpenCondition_105",
+      "content": "<nobr>1-5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9012",
+      "content": "<nobr>36-5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9105",
+      "content": "<nobr>1-5.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9013",
+      "content": "<nobr>12-5.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9014",
+      "content": "<nobr>12-5.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9107",
+      "content": "<nobr>13-5.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9015",
+      "content": "<nobr>24-5.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "MainStoryOpenCondition_106",
+      "content": "<nobr>1-6 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9016",
+      "content": "<nobr>48-6 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "theStoryOf",
+      "content": " ﺔﻗ"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9109",
+      "content": "<nobr>1-6.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9017",
+      "content": "<nobr>48-6 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9110",
+      "content": "<nobr>16-6.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "personality_voice_section_before_clear_chapter_format",
+      "content": "ﻞﺒﻗ\n{0} ﺪﻴﺸﻨﻟﺍ"
+    },
+    {
+      "id": "personality_voice_section_after_clear_chapter_format",
+      "content": "ﺪﻌﺑ\n{0} ﺪﻴﺸﻨﻟﺍ"
+    },
+    {
+      "id": "PersonalityStory_OpenCodition_UnlockCode106",
+      "content": "<nobr>VI ﺪﻴﺸﻨﻟﺍ ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "PersoanlityStory_After",
+      "content": "<nobr>(ﺪﻌﺑ ﺎﻣ)</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9018",
+      "content": "<nobr>30-6.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "MainStoryOpenCondition_107",
+      "content": "<nobr>1-7 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9019",
+      "content": "<nobr>36-7 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9114",
+      "content": "<nobr>1-7.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9116",
+      "content": "<nobr>15-7.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "MainStoryOpenCondition_108",
+      "content": "<nobr>1-8 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9020",
+      "content": "<nobr>33-8 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "Inter",
+      "content": "<nobr>ﺔﻳﺭﺎﺟ ﺔﻛﺮﻌﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "ChapterTitleConfig_Arknights",
+      "content": "Arknights"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9119",
+      "content": "<nobr>1-8.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9120",
+      "content": "<nobr>LC-PC-1 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "MainStoryOpenCondition_109",
+      "content": "<nobr>1-9 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9021",
+      "content": "(ﻞﻬﺳ) ﺔﻨﻣﺎﺜﻟﺍ ﺲﻴﻏﺭﻮﺒﻟﺎﻓ ﺔﻠﻴﻟ ﻞﻤﻛﺃ"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9125",
+      "content": "<nobr>1-9.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9127",
+      "content": "<nobr>15-9.5 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "MainStoryOpenCondition_110",
+      "content": "<nobr>1-10 ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "A",
+      "content": "A"
+    },
+    {
+      "id": "B",
+      "content": "B"
+    },
+    {
+      "id": "C",
+      "content": "C"
+    },
+    {
+      "id": "OtherStoryOpenCondition_9022",
+      "content": "(ﻞﻬﺳ) ﺓﺮﺷﺎﻌﻟﺍ ﺲﻴﻏﺭﻮﺒﻟﺎﻓ ﺔﻠﻴﻟ ﻞﻤﻛﺃ"
+    }
+  ]
+}

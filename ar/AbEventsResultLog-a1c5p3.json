@@ -1,0 +1,96 @@
+{
+  "dataList": [
+    {
+      "id": "810001_skinPredector_success_1_1",
+      "content": "<color=#fe4b48>(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> {0}"
+    },
+    {
+      "id": "810001_skinPredector_success_1_2",
+      "content": ".ﺔﻬﺟﺍﻮﻟﺍ ﻩﺬﻬﻟ %/{1} {2}% ﻰﻠﻋ {0} ﻞﺼﺤﻳ"
+    },
+    {
+      "id": "810001_skinPredector_success_1_3",
+      "content": "ﻩﺬﻬﻟ %/{3} {4}%ﻭ %/{1} {2}% ﻰﻠﻋ {0} ﻞﺼﺤﻳ\n.ﺔﻬﺟﺍﻮﻟﺍ"
+    },
+    {
+      "id": "810001_skinPredector_success_1_4",
+      "content": "<color=#ebcaa2>1 ﻰﻟﺇ ﺔﺻ ﻁﺎﻘﻧ ﻰﻠﻋﺃ ﺐﺣﺎﺻ</color> {0} ﺔﺻ ﻁﺎﻘﻧ ﺾﺨﻳ"
+    },
+    {
+      "id": "810001_skinPredector_failure_1_1",
+      "content": "ﻩﺬﻬﻟ %/{3} {4}%ﻭ %/{1} {2}% ﻰﻠﻋ {0} ﻞﺼﺤﻳ\n.ﺔﻬﺟﺍﻮﻟﺍ"
+    },
+    {
+      "id": "810001_skinPredector_failure_1_2",
+      "content": ".%/{2} {3}%ﻭ %/{0} {1}% ﻰﻠﻋ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﺗ"
+    },
+    {
+      "id": "810201_nk_success_1_1",
+      "content": "<color=#e30000>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ {1} ﺮﺴﺨﻳ</color> {0} 1"
+    },
+    {
+      "id": "810201_nk_success_1_2",
+      "content": "%/{1} {2}% ﺐﺴﻜﻳ {0}"
+    },
+    {
+      "id": "810201_nk_failure_1_1",
+      "content": "<color=#e30000>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ {1} ﺮﺴﺨﻳ</color> {0} 1"
+    },
+    {
+      "id": "810201_nk_failure_1_2",
+      "content": "<color=#e30000>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ {1} ﺮﺴﺨﻳ</color> {0}"
+    },
+    {
+      "id": "810101_walkingPearl_success_1_1",
+      "content": "<color=#fe4b48>(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> {0}"
+    },
+    {
+      "id": "810101_walkingPearl_success_1_2",
+      "content": "<color=#e30000>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ {1} ﺮﺴﺨﻳ</color> {0}"
+    },
+    {
+      "id": "810101_walkingPearl_success_1_3",
+      "content": "%/{1} {2} ﺮﺴﺨﻳ% {0}"
+    },
+    {
+      "id": "810101_walkingPearl_failure_1_1",
+      "content": "<color=#fe4b48>(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> {0}"
+    },
+    {
+      "id": "810101_walkingPearl_failure_1_2",
+      "content": "<color=#e30000>ﺔﺼﻟﺍ ﻁﺎﻘﻧ ﻦﻣ {1} ﺮﺴﺨﻳ</color> {0}"
+    },
+    {
+      "id": "810602_success_1_1",
+      "content": "%/[{3}] {4}%ﻭ %/[{1}] {2}% ﺐﺴﻜﻳ {0}"
+    },
+    {
+      "id": "810602_success_1_2",
+      "content": "<color=#80c9ff>ﻞﻣﺎﻜﻟﺎﺑ (SP) ﻞﻘﻌﻟﺍ ﺪﻴﻌﺘﺴﻳ</color> {0}"
+    },
+    {
+      "id": "810602_success_1_3",
+      "content": "%/[{0}] {1}% ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ"
+    },
+    {
+      "id": "810602_success_1_4",
+      "content": "<color=#80c9ff>ﻞﻘﻌﻟﺍ ﻦﻣ {0} ﻥﻭﺪﻴﻌﺘﺴﻳ</color> ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ"
+    },
+    {
+      "id": "810602_success_1_5",
+      "content": "%/[{1}] {2}% ﺐﺴﻜﻳ {0}"
+    },
+    {
+      "id": "810603_failure_1_1",
+      "content": "%/[{3}] {4}%ﻭ %/[{1}] {2}% ﺐﺴﻜﻳ {0}"
+    },
+    {
+      "id": "810603_failure_1_2",
+      "content": "<color=#80c9ff>ﻞﻣﺎﻜﻟﺎﺑ (SP) ﻞﻘﻌﻟﺍ ﺪﻴﻌﺘﺴﻳ</color> {0}"
+    },
+    {
+      "id": "810603_failure_1_3",
+      "content": "%/[{1}] {2}% ﺐﺴﻜﻳ {0}"
+    }
+  ]
+}

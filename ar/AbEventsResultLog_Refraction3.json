@@ -1,0 +1,84 @@
+{
+  "dataList": [
+    {
+      "id": "857701_abm_success_1_1",
+      "content": ".%/{0}% ﻥﻭﺮﺴﺨﻳ <color=#ebcaa2>ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "857701_abm_success_1_2",
+      "content": "%/{1} {2}% ﺮﺴﺨﻳ <color=#ebcaa2>{0}</color>"
+    },
+    {
+      "id": "857701_abm_failure_1_1",
+      "content": "ﻰﻠﻋ ﻛ <color=#ebcaa2>ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ</color> ﻯﺪﻟ <color=#ebcaa2>{0}ﻭ {0}</color> ﺩﺪﻋ ﻊﻤﺟﺍ\nﻖﺤﻟﺃ .ﻦﻴﺒﻧﺬﻟﺍ ﺩﺪﻋ ﻰﻠﻋ ﻉﻮﻤﺠﻤﻟﺍ ﻢﺴﻗﺍ ﺛ ،ﺓﺪﺣ\nﺤﺑ) .ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺠﺑ <color=#e30000>{0}ﻭ {0} ﺩﺪﻋ</color> ﻦﻣ ﺞﺗﺎﻨﻟﺍ\n(1 ﻰﻧﺩﺃ"
+    },
+    {
+      "id": "857801_success_1_1",
+      "content": ".%/{0}% ﻥﻭﺮﺴﺨﻳ <color=#ebcaa2>ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "857801_success_1_2",
+      "content": "<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {0} ﻥﻭﺪﻴﻌﺘﺴﻳ</color> <color=#ebcaa2>ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ</color>"
+    },
+    {
+      "id": "857801_success_1_3",
+      "content": ".ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ %/[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>{0}</color>"
+    },
+    {
+      "id": "857801_failure_1_1",
+      "content": "%/[{1}] {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "857801_failure_1_2",
+      "content": "<color=#fe4b48>(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>{0}</color>"
+    },
+    {
+      "id": "857801_failure_1_3",
+      "content": "<color=#e30000>ﺔﺼﻟﺍ ﻦﻣ {1} ﺮﺴﺨﻳ</color> <color=#ebcaa2>{0}</color>"
+    },
+    {
+      "id": "857101_skinPredector_success_1_2",
+      "content": "<color=#ebcaa2>.ﺔﻬﺟﺍﻮﻟﺍ ﻝﺍﻮﻃ</color> %/{1} {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>{0}</color>"
+    },
+    {
+      "id": "857101_skinPredector_success_1_3",
+      "content": "<color=#ebcaa2>ﻝﺍﻮﻃ</color> %/{3} {4}%ﻭ %/{1} {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>{0}</color>\n<color=#ebcaa2>.ﺔﻬﺟﺍﻮﻟﺍ</color>"
+    },
+    {
+      "id": "857101_skinPredector_failure_1_1",
+      "content": "<color=#ebcaa2>ﻝﺍﻮﻃ</color> %/{3} {4}%ﻭ %/{1} {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>{0}</color>\n<color=#ebcaa2>.ﺔﻬﺟﺍﻮﻟﺍ</color>"
+    },
+    {
+      "id": "857101_skinPredector_failure_1_2",
+      "content": "{3}%ﻭ %/{0} {1}% <color=#ebcaa2>ﻰﻠﻋ ﻥﻮﻠﺼﺤﻳ</color> <color=#ebcaa2>ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ</color>\n.%/{2}"
+    },
+    {
+      "id": "858501_soc_success_1_1",
+      "content": "<color=#ebcaa2>1.5 ﺢﺒﺼﺗ</color> <color=#ebcaa2>{1}ـﻟ {0} ﺔﻣﻭﺎﻘ</color>"
+    },
+    {
+      "id": "858501_soc_failure_1_1",
+      "content": "<color=#e30000>ﺔﺼﻟﺍ ﺭﺮﺿ ﻦﻣ {1} ﻰﻠﺘﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "858501_soc_failure_1_2",
+      "content": "<color=#fe4b48>ﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ {1} ﻰﻠﺘﻳ</color> <color=#ebcaa2>{0}</color>"
+    },
+    {
+      "id": "858502_soc_success_1_1",
+      "content": "<color=#ebcaa2>1.5 ﺢﺒﺼﺗ</color> <color=#ebcaa2>{1}ـﻟ {0} ﺔﻣﻭﺎﻘ</color>"
+    },
+    {
+      "id": "858502_soc_failure_1_1",
+      "content": "<color=#e30000>ﺔﺼﻟﺍ ﺭﺮﺿ ﻦﻣ {1} ﻰﻠﺘﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    },
+    {
+      "id": "858502_soc_failure_1_2",
+      "content": "<color=#fe4b48>ﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ {1} ﻰﻠﺘﻳ</color> <color=#ebcaa2>{0}</color>"
+    },
+    {
+      "id": "858502_soc_failure_1_3",
+      "content": "%/{1} {2}% <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ</color> <color=#ebcaa2>[{0}]</color>"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "ui_lobby_bgm_title_window",
+      "content": "<nobr>ﺓﺬﻓﺎﻨﻟﺍ ﻰﻘﻴﺳﻮﻣ ﻦﻴﻴﻌﺗ</nobr>"
+    },
+    {
+      "id": "ui_lobby_bgm_title",
+      "content": "<nobr>ﺐﻧﺬﻟﺍ ﻰﻘﻴﺳﻮﻣ ﻦﻴﻴﻌﺗ</nobr>"
+    },
+    {
+      "id": "ui_bgm_ui_all_bgm_toggle",
+      "content": "<nobr>ﺕﺎﻋﻮﻄﻘﻤﻟﺍ ﻊﻴﻤﺟ</nobr>"
+    },
+    {
+      "id": "ui_bgm_ui_all_playlist_toggle",
+      "content": "<nobr>ﻞﻴﻐﺸﺘﻟﺍ ﺔﻤﺋﺎﻗ</nobr>"
+    },
+    {
+      "id": "ui_bgm_ui_all_bgm_list_title",
+      "content": "<nobr>ﺔﻳﺮﻳﻮﺼﺘﻟﺍ ﻰﻘﻴﺳﻮﻤﻟﺍ ﻊﻴﻤﺟ</nobr>"
+    },
+    {
+      "id": "ui_bgm_ui_all_bgm_list_desc",
+      "content": "ﻦﻴﺑ ﻦﻣ ﺎﺋﺍﻮﺸﻋ ﺓﺬﻓﺎﻨﻟﺍ ﻰﻘﻴﺳﻮﻣ ﻞﺸ ※\n.ﺓﺭﺎﺘﺨﻟﺍ ﺕﺎﻋﻮﻄﻘﻤﻟﺍ"
+    },
+    {
+      "id": "ui_settings_popup_tab_title_change_ui",
+      "content": "<nobr>ﺔﻬﺟﺍﻮﻟﺍ ﻂﻤﻧ ﺮﻴﻴﻐﺗ</nobr>"
+    },
+    {
+      "id": "ui_settings_popup_tab_title_change_bgm",
+      "content": "<nobr>ﻰﻘﻴﺳﻮﻤﻟﺍ ﺮﻴﻴﻐﺗ</nobr>"
+    },
+    {
+      "id": "ui_playing_lobby_bgm",
+      "content": "ﺔﻴﺿﺍﺮﺘﻓﻻﺍ ﺓﺬﻓﺎﻨﻟﺍ ﻰﻘﻴﺳﻮﻣ :ﻞﻴﻐﺸﺘﻟﺍ ﺪﻴﻗ"
+    },
+    {
+      "id": "ui_playing_character_bgm",
+      "content": "ﺭﺎﺘﺨﻟﺍ ﺐﻧﺬﻟﺍ ﻰﻘﻴﺳﻮﻣ :ﻞﻴﻐﺸﺘﻟﺍ ﺪﻴﻗ"
+    },
+    {
+      "id": "buy_bgm",
+      "content": "<nobr>ﻰﻘﻴﺳﻮﻤﻟﺍ ﺀﺍﺮﺷ</nobr>"
+    },
+    {
+      "id": "notice_not_enough_twine",
+      "content": "<nobr>.ﺔﻴﻓﺎﻛ ﺎﻮﻴﺧ ﻚﻠﻤﺗ ﻻ ※</nobr>"
+    },
+    {
+      "id": "not_enough_twine",
+      "content": "<nobr>ﺔﻴﻓﺎﻛ ﺮﻴﻏ ﻁﻮﻴﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "ui_jukebox_title",
+      "content": "ﺲﻛﻮﺒﻛﻮﺟ"
+    },
+    {
+      "id": "ui_open_jukebox_button",
+      "content": "ﺲﻛﻮﺒﻛﻮﺟ"
+    },
+    {
+      "id": "ui_setting_character_bgm_button",
+      "content": "<nobr>ﺐﻧﺬﻟﺍ ﻰﻘﻴﺳﻮﻣ ﻦﻴﻴﻌﺗ</nobr>"
+    },
+    {
+      "id": "ui_lobby_bgm_should_get_from_vending_machine",
+      "content": "<nobr>ﻉﻮﻤﻟﺍ ﻦﻣ ﺀﺍﺮﺸﻠﻟ ﺡﺎﺘﻣ</nobr>"
+    },
+    {
+      "id": "ui_lobby_bgm_acquired_after_chapter_clear",
+      "content": "<nobr>ﻊﺠ ﻂﻳﺮﺷ</nobr>"
+    },
+    {
+      "id": "ui_lobby_bgm_filter_owned",
+      "content": "ﻙﻮﻠﻤﻣ"
+    },
+    {
+      "id": "ui_lobby_bgm_no_item_in_playlist",
+      "content": "<nobr>.ﺔﻏﺭﺎﻓ ﻞﻴﻐﺸﺘﻟﺍ ﺔﻤﺋﺎﻗ</nobr>"
+    },
+    {
+      "id": "ui_lobby_bgm_no_item_in_search_list",
+      "content": "<nobr>.ﺔﺌﻔﻟﺍ ﻩﺬﻫ ﻲﻓ ﺕﺎﻋﻮﻄﻘﻣ ﺪﺟﻮ ﻻ</nobr>"
+    },
+    {
+      "id": "ui_lobby_bgm_playlist_registered_desc_lobby_bgm",
+      "content": "({0}/{1}) ﻞﻴﻐﺸﺘﻟﺍ ﺔﻤﺋﺎﻗ ﻲﻓ ﺕﺎﻋﻮﻄﻘﻤﻟﺍ"
+    },
+    {
+      "id": "ui_lobby_bgm_playlist_registered_desc_jukebox",
+      "content": "({0}/{1}) ﻞﻴﻐﺸﺘﻟﺍ ﺔﻤﺋﺎﻗ ﻲﻓ ﺕﺎﻋﻮﻄﻘﻤﻟﺍ"
+    },
+    {
+      "id": "ui_lobby_bgm_playlist_title",
+      "content": "<nobr>ﻞﻴﻐﺸﺘﻟﺍ ﺔﻤﺋﺎﻗ</nobr>"
+    },
+    {
+      "id": "ui_lobby_bgm_add_failed_by_empty_character",
+      "content": ".ﻰﻘﻴﺳﻮﻤﻟﺍ ﻦﻴﻴﻌﺗ ﻞﺒﻗ ﺎﻧﺬﻣ ﺮﺘﺧﺍ"
+    },
+    {
+      "id": "ui_lobby_bgm_add_failed_by_playlist_filled",
+      "content": ".ﺔﺌﻠﺘﻤ ﻞﻴﻐﺸﺘﻟﺍ ﺔﻤﺋﺎﻗ\n.ﺔﻋﻮﻄﻘﻤﻟﺍ ﺔﻓﺎﺿﺇ ﺕﺭﻌﺗ"
+    },
+    {
+      "id": "ui_lobby_bgm_acquired_after_chapter_clear_with_condition",
+      "content": "<nobr>{0} :ﻊﺠ ﻂﻳﺮﺷ</nobr>"
+    },
+    {
+      "id": "ui_setting_lobby_bgm_button",
+      "content": "<nobr>ﺓﺬﻓﺎﻨﻟﺍ ﻰﻘﻴﺳﻮﻣ ﻦﻴﻴﻌﺗ</nobr>"
+    },
+    {
+      "id": "ui_setting_dynamic_ui_select_clear",
+      "content": "<nobr>ﺪﻳﺪﺤﺘﻟﺍ ﺀﺎﻐﻟﺇ</nobr>"
+    }
+  ]
+}

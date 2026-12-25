@@ -1,0 +1,564 @@
+{
+  "dataList": [
+    {
+      "key": "ReturnToMainUiScene",
+      "text": "؟ﺓﺬﻓﺎﻨﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ\n<color=#ff0000>.ﺮﻴﺧﻷﺍ ﻡﻘﺘﻟﺍ ﻊﻴﻀﻳ ﺪﻗ</color>\n\nﻝﺎﻤﺘﻛﺍ :ﺔﻴﻟﺎﺘﻟﺍ ﻁﺎﻘﻨﻟﺍ ﻲﻓ ﺔﺒﻌﻟﺍ ﻆﻔﺣ ﺘﻳ ※\n.ﻖﻃﺎﻨﻤﻟﺍ ﻭﺃ ﻖﺑﺍﻮﻄﻟﺍ ﻦﻴﺑ ﻝﺎﻘﺘﻧﻻﺍ / ﺔﻬﻤﻟﺍ\nﺓﺭﺩﺎﻐ ﻞﺒﻗ ﺓﺮﻴﺧﻷﺍ ﻆﻔﺤﻟﺍ ﺔﻄﻘ ﻦﻣ ﻖﺤﺘﻟﺍ ﻰﺟﺮﻳ\n.ﺓﺬﻓﺎﻨﻟﺍ"
+    },
+    {
+      "key": "AskToMoveFloor",
+      "text": "؟{0} ﻖﺑﺎﻄﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍ"
+    },
+    {
+      "key": "MoveFloorUiDesc",
+      "text": "؟ﺐﻫﺬﻧ ﻥﺃ ﺐﺠﻳ ﻖﺑﺎﻃ ﻱﺃ ﻰﻟﺇ"
+    },
+    {
+      "key": "FloorMoveUnboughtConfirmDesc",
+      "text": "ﺍﺬﻫ ﻲﻓ ﺔﺣﺎﺘﻟﺍ ﺮﺻﺎﻨﻌﻟﺍ ﻊﻴﻤﺟ ﺀﺍﺮﺸﺑ ﻢﻘﺗ ﻢﻟ\n.ﺪﻌﺑ ﻖﺑﺎﻄﻟﺍ\n؟ﻝﺎﺣ ﻱﺃ ﻰﻠﻋ ﻒﻠﺘﺨ ﻖﺑﺎﻃ ﻰﻟﺇ ﻞﻘﺘﻨﻧ ﻞﻫ"
+    },
+    {
+      "key": "FloorMoveUnboughtDontShowAgain",
+      "text": "ﻯﺮﺧﺃ ﺓﻣ ﺔﻟﺎﺳﺮﻟﺍ ﻩﺬﻫ ﺽﺮﻌﺗ ﻻ"
+    },
+    {
+      "key": "DialogueSkipConfirmDesc",
+      "text": "؟ﺍﺬﻫ ﺔﻘﻟﺍ ﺪﻬﺸﻣ ﻲﺨﺗ"
+    },
+    {
+      "key": "DialogueSkipDontShowAgain",
+      "text": "ﻯﺮﺧﺃ ﺓﻣ ﺔﻟﺎﺳﺮﻟﺍ ﻩﺬﻫ ﺽﺮﻌﺗ ﻻ"
+    },
+    {
+      "key": "AccumulatedExp",
+      "text": "ﻦﻴﻌﻟﺍ ﺕﺍﺮ ﻕﺎﻔﻧﺇ ﺔﻠﻴﺼﺣ"
+    },
+    {
+      "key": "RemainExpToNextLevel",
+      "text": "ﻲﻟﺎﺘﻟﺍ ﻯﻮﺘﺴﻟﺍ ﻰﻟﺇ"
+    },
+    {
+      "key": "ItemFilterAll",
+      "text": "ﻜﻟﺍ"
+    },
+    {
+      "key": "ItemFilterKeyItem",
+      "text": "ﺔﻬﻣ"
+    },
+    {
+      "key": "ItemFilterSurvival",
+      "text": "ﺀﺎﻘﺒﻟﺍ ﻰﻠﻋ ﺓﺭﺪﻟﺍ"
+    },
+    {
+      "key": "ItemFilterBasicAttack",
+      "text": "ﻲﺳﺎﺳﺃ ﻡﻮﺠﻫ"
+    },
+    {
+      "key": "ItemFilterAdditionalAttack",
+      "text": "ﻲﻓﺎﺿﺇ ﻡﻮﺠﻫ"
+    },
+    {
+      "key": "ItemFilterPrisonerEffect",
+      "text": "ﺐﻧﺬﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ"
+    },
+    {
+      "key": "ItemFilterEtc",
+      "text": "ﻯﺮﺧﺃ"
+    },
+    {
+      "key": "Item_QuestMark",
+      "text": "ﻲﺳﺎﺳﻷﺍ ﺮﺼﻨﻌﻟﺍ"
+    },
+    {
+      "key": "Item_Suffix_Disabled",
+      "text": "(ﻂﺸﻧ ﺮﻴﻏ) {0}"
+    },
+    {
+      "key": "rpg_quest_tag_dialogue",
+      "text": "ﺭﺍﻮﺣ"
+    },
+    {
+      "key": "rpg_quest_tag_battle",
+      "text": "ﺔﻛﺮﻌﻣ"
+    },
+    {
+      "key": "rpg_quest_tag_hunt",
+      "text": "ﻰﻠﻋ ﺀﺎﻀﻘﻟﺍ"
+    },
+    {
+      "key": "rpg_quest_tag_gather",
+      "text": "ﻊﻤﺟ"
+    },
+    {
+      "key": "rpg_quest_tag_shop",
+      "text": "ﺮﺠﺘﻣ"
+    },
+    {
+      "key": "rpg_quest_tag_move",
+      "text": "ﺮﻔﺴﻟﺍ"
+    },
+    {
+      "key": "Common_Ok",
+      "text": "ﺪﻴﻛﺄﺗ"
+    },
+    {
+      "key": "Quest_Tag_Progress",
+      "text": "ﻡﻘﺗ"
+    },
+    {
+      "key": "Quest_Tag_Reward",
+      "text": "ﺓﺄﻓﺎﻜ"
+    },
+    {
+      "key": "Shop_Title",
+      "text": "ﺮﺠﺘﻣ"
+    },
+    {
+      "key": "Shop_Category_All",
+      "text": "ﻜﻟﺍ"
+    },
+    {
+      "key": "Shop_Category_Artifact",
+      "text": "ﺭﺎﺛﻵﺍ"
+    },
+    {
+      "key": "Shop_Category_Etc",
+      "text": "ﻯﺮﺧﺃ"
+    },
+    {
+      "key": "Shop_Button_Buy",
+      "text": "ﺀﺍﺮﺸﻟﺍ"
+    },
+    {
+      "key": "Shop_SelectedItem_None",
+      "text": ".ﺎﻬﺋﺍﺮﺷ ﻲﻓ ﺐﻏﺮﺗ ﻲﺘﻟﺍ ﺮﺻﺎﻨﻌﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "key": "Shop_Item_Stock",
+      "text": "ﻥﻭﺰﺨﻣ"
+    },
+    {
+      "key": "Shop_Item_Owned",
+      "text": "ﻙﻮﻠﻤﻣ"
+    },
+    {
+      "key": "Shop_Item_NotForSale",
+      "text": "ﺀﺍﺮﺸﻟﺍ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "key": "Shop_Empty_Item_List",
+      "text": ".ﺎﻬﺿﺮﻌﻟ ﺮﺻﺎﻨﻋ ﺪﺟﻮﻳ ﻻ"
+    },
+    {
+      "key": "Log_ItemAcquired",
+      "text": "{1} × {0} :ﻪﻴﻠﻋ ﻞﺼﺤﻤﻟﺍ ﺮﺼﻨﻌﻟﺍ"
+    },
+    {
+      "key": "Log_ItemAcquiredKeyItem",
+      "text": "<color=#{2}>{1} × {0}</color> :ﻪﻴﻠﻋ ﻞﺼﺤﻤﻟﺍ ﺮﺼﻨﻌﻟﺍ"
+    },
+    {
+      "key": "Log_CurrencyEarned",
+      "text": ".ﻦﻴﻌﻟﺍ ﺕﺍﺮ ﻦﻣ {0} :ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺗ"
+    },
+    {
+      "key": "Log_Purchased",
+      "text": "({2} ﻕﺎﻔﻧﺇ ﺗ) {1} × {0} :ﺀﺍﺮﺸﻟﺍ ﺗ"
+    },
+    {
+      "key": "Log_PurchasedKeyItem",
+      "text": "({2} ﻕﺎﻔﻧﺇ ﺗ) <color=#{3}>{1} × {0}</color> :ﺀﺍﺮﺸﻟﺍ ﺗ"
+    },
+    {
+      "key": "Log_NpcInteracted",
+      "text": ".ﺔﺛﺩﺎﺤﻟﺍ ﺖﻴﻬﻧﺃ"
+    },
+    {
+      "key": "Log_ProjectileRemoved",
+      "text": "{0} :ﻑﻭﺬﻘﻤﻟﺍ ﺔﻟﺍﺯﺇ ﺖﺗ"
+    },
+    {
+      "key": "Log_ChoiceSelected",
+      "text": "{0} :ﺬﺨﺘﻟﺍ ﺭﺎﻴﺘﺧﻻﺍ"
+    },
+    {
+      "key": "Log_QuestAcquired",
+      "text": "<color=#{1}>{0} :ﺔﻬﻤﻟﺍ ﺃﺪﺑ</color>"
+    },
+    {
+      "key": "Log_QuestCompleted",
+      "text": "{0} :ﺔﻬﻤﻟﺍ ﺯﺎﺠﻧﺇ ﺗ"
+    },
+    {
+      "key": "Log_QuestGoalProgress",
+      "text": "{0} :ﺔﻬﻤﻟﺍ ﻡﻘﺗ"
+    },
+    {
+      "key": "Log_BattleResultSync",
+      "text": "ﻞﻘﻌﻟﺍ ،{1}/{2} ﺔﺼﻟﺍ :({0}) :ﺔﻛﺮﻌﻤﻟﺍ ﺔﺠﻴﺘﻧ\n{3}/{4}"
+    },
+    {
+      "key": "Log_BattleDefeatHp",
+      "text": "{0} ﺔﺼﻟﺍ :ﺔﻛﺮﻌﻤﻟﺍ ﺓﺭﺎﺴﺧ"
+    },
+    {
+      "key": "Log_CheatVitals",
+      "text": "{0} :ﺶﻏ"
+    },
+    {
+      "key": "Log_EventEffectVitals",
+      "text": "{0} :ﺙﺪﺤﻟﺍ ﺮﻴﺛﺄﺗ"
+    },
+    {
+      "key": "Log_RecruitFullRecover",
+      "text": ".ﻞﻘﻌﻟﺍ/ﺔﺼﻠﻟ ﻞﻣﺎﻛ ﺀﺎﻔﺷ :({0}) ﻒﻴﻠﺣ ﻀﻧﺍ"
+    },
+    {
+      "key": "Log_VitalsNoChange",
+      "text": "ﺕﺍﺮﻴﻴﻐﺗ ﻻ"
+    },
+    {
+      "key": "Log_NpcDefeated",
+      "text": "{0} ﺔﻤﻳﺰﻫ ﺖﺗ"
+    },
+    {
+      "key": "Log_PlayerDead",
+      "text": "ﺖﻴﻣ ﺐﻋﻼﻟﺍ"
+    },
+    {
+      "key": "Log_BattleEntered",
+      "text": "ﺔﻛﺮﻌﻤﻟﺍ ﺃﺪﺑﺍ"
+    },
+    {
+      "key": "Log_BattleWin",
+      "text": "ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺭﺎﺼﺘﻧﺍ"
+    },
+    {
+      "key": "Log_BattleLose",
+      "text": "ﺔﻛﺮﻌﻤﻟﺍ ﺕﺮﺴﺧ"
+    },
+    {
+      "key": "Log_RestSpotHealed",
+      "text": "ﻞﻣﺎﻜﻟﺎﺑ ﺔﺼﻟﺍ ﺕﺪﻴﻌﺳﺍ"
+    },
+    {
+      "key": "Log_EscapeBlocked",
+      "text": ".ﻲﻟﺎﺤﻟﺍ ﺖﻗﻮﻟﺍ ﻲﻓ ﺔﻓﺮﻟﺍ ﻩﺬﻫ ﺓﺭﺩﺎﻐ ﻲﻨﻨﻜﻤ ﻻ"
+    },
+    {
+      "key": "Log_WardenAppeared",
+      "text": ".ﻖﻠﻘ ﻡﺆﺷ ﺮﻳﺬﻨﺑ ﺭﻮﻌﺷ ﻚﻴﻟﺇ ﻞﺴﺘﻳ"
+    },
+    {
+      "key": "Log_SuicideBlocked",
+      "text": ".ﺤﻟﺍ ﻥﻮﻜﻳ ﻥﺃ ﻦﻜﻤ ﻻ ﺍﺬﻫ"
+    },
+    {
+      "key": "ProgressPopup_Title",
+      "text": "ﺮﻴﺒﻜﻟﺍ ﻒﻳﺰﻴﺳ ﺮﺠﺘﻣ"
+    },
+    {
+      "key": "ProgressPopup_Suicide",
+      "text": "ﺓﺩﻮﻌﻟﺍ\nﻉﻮﺒﻨﻴﻟﺍ ﻰﻟﺇ"
+    },
+    {
+      "key": "ProgressPopup_EnemyAttackIndication",
+      "text": "ﺔﺪﺑ ﺪﻌﻟﺍ ﻡﻮﺠﻫ ﻯﺪﻣ ﺮﻬﻇﺃ"
+    },
+    {
+      "key": "ProgressPopup_MyAttackIndication",
+      "text": "ﺔﺪﺑ ﻒﻴﻠﺤﻟﺍ ﻡﻮﺠﻫ ﻯﺪﻣ ﺮﻬﻇﺃ"
+    },
+    {
+      "key": "ProgressPopup_Restore",
+      "text": "ﻆﻔﺤﻟﺍ ﺔﻄﻘ ﺓﺩﺎﻌﺘﺳﺍ"
+    },
+    {
+      "key": "RestorePopup_Title",
+      "text": "ﻆﻔﺤﻟﺍ ﺔﻄﻘ ﺓﺩﺎﻌﺘﺳﺍ"
+    },
+    {
+      "key": "RestorePopup_Checking",
+      "text": "...ﻖﺤﺘﻟﺍ ﺎﺟ"
+    },
+    {
+      "key": "RestorePopup_FoundNoQuest",
+      "text": ".ﺩﺍﺩﺮﺘﺳﻼﻟ ﻞﺑﺎﻗ ﻲﺋﺎﻘﻠﺗ ﻆﻔﺣ ﻰﻠﻋ ﺭﻮﺜﻟﺍ ﺗ"
+    },
+    {
+      "key": "RestoreCompare_ColCurrent",
+      "text": "ﺓﺮﻴﺧﻷﺍ ﻆﻔﺤﻟﺍ ﺔﻄﻘ"
+    },
+    {
+      "key": "RestoreCompare_ColBackup",
+      "text": "ﺓﺩﺎﻌﺘﺳﺍ"
+    },
+    {
+      "key": "RestoreCompare_NoQuest",
+      "text": "ﺀﻲﺷ ﻻ"
+    },
+    {
+      "key": "RestoreCompare_Unknown",
+      "text": "ﺩﻮﺟﻮﻣ ﺮﻴﻏ"
+    },
+    {
+      "key": "RestoreCompare_SavedAt",
+      "text": "{0} :ﻲﻓ ﻆﻔﺤﻟﺍ ﺗ"
+    },
+    {
+      "key": "RestorePopup_None",
+      "text": "ﻞﺑﺎﻗ ﻲﺋﺎﻘﻠﺗ ﻆﻔﺣ ﻱﺃ ﻰﻠﻋ ﺭﻮﺜﻟﺍ ﺘﻳ ﻢﻟ\n.ﺩﺍﺩﺮﺘﺳﻼﻟ"
+    },
+    {
+      "key": "RestorePopup_LoadFailed",
+      "text": ".ﻲﺋﺎﻘﻠﺘﻟﺍ ﻆﻔﺤﻟﺍ ﺕﺎﻣﻮﻠﻌﻣ ﻦﻣ ﻖﺤﺘﻟﺍ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "key": "RestorePopup_Confirm",
+      "text": "ﻻ .ﻚﻠﺗ ﻆﻔﺤﻟﺍ ﺔﻄﻘ ﺬﻨﻣ ﻪﺗﺯﺮﺣﺃ ﻡﻘﺗ ﻱﺃ ﻑﺬﺤﺳ\nﺓﺩﺎﻌﺘﺳﺍ ﺪﻳﺮ ﻞﻫ .ﺔﻠﻤﻌﻟﺍ ﻩﺬﻫ ﻦﻋ ﻊﺟﺍﺮﺘﻟﺍ ﻦﻜﻤ\n؟ﻝﺎﺣ ﻱﺃ ﻰﻠﻋ ﻆﻔﺤﻟﺍ"
+    },
+    {
+      "key": "RestorePopup_Running",
+      "text": "...ﺓﺩﺎﻌﺘﺳﻻﺍ ﺎﺟ"
+    },
+    {
+      "key": "RestorePopup_NeedRestart",
+      "text": "ﻩﺬﻫ ﺪﻌﺑ ﺯﺮﺤ ﻡﻘﺗ ﻱﺃ ﻆﻔﺤ ﻦﻟ .ﺓﺩﺎﻌﺘﺳﻻﺍ ﺖﺗ\n.ﺔﺒﻌﻟﺍ ﻞﻴﻐﺸﺗ ﺓﺩﺎﻋﺇ ﻰﺟﺮﻳ .ﺔﻄﻘﻟﺍ"
+    },
+    {
+      "key": "RestorePopup_Close",
+      "text": "ﻕﻼﻏﺇ"
+    },
+    {
+      "key": "Inventory_Empty",
+      "text": ".ﻥﻭﺰﺨﻤﻟﺍ ﻲﻓ ﺮﺻﺎﻨﻋ ﻱﺃ ﺪﺟﻮﻳ ﻻ"
+    },
+    {
+      "key": "Inventory_NotSelected",
+      "text": ".ﺮﺻﺎﻨﻋ ﻱﺃ ﺭﺎﻴﺘﺧﺍ ﺘﻳ ﻢﻟ"
+    },
+    {
+      "key": "LogPopup_Title",
+      "text": "ﺕﻼﺠﺴﻟﺍ ﺦﻳﺭﺎﺗ"
+    },
+    {
+      "key": "LogPopup_Tab_Story",
+      "text": "ﺺﺼﻘﻟﺍ ﺕﻼﺠﺳ"
+    },
+    {
+      "key": "LogPopup_Tab_System",
+      "text": "ﻡﺎﻈﻨﻟﺍ ﺕﻼﺠﺳ"
+    },
+    {
+      "key": "Setting_Tab_Sisyphus",
+      "text": "ﻒﻳﺰﻴﺳ"
+    },
+    {
+      "key": "Setting_Sisyphus_UiSetting",
+      "text": "ﻡﺪﺨﺘﺴﻟﺍ ﺔﻬﺟﺍﻭ ﺕﺍﺩﺍﺪﻋﺇ"
+    },
+    {
+      "key": "Setting_Sisyphus_KeyManual",
+      "text": "ﺢﻴﺗﺎﻔﻤﻟﺍ ﺔﺣﻮﻟ ﻰﻠﻋ ﺕﺍﺭﺎﺼﺘﺧﻻﺍ ﻞﻴﻟﺩ"
+    },
+    {
+      "key": "Setting_Sisyphus_CensorDeadscene",
+      "text": "ﺕﻮﻤﻟﺍ ﺪﻫﺎﺸﻣ ﺐﺠﺣ"
+    },
+    {
+      "key": "Setting_Sisyphus_LightMode",
+      "text": "ﺓﺀﺎﺿﻹﺍ ﻊﺿﻭ"
+    },
+    {
+      "key": "Setting_Sisyphus_Brightness",
+      "text": "ﻉﻮﻄﺴﻟﺍ ﻂﺒﺿ"
+    },
+    {
+      "key": "Setting_Sisyphus_BrightnessCeiling",
+      "text": "ﻰﺼﻗﻷﺍ ﻉﻮﻄﺴﻟﺍ ﺪﻳﺪﺤﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_MoveAssist",
+      "text": "ﺔﻴﻫﺎﺠﺗﻻﺍ ﺔﻛﺮﺤﻟﺍ ﺢﻴﺤﺼﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_RunStartDelay",
+      "text": "ﻲﺋﺎﻘﻠﺘﻟﺍ ﺾﻛﺮﻟﺍ ﺖﺆ"
+    },
+    {
+      "key": "Setting_Sisyphus_VirtualPadWalkStart",
+      "text": "ﺔﻴﺿﺍﺮﺘﻓﻻﺍ ﻢﺤﺘﻟﺍ ﺎﺼﻋ ﻲﻓ ﻲﺸﻤﻟﺍ ﺔﺒﺘﻋ"
+    },
+    {
+      "key": "Setting_Sisyphus_VirtualPadRunKeep",
+      "text": "ﻢﺤﺘﻟﺍ ﺎﺼﻋ ﻲﻓ ﺾﻛﺮﻟﺍ ﻰﻠﻋ ﻅﺎﻔﺤﻟﺍ ﺮﻄﻗ ﻒﺼﻧ\nﺔﻴﺿﺍﺮﺘﻓﻻﺍ"
+    },
+    {
+      "key": "Setting_Sisyphus_VirtualPadRunStart",
+      "text": "ﺔﻴﺿﺍﺮﺘﻓﻻﺍ ﻢﺤﺘﻟﺍ ﺎﺼﻋ ﻲﻓ ﺾﻛﺮﻟﺍ ﺔﺒﺘﻋ"
+    },
+    {
+      "key": "Setting_Sisyphus_TurnAssist",
+      "text": "ﻩﺎﺠﻻﺍ ﺮﻴﻴﻐﺗ ﺔﺒﺘﻋ ﻂﺒﺿ"
+    },
+    {
+      "key": "Setting_Sisyphus_VirtualPadMode",
+      "text": "ﺔﻴﺿﺍﺮﺘﻓﺍ ﺔﺣﻮﻟ"
+    },
+    {
+      "key": "Setting_Sisyphus_VirtualPadModeFixed",
+      "text": "ﺖﺑﺎﺛ"
+    },
+    {
+      "key": "Setting_Sisyphus_VirtualPadModeFloating",
+      "text": "ﻢﺋﺎﻋ"
+    },
+    {
+      "key": "Setting_Sisyphus_RunStartDelayValue",
+      "text": "ﺍﻮﺛ {0}"
+    },
+    {
+      "key": "Setting_Sisyphus_Move",
+      "text": "ﻙﺮﺤﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_Interaction",
+      "text": "ﻞﻋﺎﻔﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_Quest",
+      "text": "ﺎﻬﻤﻟﺍ :ﻞﺠﺴﻟﺍ"
+    },
+    {
+      "key": "Setting_Sisyphus_GauntletSuicide",
+      "text": "ﺭﺪﺼﻤﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ"
+    },
+    {
+      "key": "Setting_Sisyphus_Attack",
+      "text": "ﻡﻮﺠﻫ"
+    },
+    {
+      "key": "Setting_Sisyphus_Guard",
+      "text": "ﺻ"
+    },
+    {
+      "key": "Setting_Sisyphus_Dodge",
+      "text": "ﺔﻏﻭﺍﺮ"
+    },
+    {
+      "key": "Setting_Sisyphus_Run",
+      "text": "ﻊﻳﺮﺳ ﺾﻛﺭ"
+    },
+    {
+      "key": "Setting_Sisyphus_LockedNeedItem",
+      "text": ".ﻞﻔﻘﻟﺍ ﻚﻔﻟ ﺐﺳﺎﻨﻟﺍ ﺮﺼﻨﻌﻟﺍ ﺘﺷﺍ .ﺡﺎﺘﻣ ﺮﻴﻏ ※"
+    },
+    {
+      "key": "Setting_Sisyphus_LanternToggle",
+      "text": "ﺱﻮﻧﺎﻔﻟﺍ ﻑﺎﻘﻳﺇ/ﻞﻴﻐﺸﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_CloseWindowOrSetting",
+      "text": "ﺕﺍﺩﺍﺪﻋﻹﺍ / ﺔﺣﻮﺘﻔﻤﻟﺍ ﺓﺬﻓﺎﻨﻟﺍ ﻖﻠﻏﺃ"
+    },
+    {
+      "key": "Setting_Sisyphus_Inventory",
+      "text": "ﻥﻭﺰﺨﻤﻟﺍ ﺽﺮﻋ"
+    },
+    {
+      "key": "Setting_Sisyphus_DialogueNext",
+      "text": "ﺭﺍﻮﺤﻟﺍ ﺭﺎﻴﺘﺧﺍ ﻧﺃ / ﻊﺑﺎﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_DialogueChoice",
+      "text": "ﺭﺍﻮﺤﻟﺍ ﺕﺍﺭﺎﻴﺧ ﺢﻔﺼﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_DialogueSkip",
+      "text": "ﺭﺍﻮﺤﻟﺍ ﻲﺨﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_FullLog",
+      "text": "ﺕﻼﺠﺴﻟﺍ ﺦﻳﺭﺎﺗ ﺽﺮﻋ"
+    },
+    {
+      "key": "Setting_Sisyphus_CreditFastForward",
+      "text": "ﺕﺍﺭﺎﺸﻟﺍ ﺮﻳﺮﻤﺗ ﻊﻳﺮﺴﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_CreditSkip",
+      "text": "ﺕﺍﺭﺎﺸﻟﺍ ﻲﺨﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_QuestNavigation",
+      "text": "ﺔﻬﻤﻟﺍ ﻊﺒﺘﺗ ﻢﻬﺳ ﻞﻳﺪﺒﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_TabDefault",
+      "text": "(ﺢﻴﺗﺎﻔﻤﻟﺍ ﺔﺣﻮﻟ) ﺕﺎﻤﺤﺘﻟﺍ"
+    },
+    {
+      "key": "Setting_Sisyphus_TabMobile",
+      "text": "(ﻝﺍﻮﺠﻟﺍ) ﺕﺎﻤﺤﺘﻟﺍ"
+    },
+    {
+      "key": "WardenBigNail",
+      "text": "ﻢﻴﻈﻌﻟﺍ ﻥﺎﺴﻟﺍ ﺭﺎﻤﺴﻣ"
+    },
+    {
+      "key": "FormationUI_AskToBack",
+      "text": ".ﺔﻤﻳﺰﻫ ﺮﺒﺘﻌﺳ ”ﻒﻠﺨﻟﺍ“ ﺭﺯ ﺮﺒﻋ ﺓﺭﺩﺎﻐﻟﺍ"
+    },
+    {
+      "key": "Setting_Sisyphus_Manual",
+      "text": "ﻞﻴﻟﺪﻟﺍ"
+    },
+    {
+      "key": "Setting_Sisyphus_BattleStatus",
+      "text": "ﻈﻟﺍ ﻲﻓ ﻊﺿﻮﻟﺍ"
+    },
+    {
+      "key": "TheaterTitle",
+      "text": "ﺎﻤﻨﻴﺳ"
+    },
+    {
+      "key": "SettingTitle",
+      "text": "ﺕﺍﺩﺍﺪﻋﻹﺍ"
+    },
+    {
+      "key": "Setting_Sisyphus_MobileMenu",
+      "text": "ﺔﻤﺋﺎﻘﻟﺍ ﺢﺘﻓﺍ"
+    },
+    {
+      "key": "Setting_Sisyphus_MobileAutoAttack",
+      "text": "ﻲﺋﺎﻘﻠﺗ ﻡﻮﺠﻫ"
+    },
+    {
+      "key": "Setting_Sisyphus_MobileInteraction",
+      "text": "ﻞﻋﺎﻔﺗ"
+    },
+    {
+      "key": "Setting_Sisyphus_MobileQuestNavigation",
+      "text": "ﺔﻬﻤﻟﺍ ﻊﺒﺘﺗ ﻢﻬﺳ"
+    },
+    {
+      "key": "Setting_Sisyphus_MobileLantern",
+      "text": "ﺱﻮﻧﺎﻓ"
+    },
+    {
+      "key": "Setting_Sisyphus_MobileUnlockNotice",
+      "text": "ﻖﻳﺮﻃ ﻦﻋ \"※\" ـﺑ ﺎﻬﻴﻟﺇ ﺭﺎﺸﻟﺍ ﻒﺋﺎﻇﻮﻟﺍ ﺢﺘﻓ ﺐﺠﻳ\n.ﺐﺳﺎﻨﻟﺍ ﺮﺼﻨﻌﻟﺍ ﺀﺍﺮﺷ"
+    },
+    {
+      "key": "Rpg_Menu_Status_Ego_Resources_Owned",
+      "text": "ﺔﻟﺎﺤﻟﺍ E.G.O ﺩﺭﺍﻮﻣ"
+    },
+    {
+      "key": "Rpg_Menu_Status_Character_Mental_Status",
+      "text": "ﻦﻴﺒﻧﺬﻠﻟ (SP) ﻞﻘﻌﻟﺍ ﺔﻟﺎﺣ"
+    },
+    {
+      "key": "Rpg_Move_Floor_Ui_Current_Floor",
+      "text": "ﻲﻟﺎﺤﻟﺍ ﻖﺑﺎﻄﻟﺍ"
+    }
+  ]
+}

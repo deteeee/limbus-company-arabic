@@ -1,0 +1,128 @@
+{
+  "dataList": [
+    {
+      "id": "railway_dungeon_4_reward_condition_special_ticket",
+      "content": "<color=#066386>{0}</color>ـﺑ 4 ﺨﻟﺍ ﻦﻣ 4 ﻢﺴﻘﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ ※\nﻞﺒﻗ ﻞﻗﺃ ﻭﺃ ﺎﻤﺟﺇ ﺍﻭﺩ\n<color=#4e3076>ﻲﺛﺎﻛ ﻛ ﻣﺍ :4 ﻢﺳﻮﻤﻟﺍ</color> ﺀﺎﻬﺘﻧﺍ"
+    },
+    {
+      "id": "railway_dungeon_4_banner_reward_condition_1",
+      "content": "ﺔﺳ ﻲﻓ 4 ﺨﻟﺍ ﻦﻣ 4# ﻢﺴﻘﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ\nﺭﺎﺴﻜﻧﻻﺍ"
+    },
+    {
+      "id": "railway_dungeon_4_banner_reward_condition_2",
+      "content": "{0}ـﺑ 4 ﺨﻟﺍ ﻦﻣ 4 ﻢﺴﻘﻟﺍ ﻝﺎﻤﻛﺈﺑ ﺎﻬﻴﻠﻋ ﻞﺼﺤ\nﻞﺒﻗ ﻞﻗﺃ ﻭﺃ ﺎﻤﺟﺇ ﺍﻭﺩ\nﻲﺛﺎﻛ ﻛ ﻣﺍ :4 ﻢﺳﻮﻤﻟﺍ ﺀﺎﻬﺘﻧﺍ"
+    },
+    {
+      "id": "formation_waiting_character",
+      "content": "ﻲﻃﺎﻴﺘﺣﺍ"
+    },
+    {
+      "id": "railway_dungeon_entrance_warning",
+      "content": "<ﺎﻤﻬﺑ ﻰﺻﻮﻤﻟﺍ ﺔﺟﺭﺪﻟﺍﻭ ﻯﻮﺘﺴﻟﺍ>\n45 ﻯﻮﺘﺴﻟﺍ ،4 ﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ :ﺕﺎﻮﻟﺍ -\n4 ﻁﻮﻴﺨﻟﺍ ﻝﺰﻏ ﺔﺟﺭﺩ :E.G.O -"
+    },
+    {
+      "id": "railway_dungeon_formation_must_select_all_alive",
+      "content": ".ﺍﻭﺭﺎﺘﺨ ﻢﻟ ﻥﻮﺒﻧﺬ ﻙﺎﻨﻫ\n\n.ﻝﻮﺧﺪﻠﻟ 12ـﻟﺍ ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ ﺮﺸﻧﻭ ﺭﺎﻴﺘﺧﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "railway_dungeon_lose_battle_exit_title",
+      "content": "<nobr>ﺔﻠﺣﺮﻤﻟﺍ ﺭﺎﻴﺘﺧﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_lose_battle_exit_content",
+      "content": ".ﺔﻠﺣﺮﻤﻟﺍ ﺭﺎﻴﺘﺧﺍ ﺔﻤﺋﺎﻗ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ\nﻢﺴﻘﻟﺍ ﺍﺬﻫ ﻝﻮﺧﺩ ﻞﺒﻗ ﺮﺸﻨﻟﺍ ﺐﻴﺗﺮﺗ ﻞﻳﺪﻌﺗ ﻚﻨﻜﻤ\n.ﺍﺠ"
+    },
+    {
+      "id": "railway_dungeon_lose_battle_retry_title",
+      "content": "<nobr>ﺔﻠﺣﺮﻤﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_lose_battle_retry_content",
+      "content": ".ﻰﻟﻭﻷﺍ ﺔﺟﻮﻤﻟﺍ ﻦﻣ ﺃﺪﺑﺍﻭ ﺔﻠﺣﺮﻤﻟﺍ ﺪﻋﺃ\n.ﺮﺸﻨﻟﺍ ﺐﻴﺗﺮﺗ ﺮﻐﺘﻳ ﻦﻟ"
+    },
+    {
+      "id": "railway_dungeon_lose_battle_give_up_title",
+      "content": "(ﺭﺎﻴﺨﻟﺍ ﺍﺬﻫ ﻑﺬﺣﺍ ،ﻡﻼﺴﺘﺳﻼﻟ ﻝﺎﺠﻣ ﻻ) ﻡﻼﺴﺘﺳﺍ"
+    },
+    {
+      "id": "railway_dungeon_lose_battle_give_up_content",
+      "content": "이번 전투를 포기하고 4호선 진입 전으로 돌아갑니다. (사용하지 않음 제거 필요)"
+    },
+    {
+      "id": "formation_participate_battle_label",
+      "content": "<nobr>ﻦﻴﻛﺭﺎﺸﻟﺍ ﻲﻟﺎﻤﺟﺇ</nobr>"
+    },
+    {
+      "id": "formation_setting_waiting_character",
+      "content": "<nobr>ﻲﻃﺎﻴﺘﺣﻻﺍ ﺮﺸﻧ ﺗ</nobr>"
+    },
+    {
+      "id": "heal_character_who_does_not_participate_battle",
+      "content": "ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﻥﻮﻛﺭﺎﺸ ﻻ ﻦﻳﺬﻟﺍ ﻥﻮﺒﻧﺬﻟﺍ ﻰﻓﺎﻌﺗ\n.ﺓﺮﺷﺎﺒ"
+    },
+    {
+      "id": "railway_dungeon_ask_to_go_past_node",
+      "content": "ﺯﺤﻟﺍ ﻡﻘﺘﻟﺍ ﻂﺒﺿ ﺪﻴﻌﺳ ﺔﻠﺣﺮﻤﻟﺍ ﻩﺬﻫ ﻝﻮﺧﺩ\n.ﻞﻣﺎﻜﻟﺎﺑ ﺔﻘﺣﻻ ﻞﺣﺍﺮﻣ ﻱﺃ ﻲﻓﻭ ﺎﻬﻴﻓ\n\n؟ﻚﻟﺫ ﻢﻏﺭ ﺔﻠﺣﺮﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "formation_baton_continue",
+      "content": "ﺔﻠﺴﻠﺳ"
+    },
+    {
+      "id": "railway_dungeon_lose_battle_all_identity_dead",
+      "content": "ﻪﻠﻌﻓ ﺪﻳﺮ ﺎﻣ ﺮﺘﺧﺍ .ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ ﻡﺰ\n.ﻚﻟﺫ ﺪﻌﺑ"
+    },
+    {
+      "id": "railway_dungeon_4_unit_inited",
+      "content": "<nobr>.ﻞﻘﻌﻟﺍﻭ ﺔﺼﻟﺍ ﻂﺒﺿ ﺪﻴﻋ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_4_entrance_recommended",
+      "content": "<nobr>ﺎﻬﺑ ﻰﺻﻮﻤﻟﺍ ﺕﺎﻳﻮﺘﺴﻟﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_4_entrance_recommended_level",
+      "content": "45 ﻯﻮﺘﺴﻟﺍ ،4 ﻂﺑﺮﻟﺍ ﺔﺟﺭﺩ :ﺕﺎﻮﻟﺍ -"
+    },
+    {
+      "id": "railway_dungeon_4_entrance_recommended_gacksung",
+      "content": "<nobr>4 ﻁﻮﻴﺨﻟﺍ ﻝﺰﻏ ﺔﺟﺭﺩ :E.G.O -</nobr>"
+    },
+    {
+      "id": "railway_dungeon_4_section_1",
+      "content": "<nobr><font=\"BebasKai SDF\">SECTION 01</font></nobr>"
+    },
+    {
+      "id": "railway_dungeon_4_section_2",
+      "content": "<nobr><font=\"BebasKai SDF\">SECTION 02</font></nobr>"
+    },
+    {
+      "id": "railway_dungeon_4_section_3",
+      "content": "<nobr><font=\"BebasKai SDF\">SECTION 03</font></nobr>"
+    },
+    {
+      "id": "railway_dungeon_4_section_4",
+      "content": "<nobr><font=\"BebasKai SDF\">SECTION 04</font></nobr>"
+    },
+    {
+      "id": "railway_dungeon_4_section_1_lost_and_found",
+      "content": "<nobr>1 ﻢﺴﻘﻟﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_4_section_2_lost_and_found",
+      "content": "<nobr>2 ﻢﺴﻘﻟﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_4_section_3_lost_and_found",
+      "content": "<nobr>3 ﻢﺴﻘﻟﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_4_section_4_lost_and_found",
+      "content": "<nobr>4 ﻢﺴﻘﻟﺍ</nobr>"
+    },
+    {
+      "id": "railway_dungeon_4_formation_reset",
+      "content": "<nobr>ﺪﻳﺪﺤﺘﻟﺍ ﺀﺎﻐﻟﺇ</nobr>"
+    }
+  ]
+}

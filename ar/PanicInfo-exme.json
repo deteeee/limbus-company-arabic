@@ -1,0 +1,34 @@
+{
+  "dataList": [
+    {
+      "id": 1092,
+      "panicName": "<nobr>ﺓﺮﺜﻌﺒﻣ ﺎﻳﺮﻛﺫ</nobr>",
+      "lowMoraleDescription": "ﻦﻣ 3~1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[DefenseDown] ﻦﻣ 3~1ﻭ [AttackUp]",
+      "panicDescription": "ﻦﻣ 5~1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[DefenseDown] ﻦﻣ 5~1ﻭ [AttackUp]"
+    },
+    {
+      "id": 1093,
+      "panicName": "ﺀﺎﻴﺘﺳﻻﺍ",
+      "lowMoraleDescription": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ -\n[Disarming] ﻦﻣ 1ﻭ [Enhancement]\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ -\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]",
+      "panicDescription": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ -\n[Disarming] ﻦﻣ 2ﻭ [Enhancement]\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ -\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]"
+    },
+    {
+      "id": 1094,
+      "panicName": "<nobr>ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﺱﻮﻫ</nobr>",
+      "lowMoraleDescription": "ﻚﻠﻤﺗ ﻑﺍﺪﻫﺃ ﺿ ﻙﺎﺒﺘﺷﻻﺍ ﻲﻓ -\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[TakePicture]\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ -\n[Vulnerable]",
+      "panicDescription": "ﻚﻠﻤﺗ ﻑﺍﺪﻫﺃ ﺿ ﻙﺎﺒﺘﺷﻻﺍ ﻲﻓ -\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[TakePicture]\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ -\n[Vulnerable]"
+    },
+    {
+      "id": 1095,
+      "panicName": "<nobr>ﺭﺠﺘﻣ ﺪﻧ</nobr>",
+      "lowMoraleDescription": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ -\nﺔﺼﻟﺍ ﻦﻣ 40 ﺪﻌﺘﺳﺍﻭ [AttackDmgDown]",
+      "panicDescription": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ -\nﺔﺼﻟﺍ ﻦﻣ 60 ﺪﻌﺘﺳﺍﻭ [AttackDmgDown]"
+    },
+    {
+      "id": 1096,
+      "panicName": "<nobr>ﺓﺭﻮﻠﺒﺘﻣ ﺎﻳﺮﻛﺫ</nobr>",
+      "lowMoraleDescription": "،[Vulnerable] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n،%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﺪﻨﻋ %15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿﻭ\nﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ",
+      "panicDescription": "،[Vulnerable] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n،%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﺪﻨﻋ %30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿﻭ\n<color=#ff6000><mark color=#ff000040><b><u>ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻒﻋﺎﺿ</u></b></mark></color>ﻭ ،ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ\n<color=#ff6000><mark color=#ff000040><b><u>ﺱﻮﻗ» ﺓﺭﺎﻬﻣ ﺕﻼﻤ ﺎﻬﻘﺤﻠ ﻲﺘﻟﺍ</u></b></mark></color>\n<u><b><mark color=#ff000040><color=#ff6000>«ﻢﻬﺴﻟﺍ ﻕﻼﻃﺇ - [Sal] ﻦﻃﻮﻟﺍ</u></b></mark></color>"
+    }
+  ]
+}

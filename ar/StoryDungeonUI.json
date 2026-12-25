@@ -1,0 +1,108 @@
+{
+  "dataList": [
+    {
+      "id": "story_dungeon_return_to_savepoint_title",
+      "content": "<nobr>ﻖﻳﺮﻔﻟﺍ ﺪﻴﺑ</nobr>"
+    },
+    {
+      "id": "story_dungeon_return_to_savepoint_content",
+      "content": ".ﻦﻴﺒﻧﺬﻟﺍ ﻊﻴﻤﺟ <color=#990000>ﻚﻠﻫ</color>\n.ﺶﻴﺘﻔﺗ ﺔﻄﻘ ﺮﺧﺁ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ ﺎﺟ"
+    },
+    {
+      "id": "story_dungeon_give_up",
+      "content": "ﺏﺎﺤﺴﻧﺍ"
+    },
+    {
+      "id": "story_dungeon_to_main",
+      "content": "<nobr>ﺔﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ</nobr>"
+    },
+    {
+      "id": "story_dungeon_continue",
+      "content": "ﺔﻌﺑﺎﺘ"
+    },
+    {
+      "id": "story_ask_move_to_main",
+      "content": "ﻚﻣﻘﺗ ﻆﻔﺣ ﺪﻳﺮ ﻞﻫ\n؟ﺔﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍﻭ"
+    },
+    {
+      "id": "story_ask_give_up_dungeon",
+      "content": "؟ﺔﻧﺍﺰﻧﺰﻟﺍ ﻑﺎﺸﻜﺘﺳﺍ ﺀﺎﻬﻧﺇ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "story_to_be_return_enkephalin_box_warning",
+      "content": ".ﻝﻮﺧﺪﻠﻟ ﺖﻘﻔﻧ ﻲﺘﻟﺍ ﻦﻴﻟﺎﻔﻴﻜﻧﻹﺍ ﺓﺪﺣﻭ ﺩﺎﻌﺳ ※"
+    },
+    {
+      "id": "dungeon_encounter_guide_start",
+      "content": "ﺀﺪﺒﻟﺍ"
+    },
+    {
+      "id": "dungeon_encounter_guide_battle",
+      "content": "<nobr>ﺔﺩﺎﻋ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_guide_ab_battle",
+      "content": "<nobr>ﺓﺰﺮﻣ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_guide_hard_battle",
+      "content": "<nobr>ﺓﺮﻄﺧ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_guide_event",
+      "content": "ﺙﺪﺣ"
+    },
+    {
+      "id": "dungeon_encounter_guide_save",
+      "content": "<nobr>ﺶﻴﺘﻔﺗ ﺔﻄﻘ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_guide_boss",
+      "content": "<nobr>ﻢﻴﻋﺰﻟﺍ ﺔﻬﺟﺍﻮ</nobr>"
+    },
+    {
+      "id": "dungeon_enter_save_point",
+      "content": "<nobr>ﺶﻴﺘﻔﺘﻟﺍ ﺔﻄﻘ ﻰﻟﺇ ﻝﻮﺻﻮﻟﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "dungeon_recover_hp_mp",
+      "content": "<nobr>.ﻞﻘﻌﻟﺍﻭ ﺔﺼﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ ﺖﺗ</nobr>"
+    },
+    {
+      "id": "dungeon_save_completion",
+      "content": "<nobr>ﻡﻘﺘﻟﺍ ﻆﻔﺣ ﺗ</nobr>"
+    },
+    {
+      "id": "dungeon_save_completion_content",
+      "content": "<nobr>.ﻚﻣﻘﺗ ﻆﻔﺣ ﺗ</nobr>"
+    },
+    {
+      "id": "dungeon_return_to_save_point",
+      "content": "<nobr>ﺶﻴﺘﻔﺘﻟﺍ ﺔﻄﻘ ﻰﻟﺇ</nobr>"
+    },
+    {
+      "id": "dungeon_unlocked_node_notice",
+      "content": "<nobr>.ﺪﻳﺪﺟ ﻊﻗﻮﻣ ﻑﺎﺸﺘﻛﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "dungeon_unlocked_line_notice",
+      "content": "<nobr>.ﺪﻳﺪﺟ ﻖﻳﺮﻃ ﺢﺘﻔﻧﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_guide_stairs",
+      "content": "<nobr>ﺔﻴﻟﺎﺘﻟﺍ ﺔﻘﻄﻨﻤﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍ</nobr>"
+    },
+    {
+      "id": "dungeon_encounter_guide_story",
+      "content": "ﺔﻘﻟﺍ"
+    },
+    {
+      "id": "formation_ui_ask_to_use_saved_formation",
+      "content": "ﺔﻠﻴﻜﺸﺘﻟﺍ ﻩﺬﻬﺑ ﺔﻟﺎﺤﻟﺍ ﻚﻘﻳﺮﻓ ﺔﻠﻴﻜﺸﺗ ﻝﺪﺒﺘﺴﺳ\n.ﺓﺪﻳﺪﺠﻟﺍ\nﻩﺬﻬﺑ ﺔﻟﺎﺤﻟﺍ ﻚﻘﻳﺮﻓ ﺔﻠﻴﻜﺸﺗ ﻝﺍﺪﺒﺘﺳﺍ ﺪﻳﺮ ﻞﻫ\n؟ﺔﻠﻴﻜﺸﺘﻟﺍ\n\n<size=80%>ﻚﺘﻠﻴﻜﺸﺗ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ ﻚﻨﻜﻤ ﻻ ،ﻝﺍﺪﺒﺘﺳﻻﺍ ﺪﻌﺑ ※</size>\n<size=80%>.ﺔﻘﺑﺎﺴﻟﺍ</size>\nﻻ ﺔﻘﻟﺍ ﺕﺎﻧﺍﺰﻧﺯ ﺀﺎﻨﺛﺃ ﺔﻠﻴﻜﺸﺘﻟﺍ ﺕﺍﺮﻴﻴﻐﺗ ※\n</size>.ﻦﻴﺒﻧﺬﻟﺍ ﺓﺬﻓﺎﻧ ﻲﻓ ﺕﻼﻴﻜﺸﺘﻟﺍ ﻰﻠﻋ ﺮﺆ"
+    },
+    {
+      "id": "story_to_be_return_stage_continue_used_warning",
+      "content": "\nﺓﺰﻴﻣ ﺮﺒﻋ ﺔﻘﻨﻟﺍ ﺩﺭﺍﻮﻤﻟﺍ ﺩﺮﺘﺴ ﻦﻟ ※\n.ﻑﺎﺸﻜﺘﺳﻻﺍ ﺀﺎﻬﺘﻧﺍ ﺪﻨﻋ ﺔﻌﺑﺎﺘﻟﺍ"
+    }
+  ]
+}

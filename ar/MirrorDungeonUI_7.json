@@ -1,0 +1,240 @@
+{
+  "dataList": [
+    {
+      "id": "mirror_starlight_result_tooltip_item_refresh_egogift",
+      "content": "<nobr>E.G.O ﺎﻳﺍﺪﻫ ﺚﻳﺪﺤﺗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_progress_text_7",
+      "content": "<nobr>{0}ﻁ - ﺐﻛﺎﻨﻌﻟﺍﻭ ﺀﺎﻤﺳﻷﺍ ﺓﺁﺮﻣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_side_notice_desc_cannot_refresh_by_lack_of_egogift_pool",
+      "content": ".ﺚﻳﺪﺤﺘﻠﻟ ﺔﺣﺎﺘ E.G.O ﺎﻳﺍﺪﻫ ﺪﺟﻮ ﻻ"
+    },
+    {
+      "id": "mirror_dungeon_side_notice_desc_cannot_refresh_by_lack_of_starlight",
+      "content": "<nobr>.ﺚﻳﺪﺤﺘﻠﻟ ﺎﻛ ﺮﻴﻏ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ</nobr>"
+    },
+    {
+      "id": "mirrordungeon_ego_gift_sort_by_acquired_order",
+      "content": "ﺙﺪﺣﻷﺍ"
+    },
+    {
+      "id": "mirrordungeon_shop_change_skill_popup_skill_pool_desc",
+      "content": "<nobr>ﺔﻛﻮﻠﻤﻤﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_start_buff_Panel_title_md7",
+      "content": "<nobr>ﺐﻛﺎﻨﻌﻟﺍﻭ ﺀﺎﻤﺳﻷﺍ ﻢﺠﻧ ﺔﻤﻌﻧ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_acquire_material_ego_gift_by_start_buff_notice",
+      "content": "ﺭﺎﺛﺁ/ﺮﺛﺃ ﻰﻠﻋ ﺖﻠﺼﺣ :<{0}> ﻡﻮﺠﻨﻟﺍ ﺔﻤﻌﻧ ﻞﻴﻌﻔﺗ ﺗ"
+    },
+    {
+      "id": "mirrordungeon_theme_hard_blocked_7",
+      "content": "<nobr>.ﺢﺘﻔﻠﻟ VIII ﺪﻴﺸﻨﻟﺍ ﻞﻤﻛﺃ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_cursed_to_blessing_remain_count",
+      "content": "<nobr>(ﺕﺍﺭﺎﺼﺘﻧﺍ {0})</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_shop_free_refresh_side_popup",
+      "content": "<nobr>ﻲﻧﺎﻣ ﺚﻳﺪﺤﺗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_shop_refresh_cost_returned_side_popup",
+      "content": "<nobr>ﺚﻳﺪﺤﺘﻟﺍ ﺔﻔﻠﻜﺗ ﺕﺮﺳﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_start_buff_select_all",
+      "content": "<nobr>ﻢﻟﺍ ﻛ ﺭﺎﻴﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_start_buff_select_all_level",
+      "content": "<nobr>ﻜﻟﺍ ﺰﻳﺰﻌﺗ</nobr>"
+    },
+    {
+      "id": "dungeon_shop_detect_personality_skill",
+      "content": "<nobr>ﺕﺎﻮﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻦﻋ ﺚﺤﺒﻟﺍ</nobr>"
+    },
+    {
+      "id": "ui_blocker_mirror_dungeon_detect_personality_skill",
+      "content": "<nobr>.ﻪﺗﺭﺎﻬﻣ ﻝﺍﺪﺒﺘﺳﻻ ﺎﻧﺬﻣ ﺮﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_shop_back_to_heal_again_button",
+      "content": "<nobr>.ﺍﺠ ﺝﻼﻌﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_shop_back_to_heal_again_button_desc",
+      "content": "<nobr>ﺝﻼﻌﻟﺍ ﻉﻮﻧ ﺭﺎﻴﺘﺧﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ</nobr>"
+    },
+    {
+      "id": "purchase_personality_skill_by_starlight_desc",
+      "content": "ﻩﺬﻫ ﻝﺍﺪﺒﺘﺳﻻ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻦﻣ <color=#f8c200>{0}</color> ﻕﺎﻔﻧﺇ ﺪﻳﺮ ﻞﻫ\n؟ﺓﺭﺎﻬﻤﻟﺍ"
+    },
+    {
+      "id": "mirror_starlight_result_tooltip_item_detect_personality_skill",
+      "content": "<nobr>ﺕﺎﻮﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻦﻋ ﺚﺤﺒﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_shop_cannot_detect_personality_skill_desc",
+      "content": "<nobr>ﺀﺍﺮﺸﻟﺍ ﻦﻜﻤ ﻻ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_combine_panel_combinable_egoGift_tag",
+      "content": "<nobr>ﺡﺎﺘﻣ ﺞﻣﺪﻟﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_combine_panel_owned_egoGift_tag",
+      "content": "<nobr>ﺔﻛﻮﻠﻤﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_side_notice_desc_already_upgraded_ego_gift",
+      "content": ".ﺎﻬﺴﻔﻧ ﺔﺟﺭﺪﻟﺍ ﻰﻟﺇ ﺰﻳﺰﻌﺘﻟﺍ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "mirror_dungeon_side_notice_desc_cannot_upgrade_ego_gift_by_low_cost",
+      "content": ".ﻩﺬﻫ E.G.O ﺔﺪﻫ ﺰﻳﺰﻌﺘﻟ ﺮﺒﻛﺃ ﺔﻔﻠﻜﺗ ﻰﻟﺇ ﺝﺎﺘﺤﺗ"
+    },
+    {
+      "id": "mirror_dungeon_side_notice_desc_not_exist_level",
+      "content": ".ﺓﺭﺎﺘﺨﻟﺍ ﺔﺟﺭﺪﻟﺍ ﻰﻟﺇ ﺰﻳﺰﻌﺘﻟﺍ ﻦﻜﻤ ﻻ"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_upgrade_level",
+      "content": "<nobr>ﺰﻳﺰﻌﺘﻟﺍ ﺔﺟﺭﺩ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_cannot_combine",
+      "content": "<nobr>ﺞﻣﺪﻟﺍ ﻦﻜﻤ ﻻ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_will_be_uncombineable",
+      "content": "ﻞﻌﻣ ﺞﻣﺪﻟﺍ\n[ﻚﺑﺎﺸﺘﻟﺍ]"
+    },
+    {
+      "id": "mirror_dungeon_side_popup_cannot_combine_requireds_prior_combine",
+      "content": "E.G.O ﺔﺪﻫ ﺞﻣﺪﻟ ﺔﻴﻓﺎﻛ ﺞﻣﺩ ﺕﺎﻧﺎﺧ ﺪﺟﻮ ﻻ\n.ﺍﻮﻓ ﻩﺬﻫ"
+    },
+    {
+      "id": "mirror_finished_panel_mirror_pass_exp_reward_label_name_format_base",
+      "content": "<nobr>{0} ﻁﺎﻘﺳﺇ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_sort_by_id",
+      "content": "ﻲﺿﺍﺮﺘﻓﺍ"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_sort_by_tier",
+      "content": "ﺔﺟﺭﺪﻟﺍ"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_keyword_filter",
+      "content": "<nobr>ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ - ﺔﻴﻔﺼﺗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_acquire_status_filter",
+      "content": "<nobr>ﻝﻮﺼﺤﻟﺍ - ﺔﻴﻔﺼﺗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_acquire_status_filter_content_0",
+      "content": "<nobr>ﺎﻬﻴﻠﻋ ﻝﻮﺼﺤﻟﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_acquire_status_filter_content_1",
+      "content": "<nobr>ﺎﻬﻴﻠﻋ ﻞﺼﺤ ﻢﻟ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_inventory_no_owned_ego_gift",
+      "content": "<nobr>E.G.O ﺎﻳﺍﺪﻫ ﻱﺃ ﻚﻠﻤﺗ ﻻ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_list_popup_no_owned_ego_gift",
+      "content": "<nobr>E.G.O ﺎﻳﺍﺪﻫ ﻱﺃ ﻚﻠﻤﺗ ﻻ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_card_theme_appear_floor",
+      "content": "<nobr>ﺓﺰﻤﻟﺍ ﻖﺑﺍﻮﻄﻟﺍ</nobr>"
+    },
+    {
+      "id": "EgoGiftListPopupTabType_OWNED_WITH_DETAIL_TAG",
+      "content": "ﻙﻮﻠﻤﻣ"
+    },
+    {
+      "id": "EgoGiftListPopupTabType_CLEAR_THEME_REWARD",
+      "content": "<nobr>ﻝﺎﻤﻛﻹﺍ ﺕﺂﻓﺎﻜ</nobr>"
+    },
+    {
+      "id": "EgoGiftListPopupTabType_THEME_LIMITED_EGO_GIFT",
+      "content": "<nobr>ﺔﻟﺎﺤﻟﺍ ﺔﻤﺴﻟﺍ ﺔﻣﺰﻟ ﺔﺮﺼﺣ</nobr>"
+    },
+    {
+      "id": "EgoGiftListPopupTabType_EGO_GIFT_POOL_IN_CURRENT_THEME",
+      "content": "ﺰﻤ"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_list_popup_owned_scroll_tag_default",
+      "content": "ﺔﺩﺎﻋ"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_list_popup_owned_scroll_tag_theme_limited",
+      "content": "<nobr>ﺔﻤﺴﻟﺍ ﺔﻣﺰﻟ ﺔﺮﺼﺣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_list_popup_clear_scroll_tag_theme_limited",
+      "content": "<nobr>ﺔﻤﺴﻟﺍ ﺔﻣﺰﻟ ﺔﺮﺼﺣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_list_popup_clear_scroll_tag_theme_default",
+      "content": "ﺔﺩﺎﻋ"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_list_popup_theme_limited_scroll_tag_theme_limited",
+      "content": "<nobr>ﺔﻟﺎﺤﻟﺍ ﺔﻤﺴﻟﺍ ﺔﻣﺰﻟ ﺔﺮﺼﺣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_list_popup_combine_scroll_tag_theme_limited",
+      "content": "<nobr>ﺔﻤﺴﻟﺍ ﺔﻣﺰﻟ ﺔﺮﺼﺣ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_list_popup_combine_scroll_tag_theme_limited_combine_ego_gift",
+      "content": "ﺞﻣﺩ - ﺔﻟﺎﺤﻟﺍ ﺔﻤﺴﻟﺍ ﺔﻣﺰﻟ ﺔﺮﺼﺣ"
+    },
+    {
+      "id": "ego_gift_list_default",
+      "content": "<nobr>E.G.O ﺎﻳﺍﺪﻫ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_theme_list_popup_no_theme_on_list",
+      "content": "<nobr>.ﺕﺎﻤﺳ ﻡﺰﺣ ﻱﺃ ﺢﺘﻔ ﻢﻟ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_theme_list_popup_no_selected_theme_on_list",
+      "content": "<nobr>.ﺕﺎﻤﺳ ﻡﺰﺣ ﻱﺃ ﺮﺘﺨ ﻢﻟ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_list_popup_theme_ego_gift_pool_scroll_tag_rate_up",
+      "content": "<nobr>ﺔﺒﺴﻨﻟﺍ ﺓﺩﺎﻳﺯ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ego_gift_list_popup_theme_ego_gift_pool_scroll_tag_appearable",
+      "content": "ﺰﻤ"
+    },
+    {
+      "id": "warning_select_lack_of_ego_gift_desc",
+      "content": ".ﺪﻌﺑ E.G.O ﺔﺪﻫ ﺮﺘﺨﺗ ﻢﻟ\n؟E.G.O ﺔﺪﻫ ﺭﺎﻴﺘﺧﺍ ﻥﻭﺩ ﺔﻌﺑﺎﺘﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "mainui_settings_select_lack_of_ego_gift_warning",
+      "content": "<nobr>E.G.O ﺔﺪﻫ ﺭﺎﻴﺘﺧﺍ</nobr>"
+    },
+    {
+      "id": "mirror_dungeon_ui_purchase_exp_loss_warning",
+      "content": "ﺪﻌﺑ ﺓﺪﺋﺍﺰﻟﺍ ﻁﺎﻘﺳﻹﺍ ﺔﺒﺴﻧ ﻰﻠﻋ ﻝﻮﺼﺤﻟﺍ ﻦﻜﻤ ﻻ ※\n.ﺓﺮﻛﺬﺘﻠﻟ ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻟﺍ ﻍﻮﻠﺑ"
+    }
+  ]
+}

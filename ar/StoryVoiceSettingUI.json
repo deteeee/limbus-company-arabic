@@ -1,0 +1,64 @@
+{
+  "dataList": [
+    {
+      "id": "select_all",
+      "content": "<nobr>ﻜﻟﺍ ﺪﻳﺪﺤﺗ</nobr>"
+    },
+    {
+      "id": "deselect_all",
+      "content": "<nobr>ﻜﻟﺍ ﺪﻳﺪﺤﺗ ﺀﺎﻐﻟﺇ</nobr>"
+    },
+    {
+      "id": "story_voice_setting_ui_title",
+      "content": "<nobr>ﺔﻘﻟﺍ ﺕﺍﻮﺻﺃ ﺓﺭﺍﺩﺇ</nobr>"
+    },
+    {
+      "id": "story_voice_setting_ui_desc",
+      "content": "ﺎﻫﺀﺎﻘﺑﺇ ﺪﻳﺮ ﻲﺘﻟﺍ ﺔﺗﻮﺼﻟﺍ ﺕﺎﻔﻠﻤﻟﺍ ﺮﺘﺧﺍ\n.ﻙﺯﺎﻬﺟ ﻰﻠﻋ"
+    },
+    {
+      "id": "story_voice_process_confirm_title",
+      "content": "<nobr>ﺔﻘﻟﺍ ﺕﺍﻮﺻﺃ ﺓﺭﺍﺩﺇ</nobr>"
+    },
+    {
+      "id": "story_voice_process_confirm_main_title",
+      "content": "ﻚﺗﺎﻔﻠﻣ ﻰﻠﻋ ﺔﻴﻟﺎﺘﻟﺍ ﺕﺍﺮﻴﻴﻐﺘﻟﺍ ﻖﻴﺒﻄﺗ ﺘﻴﺳ\n.ﺔﻴﻠﺤﻤﻟﺍ ﺔﺗﻮﺼﻟﺍ\n؟ﺔﻌﺑﺎﺘﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "story_voice_process_confirm_line",
+      "content": "[{0}] {1} - {2}"
+    },
+    {
+      "id": "story_voice_process_delete_label",
+      "content": "ﻑﺬﺣ"
+    },
+    {
+      "id": "story_voice_process_download_label",
+      "content": "ﻞﻳﺰﻨﺗ"
+    },
+    {
+      "id": "story_voice_process_progress_title",
+      "content": "<nobr>ﺔﻘﻟﺍ ﺕﺍﻮﺻﺃ ﺓﺭﺍﺩﺇ</nobr>"
+    },
+    {
+      "id": "story_voice_process_progress_desc",
+      "content": "...ﺔﺗﻮﺼﻟﺍ ﺕﺎﻔﻠﻤﻟﺍ ﻦﻳﺰﺨﺗ ﺔﺠﻟﺎﻌ ﺎﺟ"
+    },
+    {
+      "id": "story_voice_process_applying_label",
+      "content": "<nobr>...ﻖﻴﺒﻄﺘﻟﺍ ﺎﺟ</nobr>"
+    },
+    {
+      "id": "story_voice_process_complete_title",
+      "content": "<nobr>ﺔﻘﻟﺍ ﺕﺍﻮﺻﺃ ﺓﺭﺍﺩﺇ</nobr>"
+    },
+    {
+      "id": "story_voice_process_complete_desc",
+      "content": ".ﺓﺭﺎﺘﺨﻟﺍ ﻝﻮﺼﻔﻠﻟ ﺔﺗﻮﺼﻟﺍ ﺕﺎﻔﻠﻤﻟﺍ ﻞﻳﺪﻌﺗ ﺗ"
+    },
+    {
+      "id": "story_voice_process_progress_count",
+      "content": "{0}/{1}"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "dataList": [
+    {
+      "id": "receive_integrate_account_code",
+      "content": "<nobr>ﺞﻣﺪﻟﺍ ﺰﻣﺭ ﻝﺎﺳﺭﺇ</nobr>"
+    },
+    {
+      "id": "receive_integrate_account_code_description",
+      "content": "ﻞﺒﻗ ﺔﻠﻤﻌﻟﺍ ﻝﺎﻤﻛﺇ ﻰﻠﻋ ﺹﺮﺣﺍ ،ﺰﻣﺮﻟﺍ ﻡﻼﺘﺳﺍ ﺪﻌﺑ\n.ﻪﺘﻴﺣﻼﺻ ﺀﺎﻬﺘﻧﺍ"
+    },
+    {
+      "id": "request_integrate_account_code",
+      "content": "<nobr>ﺰﻣﺮﻟﺍ ﺐﻠﻃ</nobr>"
+    },
+    {
+      "id": "input_integrate_account_code",
+      "content": "<nobr>ﺞﻣﺪﻟﺍ ﺰﻣﺭ ﻝﺎﺧﺩﺇ</nobr>"
+    },
+    {
+      "id": "input_code",
+      "content": "<nobr>ﺰﻣﺮﻟﺍ ﻞﺧﺩﺃ</nobr>"
+    },
+    {
+      "id": "integrate_account_code",
+      "content": "<nobr>ﺏﺎﺴﺤﻟﺍ ﺞﻣﺩ ﺰﻣﺭ</nobr>"
+    },
+    {
+      "id": "input_integrate_account_code_description",
+      "content": "ﺰﻣﺮﻟﺍﻭ (UID) ﻡﺪﺨﺘﺴﻟﺍ ﻑﻌﻣ ﻝﺎﺧﺩﺇ ﻰﺟﺮ\n.ﻞﺮﻟﺍ"
+    },
+    {
+      "id": "unable_to_integrate_account",
+      "content": "<nobr>.ﺏﺎﺴﺤﻟﺍ ﺞﻣﺩ ﺭﻌﺗ</nobr>"
+    },
+    {
+      "id": "not_exist_integrate_code",
+      "content": "<nobr>.ﺩﻮﺟﻮﻣ ﺮﻴﻏ ﺞﻣﺪﻟﺍ ﺰﻣﺭ</nobr>"
+    },
+    {
+      "id": "select_account_for_integrate",
+      "content": ".ﻪﻴﻓ ﺞﻣﺪﻟﺍ ﺩﺍﺮﻤﻟﺍ ﺏﺎﺴﺤﻟﺍ ﺭﺎﻴﺘﺧﺍ ﻰﺟﺮ"
+    },
+    {
+      "id": "current_account",
+      "content": "<nobr>ﻲﻟﺎﺤﻟﺍ ﺏﺎﺴﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "new_account",
+      "content": "<nobr>ﺪﻳﺪﺠﻟﺍ ﺏﺎﺴﺤﻟﺍ</nobr>"
+    },
+    {
+      "id": "warning_none_integrate_account_removed",
+      "content": "<nobr>.ﺭﺎﺘﺨﻟﺍ ﺮﻴﻏ ﺏﺎﺴﺤﻟﺍ ﻑﺬﺤﺳ ※</nobr>"
+    },
+    {
+      "id": "ask_to_integrate_account",
+      "content": "؟ﺭﺎﺘﺨﻟﺍ ﺏﺎﺴﺤﻟﺍ ﻲﻓ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺞﻣﺩ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "ask_to_integrate_account_warning",
+      "content": "؟ﺭﺎﺘﺨﻟﺍ ﺏﺎﺴﺤﻟﺍ ﻲﻓ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺞﻣﺩ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "receiving_integrate_account_code",
+      "content": "<nobr>…ﺰﻣﺮﻟﺍ ﻝﺎﺳﺭﺇ ﺎﺟ</nobr>"
+    },
+    {
+      "id": "success_integrate_account_message",
+      "content": "<nobr>.ﺡﺎﺠﻨﺑ ﺏﺎﺴﺤﻟﺍ ﺕﺎﻧﺎﻴﺑ ﺞﻣﺩ ﺗ</nobr>"
+    },
+    {
+      "id": "warning_before_integrate",
+      "content": "<nobr><color=red>.ﺭﺎﺘﺨﻟﺍ ﺮﻴﻏ ﺏﺎﺴﺤﻟﺍ ﻑﺬﺤﺳ</color></nobr>"
+    },
+    {
+      "id": "link_error_link_failed",
+      "content": "<nobr>ﺞﻣﺪﻟﺍ ﻦﻜﻤ ﻻ</nobr>"
+    },
+    {
+      "id": "link_error_expired",
+      "content": "<nobr>.ﺞﻣﺪﻟﺍ ﺰﻣﺭ ﺔﻴﺣﻼﺻ ﺖﻬﺘﻧﺍ</nobr>"
+    },
+    {
+      "id": "link_error",
+      "content": ".ﺏﺎﺴﺤﻟﺍ ﺕﺎﻧﺎﻴﺑ ﺞﻣﺩ ﻞﺸﻓ\nﺎﻬﺴﻔﻧ ﺔﺼﻨﻤﻟﺍ ﻦﻣ ﺏﺎﺴﺣ ﻊﻣ ﺕﺎﻧﺎﻴﺒﻟﺍ ﺞﻣﺩ ﻚﻨﻜﻤ ﻻ\n.ﻒﻴﺿ ﺏﺎﺴﺣ ﻊﻣ ﻭﺃ"
+    },
+    {
+      "id": "input_unlink_account",
+      "content": "<nobr>ﺕﺎﺑﺎﺴﺤﻟﺍ ﻂﺑﺭ ﺀﺎﻐﻟﺇ</nobr>"
+    },
+    {
+      "id": "alarm_unlink_account",
+      "content": "<nobr>ﺏﺎﺴﺤﻟﺍ ﻂﺑﺭ ﺀﺎﻐﻟﺇ ﺗ</nobr>"
+    },
+    {
+      "id": "unlink_account_ask_title",
+      "content": "<nobr>ﺕﺎﺑﺎﺴﺤﻟﺍ ﻂﺑﺭ ﺀﺎﻐﻟﺇ</nobr>"
+    },
+    {
+      "id": "unlink_account_ask_content",
+      "content": ".ﺔﻴﻟﺎﺘﻟﺍ ﺕﺎﺑﺎﺴﺤﻟﺍ ﻂﺑﺭ ﺀﺎﻐﻟﺇ\nﻂﺑﺮﻟﺍ ﺀﺎﻐﻟﺇ ﻦﻣ ﻦﻤﺘﺗ ﻦﻟ ،ﻂﺑﺮﻟﺍ ﺀﺎﻐﻟﺇ ﺪﻌﺑ\n.ﺎﻮﻳ {0} ﺓﻟ ﺍﺠ"
+    }
+  ]
+}

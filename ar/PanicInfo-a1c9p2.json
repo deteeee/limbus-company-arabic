@@ -1,0 +1,22 @@
+{
+  "dataList": [
+    {
+      "id": 1070,
+      "panicName": "<nobr>ﺔﻨﻴﻐﻀﻟﺍﻭ ﺓﻮﻤﻟﺍ</nobr>",
+      "lowMoraleDescription": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻮﺷﻮﻳﺮﺑ ﺓﺪﺣﻮﻟﺍ ﻖﻠ\nﺎﻬﻨﻣ ﺓﺪﺣﻮﻟﺍ ﻰﻠﺘﺗﻭ ،%10+ ﺔﺒﺴﻨﺑ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ",
+      "panicDescription": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻮﺷﻮﻳﺮﺑ ﺓﺪﺣﻮﻟﺍ ﻖﻠ\nﺎﻬﻨﻣ ﺓﺪﺣﻮﻟﺍ ﻰﻠﺘﺗﻭ ،%20+ ﺔﺒﺴﻨﺑ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
+    },
+    {
+      "id": 1074,
+      "panicName": "ﻖﻴﻀﻟﺍ",
+      "lowMoraleDescription": "[PenetrateResultUp] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n[MentalIncreaseDown] ﻦﻣ 1ﻭ",
+      "panicDescription": "[PenetrateResultUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﻣ 2ﻭ [PenetrateDamageUp] ﻦﻣ 1ﻭ\n[MentalIncreaseDown]"
+    },
+    {
+      "id": 1072,
+      "panicName": "<nobr>ﺔﺻﻮﻟﺍ ﻥﺎﻴﺼﻋ ﺮﻄﺧ</nobr>",
+      "lowMoraleDescription": "ـﺑ %20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n[IndexPrescriptTargetToPersonality]\nﺮﻴﻏ ﻦﻣ ﻰﻠﺘﻟﺍ ﺭﺮﻀﻟﺍ\n[IndexPrescriptTargetToPersonality]\n10%+",
+      "panicDescription": "ـﺑ %30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n[IndexPrescriptTargetToPersonality]\nﺮﻴﻏ ﻦﻣ ﻰﻠﺘﻟﺍ ﺭﺮﻀﻟﺍ\n[IndexPrescriptTargetToPersonality]\n20%+"
+    }
+  ]
+}

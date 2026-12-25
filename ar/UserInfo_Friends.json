@@ -1,0 +1,288 @@
+{
+  "dataList": [
+    {
+      "id": "GetConditionTitle",
+      "content": "ﺕﺎﺒﻄﺘﻟﺍ"
+    },
+    {
+      "id": "BannerSelect",
+      "content": "ﺔﺘﻓﻼﻟﺍ"
+    },
+    {
+      "id": "Personality",
+      "content": "ﺕﺎﻮﻟﺍ"
+    },
+    {
+      "id": "CharacterNumber",
+      "content": "ID"
+    },
+    {
+      "id": "Rarity",
+      "content": "ﺓﺭﺪﻨﻟﺍ"
+    },
+    {
+      "id": "Season",
+      "content": "ﻢﺳﻮﻤﻟﺍ"
+    },
+    {
+      "id": "Group",
+      "content": "ﻞﻴﺼﻔﻟﺍ"
+    },
+    {
+      "id": "Name",
+      "content": "ﻢﺳﻻﺍ"
+    },
+    {
+      "id": "LastLoginDay",
+      "content": "<nobr>:ﺭﻮﻬﻇ ﺮﺧﺁ</nobr>"
+    },
+    {
+      "id": "Manager",
+      "content": "ﺮﻳﺪﻟﺍ"
+    },
+    {
+      "id": "Company",
+      "content": "ﺔﻛﺮﺸﻟﺍ"
+    },
+    {
+      "id": "Friends",
+      "content": "ﺀﺎﻗﺪﺻﻷﺍ"
+    },
+    {
+      "id": "Add_Friends",
+      "content": "<nobr>ﻖﻳﺪﺻ ﺔﻓﺎﺿﺇ</nobr>"
+    },
+    {
+      "id": "Delete_Friends",
+      "content": "<nobr>ﻖﻳﺪﺻ ﺔﻟﺍﺯﺇ</nobr>"
+    },
+    {
+      "id": "Waiting_Friends",
+      "content": "<nobr>ﺔﻠﺳﺮﻟﺍ ﺕﺎﺒﻠﻄﻟﺍ</nobr>"
+    },
+    {
+      "id": "Accept_Friends",
+      "content": "<nobr>ﺩﺭﺍﻮﻟﺍ ﻕﻭﺪﻨﺻ</nobr>"
+    },
+    {
+      "id": "Last_Reload",
+      "content": "<nobr>!ﺔﻴﻧﺎﺛ {0} ﻞﺒﻗ</nobr>"
+    },
+    {
+      "id": "WaitCancle",
+      "content": "ﺀﺎﻐﻟﺇ"
+    },
+    {
+      "id": "Refuse",
+      "content": "ﺾﻓﺭ"
+    },
+    {
+      "id": "Accept",
+      "content": "ﻝﻮﺒﻗ"
+    },
+    {
+      "id": "Send_Add_Friends",
+      "content": "<nobr>؟ﺔﻗﺍﺪﺻ ﺐﻠﻃ ﻝﺎﺳﺭﺇ ﺪﻳﺮ ﻞﻫ</nobr>"
+    },
+    {
+      "id": "Delete_Friends_Apply",
+      "content": "ﺔﻤﺋﺎﻗ ﻦﻣ ﻡﺪﺨﺘﺴﻟﺍ ﺍﺬﻫ ﺔﻟﺍﺯﺇ ﻦﻣ ﺪﺄﺘ ﺖﻧﺃ ﻞﻫ\n؟ﻚﺋﺎﻗﺪﺻﺃ"
+    },
+    {
+      "id": "SendSendFriend_1",
+      "content": "<nobr>.ﺕﺎﺒﻠﻄﻟﺍ ﻦﻣ ﺍﺟ ﺮﻴﺒﻛ ﺩﺪﻋ ﻚﻳﺪﻟ</nobr>"
+    },
+    {
+      "id": "SendSendFriend_2",
+      "content": "<nobr>.ﺔﺌﻠﺘﻤ ﻚﺋﺎﻗﺪﺻﺃ ﺔﻤﺋﺎﻗ</nobr>"
+    },
+    {
+      "id": "SendSendFriend_3",
+      "content": "ﺕﺎﺒﻠﻄﻟﺍ ﻦﻣ ﺍﺟ ﺮﻴﺒﻛ ﺩﺪﻋ ﻡﺪﺨﺘﺴﻟﺍ ﺍﺬﻫ ﻯﺪﻟ\n.ﺎﻟﺎﺣ"
+    },
+    {
+      "id": "SendSendFriend_4",
+      "content": ".ﺔﺌﻠﺘﻤ ﻡﺪﺨﺘﺴﻟﺍ ﺍﺬﻫ ﺀﺎﻗﺪﺻﺃ ﺔﻤﺋﺎﻗ"
+    },
+    {
+      "id": "SendSendFriend_5",
+      "content": "<nobr>.ﺢﻟﺎﺻ ﺮﻴﻏ ﻡﺪﺨﺘﺴ</nobr>"
+    },
+    {
+      "id": "SendSendFriend_6",
+      "content": ".ﺎﺒﺴ ﺕﺎﺒﻠﻄﻟﺍ ﺔﻤﺋﺎﻗ ﻲﻓ ﺩﻮﺟﻮﻣ ﻡﺪﺨﺘﺴﻟﺍ"
+    },
+    {
+      "id": "SendSendFriend_7",
+      "content": "<nobr>.ﻊﻮﺘ ﺮﻴﻏ ﺄﻄﺧ ﺙﺪﺣ</nobr>"
+    },
+    {
+      "id": "SendAcceptReceivedFriend_1",
+      "content": "<nobr>.ﺔﺌﻠﺘﻤ ﻚﺋﺎﻗﺪﺻﺃ ﺔﻤﺋﺎﻗ</nobr>"
+    },
+    {
+      "id": "SendAcceptReceivedFriend_2",
+      "content": ".ﻡﺪﺨﺘﺴﻟﺍ ﺍﺬﻫ ﺀﺎﻗﺪﺻﺃ ﺔﻤﺋﺎﻗ ﺕﻸﺘﻣﺍ"
+    },
+    {
+      "id": "SendAcceptReceivedFriend_3",
+      "content": "<nobr>.ﻪﺒﻠﻃ ﻡﺪﺨﺘﺴﻟﺍ ﻰﻐﻟﺃ</nobr>"
+    },
+    {
+      "id": "SendAcceptReceivedFriend_4",
+      "content": "<nobr>.ﻊﻮﺘ ﺮﻴﻏ ﺄﻄﺧ ﺙﺪﺣ</nobr>"
+    },
+    {
+      "id": "Today",
+      "content": "!ﻡﻮﻴﻟﺍ"
+    },
+    {
+      "id": "Ago",
+      "content": "<nobr>ﻡﻮﻳ {0} ﻞﺒﻗ</nobr>"
+    },
+    {
+      "id": "Day_Ago",
+      "content": "MM/dd"
+    },
+    {
+      "id": "Change_Introduce",
+      "content": "<nobr>ﺔﻴﻔﻳﺮﻌﺘﻟﺍ ﺓﺭﺎﺒﻌﻟﺍ ﻞﻳﺪﻌﺗ</nobr>"
+    },
+    {
+      "id": "Sorting_Level",
+      "content": "ﻯﻮﺘﺴﻟﺍ"
+    },
+    {
+      "id": "Sorting_LastLogin",
+      "content": "<nobr>ﺭﻮﻬﻇ ﺮﺧﺁ</nobr>"
+    },
+    {
+      "id": "Season_0",
+      "content": "ﺔﺩﺎﻋ"
+    },
+    {
+      "id": "Season_1",
+      "content": "<nobr>1 ﻢﺳﻮﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "Season_2",
+      "content": "<nobr>2 ﻢﺳﻮﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "Change",
+      "content": "ﺮﻴﻴﻐﺗ"
+    },
+    {
+      "id": "Uninstall",
+      "content": "ﻉﺰﻧ"
+    },
+    {
+      "id": "All",
+      "content": "ﻜﻟﺍ"
+    },
+    {
+      "id": "Reset_Company_Title",
+      "content": "<nobr>ﺕﺍﺩﺍﺪﻋﻹﺍ ﻂﺒﺿ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "Reset_Company_desc",
+      "content": "؟ﻚﺘﻛﺮﺷ ﺕﺍﺩﺍﺪﻋﺇ ﻂﺒﺿ ﺓﺩﺎﻋﺇ ﻦﻣ ﺪﺄﺘ ﺖﻧﺃ ﻞﻫ"
+    },
+    {
+      "id": "NO_Friends",
+      "content": "<nobr>.ﺪﻌﺑ ﺎﻨﻫ ﺽﺮﻌ ﺎﻣ ﺪﺟﻮﻳ ﻻ</nobr>"
+    },
+    {
+      "id": "NO_SendFriends",
+      "content": "<nobr>.ﺕﺎﺒﻠﻃ ﻱﺃ ﻞﺳﺮ ﻢﻟ</nobr>"
+    },
+    {
+      "id": "NO_AcceptFriends",
+      "content": "<nobr>.ﺕﺎﺒﻠﻃ ﻱﺃ ﻢﻠﺘﺴﺗ ﻢﻟ</nobr>"
+    },
+    {
+      "id": "SupportPersonality_Reset",
+      "content": "<nobr>ﻂﺒﻀﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "SearchFriends",
+      "content": "<nobr>ﻑﻌﻤﻟﺎﺑ ﺚﺤﺒﻟﺍ</nobr>"
+    },
+    {
+      "id": "ReLoad",
+      "content": "ﺚﻳﺪﺤﺗ"
+    },
+    {
+      "id": "Btn_Search",
+      "content": "ﺚﺤﺑ"
+    },
+    {
+      "id": "Sentence",
+      "content": "ﺓﺭﺎﺒﻋ"
+    },
+    {
+      "id": "Word",
+      "content": "ﺔﻤﻠﻛ"
+    },
+    {
+      "id": "Uid_Copy",
+      "content": "ﺦﺴﻧ"
+    },
+    {
+      "id": "Uid_Copy_ModalTitle",
+      "content": "<nobr>ﺦﺴﻨﻟﺍ ﺗ</nobr>"
+    },
+    {
+      "id": "Uid_Copy_ModalDesc",
+      "content": "<nobr>.ﻑﻌﻤﻟﺍ ﺦﺴﻧ ﺗ</nobr>"
+    },
+    {
+      "id": "TicketCustom_Button",
+      "content": "ﺺﻴﺼﺨﺗ"
+    },
+    {
+      "id": "TicketCustom_Popup_L",
+      "content": "<nobr>1 ﺭﺎﻃﻹﺍ</nobr>"
+    },
+    {
+      "id": "TicketCustom_Popup_R",
+      "content": "<nobr>2 ﺭﺎﻃﻹﺍ</nobr>"
+    },
+    {
+      "id": "TicketCustom_Popup_EGOBG",
+      "content": "ﺔﻔﻠﺨﻟﺍ"
+    },
+    {
+      "id": "Using",
+      "content": "<nobr>ﻡﺍﺪﺨﺘﺳﻻﺍ ﺪﻴﻗ</nobr>"
+    },
+    {
+      "id": "IntroduceSort_Default",
+      "content": "ﻲﺿﺍﺮﺘﻓﺍ"
+    },
+    {
+      "id": "IntroduceSort_ABC",
+      "content": "ﺎﺪﺠﺑﺃ"
+    },
+    {
+      "id": "IntroduceSort_Acquisition",
+      "content": "<nobr>ﻡﻼﺘﺳﻻﺍ ﺦﻳﺭﺎﺗ</nobr>"
+    },
+    {
+      "id": "SimilarBanner",
+      "content": "<nobr>ﺕﺎﺘﻓﻼﻟﺍ ﺔﻤﺋﺎﻗ</nobr>"
+    },
+    {
+      "id": "SimilarTicket",
+      "content": "<nobr>ﺮﻛﺍﺬﺘﻟﺍ ﺔﻤﺋﺎﻗ</nobr>"
+    },
+    {
+      "id": "Choosing",
+      "content": "<nobr>ﺭﺎﻴﺘﺧﻻﺍ ﺪﻴﻗ</nobr>"
+    },
+    {
+      "id": "IntroduceSort_Release",
+      "content": "<nobr>ﺭﺍﺪﺻﻹﺍ ﺦﻳﺭﺎﺗ</nobr>"
+    }
+  ]
+}

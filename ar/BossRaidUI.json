@@ -1,0 +1,284 @@
+{
+  "dataList": [
+    {
+      "id": "boss_raid_ui_check_reward",
+      "content": "<nobr>ﺕﺂﻓﺎﻜﻟﺍ ﺽﺮﻋ</nobr>"
+    },
+    {
+      "id": "boss_raid_ui_battle_effect_button_label",
+      "content": "<nobr>ﺔﻄﺸﻨﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_ui_battle_rule_button_label",
+      "content": "ﻡﻘﺘﻟﺍ"
+    },
+    {
+      "id": "boss_raid_ui_enter_battle_button_label",
+      "content": "ﻝﻮﺧﺩ"
+    },
+    {
+      "id": "boss_raid_ui_give_up_button_label",
+      "content": "<nobr>ﻡﻘﺘﻟﺍ ﻂﺒﺿ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "boss_raid_ui_challenging_phase",
+      "content": "{0} ﺔﻠﺣﺮﻤﻟﺍ :: ﺎﺟ ﺭﺎﺒﺘﺧﻻﺍ"
+    },
+    {
+      "id": "boss_raid_ui_remain_hp",
+      "content": "<nobr>ﺔﻴﺒﺘﻟﺍ ﺔﺼﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_result_ui_result",
+      "content": "<nobr>ﺔﻛﺮﻌﻤﻟﺍ ﺔﺠﻴﺘﻧ</nobr>"
+    },
+    {
+      "id": "boss_raid_result_ui_total_turn",
+      "content": "<nobr>ﺭﺍﻭﺩﻷﺍ ﻲﻟﺎﻤﺟﺇ</nobr>"
+    },
+    {
+      "id": "boss_raid_result_ui_statistics_button_label",
+      "content": "ﻞﻴﺻﺎﻔﺘﻟﺍ"
+    },
+    {
+      "id": "boss_raid_result_ui_party_formation",
+      "content": "<nobr>ﺔﻣﺪﺨﺘﺴﻟﺍ ﻕﺮﻔﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_result_ui_party_turn",
+      "content": "<nobr>ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ</nobr>"
+    },
+    {
+      "id": "boss_raid_result_ui_party_give_damage",
+      "content": "<nobr>ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_result_ui_party_receive_damage",
+      "content": "<nobr>ﻰﻠﺘﻟﺍ ﺭﺮﻀﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_total_turn",
+      "content": "<nobr>ﺭﺍﻭﺩﻷﺍ ﻲﻟﺎﻤﺟﺇ</nobr>"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_settings_title",
+      "content": "ﺕﺍﺩﺍﺪﻋﻹﺍ"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_settings_desc",
+      "content": "<nobr>.ﺔﻔﻠﺘﺨﻟﺍ ﺔﺒﻌﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﻂﺒﺿﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_retry_title",
+      "content": "<nobr>ﺔﻠﺣﺮﻤﻟﺍ ﺓﺩﺎﻋﺇ</nobr>"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_retry_desc",
+      "content": ".ﺔﻟﺎﺤﻟﺍ ﻚﻘﻳﺮﻓ ﺔﻠﻴﻜﺸﺘﺑ ﺔﻠﺣﺮﻤﻟﺍ ﺪﻋﺃ"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_exit_title",
+      "content": "<nobr>ﺔﻠﺣﺮﻤﻟﺍ ﻦﻣ ﺏﺎﺤﺴﻧﻻﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_exit_desc",
+      "content": "ﻞﺒﻗ ﺎﻣ ﻰﻟﺇ ﺪﻭ ﻲﻟﺎﺤﻟﺍ ﺔﻠﺣﺮﻤﻟﺍ ﻡﻘﺗ ﻦﻋ ﺨﺗ\n.ﺔﻛﺮﻌﻤﻟﺍ"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_end_title",
+      "content": "<nobr>ﻡﻘﺘﻟﺍ ﻆﻔﺣﻭ ﺔﻛﺮﻌﻤﻟﺍ ﻦﻣ ﺝﻭﺮﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_end_desc",
+      "content": ".ﻚﻣﻘﺗ ﻆﻔﺣﺍﻭ ﺔﻟﺎﺤﻟﺍ ﺔﻠﺣﺮﻤﻟﺍ ﻦﻣ ﺝﺮﺧﺍ"
+    },
+    {
+      "id": "boss_raid_10001_boss_title",
+      "content": "ﺪﺷﺮ ،ﻮﻓﻭﺭ\nﺮﺼﻨﺒﻠﻟ ﺔﻌﺑﺎﺘﻟﺍ ﺔﺸﺣﻮﻟﺍ ﺔﺳﺭﺪﻣ"
+    },
+    {
+      "id": "boss_raid_10001_banner_title",
+      "content": "<size=46%></size>ﻁﻮﻴﺨﻟﺍ\n\nﺔﻜﺑﺎﺸﺘﻟﺍ</size>"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_current_formation",
+      "content": "{0} ﻖﻳﺮﻔﻟﺍ :: ﺎﺟ ﺭﺎﺒﺘﺧﻻﺍ"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_phase_before",
+      "content": "{0} ﺔﻠﺣﺮﻤﻟﺍ\nﺪﻌﺑ ﻎﻠﺒ ﻢﻟ"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_phase_current",
+      "content": "{0} ﺔﻠﺣﺮﻤﻟﺍ\nﺔﻳﺭﺎﺟ"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_phase_cleared",
+      "content": "{0} ﺔﻠﺣﺮﻤﻟﺍ\nﺔﻠﻤﺘﻜ"
+    },
+    {
+      "id": "boss_raid_ui_enter_from_event_ui",
+      "content": "Reflectrial][lairtcelfeR"
+    },
+    {
+      "id": "boss_raid_result_ui_failed",
+      "content": "<nobr>ﺔﻛﺮﻌﻤﻟﺍ ﺔﺠﻴﺘﻧ</nobr>"
+    },
+    {
+      "id": "boss_raid_result_ui_progressing",
+      "content": "<nobr>ﺔﻳﺭﺎﺟ ﺔﻛﺮﻌﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_reward_ui_turn_condition",
+      "content": "<nobr>ﻞﻗﺃ ﻭﺃ ﺭﺍﻭﺩﺃ {0}</nobr>"
+    },
+    {
+      "id": "boss_raid_reward_ui_warning_10001",
+      "content": "<size=80%>،ﻊﻴﺑﺎﺳﺃ 4 ﺓﻟ ﺔﺣﻮﺘﻔﻣ ﺕﺂﻓﺎﻜﻟﺍ ﻡﻼﺘﺳﺍ ﺓﺮﺘﻓ ※</size>\n<size=80%>10:00 21 .05 .2026 ﻰﻟﺇ 12:00 23 .04 .2026 ﻦﻣ</size>\n<size=80%>(ﺎﻳﺭﻮﻛ ﺖﻴﻗﻮﺘﺑ)</size>\nﺪﻌﺑ ﺕﺂﻓﺎﻜﻟﺍ ﻡﻼﺘﺳﺍ ﻦﻜﻤ ﻻ ﻪﺃ ﻢﻠﻌﻟﺍ ﻰﺟﺮ\n</size>.ﺓﺮﺘﻔﻟﺍ ﻩﺬﻫ ﺀﺎﻬﺘﻧﺍ"
+    },
+    {
+      "id": "boss_raid_reward_tab_text_NORMAL",
+      "content": "ﻱﺩﺎﻋ"
+    },
+    {
+      "id": "boss_raid_reward_tab_text_HARD",
+      "content": "ﺐﻌﺻ"
+    },
+    {
+      "id": "boss_raid_result_ui_formation_number",
+      "content": "<nobr>{0} ﻖﻳﺮﻔﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_ask_give_up_popup_title",
+      "content": "<nobr>ﻡﻘﺘﻟﺍ ﻆﻔﺣﻭ ﺔﻛﺮﻌﻤﻟﺍ ﻦﻣ ﺝﻭﺮﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_ask_give_up_popup_desc",
+      "content": "ﺔﻳﺭﺎﺠﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﻦﻣ ﺝﻭﺮﺨﻟﺍ ﺪﻳﺮ ﻞﻫ\n؟ﻲﻟﺎﺘﻟﺍ ﻚﻘﻳﺮﻔﺑ ﺎﻬﺘﻌﺑﺎﺘﻭ"
+    },
+    {
+      "id": "boss_raid_ask_give_up_popup_desc_detail",
+      "content": "<size=80%><color=#f8c200>ﻢﻴﻋﺰﻟﺍ ﺔﻠﺣﺮﻣ ﻆﻔﺤﺳ</color> ﻩﺎﻧﺩﺃ \"ﺪﻴﻛﺄﺗ\" ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ</size>\n<size=80%><color=#f8c200>E.G.O ﺩﺭﺍﻮﻣﻭ ،ﻪﻠﻘﻋﻭ ﻪﺘﺻﻭ ﺔﻟﺎﺤﻟﺍ</color></size>\n<size=80%>.<color=#f8c200>ﻚﻳﺪﻟ ﺔﻴﺒﺘﻟﺍ</color></size>\nﺔﻌﺑﺎﺘﻟ ﻲﻟﺎﺘﻟﺍ ﻖﻳﺮﻔﻟﺍ ﺭﺎﻴﺘﺧﺍ ﻚﻨﻜﻤ ﻚﻟﺫ ﺪﻌﺑ\n</size>.ﺔﻛﺮﻌﻤﻟﺍ"
+    },
+    {
+      "id": "boss_raid_ask_exit_popup_title",
+      "content": "<nobr>ﺔﻠﺣﺮﻤﻟﺍ ﻦﻣ ﺏﺎﺤﺴﻧﻻﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_ask_exit_popup_desc",
+      "content": "؟ﺔﻳﺭﺎﺠﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﻦﻣ ﺏﺎﺤﺴﻧﻻﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "boss_raid_ask_exit_popup_desc_detail",
+      "content": "<size=80%>ﺔﻟﺎﺤﻟﺍ ﻰﻟﺇ ﺩﻮﻌﺘﺳ ﻩﺎﻧﺩﺃ \"ﺪﻴﻛﺄﺗ\" ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ</size>\n<size=80%>.ﻲﻟﺎﺤﻟﺍ ﻚﻘﻳﺮﻔﺑ <color=#f8c200>ﺔﻛﺮﻌﻤﻟﺍ ﻝﻮﺧﺪﻟ ﺮﺷﺎﺒ ﺔﻘﺑﺎﺴﻟﺍ</color></size>"
+    },
+    {
+      "id": "boss_raid_phase_buff_view_ui_title",
+      "content": "<nobr>ﺔﻄﺸﻨﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_rule_popup_title",
+      "content": "ﻡﻘﺘﻟﺍ"
+    },
+    {
+      "id": "boss_raid_rule_popup_desc_10001",
+      "content": "<color=#ff0000>ﻲﻟﺎﻋ ﺤﺗ</color> \"Reflectrial][lairtcelfeR\" -\n.<color=#ff0000>ﺔﺑﻮﻌﺼﻟﺍ</color>\nﺎﻬﻟﺰﻏ/ﺎﻬﻄﺑﺮﺑ ﻢﻗﻭ E.G.Oﻭ ﻚﺗﺎﻮ ﻯﻮﺘﺴ ﻊﻓﺭﺍ\nﻝﻮﺧﺩ ﻞﺒﻗ <color=#ff0000>ﺎﻬﺑ ﻰﺻﻮﻤﻟﺍ ﺕﺎﻔﺻﺍﻮﻤﻟﺍ ﻲﻓﻮﺘﺴﺘﻟ</color>\n.ﺔﻛﺮﻌﻤﻟﺍ\n(.ﻢﻋﺪﻟﺍ ﺕﺎﻮ ﻡﺍﺪﺨﺘﺳﺍ ﻦﻜﻤ ﻻ ※)\n\n.ﺓﺪﻳﺮﻓ ﺕﺍﺮﻴﺛﺄﺗ ﻢﻴﻋﺯ ﺔﻛﺮﻌﻣ ﻜﻟ -\nﺕﺎﻳﻮﺘﺴ ﻊﻴﻤﺟ ﻲﻓ \"ﺱﺎﻜﻌﻧﻻﺍ ﻇ\" ﺕﺍﺮﻴﺛﺄﺗ ﻖﻄ\n.ﺔﺑﻮﻌﺼﻟﺍ\n<color=#f8c200>ﺔﺑﻮﻌﺼﻟﺍ ﻲﻓ \"ﺔﻨﺤﻤﻟﺍ\" ﺕﺍﺮﻴﺛﺄﺗ ﻖﻄ</color>\n<color=#f8c200>.ﻂﻘﻓ ﺔﻴﻟﺎﻌﻟﺍ</color>\n\nReflectrial][lairtcelfeR ﻙﺭﺎﻌﻣ ﺢﻤﺴﺗ -\n.ﺐﻴﺗﺮﺘﻟﺎﺑ <color=#f8c200>ﻰﺼﻗﺃ ﺤﻛ ﻖﻳﺮﻓ ﺕﻼﻴﻜﺸﺗ 3 ﻡﺍﺪﺨﺘﺳﺎﺑ</color>\nﺔﻨﻌﻤﻟﺍ ﺕﺎﻮﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﺓﺩﺎﻋﺇ ﻦﻜﻤ ﻻ ﻦﻜﻟ\n.ﺔﻘﺣﻼﻟﺍ ﺕﻼﻴﻜﺸﺘﻟﺍ ﻦﻤﺿ ﺔﻘﺑﺎﺳ ﺔﻠﻴﻜﺸﺗ ﻲﻓ\n\nﻛ ﻰﻠﻋ <color=#f8c200>ﺍﻭﺩ 12 ﻩﺭﺪﻗ ﺣ ﻖﻄ</color> -\n.ﻖﻳﺮﻓ ﺔﻠﻴﻜﺸﺗ\nﺔﻛﺮﻌﻤﻟﺍ ﺀﺎﻬﻧﺇ ﺭﺎﻴﺘﺧﺍ ﻭﺃ ﺍﻭﺩ 12 ﺯﻭﺎﺠﺗ ﺪﻨﻋ\nﺔﻛﺮﻌﻤﻟﺍ ﻡﻘﺗ ﺔﻟﺎﺣ ﻆﻔﺤ ،ﺔﻟﺎﺤﻟﺍ ﻚﺘﻠﻴﻜﺸﺘﺑ\nE.G.O ﺩﺭﺍﻮﻣﻭ ،ﻪﻠﻘﻋﻭ ﻪﺘﺻﻭ ﻢﻴﻋﺰﻟﺍ ﻝﺎﺘﻗ ﺔﻠﺣﺮﻣ)\nﺔﻠﻴﻜﺸﺘﻟﺎﺑ ﺔﻛﺮﻌﻤﻟﺍ ﺔﻠﺻﺍﻮ ﻚﻨﻜﻤﻭ .(ﺔﻛﻮﻠﻤﻤﻟﺍ\n.ﺔﻴﻟﺎﺘﻟﺍ\nﺀﺍﺪﻋﻷﺍ ﻞﻘﻋﻭ ﺔﺻ ﻻﻭ ،ﻢﻴﻋﺰﻟﺍ ﻂﻤﻧ ﻆﻔﺤ ﻻ ※)\n(ﺀﺍﺪﻋﻷﺍ ﻰﻠﻋ ﺔﻟﺎﺤﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ ﻻﻭ ،ﺀﺎﻤﻋﻟﺍ ﺮﻴﻏ\n\n<color=#f8c200>ﻞﻘﻌﻟﺍ ﻊﻔﺗﺮﻳ</color> ،ﺔﻴﻧﺎﺜﻟﺍ ﺔﻠﻴﻜﺸﺘﻟﺍ ﻦﻣ ﺍﺪﺘﺑﺍ -\nﻲﻟﺎﻤﺟﺇ ﺐﺴﺤﺑ ﺔﻛﺮﻌﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ <color=#f8c200>ﻚﻘﻳﺮﻔﻟ ﻲﺋﺍﺪﺘﺑﻻﺍ</color>\n.(ﺭﻭﺩ ﻜﻟ 5 ※) ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ\n\nﺐﻟﺎﺳ ﻞﻘﻌﺑ ﺃﺪﺒﺘﻓ ﺔﺒﻟﺎﺴﻟﺍ ﺕﻼﻤﻟﺍ ﺕﺎﻮ ﺎﻣﺃ\nﺤﻟﺍﻭ ،ﺭﻭﺩ ﻜﻟ 5- ※) ﻚﻟﺫ ﻦﻣ ﺪﺑ\n.(25- ﻰﻧﺩﻷﺍ"
+    },
+    {
+      "id": "boss_raid_reward_ui_only_clear",
+      "content": "<nobr>ﺔﻛﺮﻌﻤﻟﺍ ﺀﺎﻬﻧﺇ</nobr>"
+    },
+    {
+      "id": "boss_raid_ui_view_current_progress_state",
+      "content": "<nobr>ﺔﻛﺮﻌﻤﻟﺍ ﻡﻘﺗ</nobr>"
+    },
+    {
+      "id": "boss_raid_ui_special_buff",
+      "content": "<nobr>ﺱﺎﻜﻌﻧﻻﺍ ﻇ :ﺕﺍﺮﻴﺛﺄﺘﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_ui_special_buff_hardship",
+      "content": "ﺔﻨﺤﻤﻟﺍ"
+    },
+    {
+      "id": "boss_raid_ui_statistics_popup_title",
+      "content": "ﻞﻴﺻﺎﻔﺘﻟﺍ"
+    },
+    {
+      "id": "boss_raid_hard_ship_buff_apply_only_for_hard_alarm",
+      "content": "ﺔﺑﻮﻌﺼﻟﺍ ﻲﻓ ﺇ ﺔﻨﺤﻤﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ ﻞﻔ ﻻ\n.ﺔﻴﻟﺎﻌﻟﺍ"
+    },
+    {
+      "id": "boss_raid_warning_lack_of_personality_before_start",
+      "content": "ﺍﺬﻫ ﻲﻓ ﻕﺮﻓ {0} ﻰﻟﺇ ﻞﺼﻳ ﺎﻣ ﻡﺍﺪﺨﺘﺳﺍ ﻦﻜﻤ\nﻦﻣ ﻞﻗﺃ ﻚﻠﻤﻳ ﺎﻧﺬﻣ ﻚﻳﺪﻟ ﻦﻜﻟ ،ﻯﻮﺘﺤﻟﺍ\n.ﺕﺎﻮ {0}\nﻝﺎﻤﻛﺇ ﻦﻣ ﻚﻌﻨﻤﻳ ﺪﻗ ﺍﺬﻫ ﻥﺃ ﻢﻠﻌﻟﺍ ﻰﺟﺮ\nﺍﺠ ﺔﻮﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻦﻜﻤ ﻻ ﺫﺇ ،ﺔﻟﻭﺎﺤﻟﺍ\n.ﺔﻟﻭﺎﺤﻟﺍ ﺔﻳﺎﻬﻧ ﻰﺣ ﺔﻛﺮﻌﻤﻟﺍ ﻲﻓ ﺎﻬﺘﻛﺭﺎﺸ ﺪﻌﺑ\n؟ﻚﻟﺫ ﻢﻏﺭ ﻝﻮﺧﺪﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "boss_raid_ui_ask_to_quit",
+      "content": "<color=#ff0000>ﺔﻛﺮﻌﻤﻟﺍ ﻡﻘﺗ ﻂﺒﺿ ﺓﺩﺎﻋﻹ</color> ﻩﺎﻧﺩﺃ \"ﺪﻴﻛﺄﺗ\" ﺮﺘﺧﺍ\n<color=#ff0000>.ﻞﻣﺎﻜﻟﺎﺑ ﻩﻮﺤﻣﻭ ﻲﻟﺎﺤﻟﺍ</color>\n\n؟ﺔﻛﺮﻌﻤﻟﺍ ﻡﻘﺗ ﻂﺒﺿ ﺓﺩﺎﻋﺇ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "boss_raid_preview_boss_info_button_label",
+      "content": "ﺽﺮﻋ\nﺪﻌﻟﺍ ﺕﺎﻣﻮﻠﻌﻣ"
+    },
+    {
+      "id": "boss_raid_difficulty_blocked",
+      "content": "<nobr>{0} :ﺢﺘﻔﻟﺍ ﻁﺮﺷ</nobr>"
+    },
+    {
+      "id": "boss_raid_next_difficulty_opened_side_popup",
+      "content": "<nobr>.{0} ﺔﺑﻮﻌﺼﻟﺍ ﺢﺘﻓ ﺗ</nobr>"
+    },
+    {
+      "id": "boss_raid_ui_recommend_state_title",
+      "content": "<nobr>ﺎﻬﺑ ﻰﺻﻮﻤﻟﺍ ﺕﺎﻔﺻﺍﻮﻤﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_ui_recommend_state_desc",
+      "content": "<color=#ff0000>{0}</color> ﻯﻮﺘﺴﻟﺍ ،<color=#ff0000>{1} ﺔﺟﺭﺪﻟﺍ ﻦﻣ</color> ﻂﺑﺭ :ﺕﺎﻮﻟﺍ -\n<color=#ff0000>{1} ﺔﺟﺭﺪﻟﺍ ﻦﻣ</color> ﻁﻮﻴﺨﻟﺍ ﻝﺰﻏ :E.G.O -"
+    },
+    {
+      "id": "boss_raid_ui_progressing",
+      "content": "ﺔﻳﺭﺎﺟ"
+    },
+    {
+      "id": "boss_raid_banned_personality_exist",
+      "content": "<nobr>.ﺮﺸﻨﻠﻟ ﺔﻠﺑﺎﻗ ﺮﻴﻏ ﺔﻮ ﺮﺸﻧ ﺗ</nobr>"
+    },
+    {
+      "id": "boss_raid_ask_give_up_popup_title_last_formation",
+      "content": "<nobr>ﺔﻛﺮﻌﻤﻟﺍ ﻦﻣ ﺝﻭﺮﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_ask_give_up_popup_desc_last_formation",
+      "content": "؟ﺔﻳﺭﺎﺠﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﻦﻣ ﺝﻭﺮﺨﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "boss_raid_ask_give_up_popup_desc_detail_last_formation",
+      "content": "<size=80%><color=#f8c200>ﻦﻣ ﺐﺤﺴﻨﺘﺳ</color> ﻩﺎﻧﺩﺃ \"ﺪﻴﻛﺄﺗ\" ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ</size>\n<size=80%><color=#f8c200>.ﺍﻮﻓ ﺔﻛﺮﻌﻤﻟﺍ</color></size>\n\n،ﻡﻘﺘﻟﺍ ﻆﻔﺤ ﻦﻟ .ﻚﻳﺪﻟ ﺡﺎﺘﻣ ﻖﻳﺮﻓ ﺮﺧﺁ ﺍﺬﻫ ※)\n</size>(<color=#ff0000>.ﺔﻤﻳﺰﻬﻟﺎﺑ ﺔﻟﻭﺎﺤﻟﺍ ﻩﺬﻫ ﻲﻬﺘﻨﺘﺳ</color>ﻭ"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_end_title_last_formation",
+      "content": "<nobr>ﺔﻛﺮﻌﻤﻟﺍ ﻦﻣ ﺝﻭﺮﺨﻟﺍ</nobr>"
+    },
+    {
+      "id": "boss_raid_battle_pause_ui_end_desc_last_formation",
+      "content": ".ﺔﻳﺭﺎﺠﻟﺍ ﺔﻛﺮﻌﻤﻟﺍ ﻦﻣ ﺝﺮﺧﺍ\n،ﻡﻘﺘﻟﺍ ﻆﻔﺤ ﻦﻟ .ﻚﻳﺪﻟ ﺡﺎﺘﻣ ﻖﻳﺮﻓ ﺮﺧﺁ ﺍﺬﻫ ※)\n(.ﺔﻤﻳﺰﻬﻟﺎﺑ ﺔﻟﻭﺎﺤﻟﺍ ﻩﺬﻫ ﻲﻬﺘﻨﺘﺳﻭ"
+    },
+    {
+      "id": "boss_raid_shop_infinite_item_warning_text",
+      "content": ".ﻯﺮﺧﻷﺍ ﺕﻼﻤﻟﺍ ﻦﻣ ﺃﻮﺳﺃ ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﻑﺮﺻ ﺮﻌﺳ ※\n.ﻝﺩﺎﺒﺘﻠﻟ ﺔﺣﺎﺘ ﻯﺮﺧﺃ ﺕﻼﻤ ﻚﻳﺪﻟ ﻝﺍﺰﺗ ﻻ ※\n\n؟ﻚﻟﺫ ﻢﻏﺭ ﺔﻠﻤﻟﺍ ﻩﺬﻬﺑ ﻝﺩﺎﺒﺘﻟﺍ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "boss_raid_limited_coin_converted",
+      "content": "ﺮﻴﻏ {0} ﻦﻣ {1} ﻞﻳﻮﺤﺗ ﺗ ،ﺙﺪﺤﻟﺍ ﺓﺮﺘﻓ ﺀﺎﻬﺘﻧﺎﺑ\n.{2} {3} ﻰﻟﺇ ﻡﺪﺨﺘﺴﻟﺍ"
+    },
+    {
+      "id": "boss_raid_ui_max_level_adjusted",
+      "content": ".{0} ﻰﻟﺇ ﺪﺋﺍﺰﻟﺍ ﻯﻮﺘﺴﻟﺍ ﻞﻳﺪﻌﺗ ﺗ"
+    },
+    {
+      "id": "boss_raid_ui_recommend_state_desc_with_max_level_adjust",
+      "content": "<color=#ff0000>{0}</color> ﻯﻮﺘﺴﻟﺍ ،<color=#ff0000>{1} ﺔﺟﺭﺪﻟﺍ ﻦﻣ</color> ﻂﺑﺭ :ﺕﺎﻮﻟﺍ -\n(<color=#ff0000>{2}</color> ﻰﺼﻗﻷﺍ ﻯﻮﺘﺴﻟﺍ)\n<color=#ff0000>{1} ﺔﺟﺭﺪﻟﺍ ﻦﻣ</color> ﻁﻮﻴﺨﻟﺍ ﻝﺰﻏ :E.G.O -"
+    }
+  ]
+}

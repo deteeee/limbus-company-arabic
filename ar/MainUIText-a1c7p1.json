@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": "stage_recommend_level_popup_battle_participant_desc",
+      "content": "ﻦﻣ <color=#990000>ﻞﻗﺃ</color> ﺎﻟﺎﺣ ﺓﺭﻮﺸﻨﻤﻟﺍ ﻚﺗﺎﻮ ﻯﻮﺘﺴ ﻂﻮﺘ\n.ﺔﻠﺣﺮﻤﻟﺍ ﻩﺬﻬﻟ ﻪﺑ ﻰﺻﻮﻤﻟﺍ ﻯﻮﺘﺴﻟﺍ\n؟ﻚﻟﺫ ﻢﻏﺭ ﺔﻬﺟﺍﻮﻟﺍ ﺀﺪﺑ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "stage_recommend_level_popup_formation_desc",
+      "content": "<color=#990000>ﻦﻣ ﻞﻗﺃ</color> ﺔﻟﺎﺤﻟﺍ ﻚﺘﻠﻴﻜﺸﺗ ﺕﺎﻴﻗﺮﺗ ﻡﻘﺗ ﻂﻮﺘ\n<color=#990000>.ﺔﺒﻌﺻ ﺔﻛﺮﻌﻣ ﻪﺟﺍﻮ ﺪﻗﻭ ،ﺎﻬﺑ ﻰﺻﻮﻤﻟﺍ ﺕﺎﻔﺻﺍﻮﻤﻟﺍ</color>\n؟ﻚﻟﺫ ﻢﻏﺭ ﺔﻛﺮﻌﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "stage_recommend_level_popup_dungeon_entrance_desc",
+      "content": "ﻦﻣ <color=#990000>ﻞﻗﺃ</color> ﺎﻟﺎﺣ ﻚﺘﻠﻴﻜﺸﺗ ﻲﻓ ﺕﺎﻮﻟﺍ ﻯﻮﺘﺴ ﻂﻮﺘ\n.ﺔﻠﺣﺮﻤﻟﺍ ﻩﺬﻬﻟ ﻪﺑ ﻰﺻﻮﻤﻟﺍ ﻯﻮﺘﺴﻟﺍ\n؟ﻚﻟﺫ ﻢﻏﺭ ﺔﻧﺍﺰﻧﺰﻟﺍ ﻝﻮﺧﺩ ﺪﻳﺮ ﻞﻫ"
+    },
+    {
+      "id": "current_average_level_and_recommend_level_format",
+      "content": "{0} :ﻲﻟﺎﺤﻟﺍ ﻯﻮﺘﺴﻟﺍ ﻂﻮﺘ\n<color=#f8c200>{1} :ﻪﺑ ﻰﺻﻮﻤﻟﺍ ﻯﻮﺘﺴﻟﺍ</color>"
+    },
+    {
+      "id": "current_average_level_with_additional_val_and_recommend_level_format",
+      "content": "({1}) {0} :ﻲﻟﺎﺤﻟﺍ ﻯﻮﺘﺴﻟﺍ ﻂﻮﺘ\n<color=#f8c200>{2} :ﻪﺑ ﻰﺻﻮﻤﻟﺍ ﻯﻮﺘﺴﻟﺍ</color>"
+    },
+    {
+      "id": "stage_recommend_uptie_popup_dungeon_entrance_desc",
+      "content": "<color=#f8c200>ﺕﺎﻮﻠﻟ ﺎﻬﺑ ﻰﺻﻮﻤﻟﺍ ﻁﻮﻴﺨﻟﺍ ﻝﺰﻏ/ﻂﺑﺮﻟﺍ ﺕﺎﺟﺭﺩ</color>\n<color=#f8c200> <color=#990000>E.G.O: </color>{0}ﻭ</color>"
+    }
+  ]
+}

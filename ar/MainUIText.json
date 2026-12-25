@@ -122,7 +122,7 @@
     },
     {
       "id": "mainui_sinners_unequipego",
-      "content": "<nobr>ﺰﺠ ﺮﻴﻏ</nobr>"
+      "content": "ﺮﻴﻏ\nﺰﻬﺠﻣ"
     },
     {
       "id": "mainui_skip_desc",
@@ -358,7 +358,7 @@
     },
     {
       "id": "mainui_event_notice",
-      "content": "ﺕﺎﻟﺎﻌﻔﻟﺍ ﺕﺍﺭﺎﻌﺷﺇ"
+      "content": "<nobr>ﺕﺎﻟﺎﻌﻔﻟﺍ ﺕﺍﺭﺎﻌﺷﺇ</nobr>"
     },
     {
       "id": "mainui_system_notice",
@@ -706,11 +706,11 @@
     },
     {
       "id": "mainui_ex_clear_progress",
-      "content": "EX ﻞﻤﺘﻛﺍ"
+      "content": "<nobr>EX ﻞﻤﺘﻛﺍ</nobr>"
     },
     {
       "id": "mainui_notice_spend_free_lunacy_first",
-      "content": ".ﻭﺃ ﻲﻧﺎﻤﻟﺍ ﻲﺳﺎﻧﻮﻠﻟﺍ ﻡﺪﺨﺘﺴ ※"
+      "content": "<nobr>.ﻭﺃ ﻲﻧﺎﻤﻟﺍ ﻲﺳﺎﻧﻮﻠﻟﺍ ﻡﺪﺨﺘﺴ ※</nobr>"
     },
     {
       "id": "mainui_notice_require_lunacy",
@@ -746,7 +746,7 @@
     },
     {
       "id": "total_damage_contribution",
-      "content": "ﺭﺮﻀﻟﺍ ﻲﻓ ﺔﻤﻫﺎﺴﻤﻟﺍ"
+      "content": "<nobr>ﺭﺮﻀﻟﺍ ﻲﻓ ﺔﻤﻫﺎﺴﻤﻟﺍ</nobr>"
     },
     {
       "id": "deal_damage",
@@ -806,7 +806,7 @@
     },
     {
       "id": "mainui_not_acquisition",
-      "content": "<nobr>ﻙﻮﻠﻤﻣ ﺮﻴﻏ</nobr>"
+      "content": "ﺮﻴﻏ\nﻙﻮﻠﻤﻣ"
     },
     {
       "id": "mainui_no_record",
@@ -1086,7 +1086,7 @@
     },
     {
       "id": "remain_days_label",
-      "content": "ﺀﺎﻬﺘﻧﻻﺍ ﺦﻳﺭﺎﺗ"
+      "content": "<nobr>ﺀﺎﻬﺘﻧﻻﺍ ﺦﻳﺭﺎﺗ</nobr>"
     },
     {
       "id": "extract_again",
@@ -1194,7 +1194,7 @@
     },
     {
       "id": "event_in_progress",
-      "content": "ﺔﺣﻮﺘﻔﻣ ﺔﻟﺎﻌﻔﻟﺍ"
+      "content": "<nobr>ﺔﺣﻮﺘﻔﻣ ﺔﻟﺎﻌﻔﻟﺍ</nobr>"
     },
     {
       "id": "end_of_event",
@@ -1534,7 +1534,7 @@
     },
     {
       "id": "event_information",
-      "content": "ﺔﻟﺎﻌﻔﻟﺍ ﺕﺎﻣﻮﻠﻌﻣ"
+      "content": "<nobr>ﺔﻟﺎﻌﻔﻟﺍ ﺕﺎﻣﻮﻠﻌﻣ</nobr>"
     },
     {
       "id": "notice_not_on_sales_period",

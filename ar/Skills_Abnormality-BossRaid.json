@@ -564,7 +564,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": " ﻥﺃ ﻥﻭﺩ ﻤﻧ ﺤﻟ ﻰﻘﺒﻳ ﻦﻟ",
+          "name": "<nobr> ﻥﺃ ﻥﻭﺩ ﻤﻧ ﺤﻟ ﻰﻘﺒﻳ ﻦﻟ</nobr>",
           "desc": "ﺭﺪﻗ ﺮﺒﻛﺃ ﻚﻠﺘﻤﻳ ﻱﺬﻟﺍ ﺪﻌﻟﺍ ﻑﺪﻬﺘﺴﺗ\n[Laceration] ﻦﻣ\n<color=#ff6000><mark color=#ff000040><b><u>ﻐﺑ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻊﻣ ﻙﺎﺒﺘﺷﻻﺍ ﺎﻬﻨﻜﻤ</u></b></mark></color>\n<u><b><mark color=#ff000040><color=#ff6000>ﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ</u></b></mark></color>\nﺐﺒﺴﺑ ﻚﺤﻴﻧﺮﺗ ﻦﻜﻤ ﻻ [WhenUse]\nﻩﺬﻫ ﻲﻬﺘﻨﺗ ﻰﺣ ﻰﻠﺘﻟﺍ ﺭﺮﻀﻟﺍ\nﺓﺭﺎﻬﻤﻟﺍ\n4 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Laceration] ﻦﻣ\n(3 ﻰﺼﻗﺃ\n<color=#ff6000><mark color=#ff000040><b><u>ﺎﺋﺍﺩ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺮﻬﻈﺗ</u></b></mark></color> [WinDuel]\n<color=#ff6000><mark color=#ff000040><b><u>ﺔﺑﺎﺻﺇ ﺐﻴﺼﻭ ﻲﻣﺎﻣﻷﺍ ﻪﺟﻮﻟﺍ ﻰﻠﻋ</u></b></mark></color>\n<u><b><mark color=#ff000040><color=#ff6000>[Breath] ﺩﺪﻋ ﻚﻠﻬﺘﺴﺗ ﻻﻭ ﺔﺟﺮﺣ</u></b></mark></color>\nﺍﺮﺿ ﻖﻟ [BeforeAttack]\nﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ %30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺤﺑ) ﻚﻳﺪﻟ [Breath] ﻦﻣ 2 ﻜﻟ ﺔﺟﺮﺤﻟﺍ\n(%120 ﻰﺼﻗﺃ\n[DefeatDuel]\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﻖﻟ -\nﺔﺟﺮﺣ ﺔﺑﺎﺻﺇ ﺐﻴﺼ ﻻ -\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻ -",
           "coinlist": [
             {
@@ -1616,7 +1616,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "[醉睡浪浪] ﺪﻴﻗ ﻼﺑ ﺝﺍﻮﻣﺃ ،ﺮﻜﺴﻟﺍ ﻡﻮﻧ",
+          "name": "<nobr>[醉睡浪浪] ﺪﻴﻗ ﻼﺑ ﺝﺍﻮﻣﺃ ،ﺮﻜﺴﻟﺍ ﻡﻮﻧ</nobr>",
           "desc": "[CantChangeTarget]\n<u><b><mark color=#ff000040><color=#ff6000>ﻲﻠﻴﻠﻟﺍ ﻝﺍﺠﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻑﺪﻬﺘﺴﺗ</u></b></mark></color>\nﺩﺪﻋ ﻦﻣ 2+ ﺓﺪﺣﻮﻟﺍ ﻖﺤﻠﺗ [WhenUse]\n[Burst]\nﻦﻣ 10 ﻰﻠﻋ ﺓﺪﺣﻮﻟﺍ ﻞﺼﺤﺗ [WhenUse]\n[Breath] ﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺕﻼﻤ ﺮﻬﻈﺗ [StartDuel]\n%100 ﻝﺎﻤﺘﺣﺎﺑ ﻪﺟﻮﻟﺍ ﻰﻠﻋ",
           "coinlist": [
             {

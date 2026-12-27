@@ -11,7 +11,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -30,20 +30,20 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]\nﻉﺍﻮﻧﺃ ﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻖﻟ ،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\n[Laceration] ﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ\nﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻉﺍﻮﻧﺃ\nﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﻖﻟ\n[Laceration]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]"
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[DefenseDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]\nﻉﺍﻮﻧﺃ ﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻖﻟ ،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\n[Laceration] ﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ\nﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻉﺍﻮﻧﺃ\nﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﻖﻟ\n[Laceration]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]"
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[DefenseDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -57,12 +57,12 @@
         {
           "level": 1,
           "name": "ﻖﻓﻭ ﻡﺎﻈﻌﻟﺍ ﺮﻳﺮﺤﺗ :ﻲﻨﻓ ﻞﻤﻋ\nﺐﻠﻘﻟﺍ ﻉﺎﻘﻳﺇ",
-          "desc": "ﺔﺒﺴﻧ ﻦﻣ %20 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺓﺍﻮﻧ ﻲﻓ ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ\n(4 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 3 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(2 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [WinDuel]\n[Vibration]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]",
+          "desc": "%20 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﻲﻓ ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﺔﺒﺴﻧ ﻦﻣ\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺓﺍﻮﻧ\n(4 ﻰﺼﻗﺃ\nﻦﻣ 3 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(2 ﻰﺼﻗﺃ\nﻦﻣ 2+ ﻖﻟ [WinDuel]\n[Vibration] ﺩﺪﻋ\nﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ 1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 },
                 {
                   "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
@@ -82,19 +82,19 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﺓﺍﻮﻧ ﺔﺻ ﻦﻣ %30 ﺮﺴﺧﺍ [OnStartCoin]\nﺐﺒﺴﺑ ﺢﺮﺘﺗ ﻻ) ﺔﻟﺎﺤﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ؛ﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻫ"
+                  "desc": "%30 ﺮﺴﺧﺍ [OnStartCoin]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺓﺍﻮﻧ ﺔﺻ ﻦﻣ\nﺍﺬﻫ ﺐﺒﺴﺑ ﺢﺮﺘﺗ ﻻ) ﺔﻟﺎﺤﻟﺍ\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ؛ﺮﻴﺛﺄﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Laceration] ﻦﻣ 5"
                 },
                 {
                   "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
                 },
                 {
-                  "desc": "ﻝﻮﺤﻳ [UnBrokenCoinOnSucceedAttack]\nﻰﻟﺇ [Switch_Vibration]\n[VibrationBleeding]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻰﻟﺇ [Switch_Vibration] ﻝﻮﺤﻳ\n[VibrationBleeding]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺛ ؛[VibrationExplosion] ﻞﻓ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ\n1 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺛ ؛[VibrationExplosion] ﻞﻓ\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -108,7 +108,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﻠﻀﻋ ﺽﺎﺒﻘﻧﺍ</nobr>",
-          "desc": "[CanDuelGuard]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﺭﻭﺪﻟﺍ ﻲﻓ [MuscleContraction]\n1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ .ﻲﻟﺎﺘﻟﺍ\nﺓﻣ) [MuscleContraction] ﻦﻣ ﻲﻓﺎﺿﺇ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ",
+          "desc": "[CanDuelGuard]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[MuscleContraction]\n،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\nﻦﻣ ﻲﻓﺎﺿﺇ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n[MuscleContraction]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)",
           "coinlist": [
             {
               "coindescs": [
@@ -172,12 +172,12 @@
         {
           "level": 1,
           "name": "ﻖﻓﻭ ﻡﺎﻈﻌﻟﺍ ﺮﻳﺮﺤﺗ :ﻲﻨﻓ ﻞﻤﻋ\nﺐﻠﻘﻟﺍ ﻉﺎﻘﻳﺇ",
-          "desc": "ﺔﺒﺴﻧ ﻦﻣ %20 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺓﺍﻮﻧ ﻲﻓ ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ\n(4 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 3 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(2 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [WinDuel]\n[Vibration]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]",
+          "desc": "%20 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﻲﻓ ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﺔﺒﺴﻧ ﻦﻣ\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺓﺍﻮﻧ\n(4 ﻰﺼﻗﺃ\nﻦﻣ 3 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(2 ﻰﺼﻗﺃ\nﻦﻣ 2+ ﻖﻟ [WinDuel]\n[Vibration] ﺩﺪﻋ\nﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ 1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 },
                 {
                   "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
@@ -197,19 +197,19 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﺓﺍﻮﻧ ﺔﺻ ﻦﻣ %30 ﺮﺴﺧﺍ [OnStartCoin]\nﺐﺒﺴﺑ ﺢﺮﺘﺗ ﻻ) ﺔﻟﺎﺤﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ؛ﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻫ"
+                  "desc": "%30 ﺮﺴﺧﺍ [OnStartCoin]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺓﺍﻮﻧ ﺔﺻ ﻦﻣ\nﺍﺬﻫ ﺐﺒﺴﺑ ﺢﺮﺘﺗ ﻻ) ﺔﻟﺎﺤﻟﺍ\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ؛ﺮﻴﺛﺄﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Laceration] ﻦﻣ 5"
                 },
                 {
                   "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
                 },
                 {
-                  "desc": "ﻝﻮﺤﻳ [UnBrokenCoinOnSucceedAttack]\nﻰﻟﺇ [Switch_Vibration]\n[VibrationBleeding]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻰﻟﺇ [Switch_Vibration] ﻝﻮﺤﻳ\n[VibrationBleeding]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺛ ؛[VibrationExplosion] ﻞﻓ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ\n1 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺛ ؛[VibrationExplosion] ﻞﻓ\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -223,7 +223,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﻠﻀﻋ ﺽﺎﺒﻘﻧﺍ</nobr>",
-          "desc": "[CanDuelGuard]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﺭﻭﺪﻟﺍ ﻲﻓ [MuscleContraction]\n1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ .ﻲﻟﺎﺘﻟﺍ\nﺓﻣ) [MuscleContraction] ﻦﻣ ﻲﻓﺎﺿﺇ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ",
+          "desc": "[CanDuelGuard]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[MuscleContraction]\n،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\nﻦﻣ ﻲﻓﺎﺿﺇ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n[MuscleContraction]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)",
           "coinlist": [
             {
               "coindescs": [
@@ -247,7 +247,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 },
                 {
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Desire]"
@@ -269,7 +269,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]\nﻉﺍﻮﻧﺃ ﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻖﻟ ،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\n[Laceration] ﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ\nﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻉﺍﻮﻧﺃ\nﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﻖﻟ\n[Laceration]"
                 },
                 {
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Desire]"
@@ -279,7 +279,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]\nﻉﺍﻮﻧﺃ ﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻖﻟ ،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\n[Laceration] ﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ\nﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻉﺍﻮﻧﺃ\nﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﻖﻟ\n[Laceration]"
                 },
                 {
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Desire]"
@@ -296,12 +296,12 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﺒﻏﺮﻟﺎﺑ ﻦﺰﻣ ﻲﻨﻓ ﻞﻤﻋ</nobr>",
-          "desc": "ﺔﺒﺴﻧ ﻦﻣ %20 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺓﺍﻮﻧ ﻲﻓ ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ\n(4 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 3 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(2 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [WinDuel]\n[Vibration]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]",
+          "desc": "%20 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﻲﻓ ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﺔﺒﺴﻧ ﻦﻣ\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺓﺍﻮﻧ\n(4 ﻰﺼﻗﺃ\nﻦﻣ 3 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(2 ﻰﺼﻗﺃ\nﻦﻣ 2+ ﻖﻟ [WinDuel]\n[Vibration] ﺩﺪﻋ\nﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ 1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 },
                 {
                   "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
@@ -321,19 +321,19 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﺓﺍﻮﻧ ﺔﺻ ﻦﻣ %30 ﺮﺴﺧﺍ [OnStartCoin]\nﺐﺒﺴﺑ ﺢﺮﺘﺗ ﻻ) ﺔﻟﺎﺤﻟﺍ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ؛ﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻫ"
+                  "desc": "%30 ﺮﺴﺧﺍ [OnStartCoin]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺓﺍﻮﻧ ﺔﺻ ﻦﻣ\nﺍﺬﻫ ﺐﺒﺴﺑ ﺢﺮﺘﺗ ﻻ) ﺔﻟﺎﺤﻟﺍ\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ؛ﺮﻴﺛﺄﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Laceration] ﻦﻣ 5"
                 },
                 {
                   "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Desire]"
                 },
                 {
-                  "desc": "ﻝﻮﺤﻳ [UnBrokenCoinOnSucceedAttack]\nﻰﻟﺇ [Switch_Vibration]\n[VibrationBleeding]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻰﻟﺇ [Switch_Vibration] ﻝﻮﺤﻳ\n[VibrationBleeding]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺛ ؛[VibrationExplosion] ﻞﻓ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ\n1 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺛ ؛[VibrationExplosion] ﻞﻓ\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -347,7 +347,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻖﻴﻀﺗ ﺔﻃﺮﺷﺃ</nobr>",
-          "desc": "[CanDuelGuard]\nﻦﻣ 1 ﻖﻟ ،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ\nﺓﻣ) ﻢﺟﺎﻬﻟﺎﺑ [PinkRibbon_Ishmael]\n(ﺓﺭﺎﻬﻣ ﻜﻟ ﺓﺪﺣﺍﻭ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﺭﻭﺪﻟﺍ ﻲﻓ [MuscleContraction]\n1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ .ﻲﻟﺎﺘﻟﺍ\nﺓﻣ) [MuscleContraction] ﻦﻣ ﻲﻓﺎﺿﺇ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ",
+          "desc": "[CanDuelGuard]\nﻦﻣ 1 ﻖﻟ ،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ\nﺓﻣ) ﻢﺟﺎﻬﻟﺎﺑ [PinkRibbon_Ishmael]\n(ﺓﺭﺎﻬﻣ ﻜﻟ ﺓﺪﺣﺍﻭ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[MuscleContraction]\n،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\nﻦﻣ ﻲﻓﺎﺿﺇ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n[MuscleContraction]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)",
           "coinlist": [
             {
               "coindescs": [

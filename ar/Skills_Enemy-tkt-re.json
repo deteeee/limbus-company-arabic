@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "<nobr>؟ﺀﺎﻴﺣ ﻚﻳﺪﻟ ﺲﻴﻟﺃ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]\nﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺓﻗ ،[Vibration] ﺩﺪﻋ ﻦﻣ +5\n1+ ﻙﺎﺒﺘﺷﻻﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -32,7 +32,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻚﻳﺪﻟ ﺀﺎﻴﺣ ﻻ ،ﺖﻤﻬﻓ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]\nﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺓﻗ ،[Vibration] ﺩﺪﻋ ﻦﻣ +5\n1+ ﻙﺎﺒﺘﺷﻻﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -58,7 +58,7 @@
         {
           "level": 1,
           "name": "<nobr>؟ﻢﻬﺘﻳﺎﻤﺣ ﻊﻴﻄﺘﺴﺗﺃ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]\nﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺓﻗ ،[Vibration] ﺩﺪﻋ ﻦﻣ +5\n1+ ﻙﺎﺒﺘﺷﻻﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -70,10 +70,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "+10 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻞﻗ ﺛ ؛[VibrationExplosion] ﻞﻓ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration] ﺩﺪﻋ"
+                  "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ ﻦﻣ +10\nﻞﻓ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻞﻓ ،[Vibration] ﺓﺷ ﻦﻣ +15\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺓﺷ ﻦﻣ +15 ﻑﺪﻬﻟﺍ\nﻞﻓ ،[Vibration]\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -87,7 +87,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻥﻵﺍ ﺡﻼﺴﻟﺍ ﺍﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ ﻚﻨﻜﻤ ﻻ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]\nﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 3+\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺓﻗ ،[Vibration] ﺩﺪﻋ ﻦﻣ +5\n1+ ﻙﺎﺒﺘﺷﻻﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -120,7 +120,7 @@
         {
           "level": 1,
           "name": "<nobr>؟ﺔﻨﺧﺎﺳ ﺔﻘﻠﻌﻟ ﻌﺘﺴ</nobr>",
-          "desc": "ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[VibrationCollapse]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ [WhenUse]\nﺎﻭﺎﺴﻣ [Vibration] ﺩﺪﻋ ﻦﻳﺮﺧﻵﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻌﻟ\n[Switch_Vibration] ﻞﻓ [WhenUse]\nﻩﺬﻫ ﻢﻬﻴﻓ ﻦﻤﺑ) ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻰﻠﻋ\nﻢﻬﻳﺪﻟ [Vibration] ﻞﻳﻮﺤﺘﻟ (ﺓﺪﺣﻮﻟﺍ\n[VibrationDistribution] ﻰﻟﺇ\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻﻭ ،%80 ﺔﺒﺴﻨﺑ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\nﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ\n[VibrationCollapse]\nﻊﻴﻤﺟ ﺢﻨﻣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ\nﺩﺪﻌﻟ ﺎﻭﺎﺴﻣ [Vibration]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﻞﻓ [WhenUse]\nﻊﻴﻤﺟ ﻰﻠﻋ [Switch_Vibration]\nﻩﺬﻫ ﻢﻬﻴﻓ ﻦﻤﺑ) ﺀﺎﻔﻠﻟﺍ\n[Vibration] ﻞﻳﻮﺤﺘﻟ (ﺓﺪﺣﻮﻟﺍ\n[VibrationDistribution] ﻰﻟﺇ ﻢﻬﻳﺪﻟ\nﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﺭﺮﺿ ﺢﺮ ﻻﻭ ،%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ",
           "coinlist": [
             {
               "coindescs": [
@@ -166,7 +166,7 @@
         {
           "level": 1,
           "name": "ﺔﻳﺎﻤﺣ",
-          "desc": "ﺩﺪﻋ) x 5 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻦﻣ (ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n(60 ﻰﺼﻗﺃ ﺤﺑ) ﻉﺭﺪﻟﺍ ﻁﺎﻘﻧ",
+          "desc": "x 5 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ)\nﺤﺑ) ﻉﺭﺪﻟﺍ ﻁﺎﻘﻧ ﻦﻣ (ﺓﺪﺣﻮﻟﺍ\n(60 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -185,7 +185,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻡﺎﻌﻟﺍ ﺢﻟﺎﺼﻟﺍ ﻞﺟﺃ ﻦﻣ</nobr>",
-          "desc": "[CantDuel]\n[Vibration] ﺩﺪﻋ ﺐﺤﺳﺍ [StartBattle]\nﻰﻟﺇ ﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻯﺪﻟ\nﻊﻴﻤﺟ ﻯﺪﻟ [Vibration] ﻲﻬﺘﻨﻳﻭ ؛ﺲﻔﻨﻟﺍ\nﺀﺎﻔﻠﻟﺍ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﺩﺪﻋ ﻦﻣ 3 ﻜﻟ [AttackUp]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺩﺪﻋ ﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "[CantDuel]\nﺩﺪﻋ ﺐﺤﺳﺍ [StartBattle]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻯﺪﻟ [Vibration]\nﻲﻬﺘﻨﻳﻭ ؛ﺲﻔﻨﻟﺍ ﻰﻟﺇ ﻦﻳﺮﺧﻵﺍ\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻯﺪﻟ [Vibration]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n3 ﻜﻟ [AttackUp]\nﺩﺪﻋ ﻦﻣ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 10\n[Vibration]",
           "coinlist": [
             {
               "coindescs": [
@@ -193,30 +193,30 @@
                   "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
                 },
                 {
-                  "desc": "ﻞﺴﻛ ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻜﻟ %20 ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]"
+                  "desc": "ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\n%20 ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﻞﺴﻛ\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻜﻟ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 },
                 {
-                  "desc": "ﻞﺴﻛ ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻜﻟ %20 ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]"
+                  "desc": "ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\n%20 ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﻞﺴﻛ\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻜﻟ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 }
               ]
             }

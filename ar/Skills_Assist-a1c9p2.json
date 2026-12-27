@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "ﺔﻠﻗﺮﻋ",
-          "desc": "ﻦﻋ %50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﻮﻧ ﻛ\n(%100 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\n2 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\n([Laceration] + [Vibration]) ﻦﻣ\n(5 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]",
+          "desc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻦﻣ ﻉﻮﻧ ﻛ ﻦﻋ 50%+\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\n(%100 ﻰﺼﻗﺃ ﺤﺑ)\nﺓﻘﻟﺍ [WhenUse]\nﻦﻣ 2 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﻰﻠﻋ ([Laceration] + [Vibration])\n(5 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+",
           "coinlist": [
             {
               "coindescs": [
@@ -32,19 +32,19 @@
         {
           "level": 1,
           "name": "<nobr>ﻞﺳﻼﺴﻟﺎﺑ ﺝﻭﺩﺰﻣ ﺷ</nobr>",
-          "desc": "ﻦﻋ %50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﻮﻧ ﻛ\n(%100 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\n2 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\n([Laceration] + [Vibration]) ﻦﻣ\n(5 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]",
+          "desc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻦﻣ ﻉﻮﻧ ﻛ ﻦﻋ 50%+\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\n(%100 ﻰﺼﻗﺃ ﺤﺑ)\nﺓﻘﻟﺍ [WhenUse]\nﻦﻣ 2 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﻰﻠﻋ ([Laceration] + [Vibration])\n(5 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -58,7 +58,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﺑﺮﺤﻟﺍ ﻲﻣﺭ</nobr>",
-          "desc": "ﻦﻋ %50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﻮﻧ ﻛ\n(%200 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻲﻓ [CriticalDmgUpVespa]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "desc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻦﻣ ﻉﻮﻧ ﻛ ﻦﻋ 50%+\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\n(%200 ﻰﺼﻗﺃ ﺤﺑ)\n2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻦﻣ\n[CriticalDmgUpVespa]\nﻲﻓ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -69,7 +69,7 @@
                   "desc": "ﻖﻟ [OnSucceedAttack]\n[BeeSting]"
                 },
                 {
-                  "desc": "ﺢﺮﺘﻟﺍ ﺔﺒﺘﻋ ﻊﻓﺭﺍ [OnSucceedAttack]\nﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ %80 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "ﺔﺒﺘﻋ ﻊﻓﺭﺍ [OnSucceedAttack]\nﻦﻣ %80 ﺭﺍﺪﻘﻤﺑ ﺢﺮﺘﻟﺍ\nﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ"
                 }
               ]
             }
@@ -83,7 +83,7 @@
         {
           "level": 1,
           "name": "<nobr>.ﺍﺫ ﻮﻫ ﺎﻫ - ﺔﺑﺮﺤﻟﺍ ﺯﺮﻏ</nobr>",
-          "desc": "[CantChangeTarget]\nﻦﻋ %50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﻮﻧ ﻛ\n(%300 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻲﻓ [CriticalDmgUpVespa]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "desc": "[CantChangeTarget]\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻦﻣ ﻉﻮﻧ ﻛ ﻦﻋ 50%+\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\n(%300 ﻰﺼﻗﺃ ﺤﺑ)\n5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻦﻣ\n[CriticalDmgUpVespa]\nﻲﻓ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -108,7 +108,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﺑﺮﺤﻟﺍ ﻉﺎﺟﺮﺘﺳﺍ</nobr>",
-          "desc": "[CantDuel]\nﻦﻋ %50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﻮﻧ ﻛ\n(%200 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ",
+          "desc": "[CantDuel]\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻦﻣ ﻉﻮﻧ ﻛ ﻦﻋ 50%+\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\n(%200 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
@@ -127,7 +127,7 @@
         {
           "level": 1,
           "name": "<nobr>.ﺎﻀ ﻡﻮﺠﻫ</nobr>",
-          "desc": "[DuelCounter]\nﻦﻋ %50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﻮﻧ ﻛ\n(%100 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\n<color=#ff6000><mark color=#ff000040><b><u>ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ</u></b></mark></color> [StartBattle]\n<u><b><mark color=#ff000040><color=#ff6000>[SupportProtect]</u></b></mark></color>\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻦﻣ 2ﻭ [ResultEnhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]",
+          "desc": "[DuelCounter]\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻦﻣ ﻉﻮﻧ ﻛ ﻦﻋ 50%+\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\n(%100 ﻰﺼﻗﺃ ﺤﺑ)\n<color=#ff6000><mark color=#ff000040><b><u>ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ</u></b></mark></color> [StartBattle]\n<u><b><mark color=#ff000040><color=#ff6000>[SupportProtect]</u></b></mark></color>\n2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻦﻣ 2ﻭ [ResultEnhancement] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]",
           "coinlist": [
             {
               "coindescs": [
@@ -139,7 +139,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -153,7 +153,7 @@
         {
           "level": 1,
           "name": "<nobr>.ﺪﻋﺎﺴ ﻉﺎﻓﺩ</nobr>",
-          "desc": "[CanDuelGuard]\n[SupportProtect]ـﻟ ﺔﺮﺼﺣ ﺓﺭﺎﻬﻣ",
+          "desc": "[CanDuelGuard]\nﺔﺮﺼﺣ ﺓﺭﺎﻬﻣ\n[SupportProtect]ـﻟ",
           "coinlist": [
             {
               "coindescs": [

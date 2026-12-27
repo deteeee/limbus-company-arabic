@@ -15,7 +15,7 @@
                   "desc": "4 ﻖﻟ [OnSucceedAttack]\nﻕﺮﻐﻟﺍ ﻦﻣ"
                 },
                 {
-                  "desc": "ﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﺎﻟﺎﺣ ﻪﻜﻠﻤﺗ ﻲﺋﺍﻮﺸﻋ ﻖﻓﺍﻮﺗ ﻦﻣ E.G.O"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKill]\nﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻰﻠﻋ\nﻖﻓﺍﻮﺗ ﻦﻣ E.G.O\nﺎﻟﺎﺣ ﻪﻜﻠﻤﺗ ﻲﺋﺍﻮﺸﻋ"
                 }
               ]
             }
@@ -33,7 +33,7 @@
                   "desc": "5 ﻖﻟ [OnSucceedAttack]\nﻕﺮﻐﻟﺍ ﻦﻣ"
                 },
                 {
-                  "desc": "ﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻪﻜﻠﻤﺗ ﻲﺋﺍﻮﺸﻋ ﻖﻓﺍﻮﺗ ﻦﻣ E.G.O\n3 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳﻭ ؛ﺎﻟﺎﺣ\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKill]\nﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻰﻠﻋ\nﻖﻓﺍﻮﺗ ﻦﻣ E.G.O\n؛ﺎﻟﺎﺣ ﻪﻜﻠﻤﺗ ﻲﺋﺍﻮﺸﻋ\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳﻭ\nﻞﻘﻌﻟﺍ ﻦﻣ 3"
                 }
               ]
             }
@@ -51,7 +51,7 @@
                   "desc": "6 ﻖﻟ [OnSucceedAttack]\nﻕﺮﻐﻟﺍ ﻦﻣ"
                 },
                 {
-                  "desc": "ﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻪﻜﻠﻤﺗ ﻲﺋﺍﻮﺸﻋ ﻖﻓﺍﻮﺗ ﻦﻣ E.G.O\n3 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳﻭ ؛ﺎﻟﺎﺣ\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKill]\nﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻰﻠﻋ\nﻖﻓﺍﻮﺗ ﻦﻣ E.G.O\n؛ﺎﻟﺎﺣ ﻪﻜﻠﻤﺗ ﻲﺋﺍﻮﺸﻋ\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳﻭ\nﻞﻘﻌﻟﺍ ﻦﻣ 3"
                 }
               ]
             }
@@ -61,18 +61,18 @@
           "level": 5,
           "name": "ﺍﺩﻮﺻ",
           "abName": "ﺯﺮﻴﺸﺘﻠﻳﻭ",
-          "desc": "<style=\"highlight\">،%25 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ</style>\n<style=\"highlight\">%40+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</style>\nﻦﻣ +4 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻦﻴﻧﺭ ﻰﻠﻋﺃ\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ\n\nﻦﻣ 1 ﺢﻨﻣﺍ [EndSkill]\nﺭﻭﺪﻟﺍ ﻲﻓ [GainSinStockAdder]\nﻦﻣ (ﻦﻴﻧﺭ ﻰﻠﻋﺃ + 2) ـﻟ ﻲﻟﺎﺘﻟﺍ\nﻩﺬﻫ ﻢﻬﻴﻓ ﻦﻤﺑ ،ﺎﺋﺍﻮﺸﻋ ﺀﺎﻔﻠﻟﺍ\n(7 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺪﺣﻮﻟﺍ\nﻑﺍﺪﻫﻷﺍ ﻦﻴﺑ ﻥﺎﻛ ﺍﺫﺇ [EndSkill]\nﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﺓﺭﻮﻋﺬﻣ ﻭﺃ ﺔﺤﺮﺘ ﺕﺍﺪﺣﻭ\nﻗﻷﺍ ﻖﻓﺍﻮﺘﻠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1\n</style>ﻞﻘﻌﻟﺍ ﻦﻣ 3 ﺪﻌﺘﺳﺍﻭ ؛ﺎﻼﺘﻣﺍ",
+          "desc": "<style=\"highlight\">ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ</style>\n<style=\"highlight\">ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،25%</style>\n[BeforeAttack] <style=\"highlight\">%40+ ﺔﺒﺴﻨﺑ</style>\n،ﻦﻴﻧﺭ ﻰﻠﻋﺃ ﻦﻣ +4 ﻙﻼﺘﻣﺍ ﺪﻨﻋ\nﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ\n\nﻦﻣ 1 ﺢﻨﻣﺍ [EndSkill]\nﻲﻓ [GainSinStockAdder]\n(ﻦﻴﻧﺭ ﻰﻠﻋﺃ + 2) ـﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﻦﻤﺑ ،ﺎﺋﺍﻮﺸﻋ ﺀﺎﻔﻠﻟﺍ ﻦﻣ\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻢﻬﻴﻓ\n(7 ﻰﺼﻗﺃ\nﻦﻴﺑ ﻥﺎﻛ ﺍﺫﺇ [EndSkill]\nﻭﺃ ﺔﺤﺮﺘ ﺕﺍﺪﺣﻭ ﻑﺍﺪﻫﻷﺍ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﺓﺭﻮﻋﺬﻣ\nﻗﻷﺍ ﻖﻓﺍﻮﺘﻠﻟ E.G.O ﺩﺭﺍﻮﻣ\n</style>ﻞﻘﻌﻟﺍ ﻦﻣ 3 ﺪﻌﺘﺳﺍﻭ ؛ﺎﻼﺘﻣﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">[Vibration]</style>"
+                  "desc": "<style=\"highlight\">4 ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">[Vibration] ﻦﻣ</style>"
                 },
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Sinking]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Sinking] ﻦﻣ"
                 },
                 {
-                  "desc": "ﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻪﻜﻠﻤﺗ ﻲﺋﺍﻮﺸﻋ ﻖﻓﺍﻮﺗ ﻦﻣ E.G.O\n3 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳﻭ ؛ﺎﻟﺎﺣ\n<style=\"highlight\"></style>ﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKill]\nﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻰﻠﻋ\nﻖﻓﺍﻮﺗ ﻦﻣ E.G.O\n؛ﺎﻟﺎﺣ ﻪﻜﻠﻤﺗ ﻲﺋﺍﻮﺸﻋ\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳﻭ\n<style=\"highlight\"></style>ﻞﻘﻌﻟﺍ ﻦﻣ 3"
                 }
               ]
             }
@@ -95,7 +95,7 @@
                   "desc": "4 ﻖﻟ [OnSucceedAttack]\nﻕﺮﻐﻟﺍ ﻦﻣ"
                 },
                 {
-                  "desc": "ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ [EndSkill]\n.<u><link=\"GainSinStockAdder\"><color=#f8c200>E.G.O ﺩﺭﺍﻮﻣ ﻢﻴﺨﻀﺗ</link></u></color><sprite name=\"GainSinStockAdder\"> ﻦﻣ 1+"
+                  "desc": "ﻞﺼﺤﻳ [EndSkill]\n1+ ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\n<color=#f8c200><u><link=\"GainSinStockAdder\">ﺩﺭﺍﻮﻣ ﻢﻴﺨﻀﺗ</link></u></color><sprite name=\"GainSinStockAdder\"> ﻦﻣ\n.<u><link=\"GainSinStockAdder\"><color=#f8c200>E.G.O</link></u></color>"
                 }
               ]
             }
@@ -113,7 +113,7 @@
                   "desc": "5 ﻖﻟ [OnSucceedAttack]\nﻕﺮﻐﻟﺍ ﻦﻣ"
                 },
                 {
-                  "desc": "ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ [EndSkill]\n.<u><link=\"GainSinStockAdder\"><color=#f8c200>E.G.O ﺩﺭﺍﻮﻣ ﻢﻴﺨﻀﺗ</link></u></color><sprite name=\"GainSinStockAdder\"> ﻦﻣ 1+"
+                  "desc": "ﻞﺼﺤﻳ [EndSkill]\n1+ ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\n<color=#f8c200><u><link=\"GainSinStockAdder\">ﺩﺭﺍﻮﻣ ﻢﻴﺨﻀﺗ</link></u></color><sprite name=\"GainSinStockAdder\"> ﻦﻣ\n.<u><link=\"GainSinStockAdder\"><color=#f8c200>E.G.O</link></u></color>"
                 }
               ]
             }
@@ -131,7 +131,7 @@
                   "desc": "6 ﻖﻟ [OnSucceedAttack]\nﻕﺮﻐﻟﺍ ﻦﻣ"
                 },
                 {
-                  "desc": "ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ [EndSkill]\nﻦﻣ 1 ﻰﻠﻋﻭ ،<u><link=\"GainSinStockAdder\"><color=#f8c200>E.G.O ﺩﺭﺍﻮﻣ ﻢﻴﺨﻀﺗ</link></u></color><sprite name=\"GainSinStockAdder\"> ﻦﻣ 1+\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻉﺭﺎﺴﺘﻟﺍ"
+                  "desc": "ﻞﺼﺤﻳ [EndSkill]\n1+ ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\n<color=#f8c200><u><link=\"GainSinStockAdder\">ﺩﺭﺍﻮﻣ ﻢﻴﺨﻀﺗ</link></u></color><sprite name=\"GainSinStockAdder\"> ﻦﻣ\nﻦﻣ 1 ﻰﻠﻋﻭ ،<u><link=\"GainSinStockAdder\"><color=#f8c200>E.G.O</link></u></color>\nﺭﻭﺪﻟﺍ ﻲﻓ ﻉﺭﺎﺴﺘﻟﺍ\n.ﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -141,7 +141,7 @@
           "level": 5,
           "name": "ﺍﺩﻮﺻ",
           "abName": "ﺯﺮﻴﺸﺘﻠﻳﻭ",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n\n<style=\"highlight\">،%25 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ</style>\n<style=\"highlight\">%40+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</style>\n12- ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [DefeatDuel]\nﻦﻣ +4 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻦﻴﻧﺭ ﻰﻠﻋﺃ\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ\nﻑﺍﺪﻫﻷﺍ ﻦﻴﺑ ﻥﺎﻛ ﺍﺫﺇ [EndSkill]\nﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﺓﺭﻮﻋﺬﻣ ﻭﺃ ﺔﺤﺮﺘ ﺕﺍﺪﺣﻭ\nﻗﻷﺍ ﻖﻓﺍﻮﺘﻠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1\n</style>ﻞﻘﻌﻟﺍ ﻦﻣ 3 ﺪﻌﺘﺳﺍﻭ ؛ﺎﻼﺘﻣﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n\n<style=\"highlight\">ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ</style>\n<style=\"highlight\">ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،25%</style>\n<style=\"highlight\">%40+ ﺔﺒﺴﻨﺑ</style>\nﺓﻘﻟﺍ [DefeatDuel]\n12- ﺔﺳﺎﺳﻷﺍ\n+4 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻰﻠﻋ ﻞﺼﺣﺍ ،ﻦﻴﻧﺭ ﻰﻠﻋﺃ ﻦﻣ\nﻦﻣ 1+\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ\nﻦﻴﺑ ﻥﺎﻛ ﺍﺫﺇ [EndSkill]\nﻭﺃ ﺔﺤﺮﺘ ﺕﺍﺪﺣﻭ ﻑﺍﺪﻫﻷﺍ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﺓﺭﻮﻋﺬﻣ\nﻗﻷﺍ ﻖﻓﺍﻮﺘﻠﻟ E.G.O ﺩﺭﺍﻮﻣ\n</style>ﻞﻘﻌﻟﺍ ﻦﻣ 3 ﺪﻌﺘﺳﺍﻭ ؛ﺎﻼﺘﻣﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -149,16 +149,16 @@
                   "desc": "<style=\"highlight\">[SuperCoin]</style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">[Vibration]</style>"
+                  "desc": "<style=\"highlight\">4 ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">[Vibration] ﻦﻣ</style>"
                 },
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Sinking]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Sinking] ﻦﻣ"
                 },
                 {
-                  "desc": "1 ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ [EndSkill]\nﻦﻣ 1 ﻰﻠﻋﻭ ،[GainSinStockAdder] ﻦﻣ\n<style=\"highlight\"></style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]"
+                  "desc": "ﻞﺼﺤﻳ [EndSkill]\n1 ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻦﻣ\n،[GainSinStockAdder]\n[Agility] ﻦﻣ 1 ﻰﻠﻋﻭ\n<style=\"highlight\"></style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ [EndSkillTail]</style>\n<style=\"highlight\">ﻲﻓ [GainSinStockAdder] ﻦﻣ 1 ﻰﻠﻋ</style>\n<style=\"highlight\">(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ</style>"
+                  "desc": "<style=\"highlight\">[EndSkillTail]</style>\n<style=\"highlight\">ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ</style>\n<style=\"highlight\">ﻦﻣ 1 ﻰﻠﻋ</style>\n<style=\"highlight\">[GainSinStockAdder]</style>\n<style=\"highlight\">ﺓﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ</style>\n<style=\"highlight\">(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ</style>"
                 }
               ]
             }
@@ -173,15 +173,15 @@
           "level": 1,
           "name": "<nobr>ﻰﻤﻋﺃ ﻮﻫ</nobr>",
           "abName": "<nobr>ﻡﻼﺣﻸﻟ ﻢﻬﺘﻠﻟﺍ ﻲﻤﻄﻟﺍ ﺭﺎﻴﺗ</nobr>",
-          "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻥﺍﺰﻻﺍ",
+          "desc": "4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻥﺍﺰﻻﺍ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﺤﺸﻟﺍ ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ\nﻦﺤﺸﻟﺍ"
                 },
                 {
-                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [CriticalOnSucceedAttack]\nﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻦﻣ 2+"
+                  "desc": "[CriticalOnSucceedAttack]\nﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﺤﺸﻟﺍ ﺩﺪﻋ"
                 }
               ]
             }
@@ -191,15 +191,15 @@
           "level": 3,
           "name": "<nobr>ﻰﻤﻋﺃ ﻮﻫ</nobr>",
           "abName": "<nobr>ﻡﻼﺣﻸﻟ ﻢﻬﺘﻠﻟﺍ ﻲﻤﻄﻟﺍ ﺭﺎﻴﺗ</nobr>",
-          "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻥﺍﺰﻻﺍ\nﻥﺍﺰﻻﺍ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺎﻬﻣﺰﻬﺗ ﺓﺪﺣﻭ ﻜﻟ",
+          "desc": "4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻥﺍﺰﻻﺍ ﻦﻣ\n2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺎﻬﻣﺰﻬﺗ ﺓﺪﺣﻭ ﻜﻟ ﻥﺍﺰﻻﺍ ﻦﻣ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﺤﺸﻟﺍ ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ\nﻦﺤﺸﻟﺍ"
                 },
                 {
-                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [CriticalOnSucceedAttack]\nﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻦﻣ 2+"
+                  "desc": "[CriticalOnSucceedAttack]\nﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﺤﺸﻟﺍ ﺩﺪﻋ"
                 }
               ]
             }
@@ -209,15 +209,15 @@
           "level": 4,
           "name": "<nobr>ﻰﻤﻋﺃ ﻮﻫ</nobr>",
           "abName": "<nobr>ﻡﻼﺣﻸﻟ ﻢﻬﺘﻠﻟﺍ ﻲﻤﻄﻟﺍ ﺭﺎﻴﺗ</nobr>",
-          "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻥﺍﺰﻻﺍ\nﻥﺍﺰﻻﺍ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺎﻬﻣﺰﻬﺗ ﺓﺪﺣﻭ ﻜﻟ",
+          "desc": "4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻥﺍﺰﻻﺍ ﻦﻣ\n2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺎﻬﻣﺰﻬﺗ ﺓﺪﺣﻭ ﻜﻟ ﻥﺍﺰﻻﺍ ﻦﻣ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﺤﺸﻟﺍ ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ\nﻦﺤﺸﻟﺍ"
                 },
                 {
-                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [CriticalOnSucceedAttack]\nﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻦﻣ 2+"
+                  "desc": "[CriticalOnSucceedAttack]\nﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﺤﺸﻟﺍ ﺩﺪﻋ"
                 }
               ]
             }
@@ -232,12 +232,12 @@
           "level": 1,
           "name": "<nobr>ﻰﻤﻋﺃ ﻮﻫ</nobr>",
           "abName": "<nobr>ﻡﻼﺣﻸﻟ ﻢﻬﺘﻠﻟﺍ ﻲﻤﻄﻟﺍ ﺭﺎﻴﺗ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ .ﻥﺍﺰﻻﺍ\nﺤﺑ) ﻥﺍﺰﻻﺍ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺤﺘﻟ\n(10 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻦﻣ 4+ ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺎﻬﻣﺰﻬﺗ ﺓﺪﺣﻭ ﻜﻟ ﻦﺤﺸﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ .ﻥﺍﺰﻻﺍ ﻦﻣ\n1 ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﻦﺤﺸﻟﺍ ﺩﺪﻋ\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻥﺍﺰﻻﺍ ﻦﻣ\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻜﻟ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻦﻣ 4+\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺎﻬﻣﺰﻬﺗ ﺓﺪﺣﻭ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ"
                 }
               ]
             }
@@ -247,12 +247,12 @@
           "level": 3,
           "name": "<nobr>ﻰﻤﻋﺃ ﻮﻫ</nobr>",
           "abName": "<nobr>ﻡﻼﺣﻸﻟ ﻢﻬﺘﻠﻟﺍ ﻲﻤﻄﻟﺍ ﺭﺎﻴﺗ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ .ﻥﺍﺰﻻﺍ\nﺤﺑ) ﻥﺍﺰﻻﺍ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺤﺘﻟ\n(10 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻦﻣ 4+ ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺎﻬﻣﺰﻬﺗ ﺓﺪﺣﻭ ﻜﻟ ﻦﺤﺸﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ .ﻥﺍﺰﻻﺍ ﻦﻣ\n1 ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﻦﺤﺸﻟﺍ ﺩﺪﻋ\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻥﺍﺰﻻﺍ ﻦﻣ\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻜﻟ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻦﻣ 4+\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺎﻬﻣﺰﻬﺗ ﺓﺪﺣﻭ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ"
                 }
               ]
             }
@@ -262,15 +262,15 @@
           "level": 4,
           "name": "<nobr>ﻰﻤﻋﺃ ﻮﻫ</nobr>",
           "abName": "<nobr>ﻡﻼﺣﻸﻟ ﻢﻬﺘﻠﻟﺍ ﻲﻤﻄﻟﺍ ﺭﺎﻴﺗ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ .ﻥﺍﺰﻻﺍ\nﺤﺑ) ﻥﺍﺰﻻﺍ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺤﺘﻟ\n(10 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻦﻣ 4+ ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺎﻬﻣﺰﻬﺗ ﺓﺪﺣﻭ ﻜﻟ ﻦﺤﺸﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n4 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ .ﻥﺍﺰﻻﺍ ﻦﻣ\n1 ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﻦﺤﺸﻟﺍ ﺩﺪﻋ\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻥﺍﺰﻻﺍ ﻦﻣ\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻜﻟ ﻦﺤﺸﻟﺍ ﺩﺪﻋ ﻦﻣ 4+\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺎﻬﻣﺰﻬﺗ ﺓﺪﺣﻭ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ"
                 },
                 {
-                  "desc": "ﺪﻨﻋ [CriticalOnSucceedAttack]\nﻰﻠﻋ ﻞﺼﺣﺍ ،[Breath] ﻦﻣ +10 ﻙﻼﺘﻣﺍ\nﺝﺮﺤﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+"
+                  "desc": "[CriticalOnSucceedAttack]\nﻦﻣ +10 ﻙﻼﺘﻣﺍ ﺪﻨﻋ\nﻰﻠﻋ ﻞﺼﺣﺍ ،[Breath]\nﺝﺮﺤﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+"
                 }
               ]
             }
@@ -285,13 +285,13 @@
           "level": 1,
           "name": "<nobr>ﺔﺒﻫﺭ ،ﺀﺍﺭﺩﺯﺍ</nobr>",
           "abName": "<nobr>ﺀﺍﺭﺩﺯﻻﺍ ﺔﻣﺍﺩ</nobr>",
-          "desc": "ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ (ﻦﻴﻧﺭ\nﻦﻴﻧﺭ ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﺤﺑ) [GazePersonality] ﻦﻣ (1 +\n(7 ﻰﺼﻗﺃ\nﺮﺴﺨﺗ ،ﺭﺍﻭﺩﻷﺍ ﻦﻣ 2 ﺓﻟ [EndSkill]\nﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ ﻲﻓ ﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺓﺪﺣﻮﻟﺍ",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻰﻠﻋﺃ)\nﺤﺑ) ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ (ﻦﻴﻧﺭ\n[BeforeAttack] (2 ﻰﺼﻗﺃ\n(1 + ﻦﻴﻧﺭ ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ\nﺤﺑ) [GazePersonality] ﻦﻣ\n(7 ﻰﺼﻗﺃ\nﻦﻣ 2 ﺓﻟ [EndSkill]\nﻦﻣ 10 ﺓﺪﺣﻮﻟﺍ ﺮﺴﺨﺗ ،ﺭﺍﻭﺩﻷﺍ\nﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ ﻲﻓ ﻞﻘﻌﻟﺍ",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[Laceration] ﻦﻣ 10 ﻉﻭ [EndSkill]\nﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ﻱﻭﺎﺴﺘﻟﺎﺑ"
+                  "desc": "10 ﻉﻭ [EndSkill]\nﻱﻭﺎﺴﺘﻟﺎﺑ [Laceration] ﻦﻣ\nﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ"
                 }
               ]
             }
@@ -301,13 +301,13 @@
           "level": 3,
           "name": "<nobr>ﺔﺒﻫﺭ ،ﺀﺍﺭﺩﺯﺍ</nobr>",
           "abName": "<nobr>ﺀﺍﺭﺩﺯﻻﺍ ﺔﻣﺍﺩ</nobr>",
-          "desc": "ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(<style=\"highlight\">4</style> ﻰﺼﻗﺃ ﺤﺑ) ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ (ﻦﻴﻧﺭ\nﻦﻴﻧﺭ ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﺤﺑ) [GazePersonality] ﻦﻣ (1 +\n(7 ﻰﺼﻗﺃ\nﺮﺴﺨﺗ ،ﺭﺍﻭﺩﻷﺍ ﻦﻣ 2 ﺓﻟ [EndSkill]\nﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ ﻲﻓ ﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺓﺪﺣﻮﻟﺍ",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻰﻠﻋﺃ)\nﺤﺑ) ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ (ﻦﻴﻧﺭ\n[BeforeAttack] (<style=\"highlight\">4</style> ﻰﺼﻗﺃ\n(1 + ﻦﻴﻧﺭ ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ\nﺤﺑ) [GazePersonality] ﻦﻣ\n(7 ﻰﺼﻗﺃ\nﻦﻣ 2 ﺓﻟ [EndSkill]\nﻦﻣ 10 ﺓﺪﺣﻮﻟﺍ ﺮﺴﺨﺗ ،ﺭﺍﻭﺩﻷﺍ\nﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ ﻲﻓ ﻞﻘﻌﻟﺍ",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[Laceration] ﻦﻣ <style=\"highlight\">15</style> ﻉﻭ [EndSkill]\nﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ﻱﻭﺎﺴﺘﻟﺎﺑ"
+                  "desc": "<style=\"highlight\">15</style> ﻉﻭ [EndSkill]\nﻱﻭﺎﺴﺘﻟﺎﺑ [Laceration] ﻦﻣ\nﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ"
                 }
               ]
             }
@@ -317,13 +317,13 @@
           "level": 4,
           "name": "<nobr>ﺔﺒﻫﺭ ،ﺀﺍﺭﺩﺯﺍ</nobr>",
           "abName": "<nobr>ﺀﺍﺭﺩﺯﻻﺍ ﺔﻣﺍﺩ</nobr>",
-          "desc": "ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(<style=\"highlight\">6</style> ﻰﺼﻗﺃ ﺤﺑ) ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ (ﻦﻴﻧﺭ\nﻦﻴﻧﺭ ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n<style=\"highlight\">ﺍﺬﻫ ﻲﻓ</style> [GazePersonality] ﻦﻣ (1 +\n(7 ﻰﺼﻗﺃ ﺤﺑ) <style=\"highlight\">ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ</style>\n<style=\"highlight\">ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺖﻧﺎﻛ ﺍﺫﺇ [EndSkill]</style>\n<style=\"highlight\">1 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﺓﻮﻬﺸﻟﺍ ﻦﻴﻧﺭ ﻦﻣ ﺍﺰﺟ</style>\n<style=\"highlight\">ﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻲﻓ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ</style>\n<style=\"highlight\">ﻯﺪﻟ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻜﻟ ﺔﻠﺑﺎﻘﻟﺍ</style>\n<style=\"highlight\">ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ</style>\nﺮﺴﺨﺗ ،ﺭﺍﻭﺩﻷﺍ ﻦﻣ 2 ﺓﻟ [EndSkill]\nﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ ﻲﻓ ﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺓﺪﺣﻮﻟﺍ",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻰﻠﻋﺃ)\nﺤﺑ) ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ (ﻦﻴﻧﺭ\n[BeforeAttack] (<style=\"highlight\">6</style> ﻰﺼﻗﺃ\n(1 + ﻦﻴﻧﺭ ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ\n<style=\"highlight\">ﺍﺬﻫ ﻲﻓ</style> [GazePersonality] ﻦﻣ\nﺤﺑ) <style=\"highlight\">ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ</style>\n<style=\"highlight\">ﺍﺫﺇ [EndSkill]</style> (7 ﻰﺼﻗﺃ\n<style=\"highlight\">ﻦﻣ ﺍﺰﺟ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺖﻧﺎﻛ</style>\n<style=\"highlight\">1 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﺓﻮﻬﺸﻟﺍ ﻦﻴﻧﺭ</style>\n<style=\"highlight\">ﻲﻓ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ</style>\n<style=\"highlight\">ﺓﺭﺎﻬﻣ ﻜﻟ ﺔﻠﺑﺎﻘﻟﺍ ﺕﺎﻘﻓﺍﻮﺘﻟﺍ</style>\n<style=\"highlight\">ﻯﺪﻟ ﻡﻮﺠﻫ</style>\n<style=\"highlight\">ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ</style>\nﻦﻣ 2 ﺓﻟ [EndSkill]\nﻦﻣ 10 ﺓﺪﺣﻮﻟﺍ ﺮﺴﺨﺗ ،ﺭﺍﻭﺩﻷﺍ\nﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ ﻲﻓ ﻞﻘﻌﻟﺍ",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[Laceration] ﻦﻣ 15 ﻉﻭ [EndSkill]\n<style=\"highlight\"></style>ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ﻱﻭﺎﺴﺘﻟﺎﺑ"
+                  "desc": "15 ﻉﻭ [EndSkill]\nﻱﻭﺎﺴﺘﻟﺎﺑ [Laceration] ﻦﻣ\n<style=\"highlight\"></style>ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ"
                 }
               ]
             }
@@ -338,18 +338,18 @@
           "level": 1,
           "name": "<nobr>ﺔﺒﻫﺭ ،ﺀﺍﺭﺩﺯﺍ</nobr>",
           "abName": "<nobr>ﺀﺍﺭﺩﺯﻻﺍ ﺔﻣﺍﺩ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ 7 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[GazePersonality]",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n7 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[GazePersonality] ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،[Laceration]\n+ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration])+ ﺔﺒﺴﻨﺑ\nﺤﺑ) %(ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﺩﺪﻋ\n(%20 ﻰﺼﻗﺃ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟ ،[Laceration] ﻑﺪﻬﻟﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻰﻠﻋ [Laceration])+\nﺩﺪﻋ + ﻑﺪﻬﻟﺍ\nﻰﻠﻋ [Laceration]\nﻰﺼﻗﺃ ﺤﺑ) %(ﻑﺪﻬﻟﺍ\n(20%"
                 },
                 {
-                  "desc": "+ 1) ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ ((x 1.5 ﻦﻴﻧﺭ ﻰﻠﻋﺃ)\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ،10 ﻰﺼﻗﺃ ﺤﺑ)"
+                  "desc": "1) ﻖﻟ [OnSucceedAttack]\n((x 1.5 ﻦﻴﻧﺭ ﻰﻠﻋﺃ) +\nﺤﺑ) [Laceration] ﻦﻣ\nﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ،10 ﻰﺼﻗﺃ\n(ﻰﻧﺩﻸﻟ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -359,18 +359,18 @@
           "level": 3,
           "name": "<nobr>ﺔﺒﻫﺭ ،ﺀﺍﺭﺩﺯﺍ</nobr>",
           "abName": "<nobr>ﺀﺍﺭﺩﺯﻻﺍ ﺔﻣﺍﺩ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ 7 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[GazePersonality]",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n7 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[GazePersonality] ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،[Laceration]\n+ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration])+ ﺔﺒﺴﻨﺑ\nﺤﺑ) %(ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﺩﺪﻋ\n(<style=\"highlight\">%40</style> ﻰﺼﻗﺃ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟ ،[Laceration] ﻑﺪﻬﻟﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻰﻠﻋ [Laceration])+\nﺩﺪﻋ + ﻑﺪﻬﻟﺍ\nﻰﻠﻋ [Laceration]\nﻰﺼﻗﺃ ﺤﺑ) %(ﻑﺪﻬﻟﺍ\n(<style=\"highlight\">40%</style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">+ 3)</style> ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ <style=\"highlight\">((x 2 ﻦﻴﻧﺭ ﻰﻠﻋﺃ)</style>\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ،<style=\"highlight\">15</style> ﻰﺼﻗﺃ ﺤﺑ)"
+                  "desc": "<style=\"highlight\">3)</style> ﻖﻟ [OnSucceedAttack]\nﻦﻣ <style=\"highlight\">((x 2 ﻦﻴﻧﺭ ﻰﻠﻋﺃ) +</style>\nﻰﺼﻗﺃ ﺤﺑ) [Laceration]\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ،<style=\"highlight\">15</style>"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ <style=\"highlight\">3</style>+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "<style=\"highlight\">3</style>+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -380,18 +380,18 @@
           "level": 4,
           "name": "<nobr>ﺔﺒﻫﺭ ،ﺀﺍﺭﺩﺯﺍ</nobr>",
           "abName": "<nobr>ﺀﺍﺭﺩﺯﻻﺍ ﺔﻣﺍﺩ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ 7 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[GazePersonality]\n<style=\"highlight\">ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺖﻧﺎﻛ ﺍﺫﺇ [EndSkill]</style>\n<style=\"highlight\">1 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﺓﻮﻬﺸﻟﺍ ﻦﻴﻧﺭ ﻦﻣ ﺍﺰﺟ</style>\n<style=\"highlight\">ﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻲﻓ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ</style>\n<style=\"highlight\">ﻯﺪﻟ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻜﻟ ﺔﻠﺑﺎﻘﻟﺍ</style>\n<style=\"highlight\">ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ</style>",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n7 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[GazePersonality] ﻦﻣ\n<style=\"highlight\">ﻩﺬﻫ ﺖﻧﺎﻛ ﺍﺫﺇ [EndSkill]</style>\n<style=\"highlight\">،ﺓﻮﻬﺸﻟﺍ ﻦﻴﻧﺭ ﻦﻣ ﺍﺰﺟ ﺓﺭﺎﻬﻤﻟﺍ</style>\n<style=\"highlight\">ﺩﺭﺍﻮﻣ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺎﻓ</style>\n<style=\"highlight\">ﺔﻠﺑﺎﻘﻟﺍ ﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻲﻓ E.G.O</style>\n<style=\"highlight\">ﻩﺬﻫ ﻯﺪﻟ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻜﻟ</style>\n<style=\"highlight\">ﺓﺪﺣﻮﻟﺍ</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،[Laceration]\n+ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration])+ ﺔﺒﺴﻨﺑ\nﺤﺑ) %(ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﺩﺪﻋ\n(<style=\"highlight\">%60</style> ﻰﺼﻗﺃ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟ ،[Laceration] ﻑﺪﻬﻟﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻰﻠﻋ [Laceration])+\nﺩﺪﻋ + ﻑﺪﻬﻟﺍ\nﻰﻠﻋ [Laceration]\nﻰﺼﻗﺃ ﺤﺑ) %(ﻑﺪﻬﻟﺍ\n(<style=\"highlight\">60%</style>"
                 },
                 {
                   "desc": "<style=\"highlight\">+ 10)</style> ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ <style=\"highlight\">((x 2.5 ﻦﻴﻧﺭ ﻰﻠﻋﺃ)</style>\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ،<style=\"highlight\">25</style> ﻰﺼﻗﺃ ﺤﺑ)"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ <style=\"highlight\">5</style>+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "<style=\"highlight\">5</style>+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -406,13 +406,13 @@
           "level": 1,
           "name": "<nobr>ﺭﺪﺼﻟﺍ ﻢﻟﺃ</nobr>",
           "abName": "<nobr>ﺮﺑﺎﻏ ﻦﻣﺯ ﻦﻣ ﻡﻮﻧ ﺲﻴﻛ</nobr>",
-          "desc": "ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(4 ﻰﺼﻗﺃ ﺤﺑ) [Breath] ﻦﻣ (ﻦﻴﻧﺭ\nﻞﺼﺣﺍ ،[Breath] ﻦﻣ +15 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\n(ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻰﻠﻋ\n(4 ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ ﻦﻣ ﺪﺑ\nﻦﻴﻧﺭ ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(2 ﻰﺼﻗﺃ ﺤﺑ) [Breath] ﺩﺪﻋ ﻦﻣ (2 /\n،[Breath] ﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\n/ ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﻠﻤﻟﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ ﻦﻣ ﺪﺑ (2\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [TargetKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [HoldingBreath]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﻥﺎﺗﻣ)",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻰﻠﻋﺃ)\nﺤﺑ) [Breath] ﻦﻣ (ﻦﻴﻧﺭ\n(4 ﻰﺼﻗﺃ\nﻦﻣ +15 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\nﺓﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ ،[Breath]\nﻦﻣ ﺪﺑ (ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﺋﺎﻬﻨﻟﺍ\n(4 ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ\nﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻦﻴﻧﺭ ﻰﻠﻋﺃ)\nﺤﺑ) [Breath] ﺩﺪﻋ ﻦﻣ (2 /\n(2 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\nﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ ،[Breath]\nﺪﺑ (2 / ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﻠﻤﻟﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ ﻦﻣ\nﻰﻠﻋ ﻞﺼﺣﺍ [TargetKill]\nﻲﻓ [HoldingBreath] ﻦﻣ 1\nﻲﻓ ﻥﺎﺗﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n(ﺭﻭﺩ ﻛ",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) [HoldingBreath]\n(ﺭﻭﺩ ﻛ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 2 ﻰﻠﻋ\nﺓﻣ) [HoldingBreath]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ"
                 }
               ]
             }
@@ -422,16 +422,16 @@
           "level": 3,
           "name": "<nobr>ﺭﺪﺼﻟﺍ ﻢﻟﺃ</nobr>",
           "abName": "<nobr>ﺮﺑﺎﻏ ﻦﻣﺯ ﻦﻣ ﻡﻮﻧ ﺲﻴﻛ</nobr>",
-          "desc": "ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(<style=\"highlight\">6</style> ﻰﺼﻗﺃ ﺤﺑ) [Breath] ﻦﻣ (ﻦﻴﻧﺭ\nﻞﺼﺣﺍ ،[Breath] ﻦﻣ +15 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\n(ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻰﻠﻋ\n(<style=\"highlight\">6</style> ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ ﻦﻣ ﺪﺑ\nﻦﻴﻧﺭ ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(2 ﻰﺼﻗﺃ ﺤﺑ) [Breath] ﺩﺪﻋ ﻦﻣ (2 /\n،[Breath] ﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\n/ ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﻠﻤﻟﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ ﻦﻣ ﺪﺑ (2\nﻦﻣ <style=\"highlight\">2</style> ﻰﻠﻋ ﻞﺼﺣﺍ [TargetKill]\n<style=\"highlight\">4</style>) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [HoldingBreath]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻰﻠﻋﺃ)\nﺤﺑ) [Breath] ﻦﻣ (ﻦﻴﻧﺭ\n(<style=\"highlight\">6</style> ﻰﺼﻗﺃ\nﻦﻣ +15 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\nﺓﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ ،[Breath]\nﻦﻣ ﺪﺑ (ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﺋﺎﻬﻨﻟﺍ\n(<style=\"highlight\">6</style> ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ\nﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻦﻴﻧﺭ ﻰﻠﻋﺃ)\nﺤﺑ) [Breath] ﺩﺪﻋ ﻦﻣ (2 /\n(2 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\nﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ ،[Breath]\nﺪﺑ (2 / ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﻠﻤﻟﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ ﻦﻣ\nﻰﻠﻋ ﻞﺼﺣﺍ [TargetKill]\nﻲﻓ [HoldingBreath] ﻦﻣ <style=\"highlight\">2</style>\nﻲﻓ ﺕﺍﻣ <style=\"highlight\">4</style>) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n(ﺭﻭﺩ ﻛ",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">ﺓﺷ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</style>\n<style=\"highlight\">ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ %(ﺎﻫﺩﺪﻋ + [Breath]</style>\n<style=\"highlight\">(%20 ﻰﺼﻗﺃ ﺤﺑ) ﺔﺟﺮﺤﻟﺍ</style>"
+                  "desc": "<style=\"highlight\">ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</style>\n<style=\"highlight\">[Breath] ﺓﺷ)+ ﺔﺒﺴﻨﺑ</style>\n<style=\"highlight\">ﺪﻨﻋ %(ﺎﻫﺩﺪﻋ +</style>\n<style=\"highlight\">ﺤﺑ) ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ</style>\n<style=\"highlight\">(%20 ﻰﺼﻗﺃ</style>"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) [HoldingBreath]\n<style=\"highlight\"></style>(ﺭﻭﺩ ﻛ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 2 ﻰﻠﻋ\nﺓﻣ) [HoldingBreath]\n<style=\"highlight\"></style>(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ"
                 }
               ]
             }
@@ -441,16 +441,16 @@
           "level": 4,
           "name": "<nobr>ﺭﺪﺼﻟﺍ ﻢﻟﺃ</nobr>",
           "abName": "<nobr>ﺮﺑﺎﻏ ﻦﻣﺯ ﻦﻣ ﻡﻮﻧ ﺲﻴﻛ</nobr>",
-          "desc": "ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(6 ﻰﺼﻗﺃ ﺤﺑ) [Breath] ﻦﻣ (ﻦﻴﻧﺭ\nﻞﺼﺣﺍ ،[Breath] ﻦﻣ +15 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\n(ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻰﻠﻋ\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ ﻦﻣ ﺪﺑ\nﻦﻴﻧﺭ ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(<style=\"highlight\">3</style> ﻰﺼﻗﺃ ﺤﺑ) [Breath] ﺩﺪﻋ ﻦﻣ (2 /\n،[Breath] ﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\n/ ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﻠﻤﻟﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n(<style=\"highlight\">3</style> ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ ﻦﻣ ﺪﺑ (2\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [TargetKill]\n<style=\"highlight\">6</style>) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [HoldingBreath]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻰﻠﻋﺃ)\nﺤﺑ) [Breath] ﻦﻣ (ﻦﻴﻧﺭ\n(6 ﻰﺼﻗﺃ\nﻦﻣ +15 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\nﺓﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ ،[Breath]\nﻦﻣ ﺪﺑ (ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﺋﺎﻬﻨﻟﺍ\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ\nﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻦﻴﻧﺭ ﻰﻠﻋﺃ)\nﺤﺑ) [Breath] ﺩﺪﻋ ﻦﻣ (2 /\n(<style=\"highlight\">3</style> ﻰﺼﻗﺃ\nﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ -\nﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ ،[Breath]\nﺪﺑ (2 / ﻦﻴﻧﺭ ﻰﻠﻋﺃ)+ ﺔﻠﻤﻟﺍ\n(<style=\"highlight\">3</style> ﻰﺼﻗﺃ ﺤﺑ) ﻚﻟﺫ ﻦﻣ\nﻰﻠﻋ ﻞﺼﺣﺍ [TargetKill]\nﻲﻓ [HoldingBreath] ﻦﻣ 2\nﻲﻓ ﺕﺍﻣ <style=\"highlight\">6</style>) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n(ﺭﻭﺩ ﻛ",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "ﺓﺷ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ %(ﺎﻫﺩﺪﻋ + [Breath]\n(<style=\"highlight\">%40</style> ﻰﺼﻗﺃ ﺤﺑ) ﺔﺟﺮﺤﻟﺍ"
+                  "desc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n[Breath] ﺓﺷ)+ ﺔﺒﺴﻨﺑ\nﺪﻨﻋ %(ﺎﻫﺩﺪﻋ +\nﺤﺑ) ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ\n(<style=\"highlight\">%40</style> ﻰﺼﻗﺃ"
                 },
                 {
-                  "desc": "ﻦﻣ <style=\"highlight\">4</style> ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) [HoldingBreath]\n(ﺭﻭﺩ ﻛ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ <style=\"highlight\">4</style> ﻰﻠﻋ\nﺓﻣ) [HoldingBreath]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ"
                 }
               ]
             }
@@ -465,13 +465,13 @@
           "level": 1,
           "name": "<nobr>ﺭﺪﺼﻟﺍ ﻢﻟﺃ</nobr>",
           "abName": "<nobr>ﺮﺑﺎﻏ ﻦﻣﺯ ﻦﻣ ﻡﻮﻧ ﺲﻴﻛ</nobr>",
-          "desc": "[CantIdentify]\nﺔﺻ ﻗﻷﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n(ﺀﺎﻔﻠﻠﻟ ﺔﻮﻟﻭﺃ ﻊﻣ)\nﻩﺬﻫ ﻑﺍﺪﻫﺃ ﻦﻣ ﺀﺎﻔﻠﻟﺍ ﺪﺣﺃ ﻥﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،ﺓﺭﺎﻬﻤﻟﺍ\n%30+ ﺔﺒﺴﻨﺑ\n\nﻦﻣ ﻞﻗﺃ ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻦﻣ %10 ﻚﻠﻬﺘﺳﺍ ،[Breath] ﻦﻣ 15\n5+ﻭ [Breath] ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﺔﺼﻟﺍ\n[Breath] ﺩﺪﻋ ﻦﻣ\nﻡﺰﻬ ﻭﺃ ﺓﺪﺣﻮﻟﺍ ﺢﺮﺘﺗ ﻥﺃ ﻦﻜﻤ ﻻ -\nﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻫ ﺐﺒﺴﺑ\n\nﻞﺼﺣﺎﻓ ،ﻑﺪﻬﻟﺍ ﻡﺰ ﺍﺫﺇ [EndSkill]\nﺭﻭﺪﻟﺍ ﻲﻓ [HoldingBreath] ﻦﻣ 2 ﻰﻠﻋ\nﺍﺫﺇﻭ (ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ\nﺎﻣ ﻞﻔﻓ ،ﺎﻴﻠﺣ ﻡﻭﺰﻬﻤﻟﺍ ﻑﺪﻬﻟﺍ ﻥﺎﻛ\n:ﺎﻳﺃ ﻲﻠﻳ\nﻩﺬﻫ ﻲﻓ ﻥﻮﻛﺭﺎﺸ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ -\nﺀﺎﻔﻠﻟﺍ ﺤﻣ ﻥﻮﺤﻳ ﻭﺃ ﺔﻬﺟﺍﻮﻟﺍ\n[Breath] ﻦﻣ 2 ﻰﻠﻋ ﻥﻮﻠﺼﺤﻳ ﻦﻴﻣﻭﺰﻬﻤﻟﺍ\n[Breath] ﺩﺪﻋ ﻦﻣ 2+ﻭ",
+          "desc": "[CantIdentify]\nﻗﻷﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n(ﺀﺎﻔﻠﻠﻟ ﺔﻮﻟﻭﺃ ﻊﻣ) ﺔﺻ\nﻦﻣ ﺀﺎﻔﻠﻟﺍ ﺪﺣﺃ ﻥﺎﻛ ﺍﺫﺇ\nﻖﻟ ،ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻑﺍﺪﻫﺃ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n\nﻞﻗﺃ ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\n،[Breath] ﻦﻣ 15 ﻦﻣ\nﺔﺼﻟﺍ ﻦﻣ %10 ﻚﻠﻬﺘﺳﺍ\n[Breath] ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺤﺘﻟ\n[Breath] ﺩﺪﻋ ﻦﻣ 5+ﻭ\nﻭﺃ ﺓﺪﺣﻮﻟﺍ ﺢﺮﺘﺗ ﻥﺃ ﻦﻜﻤ ﻻ -\nﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻫ ﺐﺒﺴﺑ ﻡﺰﻬ\n\nﻡﺰ ﺍﺫﺇ [EndSkill]\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻑﺪﻬﻟﺍ\nﺭﻭﺪﻟﺍ ﻲﻓ [HoldingBreath]\nﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ\nﻡﻭﺰﻬﻤﻟﺍ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇﻭ (ﺭﻭﺩ\n:ﺎﻳﺃ ﻲﻠﻳ ﺎﻣ ﻞﻔﻓ ،ﺎﻴﻠﺣ\nﻲﻓ ﻥﻮﻛﺭﺎﺸ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ -\nﺤﻣ ﻥﻮﺤﻳ ﻭﺃ ﺔﻬﺟﺍﻮﻟﺍ ﻩﺬﻫ\nﻥﻮﻠﺼﺤﻳ ﻦﻴﻣﻭﺰﻬﻤﻟﺍ ﺀﺎﻔﻠﻟﺍ\nﻦﻣ 2+ﻭ [Breath] ﻦﻣ 2 ﻰﻠﻋ\n[Breath] ﺩﺪﻋ",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) [HoldingBreath]\n(ﺭﻭﺩ ﻛ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 4 ﻰﻠﻋ\nﺓﻣ) [HoldingBreath]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ"
                 }
               ]
             }
@@ -481,16 +481,16 @@
           "level": 3,
           "name": "<nobr>ﺭﺪﺼﻟﺍ ﻢﻟﺃ</nobr>",
           "abName": "<nobr>ﺮﺑﺎﻏ ﻦﻣﺯ ﻦﻣ ﻡﻮﻧ ﺲﻴﻛ</nobr>",
-          "desc": "[CantIdentify]\nﺔﺻ ﻗﻷﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n(ﺀﺎﻔﻠﻠﻟ ﺔﻮﻟﻭﺃ ﻊﻣ)\nﻩﺬﻫ ﻑﺍﺪﻫﺃ ﻦﻣ ﺀﺎﻔﻠﻟﺍ ﺪﺣﺃ ﻥﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،ﺓﺭﺎﻬﻤﻟﺍ\n%30+ ﺔﺒﺴﻨﺑ\n\nﻦﻣ ﻞﻗﺃ ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻦﻣ %10 ﻚﻠﻬﺘﺳﺍ ،[Breath] ﻦﻣ 15\n5+ﻭ [Breath] ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﺔﺼﻟﺍ\n[Breath] ﺩﺪﻋ ﻦﻣ\nﻡﺰﻬ ﻭﺃ ﺓﺪﺣﻮﻟﺍ ﺢﺮﺘﺗ ﻥﺃ ﻦﻜﻤ ﻻ -\nﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻫ ﺐﺒﺴﺑ\n<style=\"highlight\">ﻛ ﻦﻋ [Breath] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ -</style>\n<style=\"highlight\">ﺤﺑ) ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻪﻓﺪﻬﺘﺴﺗ ﻒﻴﻠﺣ</style>\n<style=\"highlight\">(2 ﻰﺼﻗﺃ</style>\n\nﻞﺼﺣﺎﻓ ،ﻑﺪﻬﻟﺍ ﻡﺰ ﺍﺫﺇ [EndSkill]\nﺭﻭﺪﻟﺍ ﻲﻓ [HoldingBreath] ﻦﻣ 2 ﻰﻠﻋ\nﺍﺫﺇﻭ (ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ\nﺎﻣ ﻞﻔﻓ ،ﺎﻴﻠﺣ ﻡﻭﺰﻬﻤﻟﺍ ﻑﺪﻬﻟﺍ ﻥﺎﻛ\n:ﺎﻳﺃ ﻲﻠﻳ\nﻩﺬﻫ ﻲﻓ ﻥﻮﻛﺭﺎﺸ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ -\nﺀﺎﻔﻠﻟﺍ ﺤﻣ ﻥﻮﺤﻳ ﻭﺃ ﺔﻬﺟﺍﻮﻟﺍ\n[Breath] ﻦﻣ <style=\"highlight\">4</style> ﻰﻠﻋ ﻥﻮﻠﺼﺤﻳ ﻦﻴﻣﻭﺰﻬﻤﻟﺍ\n[Breath] ﺩﺪﻋ ﻦﻣ 2+ﻭ\n<style=\"highlight\">ﻪﺘﻜﻠﻬﺘﺳﺍ ﻱﺬﻟﺍ ﻞﻘﻌﻟﺍ ﻒﺼﻧ ﺪﻌﺘﺳﺍ -</style>\n<style=\"highlight\">ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ</style>",
+          "desc": "[CantIdentify]\nﻗﻷﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n(ﺀﺎﻔﻠﻠﻟ ﺔﻮﻟﻭﺃ ﻊﻣ) ﺔﺻ\nﻦﻣ ﺀﺎﻔﻠﻟﺍ ﺪﺣﺃ ﻥﺎﻛ ﺍﺫﺇ\nﻖﻟ ،ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻑﺍﺪﻫﺃ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n\nﻞﻗﺃ ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\n،[Breath] ﻦﻣ 15 ﻦﻣ\nﺔﺼﻟﺍ ﻦﻣ %10 ﻚﻠﻬﺘﺳﺍ\n[Breath] ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺤﺘﻟ\n[Breath] ﺩﺪﻋ ﻦﻣ 5+ﻭ\nﻭﺃ ﺓﺪﺣﻮﻟﺍ ﺢﺮﺘﺗ ﻥﺃ ﻦﻜﻤ ﻻ -\nﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻫ ﺐﺒﺴﺑ ﻡﺰﻬ\n<style=\"highlight\">[Breath] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ -</style>\n<style=\"highlight\">ﻩﺬﻫ ﻪﻓﺪﻬﺘﺴﺗ ﻒﻴﻠﺣ ﻛ ﻦﻋ</style>\n<style=\"highlight\">(2 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺭﺎﻬﻤﻟﺍ</style>\n\nﻡﺰ ﺍﺫﺇ [EndSkill]\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻑﺪﻬﻟﺍ\nﺭﻭﺪﻟﺍ ﻲﻓ [HoldingBreath]\nﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ\nﻡﻭﺰﻬﻤﻟﺍ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇﻭ (ﺭﻭﺩ\n:ﺎﻳﺃ ﻲﻠﻳ ﺎﻣ ﻞﻔﻓ ،ﺎﻴﻠﺣ\nﻲﻓ ﻥﻮﻛﺭﺎﺸ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ -\nﺤﻣ ﻥﻮﺤﻳ ﻭﺃ ﺔﻬﺟﺍﻮﻟﺍ ﻩﺬﻫ\nﻥﻮﻠﺼﺤﻳ ﻦﻴﻣﻭﺰﻬﻤﻟﺍ ﺀﺎﻔﻠﻟﺍ\nﻦﻣ 2+ﻭ [Breath] ﻦﻣ <style=\"highlight\">4</style> ﻰﻠﻋ\n[Breath] ﺩﺪﻋ\n<style=\"highlight\">ﻱﺬﻟﺍ ﻞﻘﻌﻟﺍ ﻒﺼﻧ ﺪﻌﺘﺳﺍ -</style>\n<style=\"highlight\">ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻪﺘﻜﻠﻬﺘﺳﺍ</style>",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">ﺓﺷ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</style>\n<style=\"highlight\">ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ %(ﺎﻫﺩﺪﻋ + [Breath]</style>\n<style=\"highlight\">(%20 ﻰﺼﻗﺃ ﺤﺑ) ﺔﺟﺮﺤﻟﺍ</style>"
+                  "desc": "<style=\"highlight\">ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</style>\n<style=\"highlight\">[Breath] ﺓﺷ)+ ﺔﺒﺴﻨﺑ</style>\n<style=\"highlight\">ﺪﻨﻋ %(ﺎﻫﺩﺪﻋ +</style>\n<style=\"highlight\">ﺤﺑ) ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ</style>\n<style=\"highlight\">(%20 ﻰﺼﻗﺃ</style>"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) [HoldingBreath]\n<style=\"highlight\"></style>(ﺭﻭﺩ ﻛ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 4 ﻰﻠﻋ\nﺓﻣ) [HoldingBreath]\n<style=\"highlight\"></style>(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ"
                 }
               ]
             }
@@ -500,16 +500,16 @@
           "level": 4,
           "name": "<nobr>ﺭﺪﺼﻟﺍ ﻢﻟﺃ</nobr>",
           "abName": "<nobr>ﺮﺑﺎﻏ ﻦﻣﺯ ﻦﻣ ﻡﻮﻧ ﺲﻴﻛ</nobr>",
-          "desc": "[CantIdentify]\nﺔﺻ ﻗﻷﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n(ﺀﺎﻔﻠﻠﻟ ﺔﻮﻟﻭﺃ ﻊﻣ)\nﻩﺬﻫ ﻑﺍﺪﻫﺃ ﻦﻣ ﺀﺎﻔﻠﻟﺍ ﺪﺣﺃ ﻥﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،ﺓﺭﺎﻬﻤﻟﺍ\n%30+ ﺔﺒﺴﻨﺑ\n\nﻦﻣ ﻞﻗﺃ ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻦﻣ %10 ﻚﻠﻬﺘﺳﺍ ،[Breath] ﻦﻣ 15\n5+ﻭ [Breath] ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﺔﺼﻟﺍ\n[Breath] ﺩﺪﻋ ﻦﻣ\nﻡﺰﻬ ﻭﺃ ﺓﺪﺣﻮﻟﺍ ﺢﺮﺘﺗ ﻥﺃ ﻦﻜﻤ ﻻ -\nﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻫ ﺐﺒﺴﺑ\nﻛ ﻦﻋ [Breath] ﻦﻣ <style=\"highlight\">2</style> ﻰﻠﻋ ﻞﺼﺣﺍ -\nﺤﺑ) ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻪﻓﺪﻬﺘﺴﺗ ﻒﻴﻠﺣ\n(<style=\"highlight\">4</style> ﻰﺼﻗﺃ\n\nﻞﺼﺣﺎﻓ ،ﻑﺪﻬﻟﺍ ﻡﺰ ﺍﺫﺇ [EndSkill]\nﺭﻭﺪﻟﺍ ﻲﻓ [HoldingBreath] ﻦﻣ 3 ﻰﻠﻋ\nﺍﺫﺇﻭ (ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ\nﺎﻣ ﻞﻔﻓ ،ﺎﻴﻠﺣ ﻡﻭﺰﻬﻤﻟﺍ ﻑﺪﻬﻟﺍ ﻥﺎﻛ\n:ﺎﻳﺃ ﻲﻠﻳ\nﻩﺬﻫ ﻲﻓ ﻥﻮﻛﺭﺎﺸ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ -\nﺀﺎﻔﻠﻟﺍ ﺤﻣ ﻥﻮﺤﻳ ﻭﺃ ﺔﻬﺟﺍﻮﻟﺍ\n[Breath] ﻦﻣ 4 ﻰﻠﻋ ﻥﻮﻠﺼﺤﻳ ﻦﻴﻣﻭﺰﻬﻤﻟﺍ\n[Breath] ﺩﺪﻋ ﻦﻣ <style=\"highlight\">4</style>+ﻭ\n<style=\"highlight\">ﻩﺬﻫ ﻪﺘﻜﻠﻬﺘﺳﺍ ﻱﺬﻟﺍ ﻞﻘﻌﻟﺍ ﺪﻌﺘﺳﺍ -</style>\n<style=\"highlight\">ﺩﺭﻮﻣ ﻛ ﻦﻣ 1 ﻊﺟﺮﺘﺳﺍﻭ ،ﺓﺭﺎﻬﻤﻟﺍ</style>\n<style=\"highlight\">ﻪﻛﻼﻬﺘﺳﺍ ﺗ E.G.O</style>",
+          "desc": "[CantIdentify]\nﻗﻷﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n(ﺀﺎﻔﻠﻠﻟ ﺔﻮﻟﻭﺃ ﻊﻣ) ﺔﺻ\nﻦﻣ ﺀﺎﻔﻠﻟﺍ ﺪﺣﺃ ﻥﺎﻛ ﺍﺫﺇ\nﻖﻟ ،ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻑﺍﺪﻫﺃ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n\nﻞﻗﺃ ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\n،[Breath] ﻦﻣ 15 ﻦﻣ\nﺔﺼﻟﺍ ﻦﻣ %10 ﻚﻠﻬﺘﺳﺍ\n[Breath] ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺤﺘﻟ\n[Breath] ﺩﺪﻋ ﻦﻣ 5+ﻭ\nﻭﺃ ﺓﺪﺣﻮﻟﺍ ﺢﺮﺘﺗ ﻥﺃ ﻦﻜﻤ ﻻ -\nﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻫ ﺐﺒﺴﺑ ﻡﺰﻬ\n[Breath] ﻦﻣ <style=\"highlight\">2</style> ﻰﻠﻋ ﻞﺼﺣﺍ -\nﻩﺬﻫ ﻪﻓﺪﻬﺘﺴﺗ ﻒﻴﻠﺣ ﻛ ﻦﻋ\n(<style=\"highlight\">4</style> ﻰﺼﻗﺃ ﺤﺑ) ﺓﺭﺎﻬﻤﻟﺍ\n\nﻡﺰ ﺍﺫﺇ [EndSkill]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻑﺪﻬﻟﺍ\nﺭﻭﺪﻟﺍ ﻲﻓ [HoldingBreath]\nﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ\nﻡﻭﺰﻬﻤﻟﺍ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇﻭ (ﺭﻭﺩ\n:ﺎﻳﺃ ﻲﻠﻳ ﺎﻣ ﻞﻔﻓ ،ﺎﻴﻠﺣ\nﻲﻓ ﻥﻮﻛﺭﺎﺸ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ -\nﺤﻣ ﻥﻮﺤﻳ ﻭﺃ ﺔﻬﺟﺍﻮﻟﺍ ﻩﺬﻫ\nﻥﻮﻠﺼﺤﻳ ﻦﻴﻣﻭﺰﻬﻤﻟﺍ ﺀﺎﻔﻠﻟﺍ\nﻦﻣ <style=\"highlight\">4</style>+ﻭ [Breath] ﻦﻣ 4 ﻰﻠﻋ\n[Breath] ﺩﺪﻋ\n<style=\"highlight\">ﻪﺘﻜﻠﻬﺘﺳﺍ ﻱﺬﻟﺍ ﻞﻘﻌﻟﺍ ﺪﻌﺘﺳﺍ -</style>\n<style=\"highlight\">ﻦﻣ 1 ﻊﺟﺮﺘﺳﺍﻭ ،ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ</style>\n<style=\"highlight\">ﻪﻛﻼﻬﺘﺳﺍ ﺗ E.G.O ﺩﺭﻮﻣ ﻛ</style>",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "ﺓﺷ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ %(ﺎﻫﺩﺪﻋ + [Breath]\n(<style=\"highlight\">%40</style> ﻰﺼﻗﺃ ﺤﺑ) ﺔﺟﺮﺤﻟﺍ"
+                  "desc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n[Breath] ﺓﺷ)+ ﺔﺒﺴﻨﺑ\nﺪﻨﻋ %(ﺎﻫﺩﺪﻋ +\nﺤﺑ) ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ\n(<style=\"highlight\">%40</style> ﻰﺼﻗﺃ"
                 },
                 {
-                  "desc": "ﻦﻣ <style=\"highlight\">7</style> ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) [HoldingBreath]\n(ﺭﻭﺩ ﻛ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ <style=\"highlight\">7</style> ﻰﻠﻋ\nﺓﻣ) [HoldingBreath]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ"
                 }
               ]
             }
@@ -524,7 +524,7 @@
           "level": 1,
           "name": "<nobr>[三千大世界] ﻑﻻﺁ ﺔﺛﻼﺜﻟﺍ ﻢﻟﺍﻮﻌﻟﺍ</nobr>",
           "abName": "<nobr>[羅生蝶] ﺔﻜﺑﺎﺸﺘﻟﺍ ﺡﺍﻭﺭﻷﺍ ﺔﺷﺍﺮﻓ</nobr>",
-          "desc": "ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(7 ﻰﺼﻗﺃ ﺤﺑ) [Breath] ﻦﻣ (ﻦﻴﻧﺭ\n\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[RyoshuEGOPF]\nﻲﻓ ﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺮﺴﺧﺍ [EndSkill]\nﺭﺍﻭﺩﺃ 3 ﺓﻟ ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath] ﻦﻣ (ﻦﻴﻧﺭ ﻰﻠﻋﺃ)\n(7 ﻰﺼﻗﺃ ﺤﺑ)\n\n1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[RyoshuEGOPF] ﻦﻣ\nﻦﻣ 10 ﺮﺴﺧﺍ [EndSkill]\nﺓﻟ ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ ﻲﻓ ﻞﻘﻌﻟﺍ\nﺭﺍﻭﺩﺃ 3",
           "coinlist": [
             {
               "coindescs": [
@@ -532,7 +532,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             },
@@ -542,7 +542,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ"
                 }
               ]
             },
@@ -555,7 +555,7 @@
                   "desc": "<nobr>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﺿ 30%+</nobr>"
                 },
                 {
-                  "desc": "ﻛ ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [RyoshuEGOPF]\n%1+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻚﻠﻬﺘﺴﻟﺍ [RyoshuEGOPF] ﻦﻣ 5 ﻜﻟ\n(%100 ﻰﺼﻗﺃ ﺤﺑ)",
+                  "desc": "ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﻛ\n[RyoshuEGOPF]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻦﻣ 5 ﻜﻟ %1+ ﺔﺒﺴﻨﺑ\n[RyoshuEGOPF]\nﻰﺼﻗﺃ ﺤﺑ) ﻚﻠﻬﺘﺴﻟﺍ\n(100%",
                   "summary": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [OnStartCoin]\n[RyoshuEGOPF] ﺐﺴﺤﺑ"
                 }
               ]
@@ -566,7 +566,7 @@
           "level": 3,
           "name": "<nobr>[三千大世界] ﻑﻻﺁ ﺔﺛﻼﺜﻟﺍ ﻢﻟﺍﻮﻌﻟﺍ</nobr>",
           "abName": "<nobr>[羅生蝶] ﺔﻜﺑﺎﺸﺘﻟﺍ ﺡﺍﻭﺭﻷﺍ ﺔﺷﺍﺮﻓ</nobr>",
-          "desc": "ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(7 ﻰﺼﻗﺃ ﺤﺑ) [Breath] ﻦﻣ (ﻦﻴﻧﺭ\n<style=\"highlight\">ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]</style>\n<style=\"highlight\">[Breath]</style>\n\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[RyoshuEGOPF]\nﻲﻓ ﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺮﺴﺧﺍ [EndSkill]\nﺭﺍﻭﺩﺃ 3 ﺓﻟ ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻰﻠﻋﺃ)\nﺤﺑ) [Breath] ﻦﻣ (ﻦﻴﻧﺭ\n<style=\"highlight\">[BeforeAttack]</style> (7 ﻰﺼﻗﺃ\n<style=\"highlight\">ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ</style>\n<style=\"highlight\">[Breath]</style>\n\n1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[RyoshuEGOPF] ﻦﻣ\nﻦﻣ 10 ﺮﺴﺧﺍ [EndSkill]\nﺓﻟ ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ ﻲﻓ ﻞﻘﻌﻟﺍ\nﺭﺍﻭﺩﺃ 3",
           "coinlist": [
             {
               "coindescs": [
@@ -574,10 +574,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]</style>"
+                  "desc": "<style=\"highlight\">1 ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">ﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ</style>\n<style=\"highlight\">ﻲﻟﺎﺘﻟﺍ</style>"
                 }
               ]
             },
@@ -587,10 +587,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Laceration]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﺓﻗ [CriticalOnSucceedAttack]</style>\n<style=\"highlight\">ﺓﻣ) ﺓﺮﻴﺧﻷﺍ ﺔﻠﻤﻠﻟ 3+ ﺔﻠﻤﻟﺍ</style>\n<style=\"highlight\">(ﺓﺭﺎﻬﻣ ﻜﻟ ﺓﺪﺣﺍﻭ</style>"
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack]</style>\n<style=\"highlight\">ﺔﻠﻤﻠﻟ 3+ ﺔﻠﻤﻟﺍ ﺓﻗ</style>\n<style=\"highlight\">ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) ﺓﺮﻴﺧﻷﺍ</style>\n<style=\"highlight\">(ﺓﺭﺎﻬﻣ</style>"
                 }
               ]
             },
@@ -600,16 +600,16 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\"></style>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+"
+                  "desc": "ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+\n<style=\"highlight\"></style>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [OnStartCoin]</style>\n<style=\"highlight\">ﺓﺷ) ﻦﻣ 10 ﻜﻟ %1+ ﺔﺒﺴﻨﺑ</style>\n<style=\"highlight\">([Laceration] ﺓﺷ + [Combustion]</style>\n<style=\"highlight\">(%30 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ</style>"
+                  "desc": "<style=\"highlight\">ﻖﻟ [OnStartCoin]</style>\n<style=\"highlight\">ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ</style>\n<style=\"highlight\">ﻦﻣ 10 ﻜﻟ 1%+</style>\n<style=\"highlight\">ﺓﺷ + [Combustion] ﺓﺷ)</style>\n<style=\"highlight\">ﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]</style>\n<style=\"highlight\">ﻰﺼﻗﺃ ﺤﺑ) ﻑﺍﺪﻫﻷﺍ</style>\n<style=\"highlight\">(30%</style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">10 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [OnStartCoin]</style>\n<style=\"highlight\">ﺩﺪﻋ + [Combustion] ﺩﺪﻋ) ﻦﻣ</style>\n<style=\"highlight\">ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]</style>\n<style=\"highlight\">(3 ﻰﺼﻗﺃ ﺤﺑ)</style>"
+                  "desc": "<style=\"highlight\">ﺓﻗ [OnStartCoin]</style>\n<style=\"highlight\">ﻦﻣ 10 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ</style>\n<style=\"highlight\">ﺩﺪﻋ + [Combustion] ﺩﺪﻋ)</style>\n<style=\"highlight\">ﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]</style>\n<style=\"highlight\">ﺤﺑ) ﻑﺍﺪﻫﻷﺍ</style>\n<style=\"highlight\">(3 ﻰﺼﻗﺃ</style>"
                 },
                 {
-                  "desc": "ﻛ ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [RyoshuEGOPF]\n%1+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻚﻠﻬﺘﺴﻟﺍ [RyoshuEGOPF] ﻦﻣ 5 ﻜﻟ\n(%100 ﻰﺼﻗﺃ ﺤﺑ)\nﻖﻄ ،ﻂﻘﻓ ﺪﺣﺍﻭ ﻑﺪﻫ ﺔﻤﺟﺎﻬ ﺪﻨﻋ -\n1.5 ﺭﺍﺪﻘﻤﺑ ﻩﻼﻋﺃ ﺭﺮﻀﻟﺍ ﻞﻳﺪﻌﺗ ﺮﻴﺛﺄﺗ\n،ﺓﺰﺮﻤﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﻪﺘﻤﻴﻗ ﻒﻌﺿ\nﻪﺑ ﺔﻠﺼﻟﺍ ﺀﺍﺰﺟﻷﺍﻭ ﺐﻠﻘﻟﺍ ﺐﺴﺘﺤ\n(ﺍﺣﺍﻭ ﺎﺪﻫ",
+                  "desc": "ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﻛ\n[RyoshuEGOPF]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻦﻣ 5 ﻜﻟ %1+ ﺔﺒﺴﻨﺑ\n[RyoshuEGOPF]\nﻰﺼﻗﺃ ﺤﺑ) ﻚﻠﻬﺘﺴﻟﺍ\n(100%\nﻑﺪﻫ ﺔﻤﺟﺎﻬ ﺪﻨﻋ -\nﺮﻴﺛﺄﺗ ﻖﻄ ،ﻂﻘﻓ ﺪﺣﺍﻭ\nﻩﻼﻋﺃ ﺭﺮﻀﻟﺍ ﻞﻳﺪﻌﺗ\nﻒﻌﺿ 1.5 ﺭﺍﺪﻘﻤﺑ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﻪﺘﻤﻴﻗ\nﺐﻠﻘﻟﺍ ﺐﺴﺘﺤ ،ﺓﺰﺮﻤﻟﺍ\nﻪﺑ ﺔﻠﺼﻟﺍ ﺀﺍﺰﺟﻷﺍﻭ\n(ﺍﺣﺍﻭ ﺎﺪﻫ",
                   "summary": "<style=\"highlight\">ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [OnStartCoin]</style>\n<style=\"highlight\">[RyoshuEGOPF] ﺐﺴﺤﺑ</style>"
                 }
               ]
@@ -620,7 +620,7 @@
           "level": 4,
           "name": "<nobr>[三千大世界] ﻑﻻﺁ ﺔﺛﻼﺜﻟﺍ ﻢﻟﺍﻮﻌﻟﺍ</nobr>",
           "abName": "<nobr>[羅生蝶] ﺔﻜﺑﺎﺸﺘﻟﺍ ﺡﺍﻭﺭﻷﺍ ﺔﺷﺍﺮﻓ</nobr>",
-          "desc": "ﻰﻠﻋﺃ) ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n(7 ﻰﺼﻗﺃ ﺤﺑ) [Breath] ﻦﻣ (ﻦﻴﻧﺭ\nﺩﺪﻋ ﻦﻣ <style=\"highlight\">3+</style> ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath]\n\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[RyoshuEGOPF]\nﻲﻓ ﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺮﺴﺧﺍ [EndSkill]\nﺭﺍﻭﺩﺃ 3 ﺓﻟ ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻰﻠﻋﺃ)\nﺤﺑ) [Breath] ﻦﻣ (ﻦﻴﻧﺭ\n[BeforeAttack] (7 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻦﻣ <style=\"highlight\">3+</style> ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath]\n\n1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[RyoshuEGOPF] ﻦﻣ\nﻦﻣ 10 ﺮﺴﺧﺍ [EndSkill]\nﺓﻟ ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ ﻲﻓ ﻞﻘﻌﻟﺍ\nﺭﺍﻭﺩﺃ 3",
           "coinlist": [
             {
               "coindescs": [
@@ -628,10 +628,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\n<style=\"highlight\"></style>ﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             },
@@ -641,10 +641,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Laceration]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﺓﻗ [CriticalOnSucceedAttack]\nﺓﻣ) ﺓﺮﻴﺧﻷﺍ ﺔﻠﻤﻠﻟ <style=\"highlight\">5+</style> ﺔﻠﻤﻟﺍ\n(ﺓﺭﺎﻬﻣ ﻜﻟ ﺓﺪﺣﺍﻭ"
+                  "desc": "[CriticalOnSucceedAttack]\nﺔﻠﻤﻠﻟ <style=\"highlight\">5+</style> ﺔﻠﻤﻟﺍ ﺓﻗ\nﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) ﺓﺮﻴﺧﻷﺍ\n(ﺓﺭﺎﻬﻣ"
                 }
               ]
             },
@@ -654,16 +654,16 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\"></style>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+"
+                  "desc": "ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+\n<style=\"highlight\"></style>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ"
                 },
                 {
-                  "desc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [OnStartCoin]\nﺓﺷ) ﻦﻣ 10 ﻜﻟ %1+ ﺔﺒﺴﻨﺑ\n([Laceration] ﺓﺷ + [Combustion]\n<style=\"highlight\">(%50 ﻰﺼﻗﺃ ﺤﺑ)</style> ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ"
+                  "desc": "ﻖﻟ [OnStartCoin]\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻦﻣ 10 ﻜﻟ 1%+\nﺓﺷ + [Combustion] ﺓﺷ)\nﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]\n<style=\"highlight\">ﻰﺼﻗﺃ ﺤﺑ)</style> ﻑﺍﺪﻫﻷﺍ\n<style=\"highlight\">(50%</style>"
                 },
                 {
-                  "desc": "10 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [OnStartCoin]\nﺩﺪﻋ + [Combustion] ﺩﺪﻋ) ﻦﻣ\nﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]\n<style=\"highlight\">(5 ﻰﺼﻗﺃ ﺤﺑ)</style>"
+                  "desc": "ﺓﻗ [OnStartCoin]\nﻦﻣ 10 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ\nﺩﺪﻋ + [Combustion] ﺩﺪﻋ)\nﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]\n<style=\"highlight\">ﺤﺑ)</style> ﻑﺍﺪﻫﻷﺍ\n<style=\"highlight\">(5 ﻰﺼﻗﺃ</style>"
                 },
                 {
-                  "desc": "ﻛ ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [RyoshuEGOPF]\n%1+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻚﻠﻬﺘﺴﻟﺍ [RyoshuEGOPF] ﻦﻣ 5 ﻜﻟ\n<style=\"highlight\">(%198 ﻰﺼﻗﺃ ﺤﺑ)</style>\nﻖﻄ ،ﻂﻘﻓ ﺪﺣﺍﻭ ﻑﺪﻫ ﺔﻤﺟﺎﻬ ﺪﻨﻋ -\n<style=\"highlight\">ﻒﻌﺿ</style> ﺭﺍﺪﻘﻤﺑ ﻩﻼﻋﺃ ﺭﺮﻀﻟﺍ ﻞﻳﺪﻌﺗ ﺮﻴﺛﺄﺗ\n،ﺓﺰﺮﻤﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﻪﺘﻤﻴﻗ\nﻪﺑ ﺔﻠﺼﻟﺍ ﺀﺍﺰﺟﻷﺍﻭ ﺐﻠﻘﻟﺍ ﺐﺴﺘﺤ\n(ﺍﺣﺍﻭ ﺎﺪﻫ",
+                  "desc": "ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﻛ\n[RyoshuEGOPF]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻦﻣ 5 ﻜﻟ %1+ ﺔﺒﺴﻨﺑ\n[RyoshuEGOPF]\n<style=\"highlight\">ﻰﺼﻗﺃ ﺤﺑ)</style> ﻚﻠﻬﺘﺴﻟﺍ\n<style=\"highlight\">(198%</style>\nﻑﺪﻫ ﺔﻤﺟﺎﻬ ﺪﻨﻋ -\nﺮﻴﺛﺄﺗ ﻖﻄ ،ﻂﻘﻓ ﺪﺣﺍﻭ\nﻩﻼﻋﺃ ﺭﺮﻀﻟﺍ ﻞﻳﺪﻌﺗ\nﻪﺘﻤﻴﻗ <style=\"highlight\">ﻒﻌﺿ</style> ﺭﺍﺪﻘﻤﺑ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)\nﺐﻠﻘﻟﺍ ﺐﺴﺘﺤ ،ﺓﺰﺮﻤﻟﺍ\nﻪﺑ ﺔﻠﺼﻟﺍ ﺀﺍﺰﺟﻷﺍﻭ\n(ﺍﺣﺍﻭ ﺎﺪﻫ",
                   "summary": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [OnStartCoin]\n[RyoshuEGOPF] ﺐﺴﺤﺑ"
                 }
               ]
@@ -679,7 +679,7 @@
           "level": 1,
           "name": "<nobr>[三千大世界] ﻑﻻﺁ ﺔﺛﻼﺜﻟﺍ ﻢﻟﺍﻮﻌﻟﺍ</nobr>",
           "abName": "<nobr>[羅生蝶] ﺔﻜﺑﺎﺸﺘﻟﺍ ﺡﺍﻭﺭﻷﺍ ﺔﺷﺍﺮﻓ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻰﻟﺇ ﻞﺼﻳ ﺎﻣ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\n20 ﺯﻭﺎﺠﺘﻳ ﻱﺬﻟﺍ [Breath] ﺾﺋﺎﻓ ﻦﻣ 20\n%1 ﺪﻌﺘﺳﺍﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [Breath]\nﻖﻟﻭ (1 ﻰﻧﺩﺃ ﺤﺑ) ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ\nﻩﺬﻬﺑ %1+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻚﻠﻬﺘﺴ [Breath] ﻛ ﻦﻋ ﺓﺭﺎﻬﻤﻟﺍ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath]\nﻦﻣ 999 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[RyoshuEGOPF]\n3- ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [BeforeAttack]\n(9- ﻰﺼﻗﺃ ﺤﺑ) ﺔﻘﺸﺘ ﺔﻠﻤ ﻜﻟ\n\nﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[RyoshuEGOPF]",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺎﻣ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﻰﻟﺇ ﻞﺼﻳ\nﻱﺬﻟﺍ [Breath] ﺾﺋﺎﻓ ﻦﻣ 20\nﻩﺬﻫ ﻯﺪﻟ [Breath] 20 ﺯﻭﺎﺠﺘﻳ\nﻦﻣ %1 ﺪﻌﺘﺳﺍﻭ ،ﺓﺪﺣﻮﻟﺍ\n(1 ﻰﻧﺩﺃ ﺤﺑ) ﺔﺻ ﻰﺼﻗﺃ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻩﺬﻬﺑ 1%+\n[Breath] ﻛ ﻦﻋ ﺓﺭﺎﻬﻤﻟﺍ\n[BeforeAttack] ﻚﻠﻬﺘﺴ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath]\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻦﻣ 999\n،[RyoshuEGOPF]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [BeforeAttack]\nﺤﺑ) ﺔﻘﺸﺘ ﺔﻠﻤ ﻜﻟ 3-\n(9- ﻰﺼﻗﺃ\n\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻦﻣ 10\n[RyoshuEGOPF]",
           "coinlist": [
             {
               "coindescs": [
@@ -687,7 +687,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             },
@@ -697,7 +697,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ"
                 }
               ]
             },
@@ -710,7 +710,7 @@
                   "desc": "<nobr>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﺿ 30%+</nobr>"
                 },
                 {
-                  "desc": "ﻛ ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [RyoshuEGOPF]\n%1+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻚﻠﻬﺘﺴﻟﺍ [RyoshuEGOPF] ﻦﻣ 5 ﻜﻟ\n(%100 ﻰﺼﻗﺃ ﺤﺑ)",
+                  "desc": "ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﻛ\n[RyoshuEGOPF]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻦﻣ 5 ﻜﻟ %1+ ﺔﺒﺴﻨﺑ\n[RyoshuEGOPF]\nﻰﺼﻗﺃ ﺤﺑ) ﻚﻠﻬﺘﺴﻟﺍ\n(100%",
                   "summary": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [OnStartCoin]\n[RyoshuEGOPF] ﺐﺴﺤﺑ"
                 }
               ]
@@ -721,7 +721,7 @@
           "level": 3,
           "name": "<nobr>[三千大世界] ﻑﻻﺁ ﺔﺛﻼﺜﻟﺍ ﻢﻟﺍﻮﻌﻟﺍ</nobr>",
           "abName": "<nobr>[羅生蝶] ﺔﻜﺑﺎﺸﺘﻟﺍ ﺡﺍﻭﺭﻷﺍ ﺔﺷﺍﺮﻓ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻰﻟﺇ ﻞﺼﻳ ﺎﻣ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\n20 ﺯﻭﺎﺠﺘﻳ ﻱﺬﻟﺍ [Breath] ﺾﺋﺎﻓ ﻦﻣ 20\n%1 ﺪﻌﺘﺳﺍﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [Breath]\nﻖﻟﻭ (1 ﻰﻧﺩﺃ ﺤﺑ) ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ\nﻩﺬﻬﺑ %1+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻚﻠﻬﺘﺴ [Breath] ﻛ ﻦﻋ ﺓﺭﺎﻬﻤﻟﺍ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath]\nﻦﻣ 999 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\n<style=\"highlight\">2+</style> ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[RyoshuEGOPF]\n3- ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [BeforeAttack]\n(9- ﻰﺼﻗﺃ ﺤﺑ) ﺔﻘﺸﺘ ﺔﻠﻤ ﻜﻟ\n\nﻦﻣ <style=\"highlight\">20</style> ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[RyoshuEGOPF]",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺎﻣ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﻰﻟﺇ ﻞﺼﻳ\nﻱﺬﻟﺍ [Breath] ﺾﺋﺎﻓ ﻦﻣ 20\nﻩﺬﻫ ﻯﺪﻟ [Breath] 20 ﺯﻭﺎﺠﺘﻳ\nﻦﻣ %1 ﺪﻌﺘﺳﺍﻭ ،ﺓﺪﺣﻮﻟﺍ\n(1 ﻰﻧﺩﺃ ﺤﺑ) ﺔﺻ ﻰﺼﻗﺃ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻩﺬﻬﺑ 1%+\n[Breath] ﻛ ﻦﻋ ﺓﺭﺎﻬﻤﻟﺍ\n[BeforeAttack] ﻚﻠﻬﺘﺴ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath]\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻦﻣ 999\n،[RyoshuEGOPF]\n<style=\"highlight\">2+</style> ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [BeforeAttack]\nﺤﺑ) ﺔﻘﺸﺘ ﺔﻠﻤ ﻜﻟ 3-\n(9- ﻰﺼﻗﺃ\n\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻦﻣ <style=\"highlight\">20</style>\n[RyoshuEGOPF]",
           "coinlist": [
             {
               "coindescs": [
@@ -729,10 +729,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]</style>"
+                  "desc": "<style=\"highlight\">1 ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">ﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ</style>\n<style=\"highlight\">ﻲﻟﺎﺘﻟﺍ</style>"
                 }
               ]
             },
@@ -742,10 +742,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Laceration]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﻖﻟ [CriticalOnSucceedAttack]</style>\n<style=\"highlight\">ﺔﻠﻤﻟﺎﺑ %30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ</style>\n<style=\"highlight\">(ﺓﺭﺎﻬﻣ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) ﺓﺮﻴﺧﻷﺍ</style>"
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack]</style>\n<style=\"highlight\">ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</style>\n<style=\"highlight\">ﺔﻠﻤﻟﺎﺑ %30+ ﺔﺒﺴﻨﺑ</style>\n<style=\"highlight\">ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) ﺓﺮﻴﺧﻷﺍ</style>\n<style=\"highlight\">(ﺓﺭﺎﻬﻣ</style>"
                 }
               ]
             },
@@ -755,16 +755,16 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\"></style>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+"
+                  "desc": "ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+\n<style=\"highlight\"></style>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [OnStartCoin]</style>\n<style=\"highlight\">ﺓﺷ) ﻦﻣ 10 ﻜﻟ %1+ ﺔﺒﺴﻨﺑ</style>\n<style=\"highlight\">([Laceration] ﺓﺷ + [Combustion]</style>\n<style=\"highlight\">(%30 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ</style>"
+                  "desc": "<style=\"highlight\">ﻖﻟ [OnStartCoin]</style>\n<style=\"highlight\">ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ</style>\n<style=\"highlight\">ﻦﻣ 10 ﻜﻟ 1%+</style>\n<style=\"highlight\">ﺓﺷ + [Combustion] ﺓﺷ)</style>\n<style=\"highlight\">ﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]</style>\n<style=\"highlight\">ﻰﺼﻗﺃ ﺤﺑ) ﻑﺍﺪﻫﻷﺍ</style>\n<style=\"highlight\">(30%</style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [OnStartCoin]</style>\n<style=\"highlight\">ﺩﺪﻋ + [Combustion] ﺩﺪﻋ) ﻦﻣ 10 ﻜﻟ</style>\n<style=\"highlight\">ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]</style>\n<style=\"highlight\">(3 ﻰﺼﻗﺃ ﺤﺑ)</style>"
+                  "desc": "<style=\"highlight\">ﺓﻘﻟﺍ [OnStartCoin]</style>\n<style=\"highlight\">ﻦﻣ 10 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ</style>\n<style=\"highlight\">ﺩﺪﻋ + [Combustion] ﺩﺪﻋ)</style>\n<style=\"highlight\">ﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]</style>\n<style=\"highlight\">ﺤﺑ) ﻑﺍﺪﻫﻷﺍ</style>\n<style=\"highlight\">(3 ﻰﺼﻗﺃ</style>"
                 },
                 {
-                  "desc": "ﻛ ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [RyoshuEGOPF]\n%1+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻚﻠﻬﺘﺴﻟﺍ [RyoshuEGOPF] ﻦﻣ 5 ﻜﻟ\n(%100 ﻰﺼﻗﺃ ﺤﺑ)\n<style=\"highlight\">ﻖﻄ ،ﻂﻘﻓ ﺪﺣﺍﻭ ﻑﺪﻫ ﺔﻤﺟﺎﻬ ﺪﻨﻋ -</style>\n<style=\"highlight\">1.5 ﺭﺍﺪﻘﻤﺑ ﻩﻼﻋﺃ ﺭﺮﻀﻟﺍ ﻞﻳﺪﻌﺗ ﺮﻴﺛﺄﺗ</style>\n<style=\"highlight\">،ﺓﺰﺮﻤﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﻪﺘﻤﻴﻗ ﻒﻌﺿ</style>\n<style=\"highlight\">ﻪﺑ ﺔﻠﺼﻟﺍ ﺀﺍﺰﺟﻷﺍﻭ ﺐﻠﻘﻟﺍ ﺐﺴﺘﺤ</style>\n<style=\"highlight\">(ﺍﺣﺍﻭ ﺎﺪﻫ</style>",
+                  "desc": "ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﻛ\n[RyoshuEGOPF]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻦﻣ 5 ﻜﻟ %1+ ﺔﺒﺴﻨﺑ\n[RyoshuEGOPF]\nﻰﺼﻗﺃ ﺤﺑ) ﻚﻠﻬﺘﺴﻟﺍ\n(100%\n<style=\"highlight\">ﻑﺪﻫ ﺔﻤﺟﺎﻬ ﺪﻨﻋ -</style>\n<style=\"highlight\">ﺮﻴﺛﺄﺗ ﻖﻄ ،ﻂﻘﻓ ﺪﺣﺍﻭ</style>\n<style=\"highlight\">ﻩﻼﻋﺃ ﺭﺮﻀﻟﺍ ﻞﻳﺪﻌﺗ</style>\n<style=\"highlight\">ﻒﻌﺿ 1.5 ﺭﺍﺪﻘﻤﺑ</style>\n<style=\"highlight\">ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﻪﺘﻤﻴﻗ</style>\n<style=\"highlight\">ﺐﻠﻘﻟﺍ ﺐﺴﺘﺤ ،ﺓﺰﺮﻤﻟﺍ</style>\n<style=\"highlight\">ﻪﺑ ﺔﻠﺼﻟﺍ ﺀﺍﺰﺟﻷﺍﻭ</style>\n<style=\"highlight\">(ﺍﺣﺍﻭ ﺎﺪﻫ</style>",
                   "summary": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [OnStartCoin]\n[RyoshuEGOPF] ﺐﺴﺤﺑ"
                 }
               ]
@@ -775,7 +775,7 @@
           "level": 4,
           "name": "<nobr>[三千大世界] ﻑﻻﺁ ﺔﺛﻼﺜﻟﺍ ﻢﻟﺍﻮﻌﻟﺍ</nobr>",
           "abName": "<nobr>[羅生蝶] ﺔﻜﺑﺎﺸﺘﻟﺍ ﺡﺍﻭﺭﻷﺍ ﺔﺷﺍﺮﻓ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻰﻟﺇ ﻞﺼﻳ ﺎﻣ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\n20 ﺯﻭﺎﺠﺘﻳ ﻱﺬﻟﺍ [Breath] ﺾﺋﺎﻓ ﻦﻣ 20\n%1 ﺪﻌﺘﺳﺍﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [Breath]\nﻖﻟﻭ (1 ﻰﻧﺩﺃ ﺤﺑ) ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ\nﻩﺬﻬﺑ %1+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻚﻠﻬﺘﺴ [Breath] ﻛ ﻦﻋ ﺓﺭﺎﻬﻤﻟﺍ\nﺩﺪﻋ ﻦﻣ <style=\"highlight\">5+</style> ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath]\nﻦﻣ 999 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\n<style=\"highlight\">3+</style> ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[RyoshuEGOPF]\n3- ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [BeforeAttack]\n(9- ﻰﺼﻗﺃ ﺤﺑ) ﺔﻘﺸﺘ ﺔﻠﻤ ﻜﻟ\n\nﻦﻣ <style=\"highlight\">33</style> ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[RyoshuEGOPF]",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺎﻣ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﻰﻟﺇ ﻞﺼﻳ\nﻱﺬﻟﺍ [Breath] ﺾﺋﺎﻓ ﻦﻣ 20\nﻩﺬﻫ ﻯﺪﻟ [Breath] 20 ﺯﻭﺎﺠﺘﻳ\nﻦﻣ %1 ﺪﻌﺘﺳﺍﻭ ،ﺓﺪﺣﻮﻟﺍ\n(1 ﻰﻧﺩﺃ ﺤﺑ) ﺔﺻ ﻰﺼﻗﺃ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻩﺬﻬﺑ 1%+\n[Breath] ﻛ ﻦﻋ ﺓﺭﺎﻬﻤﻟﺍ\n[BeforeAttack] ﻚﻠﻬﺘﺴ\nﺩﺪﻋ ﻦﻣ <style=\"highlight\">5+</style> ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath]\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻦﻣ 999\n،[RyoshuEGOPF]\n<style=\"highlight\">3+</style> ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [BeforeAttack]\nﺤﺑ) ﺔﻘﺸﺘ ﺔﻠﻤ ﻜﻟ 3-\n(9- ﻰﺼﻗﺃ\n\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻦﻣ <style=\"highlight\">33</style>\n[RyoshuEGOPF]",
           "coinlist": [
             {
               "coindescs": [
@@ -783,10 +783,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\n<style=\"highlight\"></style>ﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             },
@@ -796,10 +796,10 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Laceration]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻖﻟ [CriticalOnSucceedAttack]\nﺔﻠﻤﻟﺎﺑ <style=\"highlight\">%50+</style> ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n(ﺓﺭﺎﻬﻣ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) ﺓﺮﻴﺧﻷﺍ"
+                  "desc": "[CriticalOnSucceedAttack]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺔﻠﻤﻟﺎﺑ <style=\"highlight\">%50+</style> ﺔﺒﺴﻨﺑ\nﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) ﺓﺮﻴﺧﻷﺍ\n(ﺓﺭﺎﻬﻣ"
                 }
               ]
             },
@@ -809,16 +809,16 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\"></style>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+"
+                  "desc": "ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+\n<style=\"highlight\"></style>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ"
                 },
                 {
-                  "desc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [OnStartCoin]\nﺓﺷ) ﻦﻣ 10 ﻜﻟ %1+ ﺔﺒﺴﻨﺑ\n([Laceration] ﺓﺷ + [Combustion]\n<style=\"highlight\">(%50 ﻰﺼﻗﺃ ﺤﺑ)</style> ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ"
+                  "desc": "ﻖﻟ [OnStartCoin]\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻦﻣ 10 ﻜﻟ 1%+\nﺓﺷ + [Combustion] ﺓﺷ)\nﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]\n<style=\"highlight\">ﻰﺼﻗﺃ ﺤﺑ)</style> ﻑﺍﺪﻫﻷﺍ\n<style=\"highlight\">(50%</style>"
                 },
                 {
-                  "desc": "1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [OnStartCoin]\nﺩﺪﻋ + [Combustion] ﺩﺪﻋ) ﻦﻣ 10 ﻜﻟ\nﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]\n<style=\"highlight\">(5 ﻰﺼﻗﺃ ﺤﺑ)</style>"
+                  "desc": "ﺓﻘﻟﺍ [OnStartCoin]\nﻦﻣ 10 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ\nﺩﺪﻋ + [Combustion] ﺩﺪﻋ)\nﻊﻴﻤﺟ ﻰﻠﻋ ([Laceration]\n<style=\"highlight\">ﺤﺑ)</style> ﻑﺍﺪﻫﻷﺍ\n<style=\"highlight\">(5 ﻰﺼﻗﺃ</style>"
                 },
                 {
-                  "desc": "ﻛ ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [RyoshuEGOPF]\n<style=\"highlight\">%1.25+</style> ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻚﻠﻬﺘﺴﻟﺍ [RyoshuEGOPF] ﻦﻣ 5 ﻜﻟ\n<style=\"highlight\">(%248 ﻰﺼﻗﺃ ﺤﺑ)</style>\nﻖﻄ ،ﻂﻘﻓ ﺪﺣﺍﻭ ﻑﺪﻫ ﺔﻤﺟﺎﻬ ﺪﻨﻋ -\n<style=\"highlight\">ﻒﻌﺿ</style> ﺭﺍﺪﻘﻤﺑ ﻩﻼﻋﺃ ﺭﺮﻀﻟﺍ ﻞﻳﺪﻌﺗ ﺮﻴﺛﺄﺗ\n،ﺓﺰﺮﻤﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﻪﺘﻤﻴﻗ\nﻪﺑ ﺔﻠﺼﻟﺍ ﺀﺍﺰﺟﻷﺍﻭ ﺐﻠﻘﻟﺍ ﺐﺴﺘﺤ\n(ﺍﺣﺍﻭ ﺎﺪﻫ",
+                  "desc": "ﻚﻠﻬﺘﺳﺍ [OnStartCoin]\nﻛ\n[RyoshuEGOPF]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\n5 ﻜﻟ <style=\"highlight\">%1.25+</style> ﺔﺒﺴﻨﺑ\nﻦﻣ\n[RyoshuEGOPF]\n<style=\"highlight\">ﻰﺼﻗﺃ ﺤﺑ)</style> ﻚﻠﻬﺘﺴﻟﺍ\n<style=\"highlight\">(248%</style>\nﻑﺪﻫ ﺔﻤﺟﺎﻬ ﺪﻨﻋ -\nﺮﻴﺛﺄﺗ ﻖﻄ ،ﻂﻘﻓ ﺪﺣﺍﻭ\nﻩﻼﻋﺃ ﺭﺮﻀﻟﺍ ﻞﻳﺪﻌﺗ\nﻪﺘﻤﻴﻗ <style=\"highlight\">ﻒﻌﺿ</style> ﺭﺍﺪﻘﻤﺑ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)\nﺐﻠﻘﻟﺍ ﺐﺴﺘﺤ ،ﺓﺰﺮﻤﻟﺍ\nﻪﺑ ﺔﻠﺼﻟﺍ ﺀﺍﺰﺟﻷﺍﻭ\n(ﺍﺣﺍﻭ ﺎﺪﻫ",
                   "summary": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [OnStartCoin]\n[RyoshuEGOPF] ﺐﺴﺤﺑ"
                 }
               ]

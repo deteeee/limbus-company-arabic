@@ -254,7 +254,7 @@
     },
     {
       "id": "all_ally_hp_mp_decrease",
-      "content": "<color=#e30000><color=#ebcaa2><color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ</color>ﻭ </color>ﺔﺼﻟﺍ ﻦﻣ {0} ﻥﻭﺮﺴﺨﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>"
+      "content": "<color=#e30000><color=#ebcaa2><color=#fe4b48>ﻞﻘﻌﻟﺍ</color>ﻭ </color>ﺔﺼﻟﺍ ﻦﻣ {0} ﻥﻭﺮﺴﺨﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>\n<color=#e30000><color=#ebcaa2><color=#fe4b48>.(SP)</color></color></color>"
     },
     {
       "id": "all_ally_add_buff",
@@ -262,7 +262,7 @@
     },
     {
       "id": "all_ally_add_buff_during_next_n_battle",
-      "content": "ـﻟﺍ ﻙﺭﺎﻌﻤﻟﺍ ﻲﻓ %/{1} {2}% <color=#ebcaa2>ﻥﻮﺒﺴﻜﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>\n.ﺔﻴﻟﺎﺘﻟﺍ {0}"
+      "content": "ﻙﺭﺎﻌﻤﻟﺍ ﻲﻓ %/{1} {2}% <color=#ebcaa2>ﻥﻮﺒﺴﻜﻳ</color> <color=#ebcaa2>ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ</color>\n.ﺔﻴﻟﺎﺘﻟﺍ {0} ـﻟﺍ"
     },
     {
       "id": "all_enemy_apply_buff",
@@ -306,7 +306,7 @@
     },
     {
       "id": "ally_not_own_skill_attribute_hp_increase",
-      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#00ff9c>.ﺔﺼﻟﺍ ﻦﻣ {1}</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color>"
+      "content": "ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#00ff9c>.ﺔﺼﻟﺍ ﻦﻣ {1}</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color> %/{0}"
     },
     {
       "id": "ally_own_skill_attribute_hp_decrease",
@@ -314,7 +314,7 @@
     },
     {
       "id": "ally_not_own_skill_attribute_hp_decrease",
-      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#e30000>.ﺔﺼﻟﺍ ﺭﺮﺿ ﻦﻣ {1}</color> <color=#ebcaa2>ﻰﻠﺘﺗ</color>"
+      "content": "ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#e30000>.ﺔﺼﻟﺍ ﺭﺮﺿ ﻦﻣ {1}</color> <color=#ebcaa2>ﻰﻠﺘﺗ</color> %/{0}"
     },
     {
       "id": "ally_own_skill_attribute_mp_increase",
@@ -322,7 +322,7 @@
     },
     {
       "id": "ally_not_own_skill_attribute_mp_increase",
-      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1}</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color>"
+      "content": "ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#80c9ff>.(SP) ﻞﻘﻌﻟﺍ ﻦﻣ {1}</color> <color=#ebcaa2>ﺪﻴﻌﺘﺴﺗ</color> %/{0}"
     },
     {
       "id": "ally_own_skill_attribute_mp_decrease",
@@ -330,7 +330,7 @@
     },
     {
       "id": "ally_not_own_skill_attribute_mp_decrease",
-      "content": "%/{0} ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ {1}</color> <color=#ebcaa2>ﻰﻠﺘﺗ</color>"
+      "content": "ﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ% <color=#ebcaa2>ﻚﻠﻤﺗ ﻻ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ</color>\n<color=#fe4b48>.(SP) ﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ {1}</color> <color=#ebcaa2>ﻰﻠﺘﺗ</color> %/{0}"
     },
     {
       "id": "852701_statue_success_1_1",
@@ -442,7 +442,7 @@
     },
     {
       "id": "804701_nobodygonnacry_success_1_1",
-      "content": "ﺔﻨﻌﻠﻟﺍ ﺓﺬﻳﻮﻌﺗ ﻦﻣ 5 <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ \"ﺪﺣﺃ ﻲﻜﺒﻳ ﻻ ﻰﺣ\"</color>\nﺎﻬﻘﺼﻟ ﺩﺎﻌﻟﺍ"
+      "content": "ﺓﺬﻳﻮﻌﺗ ﻦﻣ 5 <color=#ebcaa2>ﻰﻠﻋ ﻞﺼﺤﻳ \"ﺪﺣﺃ ﻲﻜﺒﻳ ﻻ ﻰﺣ\"</color>\nﺎﻬﻘﺼﻟ ﺩﺎﻌﻟﺍ ﺔﻨﻌﻠﻟﺍ"
     },
     {
       "id": "804701_nobodygonnacry_success_1_2",

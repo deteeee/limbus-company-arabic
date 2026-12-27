@@ -6,12 +6,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻢﺟﺎﻬﻟﺍ ﺔﻔﻗﻭ</nobr>",
-          "desc": "ﻦﻣ +6 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Breath]\n[Breath] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\n[Breath]",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻦﻣ +6\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Breath]\n2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[DefeatDuel] [Breath] ﻦﻣ\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -25,7 +25,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺮﺑﻹﺎﺑ ﺰﺧﻮﻟﺍ</nobr>",
-          "desc": "ﻦﻣ +8 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n2+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Breath]\nﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\n[Breath]",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺓﻘﻟﺍ ،[Breath] ﻦﻣ +8\n[DefeatDuel] 2+ ﺔﺳﺎﺳﻷﺍ\nﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -37,10 +37,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [SlashDamageUp]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[SlashDamageUp] ﻦﻣ 1\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -54,7 +54,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺕﺎﺑﺮﻀﻟﺍ ﺔﻠﺴﻠﺳ</nobr>",
-          "desc": "4 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath] ﻦﻣ\n(5 ﻰﺼﻗﺃ\n13- ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [DefeatDuel]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻊﻴﻄﺘﺴﺗ ﻻ [DefeatDuel]\nﻑﺪﻬﻟﺍ ﺢﻴﻧﺮﺗ\nﻯﺪﻟ [Breath] ﻛ ﻚﻠﻬﺘﺳﺍ [EndSkill]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ",
+          "desc": "ﺓﻘﻟﺍ [WhenUse]\nﻦﻣ 4 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﻩﺬﻫ ﻰﻠﻋ [Breath]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ\n(5 ﻰﺼﻗﺃ\nﺓﻘﻟﺍ [DefeatDuel]\n13- ﺔﺳﺎﺳﻷﺍ\nﻊﻴﻄﺘﺴﺗ ﻻ [DefeatDuel]\nﻑﺪﻬﻟﺍ ﺢﻴﻧﺮﺗ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\nﻛ ﻚﻠﻬﺘﺳﺍ [EndSkill]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -62,7 +62,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻞﺼﺣﺍ [UnBrokenCoinOnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Breath] ﻦﻣ 4 ﻰﻠﻋ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Breath] ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             },
@@ -82,10 +82,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "%70+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ"
+                  "desc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ 70%+"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Laceration] ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ\n[Laceration]"
                 }
               ]
             }
@@ -99,12 +99,12 @@
         {
           "level": 1,
           "name": "<nobr>ﺎﻀ ﻡﻮﺠﻫ</nobr>",
-          "desc": "ﻦﻣ +6 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Breath]",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺓﻘﻟﺍ ،[Breath] ﻦﻣ +6\n1+ ﺔﺳﺎﺳﻷﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﻦﻣ 5"
                 }
               ]
             }
@@ -118,7 +118,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻢﺟﺎﻬﻟﺍ ﺔﻔﻗﻭ</nobr>",
-          "desc": "ﻦﻣ +6 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Breath]\n[Breath] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\n[Breath]",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻦﻣ +6\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Breath]\n2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[DefeatDuel] [Breath] ﻦﻣ\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -137,7 +137,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺮﺑﻹﺎﺑ ﺰﺧﻮﻟﺍ</nobr>",
-          "desc": "ﻦﻣ +8 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n2+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Breath]\nﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\n[Breath]",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺓﻘﻟﺍ ،[Breath] ﻦﻣ +8\n[DefeatDuel] 2+ ﺔﺳﺎﺳﻷﺍ\nﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -149,10 +149,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [SlashDamageUp]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[SlashDamageUp] ﻦﻣ 1\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -166,7 +166,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺕﺎﺑﺮﻀﻟﺍ ﺔﻠﺴﻠﺳ</nobr>",
-          "desc": "،%50 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n2+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\n4 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath] ﻦﻣ\n(5 ﻰﺼﻗﺃ\n13- ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [DefeatDuel]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻊﻴﻄﺘﺴﺗ ﻻ [DefeatDuel]\nﻑﺪﻬﻟﺍ ﺢﻴﻧﺮﺗ\nﻯﺪﻟ [Breath] ﻛ ﻚﻠﻬﺘﺳﺍ [EndSkill]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ",
+          "desc": "ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n2+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،50%\nﺓﻘﻟﺍ [WhenUse]\nﻦﻣ 4 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﻩﺬﻫ ﻰﻠﻋ [Breath]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ\n(5 ﻰﺼﻗﺃ\nﺓﻘﻟﺍ [DefeatDuel]\n13- ﺔﺳﺎﺳﻷﺍ\nﻊﻴﻄﺘﺴﺗ ﻻ [DefeatDuel]\nﻑﺪﻬﻟﺍ ﺢﻴﻧﺮﺗ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\nﻛ ﻚﻠﻬﺘﺳﺍ [EndSkill]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -184,7 +184,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Laceration] ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ\n[Laceration]"
                 }
               ]
             },
@@ -194,7 +194,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻊﻓﺭﺍ [CriticalOnSucceedAttack]\nﺭﺮﻀﻟﺍ ﻦﻣ %20 ﺭﺍﺪﻘﻤﺑ ﺢﺮﺘﻟﺍ ﺔﺒﺘﻋ\nﻖﻠﻟﺍ"
+                  "desc": "ﻊﻓﺭﺍ [CriticalOnSucceedAttack]\n%20 ﺭﺍﺪﻘﻤﺑ ﺢﺮﺘﻟﺍ ﺔﺒﺘﻋ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ"
                 }
               ]
             }
@@ -208,12 +208,12 @@
         {
           "level": 1,
           "name": "<nobr>ﺎﻀ ﻡﻮﺠﻫ</nobr>",
-          "desc": "ﻦﻣ +6 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Breath]",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺓﻘﻟﺍ ،[Breath] ﻦﻣ +6\n1+ ﺔﺳﺎﺳﻷﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﻦﻣ 5"
                 }
               ]
             }

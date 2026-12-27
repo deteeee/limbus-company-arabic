@@ -2,39 +2,39 @@
   "dataList": [
     {
       "id": "dungeon_battle_reward_case_format_cost_acquisition",
-      "content": "ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ"
+      "content": "ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﻔﻠﻜﺘﻟﺍ"
     },
     {
       "id": "dungeon_battle_reward_case_format_cost_and_gift_acquisition",
-      "content": "ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﻣ ﺔﺋﺍﻮﺸﻋ E.G.O ﺔﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ %{1} ﺔﺻﺮﺑ\nﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺔﺌﻓ ﻦﻣ ﻰﻧﺩﺃ ﻭﺃ {2} ﺔﺟﺭﺪﻟﺍ\nﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ ﺔﻳﺍﺪﺑ ﺪﻨﻋ ﺓﺭﺎﺘﺨﻟﺍ"
+      "content": "ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ %{1} ﺔﺻﺮﺑ\nﻦﻣ ﺔﺋﺍﻮﺸﻋ E.G.O ﺔﺪﻫ\nﺔﺌﻓ ﻦﻣ ﻰﻧﺩﺃ ﻭﺃ {2} ﺔﺟﺭﺪﻟﺍ\nﺪﻨﻋ ﺓﺭﺎﺘﺨﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ\nﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ ﺔﻳﺍﺪﺑ"
     },
     {
       "id": "dungeon_battle_reward_case_format_cost_and_all_tier_gift_acquisition",
-      "content": "ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺋﺍﻮﺸﻋ E.G.O ﺔﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ %{1} ﺔﺻﺮ"
+      "content": "ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﻔﻠﻜﺘﻟﺍ\nﻝﻮﺼﺤﻠﻟ %{1} ﺔﺻﺮ\nE.G.O ﺔﺪﻫ ﻰﻠﻋ\nﺔﺋﺍﻮﺸﻋ"
     },
     {
       "id": "dungeon_battle_reward_case_format_random_gift_acquisition",
-      "content": "{0} ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺔﺋﺍﻮﺸﻋ E.G.O ﺔﺪﻫ ﻰﻠﻋ ﻞﺼﺣﺍ"
+      "content": "ﺔﺪﻫ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﻣ ﺔﺋﺍﻮﺸﻋ E.G.O\n{0} ﺔﺟﺭﺪﻟﺍ"
     },
     {
       "id": "dungeon_battle_reward_case_format_chip_acquisition",
-      "content": "ﻡﺎﻤﺗﺇ ﺪﻨﻋ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻦﻣ ﺔﻓﺎﺿﺇ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\n.ﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ"
+      "content": "ﺔﻓﺎﺿﺇ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﺪﻨﻋ ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ ﻦﻣ\n.ﺓﺁﺮﻤﻟﺍ ﺔﻧﺍﺰﻧﺯ ﻡﺎﻤﺗﺇ"
     },
     {
       "id": "dungeon_battle_reward_case_format_random_ego_resource_acquisition",
-      "content": "ﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻦﻣ {0}ـﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ {1}+\nﺔﻔﻠﺘﺨﻟﺍ"
+      "content": "E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ {1}+\nﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻦﻣ {0}ـﻟ\nﺔﻔﻠﺘﺨﻟﺍ"
     },
     {
       "id": "dungeon_battle_reward_case_format_least_ego_resource_acquisition",
-      "content": "ﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻞﻗﺃ ﻦﻣ {0}ـﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ {1}+\nﺎﻼﺘﻣﺍ"
+      "content": "E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ {1}+\nﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻞﻗﺃ ﻦﻣ {0}ـﻟ\nﺎﻼﺘﻣﺍ"
     },
     {
       "id": "dungeon_battle_reward_case_format_cost_and_gift_acquisition_from_start_keyword",
-      "content": "ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﻣ ﺔﺋﺍﻮﺸﻋ E.G.O ﺔﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ %{1} ﺔﺻﺮ\n{3} {2} ﺔﺟﺭﺪﻟﺍ"
+      "content": "ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﻔﻠﻜﺘﻟﺍ\nﻝﻮﺼﺤﻠﻟ %{1} ﺔﺻﺮ\nE.G.O ﺔﺪﻫ ﻰﻠﻋ\nﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺔﺋﺍﻮﺸﻋ\n{3} {2}"
     },
     {
       "id": "dungeon_battle_reward_case_format_cost_and_gift_acquisition_from_start_keyword_none_or_random",
-      "content": "ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﻣ ﺔﺋﺍﻮﺸﻋ E.G.O ﺔﺪﻫ ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ %{1} ﺔﺻﺮﺑ\n{2} ﺔﺟﺭﺪﻟﺍ"
+      "content": "ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ %{1} ﺔﺻﺮﺑ\nﻦﻣ ﺔﺋﺍﻮﺸﻋ E.G.O ﺔﺪﻫ\n{2} ﺔﺟﺭﺪﻟﺍ"
     }
   ]
 }

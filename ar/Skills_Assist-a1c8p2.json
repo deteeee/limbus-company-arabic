@@ -6,12 +6,12 @@
         {
           "level": 1,
           "name": "<nobr>ﺓﺮﻐﺜﻟﺍ ﺔﻨﻌﻃ</nobr>",
-          "desc": "+3 ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺓﻘﻟﺍ ،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﺍﻮﻧﺃ\n1+ ﺔﺳﺎﺳﻷﺍ\nﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]\nﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnDirectAttack]\n[Burst]",
+          "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﺍﻮﻧﺃ +3 ﻑﺪﻬﻟﺍ\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﺔﺒﻠﺴﻟﺍ\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath] ﺩﺪﻋ ﻦﻣ 1+\nﻖﻟ [OnDirectAttack]\n[Burst] ﺩﺪﻋ ﻦﻣ 1+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺔﺟﺮﺤﻟﺍ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+"
+                  "desc": "ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 30%+\nﺔﺟﺮﺤﻟﺍ ﺔﺑﺎﺻﻹﺍ"
                 },
                 {
                   "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Burst]"
@@ -28,26 +28,26 @@
         {
           "level": 1,
           "name": "<nobr>ﻦﻴﻠﺼﻨﻟﺎﺑ ﻝﺍﺪﺒﺘﺳﻻﺍ ﺔﻨﻌﻃ</nobr>",
-          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Protection]\n+3 ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﺍﻮﻧﺃ\n1+ ﺔﻠﻤﻟﺍ\nﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]",
+          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Protection]\nﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﺍﻮﻧﺃ +3 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﺔﺒﻠﺴﻟﺍ\n3 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath] ﺓﺷ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 1+"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺔﺟﺮﺤﻟﺍ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 50%+"
+                  "desc": "ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻦﻣ 50%+\nﺔﺟﺮﺤﻟﺍ ﺔﺑﺎﺻﻹﺍ"
                 },
                 {
                   "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Burst]"
@@ -64,26 +64,26 @@
         {
           "level": 1,
           "name": "<nobr>ﺓﺪﻧﺎﺴﻣ ﺔﺑﺮﺿ</nobr>",
-          "desc": "+3 ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﺍﻮﻧﺃ\n1+ ﺔﻠﻤﻟﺍ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]\nﺓﺷ ﻦﻣ 6 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]",
+          "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ ﻉﺍﻮﻧﺃ +3 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﺔﺒﻠﺴﻟﺍ\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+\n6 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath] ﺓﺷ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 1+"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "2 ﻖﻟ [CriticalOnSucceedAttack]\n[Burst] ﻦﻣ"
+                  "desc": "ﻖﻟ [CriticalOnSucceedAttack]\n[Burst] ﻦﻣ 2"
                 }
               ]
             },
@@ -93,7 +93,7 @@
                   "desc": "<nobr>ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﺿ 100%+</nobr>"
                 },
                 {
-                  "desc": "5 ﻖﻟ [CriticalOnSucceedAttack]\n[Burst] ﻦﻣ"
+                  "desc": "ﻖﻟ [CriticalOnSucceedAttack]\n[Burst] ﻦﻣ 5"
                 }
               ]
             }
@@ -107,7 +107,7 @@
         {
           "level": 1,
           "name": "ﻉﺎﻓﺩ",
-          "desc": "[CanDuelGuard]\nﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ 1 ﻝﺃ [StartBattle]\nﺔﻘﻄﻤﻟﺍ ﺔﻟﺍﺯﻺﻟ ﺔﻠﺑﺎﻘﻟﺍ ﺔﺒﻠﺴﻟﺍ\nﺎﺋﺍﻮﺸﻋ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\nﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺪﻌﺘﺳﺍ [StartBattle]\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[ProtectStance]",
+          "desc": "[CanDuelGuard]\nﻦﻣ 1 ﻝﺃ [StartBattle]\nﺔﻟﺍﺯﻺﻟ ﺔﻠﺑﺎﻘﻟﺍ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\nﺔﻘﻄﻤﻟﺍ\nﺎﺋﺍﻮﺸﻋ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\nﻦﻣ 10 ﺪﻌﺘﺳﺍ [StartBattle]\nﻞﺼﺣﺍ [WhenUse] ﻞﻘﻌﻟﺍ\n[ProtectStance] ﻦﻣ 2 ﻰﻠﻋ",
           "coinlist": [
             {
               "coindescs": [

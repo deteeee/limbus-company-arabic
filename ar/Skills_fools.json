@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "<nobr>.ﻯﻮﻠﺣ ﻲﻨﻄﻋﺃ</nobr>",
-          "desc": "ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[CandyForCharon]\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻤﻳ ﻢﻟ ﺍﺫﺇ [EndSkill]\nﻖﻟ ،[CandyForCharon]\n[CandyForCharon]",
+          "desc": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[CandyForCharon] ﺎﻬﻳﺪﻟ\nﻚﻠﺘﻤﻳ ﻢﻟ ﺍﺫﺇ [EndSkill]\nﻖﻟ ،[CandyForCharon] ﻑﺪﻬﻟﺍ\n[CandyForCharon]",
           "coinlist": [
             {
               "coindescs": [
@@ -14,7 +14,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻑﺪﻬﻟﺍ ﺢﺒﺼﻳ ،[CandyForCharon]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺎﻧﺮﺘﻣ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺢﺒﺼﻳ ،[CandyForCharon] ﻑﺪﻬﻟﺍ\nﺭﻭﺪﻟﺍ ﻲﻓ ﺎﻧﺮﺘﻣ ﻑﺪﻬﻟﺍ\n.ﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -73,7 +73,7 @@
         {
           "level": 1,
           "name": "<nobr>.ﺔﺒﺿﺎﻏ ﻲﻣﻮﻛ ...</nobr>",
-          "desc": "ﻡﻮﺠﻫ ﻥﺯﻭ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻥﻮﻜﻠﺘﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ ﺩﺪﻋ ﻱﻭﺎﺴﻳ\n[CandyForCharon]\nﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻥﻮﻜﻠﺘﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ ﺩﺪﻋ ﻱﻭﺎﺴﺗ\n[CandyForCharon]",
+          "desc": "ﻥﺯﻭ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﺀﺍﺪﻋﻷﺍ ﺩﺪﻋ ﻱﻭﺎﺴﻳ ﻡﻮﺠﻫ\n[CandyForCharon] ﻥﻮﻜﻠﺘﻤﻳ ﻦﻳﺬﻟﺍ\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺀﺍﺪﻋﻷﺍ ﺩﺪﻋ ﻱﻭﺎﺴﺗ ﻙﺎﺒﺘﺷﺍ ﺓﻗ\n[CandyForCharon] ﻥﻮﻜﻠﺘﻤﻳ ﻦﻳﺬﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -99,7 +99,7 @@
         {
           "level": 1,
           "name": "ﻡﻭﺮﺑ-ﻡﻭﺮﺑ",
-          "desc": "ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻚﻠﺘﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ ﺩﺪﻋ ﻱﻭﺎﺴﺗ\n[CandyForCharon]\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n[CandyForCharon] ﻚﻠﺘﻤﺗ ﺔﻮ ﻜﻟ\n(%100 ﻰﺼﻗﺃ ﺤﺑ)",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻱﻭﺎﺴﺗ ﻙﺎﺒﺘﺷﺍ ﺓﻗ\n[CandyForCharon] ﻚﻠﺘﻤﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻚﻠﺘﻤﺗ ﺔﻮ ﻜﻟ 10%+\n(%100 ﻰﺼﻗﺃ ﺤﺑ) [CandyForCharon]",
           "coinlist": [
             {},
             {}
@@ -113,7 +113,7 @@
         {
           "level": 1,
           "name": "<nobr>.ﻲﻣﻮﻛ ﺖﺑﺮﺿ</nobr>",
-          "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Agility] ﻦﻣ 2ﻭ [ParryingResultUp]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "desc": "2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n2ﻭ [ParryingResultUp] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [

@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺓﺭﺎﺠﺤﻟﺍ ﻞﺑﺍﻭ</nobr>",
-          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Vibration]",
+          "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n،[Vibration] ﻦﻣ +5 ﻑﺪﻬﻟﺍ\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -18,7 +18,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -32,7 +32,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺓﺭﺎﺠﺤﻟﺍ ﻊﻤﺟ</nobr>",
-          "desc": "ﻑﺪﻬﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [WinDuel]\n2+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Vibration]",
+          "desc": "ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [WinDuel]\nﺓﻘﻟﺍ ،[Vibration] ﻑﺪﻬﻟﺍ\n2+ ﺔﺳﺎﺳﻷﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -40,7 +40,7 @@
                   "desc": "ﻦﻣ 8 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
                 },
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -54,7 +54,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺪﻋﺎﺼﺘﻤﻟﺍ ﻞﺴﻜﻟﺍ</nobr>",
-          "desc": "ﻦﻣ 3 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration]\nﻥﺯﻭ ﻡﻮﺠﻬﻟﺍ ﺍﺬﻫ ﺐﺴﺘﻜﻳ [WinDuel]\nﻰﻠﻋ [Vibration] ﻦﻣ 5 ﻜﻟ 1+ ﻡﻮﺠﻫ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Vibration] ﻦﻣ 3 ﻜﻟ 1+\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﺍﺬﻫ ﺐﺴﺘﻜﻳ [WinDuel]\nﻥﺯﻭ ﻡﻮﺠﻬﻟﺍ\nﻦﻣ 5 ﻜﻟ 1+ ﻡﻮﺠﻫ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration]\n(2 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -62,10 +62,10 @@
                   "desc": "ﻝﻮﺤﻳ [OnSucceedAttack]\nﻰﻟﺇ [Switch_Vibration]\n[VibrationEcho]"
                 },
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ [VibrationExplosion]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration] ﺩﺪﻋ\n[Vibration] ﺩﺪﻋ ﻞﻗ ﺛ ؛(2 ﻰﺼﻗﺃ\n2 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻰﻠﻋ"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺓﻣ [VibrationExplosion]\nﺩﺪﻋ ﻜﻟ ﺓﺪﺣﺍﻭ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration]\nﻞﻗ ﺛ ؛(2 ﻰﺼﻗﺃ ﺤﺑ)\nﻰﻠﻋ [Vibration] ﺩﺪﻋ\n2 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -79,7 +79,7 @@
         {
           "level": 1,
           "name": "ﺔﻳﺎﻤﺣ",
-          "desc": "ﻰﻠﻋ [Vibration] ﻦﻣ 2 ﻖﻟ\nﻙﺎﻨﻫ ﺖﻣﺍﺩ ﺎﻣ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﻢﺎﻬﻤﻟﺍ\nﻉﺭﺪﻟﺍ ﻲﻓ ﺔﻴﺒﺘ ﺔﺻ\nﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]",
+          "desc": "ﻰﻠﻋ [Vibration] ﻦﻣ 2 ﻖﻟ\nﺖﻣﺍﺩ ﺎﻣ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﻢﺎﻬﻤﻟﺍ\nﻉﺭﺪﻟﺍ ﻲﻓ ﺔﻴﺒﺘ ﺔﺻ ﻙﺎﻨﻫ\n3 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
@@ -98,7 +98,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻞﺤﺘﻟﺍ ﻡﺍﺪﻄﺻﺍ</nobr>",
-          "desc": "ﻦﻣ +5 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Sinking]",
+          "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،[Sinking] ﻦﻣ +5 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -106,7 +106,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ ﻦﻣ 2+ﻭ [Sinking]"
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Sinking]\n[Sinking]"
                 }
               ]
             }
@@ -120,15 +120,15 @@
         {
           "level": 1,
           "name": "ﻞﻴﺴﻟﺍ",
-          "desc": "ﻑﺪﻬﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\n2+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Sinking]",
+          "desc": "ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﺓﻘﻟﺍ ،[Sinking] ﻑﺪﻬﻟﺍ\n2+ ﺔﺳﺎﺳﻷﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 8 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ ﻦﻣ 2+ﻭ [Sinking]"
+                  "desc": "ﻦﻣ 8 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Sinking]\n[Sinking]"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻰﻠﻋ [Sinking] ﺩﺪﻋ ﻦﻣ 2+ﻭ [Sinking]\nﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻴﻓﺪﻫ"
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Sinking]\nﻦﻴﻓﺪﻫ ﻰﻠﻋ [Sinking]\nﻦﻴﻴﺋﺍﻮﺸﻋ"
                 }
               ]
             }
@@ -142,15 +142,15 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﻘﺪﺘﻣ ﺔﺑﺂﻛ</nobr>",
-          "desc": "ﻦﻣ 3 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻥﺯﻭ ﻡﻮﺠﻬﻟﺍ ﺍﺬﻫ ﺐﺴﺘﻜﻳ [WinDuel]\nﻰﻠﻋ [Sinking] ﻦﻣ 5 ﻜﻟ 1+ ﻡﻮﺠﻫ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 3 ﻜﻟ 1+\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﺍﺬﻫ ﺐﺴﺘﻜﻳ [WinDuel]\nﻥﺯﻭ ﻡﻮﺠﻬﻟﺍ\n[Sinking] ﻦﻣ 5 ﻜﻟ 1+ ﻡﻮﺠﻫ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ ﻦﻣ 4+ﻭ [Sinking]"
+                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 4+ﻭ [Sinking]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [OnSucceedAttack]\nﻰﻠﻋ [Sinking] ﻦﻣ 3 ﻜﻟ 1+ ﺔﻴﻟﺎﺘﻟﺍ\n(ﺕﺍﻣ 3 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ"
+                  "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [OnSucceedAttack]\nﻦﻣ 3 ﻜﻟ 1+ ﺔﻴﻟﺎﺘﻟﺍ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(ﺕﺍﻣ 3 ﻰﺼﻗﺃ"
                 }
               ]
             },
@@ -193,7 +193,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺎﺭﺃ ﻁﺎﻘﺳﻹﺍ</nobr>",
-          "desc": "ﻦﻣ 20 ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :[BloodDinner]\nﻦﻣ 10 ﻜﻟ [BloodArmor]\nﺔﻜﻠﻬﺘﺴ [BloodDinner]\nﻦﻣ 10 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) [BloodArmor]\nﻦﻣ 15 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Laceration]\n(3 ﻰﺼﻗﺃ",
+          "desc": "20 ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻰﻠﻋ ﻞﺼﺣﺍ :[BloodDinner] ﻦﻣ\n10 ﻜﻟ [BloodArmor] ﻦﻣ 1\nﺔﻜﻠﻬﺘﺴ [BloodDinner] ﻦﻣ\nﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[BloodArmor] ﻦﻣ 10 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ)\nﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Laceration] ﻦﻣ 15 ﻜﻟ 1+\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ",
           "coinlist": [
             {
               "coindescs": [
@@ -219,19 +219,19 @@
         {
           "level": 1,
           "name": "ﺡﺮ",
-          "desc": "ﻦﻣ 20 ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :[BloodDinner]\nﻦﻣ 10 ﻜﻟ [BloodArmor]\nﺔﻜﻠﻬﺘﺴ [BloodDinner]\nﻦﻣ 10 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) [BloodArmor]\nﻦﻣ 15 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Laceration]\n(3 ﻰﺼﻗﺃ",
+          "desc": "20 ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻰﻠﻋ ﻞﺼﺣﺍ :[BloodDinner] ﻦﻣ\n10 ﻜﻟ [BloodArmor] ﻦﻣ 1\nﺔﻜﻠﻬﺘﺴ [BloodDinner] ﻦﻣ\nﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[BloodArmor] ﻦﻣ 10 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ)\nﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Laceration] ﻦﻣ 15 ﻜﻟ 1+\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -245,7 +245,7 @@
         {
           "level": 1,
           "name": "4 ﻲﺗﻮﺨﻴﻛ ﻥﻭﺪﻟ ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻥﻮﻨﻓ\nﺮﻄﺸﻟﺍ -",
-          "desc": "ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻖﻟ [WinDuel]\nﻛ ﻊﻣ %20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﺤﺑ) [BloodArmor] ﻦﻣ ﺔﻠﺣﺮﻣ\n(%60 ﻰﺼﻗﺃ\nﻦﻣ 4 ﻚﻠﻬﺘﺳﺍ [DefeatDuel]\n[BloodArmor]",
+          "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،[Laceration] ﻦﻣ +6 ﻑﺪﻬﻟﺍ\n[WinDuel] 1+ ﺔﻠﻤﻟﺍ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻖﻟ\nﺔﻠﺣﺮﻣ ﻛ ﻊﻣ %20+ ﺔﺒﺴﻨﺑ\nﺤﺑ) [BloodArmor] ﻦﻣ\n(%60 ﻰﺼﻗﺃ\n4 ﻚﻠﻬﺘﺳﺍ [DefeatDuel]\n[BloodArmor] ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
@@ -271,26 +271,26 @@
         {
           "level": 1,
           "name": "- 11 ﻲﺗﻮﺨﻴﻛ ﻥﻭﺪﻟ ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻥﻮﻨﻓ\nﺔﻗﻮﻟﺍ",
-          "desc": "[Laceration] ﻦﻣ 3 ﻜﻟ [WhenUse]\nﺤﺑ) 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻑﺪﻬﻟﺍ ﻰﻠﻋ\n(3 ﻰﺼﻗﺃ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻖﻟ [WinDuel]\nﻛ ﻊﻣ %20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﺤﺑ) [BloodArmor] ﻦﻣ ﺔﻠﺣﺮﻣ\n(%60 ﻰﺼﻗﺃ\nﻦﻣ 4 ﻚﻠﻬﺘﺳﺍ [DefeatDuel]\n[BloodArmor]",
+          "desc": "ﻦﻣ 3 ﻜﻟ [WhenUse]\nﺓﻘﻟﺍ ،ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(3 ﻰﺼﻗﺃ ﺤﺑ) 1+ ﺔﺳﺎﺳﻷﺍ\nﻩﺬﻬﺑ ﻖﻟ [WinDuel]\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺓﺭﺎﻬﻤﻟﺍ\nﻦﻣ ﺔﻠﺣﺮﻣ ﻛ ﻊﻣ 20%+\nﻰﺼﻗﺃ ﺤﺑ) [BloodArmor]\n(60%\n4 ﻚﻠﻬﺘﺳﺍ [DefeatDuel]\n[BloodArmor] ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\n.ﻩﺩﺪﻋ ﺭﺪﻘﺑ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\nﻑﺪﻬﻟﺍ ﻯﺪﻟ [Laceration] ﺩﺪﻋ ﻑﺰﻨﺘﺳﺍ\n1 ﻰﻘﺒﻳ ﻰﺣ"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺭﺪﻘﺑ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\nﺩﺪﻋ ﻑﺰﻨﺘﺳﺍ .ﻩﺩﺪﻋ\nﻰﺣ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Laceration]\n1 ﻰﻘﺒﻳ"
                 }
               ]
             }
@@ -304,7 +304,7 @@
         {
           "level": 1,
           "name": "ﻥﻮﻨﻓ :ﻉﻔﺘﻤﻟﺍ ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﺏﻮﻠﺳﺃ\nﺐﻌﺘﻟﺍ - 4 ﻮﺸﻧﺎﺳ",
-          "desc": "ﺭﺪﻗ ﺮﺒﻛﺃ ﺕﺍﺫ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[Laceration] ﻦﻣ\nﻜﻟ 1+ ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ [BeforeAttack]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [BloodArmor] ﻦﻣ 10\n(3 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 5 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(3 ﻰﺼﻗﺃ\nﻦﻣ 30 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :[BloodDinner]\n15 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗﻭ [BloodArmor]\nﺤﺑ) ﺔﻜﻠﻬﺘﺴ [BloodDinner] ﻦﻣ\n(2 ﻰﺼﻗﺃ\nﻙﻼﻬﺘﺳﺍ ﻲﻓ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻠﺸﻓ ﺍﺫﺇ -\nﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺤﺘﻓ ،[BloodDinner]\n[Laceration] ﻞﻌﻔﺗﻭ [Laceration]\n[Laceration] ﺩﺪﻋ ﻦﻣ 1 ﺮﺴﺨﺗ .ﺍﻮﻓ\n[BloodDinner] ﺩﺍﺩﺰﻳ [EndSkill]\nﻩﺬﻫ ﻪﺘﻘﺤﻟﺃ ﻱﺬﻟﺍ ﺭﺮﻀﻟﺍ ﺭﺍﺪﻘﻤﺑ\nﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﺕﺍﺫ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[Laceration] ﻦﻣ ﺭﺪﻗ ﺮﺒﻛﺃ\n1+ ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ [BeforeAttack]\n[BloodArmor] ﻦﻣ 10 ﻜﻟ\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(3 ﻰﺼﻗﺃ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Laceration] ﻦﻣ 5 ﻜﻟ 1+\nﺤﺑ) ﻑﺪﻬﻟﺍ\n(3 ﻰﺼﻗﺃ\nﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻞﺼﺣﺍ :[BloodDinner] ﻦﻣ 30\n[BloodArmor] ﻦﻣ 1 ﻰﻠﻋ\nﻦﻣ 15 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗﻭ\nﺤﺑ) ﺔﻜﻠﻬﺘﺴ [BloodDinner]\n(2 ﻰﺼﻗﺃ\nﻲﻓ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻠﺸﻓ ﺍﺫﺇ -\n،[BloodDinner] ﻙﻼﻬﺘﺳﺍ\n[Laceration] ﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺤﺘﻓ\n1 ﺮﺴﺨﺗ .ﺍﻮﻓ [Laceration] ﻞﻌﻔﺗﻭ\n[Laceration] ﺩﺪﻋ ﻦﻣ\nﺩﺍﺩﺰﻳ [EndSkill]\nﺭﺮﻀﻟﺍ ﺭﺍﺪﻘﻤﺑ [BloodDinner]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻪﺘﻘﺤﻟﺃ ﻱﺬﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -316,7 +316,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]\nﻦﻣ 30 ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺖﻜﻠﻬﺘﺳﺍ ﺍﺫﺇ -\nﻦﻴﺘﻴﻓﺎﺿﺇ 2 ﻖﻟ ،[BloodDinner]\n[Binding] ﻦﻣ"
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺖﻜﻠﻬﺘﺳﺍ ﺍﺫﺇ -\n،[BloodDinner] ﻦﻣ 30\nﻦﻣ ﻦﻴﺘﻴﻓﺎﺿﺇ 2 ﻖﻟ\n[Binding]"
                 }
               ]
             }
@@ -330,26 +330,26 @@
         {
           "level": 1,
           "name": "ﻥﻮﻨﻓ :ﻉﻔﺘﻤﻟﺍ ﻲﺗﻮﺨﻴﻛ ﻥﻭﺩ ﺏﻮﻠﺳﺃ\nﻦﻴﻤﻜﻟﺍ - 3 ﻮﺸﻧﺎﺳ",
-          "desc": "ﺭﺪﻗ ﺮﺒﻛﺃ ﺕﺍﺫ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[Laceration] ﻦﻣ\nﻜﻟ 1+ ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ [BeforeAttack]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [BloodArmor] ﻦﻣ 10\n(2 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 5 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(3 ﻰﺼﻗﺃ\nﻦﻣ 30 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :[BloodDinner]\n15 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗﻭ [BloodArmor]\nﺤﺑ) ﺔﻜﻠﻬﺘﺴ [BloodDinner] ﻦﻣ\n(2 ﻰﺼﻗﺃ\nﻙﻼﻬﺘﺳﺍ ﻲﻓ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻠﺸﻓ ﺍﺫﺇ -\nﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺤﺘﻓ ،[BloodDinner]\n[Laceration] ﻞﻌﻔﺗﻭ [Laceration]\n[Laceration] ﺩﺪﻋ ﻦﻣ 1 ﺮﺴﺨﺗ .ﺍﻮﻓ\n[BloodDinner] ﺩﺍﺩﺰﻳ [EndSkill]\nﻩﺬﻫ ﻪﺘﻘﺤﻟﺃ ﻱﺬﻟﺍ ﺭﺮﻀﻟﺍ ﺭﺍﺪﻘﻤﺑ\nﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﺕﺍﺫ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[Laceration] ﻦﻣ ﺭﺪﻗ ﺮﺒﻛﺃ\n1+ ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ [BeforeAttack]\n[BloodArmor] ﻦﻣ 10 ﻜﻟ\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(2 ﻰﺼﻗﺃ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Laceration] ﻦﻣ 5 ﻜﻟ 1+\nﺤﺑ) ﻑﺪﻬﻟﺍ\n(3 ﻰﺼﻗﺃ\nﻰﺣ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﻞﺼﺣﺍ :[BloodDinner] ﻦﻣ 30\n[BloodArmor] ﻦﻣ 1 ﻰﻠﻋ\nﻦﻣ 15 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗﻭ\nﺤﺑ) ﺔﻜﻠﻬﺘﺴ [BloodDinner]\n(2 ﻰﺼﻗﺃ\nﻲﻓ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺖﻠﺸﻓ ﺍﺫﺇ -\n،[BloodDinner] ﻙﻼﻬﺘﺳﺍ\n[Laceration] ﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺤﺘﻓ\n1 ﺮﺴﺨﺗ .ﺍﻮﻓ [Laceration] ﻞﻌﻔﺗﻭ\n[Laceration] ﺩﺪﻋ ﻦﻣ\nﺩﺍﺩﺰﻳ [EndSkill]\nﺭﺮﻀﻟﺍ ﺭﺍﺪﻘﻤﺑ [BloodDinner]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻪﺘﻘﺤﻟﺃ ﻱﺬﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]\nﻦﻣ 50 ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺖﻜﻠﻬﺘﺳﺍ ﺍﺫﺇ -\nﻦﻴﺘﻴﻓﺎﺿﺇ 2 ﻖﻟ ،[BloodDinner]\n[Paralysis] ﻦﻣ"
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺖﻜﻠﻬﺘﺳﺍ ﺍﺫﺇ -\n،[BloodDinner] ﻦﻣ 50\nﻦﻣ ﻦﻴﺘﻴﻓﺎﺿﺇ 2 ﻖﻟ\n[Paralysis]"
                 }
               ]
             }
@@ -363,7 +363,7 @@
         {
           "level": 1,
           "name": "- 2 ﻲﺗﻮﺨﻴﻛ ﻥﻭﺪﻟ ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﻥﻮﻨﻓ\nﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ",
-          "desc": "ﻐﺑ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[SwirlingBlood]\nﻦﻣ 100 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍﻭ ؛[BloodDinner]\nﻜﻟ ﻉﺭﺪﻟﺍ ﺔﺻ ﻦﻣ 20ﻭ [BloodArmor]\nﺔﻜﻠﻬﺘﺴ [BloodDinner] ﻦﻣ 10\nﺎﻣ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ -\nﻰﻠﻋ ﻞﺼﺣﺎﻓ ،[BloodDinner] ﻦﻣ ﻲﻔﻜﻳ\n.ﺍﻮﻓ ﺎﻬﻠﻓﻭ [Laceration] ﻦﻣ 50\nﻞﺼﺣﺍ .[Laceration] ﺩﺪﻋ ﻦﻣ 2 ﺮﺴﺧﺍ\nﺾﺨ ﻻ) ﻉﺭﺪﻟﺍ ﺔﺻ ﻦﻣ 200 ﻰﻠﻋ\n(0 ﻰﻟﺇ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﺻ ﺭﺮﻀﻟﺍ ﺍﺬﻫ\nﻉﺭﺪﻟﺍ ﺔﺻ ﺖﻣﺍﺩ ﺎﻣ [DefeatDuel]\nﻞﺼﺣﺍ ،ﺔﻤﺋﺎﻗ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻦﻋ ﺔﺠﺗﺎﻨﻟﺍ\n[Vulnerable] ﻦﻣ 3 ﻰﻠﻋ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻖﻠ [DefeatDuel]\n%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ\nﻝﺎﺘﻘﻟﺍ ﺔﻠﺣﺮﻣ ﻲﻬﺘﻨﺗ [EndSkill]",
+          "desc": "ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ ﻐﺑ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[SwirlingBlood]\nﻦﻣ 100 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﻰﻠﻋ ﻞﺼﺣﺍﻭ ؛[BloodDinner]\nﻦﻣ 1\nﺔﺻ ﻦﻣ 20ﻭ [BloodArmor]\nﻦﻣ 10 ﻜﻟ ﻉﺭﺪﻟﺍ\nﺔﻜﻠﻬﺘﺴ [BloodDinner]\nﻩﺬﻫ ﻯﺪﻟ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ -\nﺎﻣ ﺓﺪﺣﻮﻟﺍ\n،[BloodDinner] ﻦﻣ ﻲﻔﻜﻳ\nﻰﻠﻋ ﻞﺼﺣﺎﻓ\n.ﺍﻮﻓ ﺎﻬﻠﻓﻭ [Laceration] ﻦﻣ 50\n.[Laceration] ﺩﺪﻋ ﻦﻣ 2 ﺮﺴﺧﺍ\nﺔﺻ ﻦﻣ 200 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﺮﻀﻟﺍ ﺍﺬﻫ ﺾﺨ ﻻ) ﻉﺭﺪﻟﺍ\n(0 ﻰﻟﺇ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﺻ\nﺖﻣﺍﺩ ﺎﻣ [DefeatDuel]\nﻩﺬﻫ ﻦﻋ ﺔﺠﺗﺎﻨﻟﺍ ﻉﺭﺪﻟﺍ ﺔﺻ\n3 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺔﻤﺋﺎﻗ ﺓﺭﺎﻬﻤﻟﺍ\n[Vulnerable] ﻦﻣ\nﻩﺬﻫ ﻖﻠ [DefeatDuel]\n%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﺓﺭﺎﻬﻤﻟﺍ\nﺔﻠﺣﺮﻣ ﻲﻬﺘﻨﺗ [EndSkill]\nﻝﺎﺘﻘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -406,7 +406,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺓﺮﻣﺎﻐﻟﺍ ﺖﻬﺘﻧﺍ</nobr>",
-          "desc": "%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﻜﻟ\n(%200 ﻰﺼﻗﺃ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺤﺑ) [BloodArmor] ﻦﻣ 3 ﻜﻟ\n(%100 ﻰﺼﻗﺃ\nﻞﻘﻌﻟﺍ - 45) ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﺪﻌﺘﺳﺍﻭ [BloodDinner] ﻦﻣ (ﻲﻟﺎﺤﻟﺍ\n45 ﻰﺣ ﻞﻘﻌﻟﺍ\nﻦﻣ ﻲﻔﻜﻳ ﺎﻣ ﻙﺎﻨﻫ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ -\nﻦﻣ 20 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،[BloodDinner]\n45 ﻰﺣ ﻞﻘﻌﻟﺍ ﺪﻌﺘﺳﺍﻭ [Laceration]\nﻱﻭﺎﺴﺗ ﻉﺭﺩ ﺔﺻ ﻰﻠﻋ ﻞﺼﺣﺍ -\nﺤﺑ) ﺔﻴﺒﺘﻟﺍ [BloodDinner]\n(100 ﻰﺼﻗﺃ\nﻦﻣ 10 ﻖﻟ [WinDuel]\n[Laceration]\n[BloodDinner] ﺩ [EndSkill]\nﻱﺬﻟﺍ ﺔﺼﻟﺍ ﺭﺮﺿ ﺭﺍﺪﻘﻤﺑ\nﻑﺪﻬﻟﺎﺑ ﻪﺘﻘﺤﻟﺃ\nﺩﻓ ،ﻑﺪﻬﻟﺍ ﻡﺰ ﺍﺫﺇ [EndSkill]\nﻰﺼﻗﺃ ﺭﺍﺪﻘﻤﺑ [BloodDinner]\nﻑﺪﻬﻟﺍ ﺔﺻ",
+          "desc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻰﻠﻋ [Laceration] ﻜﻟ 10%+\n(%200 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻦﻣ 3 ﻜﻟ 10%+\nﻰﺼﻗﺃ ﺤﺑ) [BloodArmor]\n(100%\n- 45) ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﻦﻣ (ﻲﻟﺎﺤﻟﺍ ﻞﻘﻌﻟﺍ\nﻞﻘﻌﻟﺍ ﺪﻌﺘﺳﺍﻭ [BloodDinner]\n45 ﻰﺣ\nﻦﻣ ﻲﻔﻜﻳ ﺎﻣ ﻙﺎﻨﻫ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ -\nﻰﻠﻋ ﻞﺼﺣﺎﻓ ،[BloodDinner]\nﺪﻌﺘﺳﺍﻭ [Laceration] ﻦﻣ 20\nﻰﻠﻋ ﻞﺼﺣﺍ - 45 ﻰﺣ ﻞﻘﻌﻟﺍ\nﻱﻭﺎﺴﺗ ﻉﺭﺩ ﺔﺻ\nﺤﺑ) ﺔﻴﺒﺘﻟﺍ [BloodDinner]\n(100 ﻰﺼﻗﺃ\nﻦﻣ 10 ﻖﻟ [WinDuel]\n[Laceration]\nﺩ [EndSkill]\nﺭﺮﺿ ﺭﺍﺪﻘﻤﺑ [BloodDinner]\nﻱﺬﻟﺍ ﺔﺼﻟﺍ\nﻑﺪﻬﻟﺎﺑ ﻪﺘﻘﺤﻟﺃ\n،ﻑﺪﻬﻟﺍ ﻡﺰ ﺍﺫﺇ [EndSkill]\nﺭﺍﺪﻘﻤﺑ [BloodDinner] ﺩﻓ\nﻑﺪﻬﻟﺍ ﺔﺻ ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -414,10 +414,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 3+ﻭ [Laceration] ﻦﻣ 10 ﻖﻟ\n[Laceration] ﺩﺪﻋ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[Laceration] ﻦﻣ 10 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Laceration]\nﺎﻣ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [Laceration]\nﻑﺪﻬﻟﺍ ﺍﺪﻋ"
+                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Laceration]\nﻊﻴﻤﺟ ﻰﻠﻋ [Laceration]\nﻑﺪﻬﻟﺍ ﺍﺪﻋ ﺎﻣ ﺀﺍﺪﻋﻷﺍ"
                 }
               ]
             }
@@ -431,7 +431,7 @@
         {
           "level": 1,
           "name": "<nobr>...ﺓﺮﻣﺎﻐﻟﺍ ﺖﻬﺘﻧﺍ</nobr>",
-          "desc": "%40+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻰﻠﻋ [Laceration] ﻉﻮﻤﺠﻣ) 10 ﻜﻟ\n(%200 ﻰﺼﻗﺃ ﺤﺑ) (ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻩﺬﻫ ﺎﻬﺘﻜﻠﻬﺘﺳﺍ [BloodDinner] ﻜﻟ\n(%100 ﻰﺼﻗﺃ ﺤﺑ) ﺎﻤﻛﺍﺮﺗ ﺓﺪﺣﻮﻟﺍ\nﻞﻘﻌﻟﺍ - 45) ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﺪﻌﺘﺳﺍﻭ [BloodDinner] ﻦﻣ (ﻲﻟﺎﺤﻟﺍ\n45 ﻰﺣ ﻞﻘﻌﻟﺍ\nﻦﻣ ﻲﻔﻜﻳ ﺎﻣ ﻙﺎﻨﻫ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ -\nﻦﻣ 20 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،[BloodDinner]\n45 ﻰﺣ ﻞﻘﻌﻟﺍ ﺪﻌﺘﺳﺍﻭ [Laceration]\nﻱﻭﺎﺴﺗ ﻉﺭﺩ ﺔﺻ ﻰﻠﻋ ﻞﺼﺣﺍ -\nﺤﺑ) ﺔﻴﺒﺘﻟﺍ [BloodDinner]\n(100 ﻰﺼﻗﺃ\nﻦﻣ 10 ﻖﻟ [WinDuel]\n[Laceration]\n[BloodDinner] ﺩ [EndSkill]\nﻱﺬﻟﺍ ﺔﺼﻟﺍ ﺭﺮﺿ ﺭﺍﺪﻘﻤﺑ\nﻑﺪﻬﻟﺎﺑ ﻪﺘﻘﺤﻟﺃ\nﺩﻓ ،ﻑﺪﻬﻟﺍ ﻡﺰ ﺍﺫﺇ [EndSkill]\nﻰﺼﻗﺃ ﺭﺍﺪﻘﻤﺑ [BloodDinner]\nﻑﺪﻬﻟﺍ ﺔﺻ",
+          "desc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻉﻮﻤﺠﻣ) 10 ﻜﻟ 40%+\n(ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [Laceration]\nﺍﺮﺿ ﻖﻟ (%200 ﻰﺼﻗﺃ ﺤﺑ)\nﻜﻟ %10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﻩﺬﻫ ﺎﻬﺘﻜﻠﻬﺘﺳﺍ [BloodDinner]\nﻰﺼﻗﺃ ﺤﺑ) ﺎﻤﻛﺍﺮﺗ ﺓﺪﺣﻮﻟﺍ\n(100%\n- 45) ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﻦﻣ (ﻲﻟﺎﺤﻟﺍ ﻞﻘﻌﻟﺍ\nﻞﻘﻌﻟﺍ ﺪﻌﺘﺳﺍﻭ [BloodDinner]\n45 ﻰﺣ\nﻦﻣ ﻲﻔﻜﻳ ﺎﻣ ﻙﺎﻨﻫ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ -\nﻰﻠﻋ ﻞﺼﺣﺎﻓ ،[BloodDinner]\nﻦﻣ 20\nﻞﻘﻌﻟﺍ ﺪﻌﺘﺳﺍﻭ [Laceration]\n45 ﻰﺣ\nﻱﻭﺎﺴﺗ ﻉﺭﺩ ﺔﺻ ﻰﻠﻋ ﻞﺼﺣﺍ -\nﺤﺑ) ﺔﻴﺒﺘﻟﺍ [BloodDinner]\n(100 ﻰﺼﻗﺃ\nﻦﻣ 10 ﻖﻟ [WinDuel]\n[Laceration]\nﺩ [EndSkill]\nﺭﺮﺿ ﺭﺍﺪﻘﻤﺑ [BloodDinner]\nﻱﺬﻟﺍ ﺔﺼﻟﺍ\nﻑﺪﻬﻟﺎﺑ ﻪﺘﻘﺤﻟﺃ\nﻡﺰ ﺍﺫﺇ [EndSkill]\nﺩﻓ ،ﻑﺪﻬﻟﺍ\nﻰﺼﻗﺃ ﺭﺍﺪﻘﻤﺑ [BloodDinner]\nﻑﺪﻬﻟﺍ ﺔﺻ",
           "coinlist": [
             {
               "coindescs": [
@@ -439,7 +439,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻦﻣ 3+ﻭ [Laceration] ﻦﻣ 10 ﻖﻟ\n[Laceration] ﺩﺪﻋ"
+                  "desc": "[Laceration] ﻦﻣ 10 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
                 }
               ]
             }
@@ -453,15 +453,15 @@
         {
           "level": 1,
           "name": "ﻂﻐﻀﻟﺍ",
-          "desc": "5 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath] ﺓﺷ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
+          "desc": "ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\n[Breath] ﺓﺷ ﻦﻣ 5 ﻜﻟ 1+\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(3 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺓﺷ ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺓﺷ"
                 },
                 {
-                  "desc": "3 ﻖﻟ [CriticalOnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Vibration] ﺓﺷ ﻦﻣ\n[Vibration]"
+                  "desc": "ﻖﻟ [CriticalOnSucceedAttack]\n[Vibration] ﺓﺷ ﻦﻣ 3\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+ﻭ"
                 }
               ]
             }
@@ -475,18 +475,18 @@
         {
           "level": 1,
           "name": "ﻚﻴﻜﻔﺘﻟﺍ",
-          "desc": "3 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath] ﺓﺷ ﻦﻣ\n(5 ﻰﺼﻗﺃ ﺤﺑ)",
+          "desc": "ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\n[Breath] ﺓﺷ ﻦﻣ 3 ﻜﻟ 1+\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(5 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺓﺷ ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺓﺷ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [WinDuelAttack]\n[Vibration]"
+                  "desc": "[WinDuelAttack]\nﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ\n[Vibration]"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\nﻞﻴﻌﻔﺗ ﺪﻨﻋ .[VibrationExplosion]\n،ﻑﺪﻬﻟﺍ ﻰﻠﻋ [VibrationExplosion]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ\n1 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\nﺪﻨﻋ .[VibrationExplosion]\n[VibrationExplosion] ﻞﻴﻌﻔﺗ\nﺩﺪﻋ ﻞﻗ ،ﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration]\n1 ﺭﺍﺪﻘﻤﺑ"
                 }
               ]
             }
@@ -500,7 +500,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻞﻴﻠﺤﺘﻟﺍ ﺀﺍﺮﺟﺇ</nobr>",
-          "desc": "،[Breath] ﺓﺷ ﻦﻣ +10 ﺪﻨﻋ [WhenUse]\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [Breath] ﺓﺷ ﻦﻣ ﻚﻠﻬﺘﺳﺍ\nﺓﺷ ﻦﻣ 3 ﻜﻟ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻦﻣ 2+\n.(4 ﻰﺼﻗﺃ ﺤﺑ) ﺔﻜﻠﻬﺘﺴ [Breath]\nﻜﻟ [Breath] ﻦﻣ ﺔﻓﺎﺿﺇ 3 ﻚﻠﻬﺘﺳﺍ\nﺍﺬﻬﺑ ﺖﺒﺴﻛﺍ ﺔﺋﺎﻬﻧ ﺓﻗ ﺔﻄﻘ\nﺮﻴﺛﺄﺘﻟﺍ",
+          "desc": "ﻦﻣ +10 ﺪﻨﻋ [WhenUse]\nﻦﻣ ﻚﻠﻬﺘﺳﺍ ،[Breath] ﺓﺷ\n2+ ﻰﻠﻋ ﻞﺼﺤﺘﻟ [Breath] ﺓﺷ\nﻦﻣ 3 ﻜﻟ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻦﻣ\nﺤﺑ) ﺔﻜﻠﻬﺘﺴ [Breath] ﺓﺷ\nﺔﻓﺎﺿﺇ 3 ﻚﻠﻬﺘﺳﺍ .(4 ﻰﺼﻗﺃ\nﺓﻗ ﺔﻄﻘ ﻜﻟ [Breath] ﻦﻣ\nﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻬﺑ ﺖﺒﺴﻛﺍ ﺔﺋﺎﻬﻧ",
           "coinlist": [
             {
               "coindescs": [
@@ -508,13 +508,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\n،[Vibration] ﺩﺪﻋ ﻦﻣ +5 ﻑﺪﻬﻟﺍ\nﺪﻨﻋ .[VibrationExplosion] ﻞﻔﻓ\nﻰﻠﻋ [VibrationExplosion] ﻞﻴﻌﻔﺗ\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ ،ﻑﺪﻬﻟﺍ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
+                  "desc": "ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ +5 ﻑﺪﻬﻟﺍ\nﻞﻔﻓ ،[Vibration]\nﺪﻨﻋ .[VibrationExplosion]\n[VibrationExplosion] ﻞﻴﻌﻔﺗ\nﺩﺪﻋ ﻞﻗ ،ﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration]\n1 ﺭﺍﺪﻘﻤﺑ"
                 },
                 {
-                  "desc": "ﺓﺷ ﻦﻣ 5 ﻖﻟ [WinDuelAttack]\n[Vibration] ﺩﺪﻋ ﻦﻣ 3+ﻭ [Vibration]"
+                  "desc": "[WinDuelAttack]\nﺓﺷ ﻦﻣ 5 ﻖﻟ\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Vibration]\n[Vibration]"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\nﺪﻨﻋ .ﻦﻴﺗﻣ [VibrationExplosion]\nﻰﻠﻋ [VibrationExplosion] ﻞﻴﻌﻔﺗ\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ ،ﻑﺪﻬﻟﺍ\nﺓﺪﺣﺍﻭ ﺓﻣ ﻞﻫﺎﺠﺗﻭ) 1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ\nﺕﺯﺎﻓ ﺍﺫﺇ [Vibration] ﺩﺪﻋ ﻞﻴﻠﻘﺗ ﻦﻣ\n(ﻙﺎﺒﺘﺷﻻﺎﺑ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\n.ﻦﻴﺗﻣ [VibrationExplosion]\nﻞﻴﻌﻔﺗ ﺪﻨﻋ\nﻰﻠﻋ [VibrationExplosion]\nﺩﺪﻋ ﻞﻗ ،ﻑﺪﻬﻟﺍ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration]\nﺓﻣ ﻞﻫﺎﺠﺗﻭ) 1 ﺭﺍﺪﻘﻤﺑ\nﺩﺪﻋ ﻞﻴﻠﻘﺗ ﻦﻣ ﺓﺪﺣﺍﻭ\nﻩﺬﻫ ﺕﺯﺎﻓ ﺍﺫﺇ [Vibration]\n(ﻙﺎﺒﺘﺷﻻﺎﺑ ﺓﺪﺣﻮﻟﺍ"
                 }
               ]
             }
@@ -528,7 +528,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺀﺎﻨﻓﻹﺍ ﻞﺴﻠﺴﺗ ﻞﻴﻌﻔﺗ</nobr>",
-          "desc": "ﺩﺪﻋﻭ ﺓﺷ ﻒﺼﻧ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath]\nﻉﻮﻤﺠﻣ) ﻱﻭﺎﺴﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ -\n(2 ÷ ﺔﻜﻠﻬﺘﺴﻟﺍ [Breath] ﺩﺪﻋﻭ ﺓﺷ\n(20 ﻰﺼﻗﺃ ﺤﺑ)\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ -\n[Breath] ﺩﺪﻋﻭ ﺓﺷ ﻉﻮﻤﺠﻣ)+\n(%50 ﻰﺼﻗﺃ ﺤﺑ) %(2 × ﺔﻜﻠﻬﺘﺴﻟﺍ\n[Breath] ﺩﺪﻋﻭ ﺓﺷ ﻉﻮﻤﺠﻣ)+ -\nﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﺿ %(4 × ﺔﻜﻠﻬﺘﺴﻟﺍ\n(%100 ﻰﺼﻗﺃ ﺤﺑ) ﺔﺟﺮﺤﻟﺍ\n[Breath] ﺩﺪﻋ ﻞﻗ [DefeatDuel]\nﻒﺼﻨﻟﺍ ﻰﻟﺇ ﻲﺒﺘﻟﺍ",
+          "desc": "ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﺩﺪﻋﻭ ﺓﺷ ﻒﺼﻧ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath]\nﻱﻭﺎﺴﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ -\n[Breath] ﺩﺪﻋﻭ ﺓﺷ ﻉﻮﻤﺠﻣ)\n(2 ÷ ﺔﻜﻠﻬﺘﺴﻟﺍ\n(20 ﻰﺼﻗﺃ ﺤﺑ)\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ -\n[Breath] ﺩﺪﻋﻭ ﺓﺷ ﻉﻮﻤﺠﻣ)+\nﻰﺼﻗﺃ ﺤﺑ) %(2 × ﺔﻜﻠﻬﺘﺴﻟﺍ\n(50%\nﺩﺪﻋﻭ ﺓﺷ ﻉﻮﻤﺠﻣ)+ -\n%(4 × ﺔﻜﻠﻬﺘﺴﻟﺍ [Breath]\nﺤﺑ) ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﺿ\n(%100 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻞﻗ [DefeatDuel]\nﻒﺼﻨﻟﺍ ﻰﻟﺇ ﻲﺒﺘﻟﺍ [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -536,13 +536,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻲﻓ ﺭﺮﺿ ﻱﺃ ﻡﺪﺨﺘﺴﻟﺍ ﻠﺘﻳ ﻢﻟ ﺍﺫﺇ\nﻦﻤﺿﺎﻓ ،ﻖﺑﺎﺴﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺼﻟﺍ\nﺔﺟﺮﺣ ﺔﺑﺮﺿ"
+                  "desc": "ﻱﺃ ﻡﺪﺨﺘﺴﻟﺍ ﻠﺘﻳ ﻢﻟ ﺍﺫﺇ\nﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺼﻟﺍ ﻲﻓ ﺭﺮﺿ\nﺔﺑﺮﺿ ﻦﻤﺿﺎﻓ ،ﻖﺑﺎﺴﻟﺍ\nﺔﺟﺮﺣ"
                 },
                 {
-                  "desc": "ﺔﺼﻟﺍ ﻲﻓ ﺍﺮﺿ ﻡﺪﺨﺘﺴﻟﺍ ﻰﻘﻠﺗ ﺍﺫﺇ\nﺔﺑﺮﺿ ﺪﺟﻮ ﻼﻓ ،ﻖﺑﺎﺴﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\nﺍﺮﺿ ﻖﻟ ﻚﻟﺫ ﻦﻣ ﺪﺑﻭ ؛ﺔﺟﺮﺣ\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ"
+                  "desc": "ﺍﺮﺿ ﻡﺪﺨﺘﺴﻟﺍ ﻰﻘﻠﺗ ﺍﺫﺇ\nﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺼﻟﺍ ﻲﻓ\nﺔﺑﺮﺿ ﺪﺟﻮ ﻼﻓ ،ﻖﺑﺎﺴﻟﺍ\nﻖﻟ ﻚﻟﺫ ﻦﻣ ﺪﺑﻭ ؛ﺔﺟﺮﺣ\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\n.ﺕﺍﻣ ﺙﻼﺛ [VibrationExplosion]\nﻰﻠﻋ [VibrationExplosion] ﻞﻴﻌﻔﺗ ﺪﻨﻋ\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ ،ﻑﺪﻬﻟﺍ\n9 ﻞﻴﻠﻘﺗ ﻰﺼﻗﺃ ﺤﺑ) 3 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ\n([Vibration] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\nﺙﻼﺛ [VibrationExplosion]\nﻞﻴﻌﻔﺗ ﺪﻨﻋ .ﺕﺍﻣ\nﻰﻠﻋ [VibrationExplosion]\nﺩﺪﻋ ﻞﻗ ،ﻑﺪﻬﻟﺍ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration]\nﻞﻴﻠﻘﺗ ﻰﺼﻗﺃ ﺤﺑ) 3 ﺭﺍﺪﻘﻤﺑ\n([Vibration] ﺩﺪﻋ ﻦﻣ 9"
                 }
               ]
             }
@@ -556,7 +556,7 @@
         {
           "level": 1,
           "name": "ﻞﺄﺘﻟﺍ",
-          "desc": "ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﻩﺬﻫ ﻰﻠﻋ [Breath] ﺓﺷ ﻦﻣ ﺔﻄﻘ\n(5 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺪﺣﻮﻟﺍ\nﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]\n،ﻉﺭﺩ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ -\n[Breath] ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﺎﻳﺃ ﻞﺼﺣﺎﻓ",
+          "desc": "ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺷ ﻦﻣ ﺔﻄﻘ ﻜﻟ 1+\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath]\n(5 ﻰﺼﻗﺃ ﺤﺑ)\n4 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath] ﺓﺷ ﻦﻣ\n،ﻉﺭﺩ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ -\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﺎﻳﺃ ﻞﺼﺣﺎﻓ\n[Breath]",
           "coinlist": [
             {}
           ]
@@ -569,15 +569,15 @@
         {
           "level": 1,
           "name": "ﻂﻐﻀﻟﺍ",
-          "desc": "5 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath] ﺓﺷ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
+          "desc": "ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\n[Breath] ﺓﺷ ﻦﻣ 5 ﻜﻟ 1+\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(3 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺓﺷ ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺓﺷ"
                 },
                 {
-                  "desc": "3 ﻖﻟ [CriticalOnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Vibration] ﺓﺷ ﻦﻣ\n[Vibration]"
+                  "desc": "ﻖﻟ [CriticalOnSucceedAttack]\n[Vibration] ﺓﺷ ﻦﻣ 3\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+ﻭ"
                 }
               ]
             }
@@ -591,18 +591,18 @@
         {
           "level": 1,
           "name": "ﻚﻴﻜﻔﺘﻟﺍ",
-          "desc": "3 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath] ﺓﺷ ﻦﻣ\n(5 ﻰﺼﻗﺃ ﺤﺑ)\n<color=#ff6000><mark=#ff000040><b><u>ﻦﻣ +20 ﻑﺪﻬﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>ﻛ ﻝﺤﻓ ،[ObservedPerson]</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻲﻓ ﺕﻼﻤﻟﺍ</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>[SuperCoin]</u></b></mark></color>",
+          "desc": "ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\n[Breath] ﺓﺷ ﻦﻣ 3 ﻜﻟ 1+\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(5 ﻰﺼﻗﺃ\n<color=#ff6000><mark=#ff000040><b><u>ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>ﻦﻣ +20 ﻑﺪﻬﻟﺍ</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>ﻛ ﻝﺤﻓ ،[ObservedPerson]</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻲﻓ ﺕﻼﻤﻟﺍ</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>[SuperCoin]</u></b></mark></color>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺓﺷ ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺓﺷ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [WinDuelAttack]\n[Vibration]"
+                  "desc": "[WinDuelAttack]\nﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ\n[Vibration]"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration]"
+                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -616,7 +616,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻞﻴﻠﺤﺘﻟﺍ ﺀﺍﺮﺟﺇ</nobr>",
-          "desc": "،[Breath] ﺓﺷ ﻦﻣ +10 ﺪﻨﻋ [WhenUse]\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [Breath] ﺓﺷ ﻦﻣ ﻚﻠﻬﺘﺳﺍ\nﺓﺷ ﻦﻣ 3 ﻜﻟ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻦﻣ 2+\n(4 ﻰﺼﻗﺃ ﺤﺑ) ﺔﻜﻠﻬﺘﺴ [Breath]",
+          "desc": "ﻦﻣ +10 ﺪﻨﻋ [WhenUse]\nﻦﻣ ﻚﻠﻬﺘﺳﺍ ،[Breath] ﺓﺷ\n2+ ﻰﻠﻋ ﻞﺼﺤﺘﻟ [Breath] ﺓﺷ\nﻦﻣ 3 ﻜﻟ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻦﻣ\nﺤﺑ) ﺔﻜﻠﻬﺘﺴ [Breath] ﺓﺷ\n(4 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -624,13 +624,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\n،[Vibration] ﺩﺪﻋ ﻦﻣ +5 ﻑﺪﻬﻟﺍ\nﺛ ؛[VibrationExplosion] ﻞﻔﻓ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ\n1 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ +5 ﻑﺪﻬﻟﺍ\nﻞﻔﻓ ،[Vibration]\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﺓﺷ ﻦﻣ 5 ﻖﻟ [WinDuelAttack]\n[Vibration] ﺩﺪﻋ ﻦﻣ 3+ﻭ [Vibration]"
+                  "desc": "[WinDuelAttack]\nﺓﺷ ﻦﻣ 5 ﻖﻟ\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Vibration]\n[Vibration]"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\nﺛ ؛ﻦﻴﺗﻣ [VibrationExplosion]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ\n2 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\n؛ﻦﻴﺗﻣ [VibrationExplosion]\n[Vibration] ﺩﺪﻋ ﻞﻗ ﺛ\n2 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻰﻠﻋ"
                 }
               ]
             }
@@ -644,7 +644,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺀﺎﻨﻓﻹﺍ ﻞﺴﻠﺴﺗ ﻞﻴﻌﻔﺗ</nobr>",
-          "desc": "ﺩﺪﻋﻭ ﺓﺷ ﻒﺼﻧ ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath]\nﻉﻮﻤﺠﻣ) ﻱﻭﺎﺴﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ -\n(2 ÷ ﺔﻜﻠﻬﺘﺴﻟﺍ [Breath] ﺩﺪﻋﻭ ﺓﺷ\n(20 ﻰﺼﻗﺃ ﺤﺑ)\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ -\n[Breath] ﺩﺪﻋﻭ ﺓﺷ ﻉﻮﻤﺠﻣ)+\n(%50 ﻰﺼﻗﺃ ﺤﺑ) %(2 × ﺔﻜﻠﻬﺘﺴﻟﺍ\n[Breath] ﺩﺪﻋﻭ ﺓﺷ ﻉﻮﻤﺠﻣ)+ -\nﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﺿ %(4 × ﺔﻜﻠﻬﺘﺴﻟﺍ\n(%100 ﻰﺼﻗﺃ ﺤﺑ) ﺔﺟﺮﺤﻟﺍ\n[Breath] ﺩﺪﻋ ﻞﻗ [DefeatDuel]\nﻒﺼﻨﻟﺍ ﻰﻟﺇ ﻲﺒﺘﻟﺍ",
+          "desc": "ﻚﻠﻬﺘﺳﺍ [WhenUse]\nﺩﺪﻋﻭ ﺓﺷ ﻒﺼﻧ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath]\nﻱﻭﺎﺴﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ -\n[Breath] ﺩﺪﻋﻭ ﺓﺷ ﻉﻮﻤﺠﻣ)\n(2 ÷ ﺔﻜﻠﻬﺘﺴﻟﺍ\n(20 ﻰﺼﻗﺃ ﺤﺑ)\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ -\n[Breath] ﺩﺪﻋﻭ ﺓﺷ ﻉﻮﻤﺠﻣ)+\nﻰﺼﻗﺃ ﺤﺑ) %(2 × ﺔﻜﻠﻬﺘﺴﻟﺍ\n(50%\nﺩﺪﻋﻭ ﺓﺷ ﻉﻮﻤﺠﻣ)+ -\n%(4 × ﺔﻜﻠﻬﺘﺴﻟﺍ [Breath]\nﺤﺑ) ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ ﺭﺮﺿ\n(%100 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻞﻗ [DefeatDuel]\nﻒﺼﻨﻟﺍ ﻰﻟﺇ ﻲﺒﺘﻟﺍ [Breath]",
           "coinlist": [
             {
               "coindescs": [
@@ -652,13 +652,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻲﻓ ﺭﺮﺿ ﻱﺃ ﻡﺪﺨﺘﺴﻟﺍ ﻠﺘﻳ ﻢﻟ ﺍﺫﺇ\nﻦﻤﺿﺎﻓ ،ﻖﺑﺎﺴﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺼﻟﺍ\nﺔﺟﺮﺣ ﺔﺑﺮﺿ"
+                  "desc": "ﻱﺃ ﻡﺪﺨﺘﺴﻟﺍ ﻠﺘﻳ ﻢﻟ ﺍﺫﺇ\nﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺼﻟﺍ ﻲﻓ ﺭﺮﺿ\nﺔﺑﺮﺿ ﻦﻤﺿﺎﻓ ،ﻖﺑﺎﺴﻟﺍ\nﺔﺟﺮﺣ"
                 },
                 {
-                  "desc": "ﺔﺼﻟﺍ ﻲﻓ ﺍﺮﺿ ﻡﺪﺨﺘﺴﻟﺍ ﻰﻘﻠﺗ ﺍﺫﺇ\nﺔﺑﺮﺿ ﺪﺟﻮ ﻼﻓ ،ﻖﺑﺎﺴﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\nﺍﺮﺿ ﻖﻟ ﻚﻟﺫ ﻦﻣ ﺪﺑﻭ ؛ﺔﺟﺮﺣ\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ"
+                  "desc": "ﺍﺮﺿ ﻡﺪﺨﺘﺴﻟﺍ ﻰﻘﻠﺗ ﺍﺫﺇ\nﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺼﻟﺍ ﻲﻓ\nﺔﺑﺮﺿ ﺪﺟﻮ ﻼﻓ ،ﻖﺑﺎﺴﻟﺍ\nﻖﻟ ﻚﻟﺫ ﻦﻣ ﺪﺑﻭ ؛ﺔﺟﺮﺣ\n%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\nﺛ ؛ﺕﺍﻣ ﺙﻼﺛ [VibrationExplosion]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻞﻗ\n3 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\nﺙﻼﺛ [VibrationExplosion]\nﺩﺪﻋ ﻞﻗ ﺛ ؛ﺕﺍﻣ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration]\n3 ﺭﺍﺪﻘﻤﺑ"
                 }
               ]
             }
@@ -672,7 +672,7 @@
         {
           "level": 1,
           "name": "ﻞﺄﺘﻟﺍ",
-          "desc": "[CanDuelGuard]\n3 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Breath] ﺓﺷ ﻦﻣ\n(5 ﻰﺼﻗﺃ ﺤﺑ)\nﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath]\n،ﻉﺭﺩ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ -\n[Breath] ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﺎﻳﺃ ﻞﺼﺣﺎﻓ",
+          "desc": "[CanDuelGuard]\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\n[Breath] ﺓﺷ ﻦﻣ 3 ﻜﻟ 1+\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(5 ﻰﺼﻗﺃ\n4 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Breath] ﺓﺷ ﻦﻣ\n،ﻉﺭﺩ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ -\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﺎﻳﺃ ﻞﺼﺣﺎﻓ\n[Breath]",
           "coinlist": [
             {
               "coindescs": [

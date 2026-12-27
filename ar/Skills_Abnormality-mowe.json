@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﻣﺎﻣﺃ ﻞﺬﺗ</nobr>",
-          "desc": "ﻦﻣ +4 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Laceration]",
+          "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،[Laceration] ﻦﻣ +4 ﻑﺪﻬﻟﺍ\n1+ ﻙﺎﺒﺘﺷﻻﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -25,12 +25,12 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﻘﻔﺸﻠﻟ ﺮﻴﺜﻟﺍ ﺎﻬﺃ</nobr>",
-          "desc": "ﻦﻣ +4 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Laceration]",
+          "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،[Laceration] ﻦﻣ +4 ﻑﺪﻬﻟﺍ\n1+ ﻙﺎﺒﺘﺷﻻﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -44,7 +44,7 @@
         {
           "level": 1,
           "name": "<nobr>!...ﺪﻌﺘﺑﺍ ...ـﺑﺍ</nobr>",
-          "desc": "ﻦﻣ +4 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Laceration]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [WhenUse]\n[Laceration] ﻦﻣ ﺩﺪﻋ ﻜﻟ %5+ ﺔﺒﺴﻨﺑ\n(%20 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ",
+          "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،[Laceration] ﻦﻣ +4 ﻑﺪﻬﻟﺍ\n[WhenUse] 1+ ﻙﺎﺒﺘﺷﻻﺍ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻦﻣ ﺩﺪﻋ ﻜﻟ %5+ ﺔﺒﺴﻨﺑ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(%20 ﻰﺼﻗﺃ",
           "coinlist": [
             {},
             {
@@ -64,19 +64,19 @@
         {
           "level": 1,
           "name": "<nobr>ﺐﻛﻮﻤﻟﺍ ﺮﻴﻣﺃ</nobr>",
-          "desc": "ﻡﻮﺠﻫ ﻥﺯﻭ ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﺎﻬﻴﻠﻋ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﺩﺪﻋ ﻱﻭﺎﺴﻳ\n(5 ﻰﺼﻗﺃ ﺤﺑ) [Laceration]\nﻦﻣ +4 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،[Laceration]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration] ﺩﺪﻋ\n[KeptBlood] ﻦﻣ 1 ﺮﺴﺧﺍ [DefeatDuel]",
+          "desc": "ﻥﺯﻭ ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻡﻮﺠﻫ\nﺎﻬﻴﻠﻋ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﺩﺪﻋ ﻱﻭﺎﺴﻳ\n(5 ﻰﺼﻗﺃ ﺤﺑ) [Laceration]\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻘﻟﺍ ،[Laceration] ﻦﻣ +4 ﻑﺪﻬﻟﺍ\n[WhenUse] 1+ ﺔﺳﺎﺳﻷﺍ\nﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration] ﺩﺪﻋ\nﻦﻣ 1 ﺮﺴﺧﺍ [DefeatDuel]\n[KeptBlood]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
@@ -104,7 +104,7 @@
         {
           "level": 1,
           "name": "<nobr>!...ﻡﺩ ...ﻡﺩ ...ﻡﺩ</nobr>",
-          "desc": "ﻦﻣ +8 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration]\n[KeptBlood] ﻦﻣ 1 ﺮﺴﺧﺍ [DefeatDuel]",
+          "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،[Laceration] ﻦﻣ +8 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ\nﻦﻣ 1 ﺮﺴﺧﺍ [DefeatDuel]\n[KeptBlood]",
           "coinlist": [
             {
               "coindescs": [
@@ -112,14 +112,14 @@
                   "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Laceration]\n[Laceration]"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺔﻠﻤﻟﺍ ﻖﻠ ،[Laceration] ﻦﻣ +10\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺔﻴﻟﺎﺘﻟﺍ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\n،[Laceration] ﻦﻣ +10 ﻑﺪﻬﻟﺍ\nﺍﺮﺿ ﺔﻴﻟﺎﺘﻟﺍ ﺔﻠﻤﻟﺍ ﻖﻠ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[KeptBlood]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[KeptBlood] ﻦﻣ 1"
                 },
                 {
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
@@ -136,7 +136,7 @@
         {
           "level": 1,
           "name": "<nobr>!...ﻲﻧﺄﺷﻭ ﻲﻨﻋﺩ</nobr>",
-          "desc": "1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUseEvade]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration] ﻦﻣ ﺩﺪﻋ ﻜﻟ\n(4 ﻰﺼﻗﺃ ﺤﺑ)",
+          "desc": "ﺓﻘﻟﺍ [WhenUseEvade]\nﻦﻣ ﺩﺪﻋ ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(4 ﻰﺼﻗﺃ",
           "coinlist": [
             {}
           ]
@@ -149,7 +149,7 @@
         {
           "level": 1,
           "name": "<nobr>!...ﺐﻛﻮﻤﻟﺍ ...ﺮﻴﻣﺃ ...ﺎﻧﺃ</nobr>",
-          "desc": "[CantDuel]\nﺀﺎﻔﺸﺘﺳﻻﺍ ﺭﺍﺪﻘﻣ ﻒﺎﺿ [WhenUse]\n[TabExplain]ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺢﻣﺮﺑ\n0 ﻰﻟﺇ (SP) ﻞﻘﻌﻟﺍ ﺩﺎﻌﻳ [WhenUse]\nﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[KeptBlood]\nﻲﻬﺘﻨﻳﻭ ؛ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﺢﺮﺘﻳ ﻻ\n.ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻌﺑ ﺭﻭﺪﻟﺍ",
+          "desc": "[CantDuel]\nﺭﺍﺪﻘﻣ ﻒﺎﺿ [WhenUse]\nﺀﺎﻔﺸﺘﺳﻻﺍ\n[TabExplain]ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺢﻣﺮﺑ\nﻞﻘﻌﻟﺍ ﺩﺎﻌﻳ [WhenUse]\n[EndSkill] 0 ﻰﻟﺇ (SP)\nﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ\n[KeptBlood]\nﻲﻬﺘﻨﻳﻭ ؛ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﺢﺮﺘﻳ ﻻ\nﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻌﺑ ﺭﻭﺪﻟﺍ\n.ﺓﺭﺎﻬﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -189,7 +189,7 @@
         {
           "level": 1,
           "name": "<nobr>!...ﺍﺑﺃ ...ﺩﻮﻋﺃ ...ﻦﻟ</nobr>",
-          "desc": "ﻦﻣ 5 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(3 ﻰﺼﻗﺃ ﺤﺑ)\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Laceration] ﻦﻣ +4\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [WhenUse]\nﻰﻠﻋ [Laceration] ﻜﻟ %5+ ﺔﺒﺴﻨﺑ\n(%20 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ\nﺀﺎﻔﺸﺘﺳﻻﺍ ﺭﺍﺪﻘﻣ ﻒﺎﺿ [WhenUse]\n[TabExplain]ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺢﻣﺮﺑ\nﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[KeptBlood]",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻦﻣ 5 ﻜﻟ 1+\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]\n(3 ﻰﺼﻗﺃ ﺤﺑ)\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ\nﺓﻗ ،[Laceration] ﻦﻣ +4\n1+ ﺔﻠﻤﻟﺍ\nﺍﺮﺿ ﻖﻟ [WhenUse]\nﺎﻓﺎﺿﺇ\n[Laceration] ﻜﻟ %5+ ﺔﺒﺴﻨﺑ\nﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻰﻠﻋ\n(%20 ﻰﺼﻗﺃ\nﺭﺍﺪﻘﻣ ﻒﺎﺿ [WhenUse]\nﺀﺎﻔﺸﺘﺳﻻﺍ\n[TabExplain]ﺐﻠﺼﻟﺍ ﻡﺪﻟﺍ ﺢﻣﺮﺑ\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻦﻣ 10\n[KeptBlood]",
           "coinlist": [
             {
               "coindescs": [

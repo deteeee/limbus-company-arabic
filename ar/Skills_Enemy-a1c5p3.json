@@ -25,7 +25,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺡﺮﺠﻟﺍ ﻖﻳﺰﻤﺗ</nobr>",
-          "desc": ".ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﺪﻌﺘﺳﺍ [WinDuel]\nﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻑﺪﻬﻟﺍ ﻯﺪﻟ [Laceration]",
+          "desc": "ﻦﻣ 5 ﺪﻌﺘﺳﺍ [WinDuel]\n.ﻞﻘﻌﻟﺍ\n%5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻑﺪﻬﻟﺍ ﻯﺪﻟ [Laceration] ﻜﻟ",
           "coinlist": [
             {
               "coindescs": [
@@ -58,45 +58,45 @@
         {
           "level": 1,
           "name": "<nobr>!ﺓﺪﻠﺒﻟﺍ ﺍﻮﻤﺣﺍ</nobr>",
-          "desc": "ﻥﺍﺰﻻﺍ ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]",
+          "desc": "5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻥﺍﺰﻻﺍ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 1+"
                 },
                 {
-                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]"
+                  "desc": "ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 1+"
                 },
                 {
-                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]"
+                  "desc": "ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 1+"
                 },
                 {
-                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]"
+                  "desc": "ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 1+"
                 },
                 {
-                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]"
+                  "desc": "ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ"
                 }
               ]
             }
@@ -110,12 +110,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﻣﺮﻟﺍ ﺢﻣﺭ</nobr>",
-          "desc": "ﻥﺍﺰﻻﺍ ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 2+ﻭ",
+          "desc": "5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 2+ﻭ ﻥﺍﺰﻻﺍ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻓ ﺭﺮﻀﻟﺍ ﺽﺎﻔﺨﻧﺍ ﻦﻣ 2ﻭ ﺪﻴﻴﻘﺘﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺽﺎﻔﺨﻧﺍ ﻦﻣ 2ﻭ ﺪﻴﻴﻘﺘﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺭﺮﻀﻟﺍ"
                 }
               ]
             }
@@ -129,7 +129,7 @@
         {
           "level": 1,
           "name": "ﺔﻳﺎﻤﺣ",
-          "desc": "ﻩﺬﻫ ﻯﺪﻟ ﺎﻤﻨﻴﺑ ﻡﻮﺠﻬﻠﻟ ﺽﺮﻌﺘﻟﺍ ﺪﻨﻋ\nﺓﺩﺎﻳﺯ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻉﺭﺩ ﺓﺪﺣﻮﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ",
+          "desc": "ﻯﺪﻟ ﺎﻤﻨﻴﺑ ﻡﻮﺠﻬﻠﻟ ﺽﺮﻌﺘﻟﺍ ﺪﻨﻋ\nﻰﻠﻋ ﻞﺼﺣﺍ ،ﻉﺭﺩ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻲﻓ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ ﻦﻣ 1\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -153,14 +153,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttackHead]\nﻒﻳﺰﻨﻟﺍ ﺩﺪﻋ"
+                  "desc": "2+ ﻖﻟ [OnSucceedAttackHead]\nﻒﻳﺰﻨﻟﺍ ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttackHead]\nﻒﻳﺰﻨﻟﺍ ﺩﺪﻋ"
+                  "desc": "1+ ﻖﻟ [OnSucceedAttackHead]\nﻒﻳﺰﻨﻟﺍ ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -174,7 +174,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺡﺮﺠﻟﺍ ﺖﺤﻧ</nobr>",
-          "desc": ".ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﺪﻌﺘﺳﺍ [WinDuel]\nﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻑﺪﻬﻟﺍ ﻯﺪﻟ [Laceration]",
+          "desc": "ﻦﻣ 5 ﺪﻌﺘﺳﺍ [WinDuel]\n.ﻞﻘﻌﻟﺍ\n%5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻑﺪﻬﻟﺍ ﻯﺪﻟ [Laceration] ﻜﻟ",
           "coinlist": [
             {
               "coindescs": [
@@ -214,45 +214,45 @@
         {
           "level": 1,
           "name": "<nobr>!ﺓﺪﻠﺒﻟﺍ ﺍﻮﻤﺣﺍ</nobr>",
-          "desc": "ﻥﺍﺰﻻﺍ ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]",
+          "desc": "5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻥﺍﺰﻻﺍ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 1+"
                 },
                 {
-                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]"
+                  "desc": "ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 1+"
                 },
                 {
-                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]"
+                  "desc": "ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 1+"
                 },
                 {
-                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]"
+                  "desc": "ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 1+"
                 },
                 {
-                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]"
+                  "desc": "ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ"
                 }
               ]
             }
@@ -266,7 +266,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﻣﺮﻟﺍ ﺢﻣﺭ</nobr>",
-          "desc": "ﻥﺍﺰﻻﺍ ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 2+ﻭ",
+          "desc": "5 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻥﺍﺰﻻﺍ ﺩﺪﻋ ﻦﻣ 2+ﻭ ﻥﺍﺰﻻﺍ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
@@ -285,7 +285,7 @@
         {
           "level": 1,
           "name": "ﺔﻏﻭﺍﺮ",
-          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedEvade]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
+          "desc": "1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedEvade]\nﻲﻓ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
           "coinlist": [
             {
               "coindescs": [

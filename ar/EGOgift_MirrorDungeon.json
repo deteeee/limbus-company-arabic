@@ -52,11 +52,11 @@
       "simpleDesc": [
         {
           "abilityID": 9002,
-          "simpleDesc": "ﺓﺭﺎﻬﻤﻟﺍ ﻖﻓﺍﻮﺘﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+\nﺔﻣﺪﺨﺘﺴﻟﺍ"
+          "simpleDesc": "ﻖﻓﺍﻮﺘﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+\nﺔﻣﺪﺨﺘﺴﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ"
         },
         {
           "abilityID": 90021,
-          "simpleDesc": "ﺕﺎﻘﻓﺍﻮﺗ ﻊﻴﻤﺠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+\nﻡﺪﺨﺘﺴﻟﺍ ﺕﺍﺭﺎﻬﻣ"
+          "simpleDesc": "ﻊﻴﻤﺠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+\nﻡﺪﺨﺘﺴﻟﺍ ﺕﺍﺭﺎﻬﻣ ﺕﺎﻘﻓﺍﻮﺗ"
         }
       ]
     },
@@ -137,7 +137,7 @@
       "simpleDesc": [
         {
           "abilityID": 29005,
-          "simpleDesc": "1+ﻭ [Laceration] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         }
       ]
     },
@@ -148,11 +148,11 @@
       "simpleDesc": [
         {
           "abilityID": 9006,
-          "simpleDesc": "ﻢﻟ ﻲﺋﺍﻮﺸﻋ ﻖﻓﺍﻮﺘﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+\nﻖﺑﺎﺴﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻡﺪﺨﺘﺴ"
+          "simpleDesc": "ﻖﻓﺍﻮﺘﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+\nﻲﻓ ﻡﺪﺨﺘﺴ ﻢﻟ ﻲﺋﺍﻮﺸﻋ\nﻖﺑﺎﺴﻟﺍ ﺭﻭﺪﻟﺍ"
         },
         {
           "abilityID": 90061,
-          "simpleDesc": "ﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻊﻴﻤﺠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+\nﻖﺑﺎﺴﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻡﺪﺨﺘﺴ ﻢﻟ ﻲﺘﻟﺍ"
+          "simpleDesc": "ﻊﻴﻤﺠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+\nﻡﺪﺨﺘﺴ ﻢﻟ ﻲﺘﻟﺍ ﺕﺎﻘﻓﺍﻮﺘﻟﺍ\nﻖﺑﺎﺴﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         }
       ]
     },
@@ -163,11 +163,11 @@
       "simpleDesc": [
         {
           "abilityID": 9007,
-          "simpleDesc": "ﺍﺪﻋ ﺐﻴﺼﺗ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻝﺃ ﻖﻠ\nﺭﺮﻀﻟﺍ ﻒﺼﻧ ﺭﺪﻘﺑ ﺎﺑﺎﺛ ﺍﺮﺿ\nﻖﺤﻠﻟﺍ"
+          "simpleDesc": "ﺐﻴﺼﺗ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻝﺃ ﻖﻠ\nﻒﺼﻧ ﺭﺪﻘﺑ ﺎﺑﺎﺛ ﺍﺮﺿ ﺍﺪﻋ\nﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ"
         },
         {
           "abilityID": 90071,
-          "simpleDesc": "ﺍﺪﻋ ﺐﻴﺼﺗ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻝﺃ ﻖﻠ\nﺭﺮﻀﻟﺍ ﻒﺼﻧ ﺭﺪﻘﺑ ﺎﺑﺎﺛ ﺍﺮﺿ\nﻖﺤﻠﻟﺍ"
+          "simpleDesc": "ﺐﻴﺼﺗ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻝﺃ ﻖﻠ\nﻒﺼﻧ ﺭﺪﻘﺑ ﺎﺑﺎﺛ ﺍﺮﺿ ﺍﺪﻋ\nﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ"
         }
       ]
     },
@@ -178,7 +178,7 @@
       "simpleDesc": [
         {
           "abilityID": 9008,
-          "simpleDesc": "،[Laceration] ﺓﺷ ﻦﻣ 1 ﻖﻟ\nﻰﺣ [DefenseDown] ﻦﻣ 2 ﻖﻟﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ"
+          "simpleDesc": "،[Laceration] ﺓﺷ ﻦﻣ 1 ﻖﻟ\nﻦﻣ 2 ﻖﻟﻭ\n[DefenseDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ ﻰﺣ"
         },
         {
           "abilityID": 90081,
@@ -227,7 +227,7 @@
         },
         {
           "abilityID": 290091,
-          "simpleDesc": "x2.5 ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Combustion] ﺓﺷ"
+          "simpleDesc": "ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Combustion] ﺓﺷ\nx2.5"
         }
       ]
     },
@@ -339,7 +339,7 @@
         },
         {
           "abilityID": 90131,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 1+ﻭ [Burst] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         }
       ]
     },
@@ -365,11 +365,11 @@
       "simpleDesc": [
         {
           "abilityID": 9015,
-          "simpleDesc": "%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n10%+"
         },
         {
           "abilityID": 90151,
-          "simpleDesc": "%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n20%+"
         }
       ]
     },
@@ -380,11 +380,11 @@
       "simpleDesc": [
         {
           "abilityID": 19015,
-          "simpleDesc": "%12.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n12.5%+"
         },
         {
           "abilityID": 190151,
-          "simpleDesc": "%25+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n25%+"
         }
       ]
     },
@@ -395,11 +395,11 @@
       "simpleDesc": [
         {
           "abilityID": 29015,
-          "simpleDesc": "%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n15%+"
         },
         {
           "abilityID": 290151,
-          "simpleDesc": "%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n30%+"
         }
       ]
     },
@@ -510,33 +510,33 @@
     {
       "id": 9020,
       "name": "<nobr>ﺾﻴﺑﻷﺍ ﻦﻄﻘﻟﺍ</nobr>",
-      "desc": "ﺀﺍﺪﻋﺃ ﺪﺟ ﺍﺫﺇ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﻖﻟ ﺛ ،ﻢﻬﺤﺮﺗ ﻧﺄﻓ ،ﻥﻮﺤﺮﺘ\nﺓﺷ ﻦﻣ (x 4 ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 8) ﻢﻬﺑ\nﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 8)ﻭ [Laceration]\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ [AttackDown] ﻦﻣ x4)/2\nﺓﻣ ﻞﻔ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓﻭ\nﻻﻭ ،ﺔﻬﺟﺍﻮ ﻛ ﻲﻓ ﺪﻋ ﻜﻟ ﺓﺪﺣﺍﻭ\nﻻ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ ﺾﻌﺑ ﺿ ﻞﻔ\n(ﺢﺮﺘﻟﺍ ﻦﻣ ﻥﻮﻓﺎﻌﺘﻳ",
+      "desc": "ﺀﺍﺪﻋﺃ ﺪﺟ ﺍﺫﺇ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﻖﻟ ﺛ ،ﻢﻬﺤﺮﺗ ﻧﺄﻓ ،ﻥﻮﺤﺮﺘ\nﺓﺷ ﻦﻣ (x 4 ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 8) ﻢﻬﺑ\nﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 8)ﻭ [Laceration]\nﻲﻓ [AttackDown] ﻦﻣ x4)/2\nﺭﻭﺪﻟﺍ ﺍﺬﻫ\nﺓﻣ ﻞﻔ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓﻭ\nﻻﻭ ،ﺔﻬﺟﺍﻮ ﻛ ﻲﻓ ﺪﻋ ﻜﻟ ﺓﺪﺣﺍﻭ\nﻻ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ ﺾﻌﺑ ﺿ ﻞﻔ\n(ﺢﺮﺘﻟﺍ ﻦﻣ ﻥﻮﻓﺎﻌﺘﻳ",
       "simpleDesc": [
         {
           "abilityID": 9020,
-          "simpleDesc": "ﻦﻣ (x 4 ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 8) ﻖﻟ\n[Laceration] ﺓﺷ"
+          "simpleDesc": "ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 8) ﻖﻟ\nﻦﻣ (x 4\n[Laceration] ﺓﺷ"
         }
       ]
     },
     {
       "id": 19020,
       "name": "<nobr>+ﺾﻴﺑﻷﺍ ﻦﻄﻘﻟﺍ</nobr>",
-      "desc": "ﺀﺍﺪﻋﺃ ﺪﺟ ﺍﺫﺇ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﻖﻟ ﺛ ،ﻢﻬﺤﺮﺗ ﻧﺄﻓ ،ﻥﻮﺤﺮﺘ\n<style=\"upgradeHighlight\">ﺓﺷ ﻦﻣ (x 5 ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 10)</style> ﻢﻬﺑ\n<style=\"upgradeHighlight\">x ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 10)</style>ﻭ <style=\"upgradeHighlight\">[Laceration]</style>\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ [AttackDown] ﻦﻣ <style=\"upgradeHighlight\">(5</style>\nﺓﻣ ﻞﻔ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓﻭ\nﻻﻭ ،ﺔﻬﺟﺍﻮ ﻛ ﻲﻓ ﺪﻋ ﻜﻟ ﺓﺪﺣﺍﻭ\nﻻ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ ﺾﻌﺑ ﺿ ﻞﻔ\n(ﺢﺮﺘﻟﺍ ﻦﻣ ﻥﻮﻓﺎﻌﺘﻳ",
+      "desc": "ﻧﺄﻓ ،ﻥﻮﺤﺮﺘ ﺀﺍﺪﻋﺃ ﺪﺟ ﺍﺫﺇ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<style=\"upgradeHighlight\">x ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 10)</style> ﻢﻬﺑ ﻖﻟ ﺛ ،ﻢﻬﺤﺮﺗ\n<style=\"upgradeHighlight\">ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 10)</style>ﻭ <style=\"upgradeHighlight\">[Laceration] ﺓﺷ ﻦﻣ (5</style>\nﺍﺬﻫ ﻲﻓ [AttackDown] ﻦﻣ <style=\"upgradeHighlight\">(x 5</style>\nﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ ﻞﻔ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓﻭ ﺭﻭﺪﻟﺍ\nﺾﻌﺑ ﺿ ﻞﻔ ﻻﻭ ،ﺔﻬﺟﺍﻮ ﻛ ﻲﻓ ﺪﻋ\n(ﺢﺮﺘﻟﺍ ﻦﻣ ﻥﻮﻓﺎﻌﺘﻳ ﻻ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ",
       "simpleDesc": [
         {
           "abilityID": 19020,
-          "simpleDesc": "ﻦﻣ (x 5 ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 10) ﻖﻟ\n[Laceration] ﺓﺷ"
+          "simpleDesc": "ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 10) ﻖﻟ\nﻦﻣ (x 5\n[Laceration] ﺓﺷ"
         }
       ]
     },
     {
       "id": 29020,
       "name": "<nobr>++ﺾﻴﺑﻷﺍ ﻦﻄﻘﻟﺍ</nobr>",
-      "desc": "ﺀﺍﺪﻋﺃ ﺪﺟ ﺍﺫﺇ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﻖﻟ ﺛ ،ﻢﻬﺤﺮﺗ ﻧﺄﻓ ،ﻥﻮﺤﺮﺘ\n<style=\"upgradeHighlight\">ﺓﺷ ﻦﻣ (x 6 ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 12)</style> ﻢﻬﺑ\n<style=\"upgradeHighlight\">x ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 12)</style>ﻭ <style=\"upgradeHighlight\">[Laceration]</style>\n<style=\"upgradeHighlight\">[DefenseDown]</style>ﻭ [AttackDown] ﻦﻣ <style=\"upgradeHighlight\">(6</style>\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ\nﻛ ﻲﻓ ﺪﻋ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ ﻞﻔ)\nﺀﺍﺪﻋﻷﺍ ﺾﻌﺑ ﺿ ﻞﻔ ﻻﻭ ،ﺔﻬﺟﺍﻮ\n(ﺢﺮﺘﻟﺍ ﻦﻣ ﻥﻮﻓﺎﻌﺘﻳ ﻻ ﻦﻳﺬﻟﺍ",
+      "desc": "ﻧﺄﻓ ،ﻥﻮﺤﺮﺘ ﺀﺍﺪﻋﺃ ﺪﺟ ﺍﺫﺇ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<style=\"upgradeHighlight\">x ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 12)</style> ﻢﻬﺑ ﻖﻟ ﺛ ،ﻢﻬﺤﺮﺗ\n<style=\"upgradeHighlight\">ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 12)</style>ﻭ <style=\"upgradeHighlight\">[Laceration] ﺓﺷ ﻦﻣ (6</style>\n[AttackDown] ﻦﻣ <style=\"upgradeHighlight\">(x 6</style>\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ <style=\"upgradeHighlight\">[DefenseDown]</style>ﻭ\nﺪﻋ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ ﻞﻔ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓﻭ\nﺀﺍﺪﻋﻷﺍ ﺾﻌﺑ ﺿ ﻞﻔ ﻻﻭ ،ﺔﻬﺟﺍﻮ ﻛ ﻲﻓ\n(ﺢﺮﺘﻟﺍ ﻦﻣ ﻥﻮﻓﺎﻌﺘﻳ ﻻ ﻦﻳﺬﻟﺍ",
       "simpleDesc": [
         {
           "abilityID": 29020,
-          "simpleDesc": "ﻦﻣ (x 6 ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 12) ﻖﻟ\n[Laceration] ﺓﺷ"
+          "simpleDesc": "ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ + 12) ﻖﻟ\nﻦﻣ (x 6\n[Laceration] ﺓﺷ"
         }
       ]
     },
@@ -547,18 +547,18 @@
       "simpleDesc": [
         {
           "abilityID": 9021,
-          "simpleDesc": "ﺔﺑﺂﻜﻠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﻴﻘﻓﺍﻮﺘﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+ﻭ\n.ﻦﻳﺮﺧﺁ ﻦﻴﻴﺋﺍﻮﺸﻋ"
+          "simpleDesc": "ﺩﺭﺍﻮﻣ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺭﺍﻮﻣ ﻦﻣ 1+ﻭ ﺔﺑﺂﻜﻠﻟ E.G.O\nﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻴﻘﻓﺍﻮﺘﻟ E.G.O\n.ﻦﻳﺮﺧﺁ"
         }
       ]
     },
     {
       "id": 9022,
       "name": "<nobr>ﻲﻤﻫﻮﻟﺍ ﻢﻟﻷﺍ</nobr>",
-      "desc": "1 ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻖﻠ\n.%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n\n،ﺔﺑﺂﻜﻠﻟ ﻖﻠﻄﻟﺍ ﻦﻴﻧﺮﻟﺍ ﻞﻴﻌﻔﺗ ﺪﻨﻋ\n[AttackUp] ﻦﻣ 2 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ\n.ﻝﺎﺘﻘﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ",
+      "desc": "ﺍﺮﺿ 1 ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻖﻠ\n.%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n\nﻊﻴﻤﺟ ﺢﻨﻣﺍ ،ﺔﺑﺂﻜﻠﻟ ﻖﻠﻄﻟﺍ ﻦﻴﻧﺮﻟﺍ ﻞﻴﻌﻔﺗ ﺪﻨﻋ\nﻲﻓ [AttackUp] ﻦﻣ 2 ﺀﺎﻔﻠﻟﺍ\n.ﻝﺎﺘﻘﻟﺍ ﺔﻳﺍﺪﺑ",
       "simpleDesc": [
         {
           "abilityID": 9022,
-          "simpleDesc": "%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n15%+"
         },
         {
           "abilityID": 90221,
@@ -573,7 +573,7 @@
       "simpleDesc": [
         {
           "abilityID": 9023,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 1+ﻭ [Burst] ﺓﺷ ﻦﻣ 1 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 1 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         }
       ]
     },
@@ -584,7 +584,7 @@
       "simpleDesc": [
         {
           "abilityID": 19023,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 1+ﻭ [Burst] ﺓﺷ ﻦﻣ 2 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 2 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         }
       ]
     },
@@ -595,22 +595,22 @@
       "simpleDesc": [
         {
           "abilityID": 29023,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 1+ﻭ [Burst] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         },
         {
           "abilityID": 290231,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 2+ﻭ [Burst] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 2+ﻭ"
         }
       ]
     },
     {
       "id": 9024,
       "name": "<nobr>ﺔﺒﺋﺍﺫ ﺔﻠﻘ</nobr>",
-      "desc": "ﻦﻣ 5ﻭ [AttackDown] ﻦﻣ 5 ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]\nﻦﻳﺮﺄﺘﻟﺍ ﺀﺍﺪﻋﻷﺎﺑ\nﻲﻓ ﺕﺍﻣ 3) .[VibrationExplosion]ـﺑ\n(ﺭﻭﺩ ﻛ",
+      "desc": "5ﻭ [AttackDown] ﻦﻣ 5 ﻖﻟ\nﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown] ﻦﻣ\n.[VibrationExplosion]ـﺑ ﻦﻳﺮﺄﺘﻟﺍ ﺀﺍﺪﻋﻷﺎﺑ ﻲﻟﺎﺘﻟﺍ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ 3)",
       "simpleDesc": [
         {
           "abilityID": 9024,
-          "simpleDesc": "ﻦﻣ 5ﻭ [AttackDown] ﻦﻣ 5 ﻖﻟ\n[DefenseDown]"
+          "simpleDesc": "ﻦﻣ 5 ﻖﻟ\n[AttackDown]\nﻦﻣ 5ﻭ\n[DefenseDown]"
         }
       ]
     },
@@ -621,11 +621,11 @@
       "simpleDesc": [
         {
           "abilityID": 9025,
-          "simpleDesc": "%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n20%+"
         },
         {
           "abilityID": 90251,
-          "simpleDesc": "ﻦﻣ %20 ﻝﺩﺎﻌﻳ ﺎﻣ ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
+          "simpleDesc": "ﻝﺩﺎﻌﻳ ﺎﻣ ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ 20%"
         }
       ]
     },
@@ -636,7 +636,7 @@
       "simpleDesc": [
         {
           "abilityID": 9026,
-          "simpleDesc": "ﻦﻣ 2ﻭ [AttackUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[DefenseUp]"
+          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n2ﻭ [AttackUp]\n[DefenseUp] ﻦﻣ"
         }
       ]
     },
@@ -651,7 +651,7 @@
         },
         {
           "abilityID": 90271,
-          "simpleDesc": "%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n10%+"
         }
       ]
     },
@@ -666,7 +666,7 @@
         },
         {
           "abilityID": 190271,
-          "simpleDesc": "%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n15%+"
         }
       ]
     },
@@ -681,7 +681,7 @@
         },
         {
           "abilityID": 290271,
-          "simpleDesc": "%25+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n25%+"
         }
       ]
     },
@@ -707,7 +707,7 @@
       "simpleDesc": [
         {
           "abilityID": 9029,
-          "simpleDesc": "%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n10%+"
         },
         {
           "abilityID": 90291,
@@ -715,7 +715,7 @@
         },
         {
           "abilityID": 90292,
-          "simpleDesc": "%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n20%+"
         },
         {
           "abilityID": 90293,
@@ -741,7 +741,7 @@
       "simpleDesc": [
         {
           "abilityID": 9031,
-          "simpleDesc": "ﻦﻣ 4+ﻭ [Vibration] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n.[Vibration] ﺩﺪﻋ"
+          "simpleDesc": "[Vibration] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n.[Vibration] ﺩﺪﻋ ﻦﻣ 4+ﻭ"
         },
         {
           "abilityID": 90311,
@@ -756,7 +756,7 @@
       "simpleDesc": [
         {
           "abilityID": 19031,
-          "simpleDesc": "ﻦﻣ 4+ﻭ [Vibration] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n.[Vibration] ﺩﺪﻋ"
+          "simpleDesc": "[Vibration] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n.[Vibration] ﺩﺪﻋ ﻦﻣ 4+ﻭ"
         },
         {
           "abilityID": 190311,
@@ -771,7 +771,7 @@
       "simpleDesc": [
         {
           "abilityID": 29031,
-          "simpleDesc": "ﻦﻣ 5+ﻭ [Vibration] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n.[Vibration] ﺩﺪﻋ"
+          "simpleDesc": "[Vibration] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n.[Vibration] ﺩﺪﻋ ﻦﻣ 5+ﻭ"
         },
         {
           "abilityID": 290311,
@@ -782,7 +782,7 @@
     {
       "id": 9032,
       "name": "<nobr>ﻢﻟﺎﺤﻟﺍ ﻲﺋﺎﺑﺮﻬﻜﻟﺍ ﻑﻭﺮﺨﻟﺍ</nobr>",
-      "desc": "ﺓﺭﺎﻬﻣ ﻡﻮﺠﻫ ﺔﻳﺎﻬﻧ ﺪﻨﻋ ﺪﻋ ﻞﺘ ﺍﺫﺇ\nﺕﺍﺭﺎﻬﻣ ﺓﻗ ﻊﻓﺭﺍ :ﺪﺴﺣ ﺓﺭﺎﻬﻣ ﻭﺃ ﻊﻄﻗ\nﺖﻣﺪﺨﺘﺳﺍ ﻲﺘﻟﺍ ﺓﺪﺣﻮﻠﻟ 2 ﺭﺍﺪﻘﻤﺑ ﻊﻄﻘﻟﺍ\nﻦﻣ ﺍﺪﺑ ﻦﻳﺭﻭﺩ ﺓﻟ ﺓﺭﺎﻬﻤﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n\n،ﺪﺴﺤﻠﻟ ﻖﻠﻄﻟﺍ ﻦﻴﻧﺮﻟﺍ ﻞﻴﻌﻔﺗ ﺪﻨﻋ\nﻦﻣ 2 ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ\nﻲﻓ [DefenseUp] ﻦﻣ 2ﻭ [AttackUp]\nﻝﺎﺘﻘﻟﺍ ﺔﻳﺍﺪﺑ",
+      "desc": "ﻭﺃ ﻊﻄﻗ ﺓﺭﺎﻬﻣ ﻡﻮﺠﻫ ﺔﻳﺎﻬﻧ ﺪﻨﻋ ﺪﻋ ﻞﺘ ﺍﺫﺇ\n2 ﺭﺍﺪﻘﻤﺑ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﺓﻗ ﻊﻓﺭﺍ :ﺪﺴﺣ ﺓﺭﺎﻬﻣ\nﻦﻳﺭﻭﺩ ﺓﻟ ﺓﺭﺎﻬﻤﻟﺍ ﺖﻣﺪﺨﺘﺳﺍ ﻲﺘﻟﺍ ﺓﺪﺣﻮﻠﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻦﻣ ﺍﺪﺑ\n\nﻞﺼﺤﻳ ،ﺪﺴﺤﻠﻟ ﻖﻠﻄﻟﺍ ﻦﻴﻧﺮﻟﺍ ﻞﻴﻌﻔﺗ ﺪﻨﻋ\nﻦﻣ 2 ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻦﻣ 2ﻭ [AttackUp]\nﻝﺎﺘﻘﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [DefenseUp]",
       "simpleDesc": [
         {
           "abilityID": 9032,
@@ -790,7 +790,7 @@
         },
         {
           "abilityID": 90321,
-          "simpleDesc": "ﻦﻣ 2ﻭ [AttackUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[DefenseUp]"
+          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n2ﻭ [AttackUp]\n[DefenseUp] ﻦﻣ"
         }
       ]
     },
@@ -812,11 +812,11 @@
     {
       "id": 9034,
       "name": "<nobr>ﺔﻘﻴﻗﺩ ﺔﻘﻄﻨﻣ ﺓﺮﺋﺍﺩ</nobr>",
-      "desc": "ﻖﻓﺍﻮﺗ ﺕﺍﺫ ﺓﺭﺎﻬﻤﺑ ﺪﻋ ﺔﺑﺎﺻﺇ ﺪﻨﻋ\nﺓﺷ ﻖﻠ ﺓﺭﺎﻬﻤﺑ ﻭﺃ ﺪﺴﺤﻟﺍ\n،'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ [Combustion]\nﺔﻓﺎﺿﺇ [Combustion] ﺓﺷ ﻖﻟ\n.ﺓﺭﺎﻬﻤﻟﺍ ﺕﻼﻤ ﻲﻟﺎﻤﺟﺇ ﻒﺼﻧ ﻝﺩﺎﻌﺗ\n(ﻰﻠﻋﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ)\nﻞﻔ ﻻ [ﻢﻛﺍﺮﺘﻠﻟ ﻞﺑﺎﻗ ﺮﻴﻏ] -\nﺓﺭﺪﻟﺍ ﻞﻴﻌﻔﺗ ﺪﻨﻋ ﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻫ\nﺔﺎﺨﻟﺍ 「ﺕﺍﺭﺍﺪﻟﺍ ﻞﻴﺻﻮﺗ」 ﺔﺒﻠﺴﻟﺍ\n(ﻒﻴﻠﻜﺜﻴﻬﻟ ﻝﺎﻘﺘﻧﻻﺍ ﻞﻴﺠﺴﺗ E.G.Oـﺑ\n\nﻦﻣ 99 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ ،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ\nﻦﻣ 1 ﻖﻟ ،[Combustion] ﺓﺷ\n،ﺪﻋ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) [IDMicroChip]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ 3ﻭ",
+      "desc": "ﻭﺃ ﺪﺴﺤﻟﺍ ﻖﻓﺍﻮﺗ ﺕﺍﺫ ﺓﺭﺎﻬﻤﺑ ﺪﻋ ﺔﺑﺎﺻﺇ ﺪﻨﻋ\n،'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ [Combustion] ﺓﺷ ﻖﻠ ﺓﺭﺎﻬﻤﺑ\nﻒﺼﻧ ﻝﺩﺎﻌﺗ ﺔﻓﺎﺿﺇ [Combustion] ﺓﺷ ﻖﻟ\n(ﻰﻠﻋﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ) .ﺓﺭﺎﻬﻤﻟﺍ ﺕﻼﻤ ﻲﻟﺎﻤﺟﺇ\nﺪﻨﻋ ﺮﻴﺛﺄﺘﻟﺍ ﺍﺬﻫ ﻞﻔ ﻻ [ﻢﻛﺍﺮﺘﻠﻟ ﻞﺑﺎﻗ ﺮﻴﻏ] -\n「ﺕﺍﺭﺍﺪﻟﺍ ﻞﻴﺻﻮﺗ」 ﺔﺒﻠﺴﻟﺍ ﺓﺭﺪﻟﺍ ﻞﻴﻌﻔﺗ\n(ﻒﻴﻠﻜﺜﻴﻬﻟ ﻝﺎﻘﺘﻧﻻﺍ ﻞﻴﺠﺴﺗ E.G.Oـﺑ ﺔﺎﺨﻟﺍ\n\nﺓﺷ ﻦﻣ 99 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ ،ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ\nﻦﻣ 1 ﻖﻟ ،[Combustion]\nﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) [IDMicroChip]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ 3ﻭ ،ﺪﻋ",
       "simpleDesc": [
         {
           "abilityID": 9034,
-          "simpleDesc": "ﻒﺼﻧ ﻝﺩﺎﻌﺗ [Combustion] ﺓﺷ ﻖﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﺕﻼﻤ ﻲﻟﺎﻤﺟﺇ"
+          "simpleDesc": "ﻝﺩﺎﻌﺗ [Combustion] ﺓﺷ ﻖﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﺕﻼﻤ ﻲﻟﺎﻤﺟﺇ ﻒﺼﻧ"
         }
       ]
     },
@@ -831,7 +831,7 @@
         },
         {
           "abilityID": 90351,
-          "simpleDesc": "1 ﻖﻟ ﺛ ،ﺪﺴﺤﻟﺍ ﺭﺮﺿ ﻦﻣ 3 ﻖﻟ\n.[ResultReduction] ﻦﻣ"
+          "simpleDesc": "ﺛ ،ﺪﺴﺤﻟﺍ ﺭﺮﺿ ﻦﻣ 3 ﻖﻟ\nﻦﻣ 1 ﻖﻟ\n.[ResultReduction]"
         }
       ]
     },
@@ -846,7 +846,7 @@
         },
         {
           "abilityID": 190351,
-          "simpleDesc": "1 ﻖﻟ ﺛ ،ﺪﺴﺤﻟﺍ ﺭﺮﺿ ﻦﻣ 4 ﻖﻟ\n.[ResultReduction] ﻦﻣ"
+          "simpleDesc": "ﺛ ،ﺪﺴﺤﻟﺍ ﺭﺮﺿ ﻦﻣ 4 ﻖﻟ\nﻦﻣ 1 ﻖﻟ\n.[ResultReduction]"
         }
       ]
     },
@@ -861,7 +861,7 @@
         },
         {
           "abilityID": 290351,
-          "simpleDesc": "2 ﻖﻟ ﺛ ،ﺪﺴﺤﻟﺍ ﺭﺮﺿ ﻦﻣ 5 ﻖﻟ\n.[ResultReduction] ﻦﻣ"
+          "simpleDesc": "ﺛ ،ﺪﺴﺤﻟﺍ ﺭﺮﺿ ﻦﻣ 5 ﻖﻟ\nﻦﻣ 2 ﻖﻟ\n.[ResultReduction]"
         }
       ]
     },
@@ -872,7 +872,7 @@
       "simpleDesc": [
         {
           "abilityID": 9036,
-          "simpleDesc": "ﻦﻣ %20 ﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ ﺍﺮﺿ ﻖﻟ\nﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ"
+          "simpleDesc": "%20 ﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ ﺍﺮﺿ ﻖﻟ\nﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ"
         }
       ]
     },
@@ -883,7 +883,7 @@
       "simpleDesc": [
         {
           "abilityID": 19036,
-          "simpleDesc": "ﻦﻣ %25 ﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ ﺍﺮﺿ ﻖﻟ\nﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ"
+          "simpleDesc": "%25 ﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ ﺍﺮﺿ ﻖﻟ\nﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ"
         }
       ]
     },
@@ -894,7 +894,7 @@
       "simpleDesc": [
         {
           "abilityID": 29036,
-          "simpleDesc": "ﻦﻣ %30 ﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ ﺍﺮﺿ ﻖﻟ\nﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ"
+          "simpleDesc": "%30 ﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ ﺍﺮﺿ ﻖﻟ\nﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ"
         }
       ]
     },
@@ -905,7 +905,7 @@
       "simpleDesc": [
         {
           "abilityID": 9037,
-          "simpleDesc": "ﺕﺎﻘﻓﺍﻮﺘﻟﺍ ﻊﻴﻤﺠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+"
+          "simpleDesc": "ﻊﻴﻤﺠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+\nﺕﺎﻘﻓﺍﻮﺘﻟﺍ"
         }
       ]
     },
@@ -938,7 +938,7 @@
       "simpleDesc": [
         {
           "abilityID": 9040,
-          "simpleDesc": "ﻰﻟﺇ ﺔﻬﺟﺍﻮ ﺓﺄﻓﺎﻜ ﺔﻗﺎﻄﺑ ﻝﺃ ﺭ\nﺎﻬﺑ ﺮﻬﻈﺗ ﻥﺃ ﻦﻜﻤ ﺔﺌﻓ ﻰﻠﻋﺃ"
+          "simpleDesc": "ﺔﻬﺟﺍﻮ ﺓﺄﻓﺎﻜ ﺔﻗﺎﻄﺑ ﻝﺃ ﺭ\nﻥﺃ ﻦﻜﻤ ﺔﺌﻓ ﻰﻠﻋﺃ ﻰﻟﺇ\nﺎﻬﺑ ﺮﻬﻈﺗ"
         }
       ]
     },
@@ -994,7 +994,7 @@
       "simpleDesc": [
         {
           "abilityID": 9042,
-          "simpleDesc": "x2 ﺔﻔﻋﺎﻀ [Laceration] ﺓﺷ ﻖﻟ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻖﻟ\nx2 ﺔﻔﻋﺎﻀ"
         },
         {
           "abilityID": 90421,
@@ -1009,7 +1009,7 @@
       "simpleDesc": [
         {
           "abilityID": 19042,
-          "simpleDesc": "x2 ﺔﻔﻋﺎﻀ [Laceration] ﺓﺷ ﻖﻟ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻖﻟ\nx2 ﺔﻔﻋﺎﻀ"
         },
         {
           "abilityID": 190421,
@@ -1117,7 +1117,7 @@
       "simpleDesc": [
         {
           "abilityID": 9045,
-          "simpleDesc": "[Combustion] ﺐﺴﺤﺑ ﺐﻀﻏ ﺭﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺐﺴﺤﺑ ﺐﻀﻏ ﺭﺮﺿ ﻖﻟ\n[Combustion]"
         },
         {
           "abilityID": 90451,
@@ -1132,7 +1132,7 @@
       "simpleDesc": [
         {
           "abilityID": 19045,
-          "simpleDesc": "[Combustion] ﺐﺴﺤﺑ ﺐﻀﻏ ﺭﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺐﺴﺤﺑ ﺐﻀﻏ ﺭﺮﺿ ﻖﻟ\n[Combustion]"
         },
         {
           "abilityID": 190451,
@@ -1147,7 +1147,7 @@
       "simpleDesc": [
         {
           "abilityID": 29045,
-          "simpleDesc": "[Combustion] ﺐﺴﺤﺑ ﺐﻀﻏ ﺭﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺐﺴﺤﺑ ﺐﻀﻏ ﺭﺮﺿ ﻖﻟ\n[Combustion]"
         },
         {
           "abilityID": 290451,
@@ -1162,11 +1162,11 @@
       "simpleDesc": [
         {
           "abilityID": 9046,
-          "simpleDesc": "[ResultEnhancement] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ResultEnhancement]"
         },
         {
           "abilityID": 90461,
-          "simpleDesc": "[ResultEnhancement] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ResultEnhancement]"
         }
       ]
     },
@@ -1181,7 +1181,7 @@
         },
         {
           "abilityID": 90471,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 3+ﻭ [Burst] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         }
       ]
     },
@@ -1196,7 +1196,7 @@
         },
         {
           "abilityID": 190471,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 3+ﻭ [Burst] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         }
       ]
     },
@@ -1211,7 +1211,7 @@
         },
         {
           "abilityID": 290471,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 4+ﻭ [Burst] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 4+ﻭ"
         }
       ]
     },
@@ -1222,11 +1222,11 @@
       "simpleDesc": [
         {
           "abilityID": 9048,
-          "simpleDesc": "1+ﻭ [Laceration] ﺓﺷ ﻦﻣ 1 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻦﻣ 1 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         },
         {
           "abilityID": 90481,
-          "simpleDesc": "1+ﻭ [Laceration] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         }
       ]
     },
@@ -1237,11 +1237,11 @@
       "simpleDesc": [
         {
           "abilityID": 19048,
-          "simpleDesc": "1+ﻭ [Laceration] ﺓﺷ ﻦﻣ 2 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻦﻣ 2 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         },
         {
           "abilityID": 190481,
-          "simpleDesc": "1+ﻭ [Laceration] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         }
       ]
     },
@@ -1252,11 +1252,11 @@
       "simpleDesc": [
         {
           "abilityID": 29048,
-          "simpleDesc": "1+ﻭ [Laceration] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         },
         {
           "abilityID": 290481,
-          "simpleDesc": "2+ﻭ [Laceration] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 2+ﻭ"
         }
       ]
     },
@@ -1267,11 +1267,11 @@
       "simpleDesc": [
         {
           "abilityID": 9049,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Sinking] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Sinking] ﺩﺪﻋ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ 2+ﻭ"
         },
         {
           "abilityID": 90491,
-          "simpleDesc": "ﻦﻣ 3+ﻭ [Sinking] ﺓﺷ ﻦﻣ 2 ﻖﻟ\n[Sinking] ﺩﺪﻋ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 2 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         }
       ]
     },
@@ -1282,11 +1282,11 @@
       "simpleDesc": [
         {
           "abilityID": 19049,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Sinking] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Sinking] ﺩﺪﻋ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ 2+ﻭ"
         },
         {
           "abilityID": 190491,
-          "simpleDesc": "ﻦﻣ 3+ﻭ [Sinking] ﺓﺷ ﻦﻣ 2 ﻖﻟ\n[Sinking] ﺩﺪﻋ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 2 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         }
       ]
     },
@@ -1297,11 +1297,11 @@
       "simpleDesc": [
         {
           "abilityID": 29049,
-          "simpleDesc": "ﻦﻣ 3+ﻭ [Sinking] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Sinking] ﺩﺪﻋ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         },
         {
           "abilityID": 290491,
-          "simpleDesc": "ﻦﻣ 3+ﻭ [Sinking] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Sinking] ﺩﺪﻋ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         }
       ]
     },
@@ -1312,11 +1312,11 @@
       "simpleDesc": [
         {
           "abilityID": 9050,
-          "simpleDesc": "15+ﻭ [Laceration] ﺓﺷ ﻦﻣ 1 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻦﻣ 1 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 15+ﻭ"
         },
         {
           "abilityID": 90501,
-          "simpleDesc": "ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴﻭ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺾﻔﺨﻨﻳ\n(3/[Laceration] ﺓﺷ) ﺭﺍﺪﻘﻤﺑ\nﺭﻭﺪﻟﺍ ﻝﺍﻮﻃ"
+          "simpleDesc": "ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺾﻔﺨﻨﻳ\nﺓﺷ) ﺭﺍﺪﻘﻤﺑ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴﻭ\nﺭﻭﺪﻟﺍ ﻝﺍﻮﻃ (3/[Laceration]"
         }
       ]
     },
@@ -1327,11 +1327,11 @@
       "simpleDesc": [
         {
           "abilityID": 19050,
-          "simpleDesc": "15+ﻭ [Laceration] ﺓﺷ ﻦﻣ 2 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻦﻣ 2 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 15+ﻭ"
         },
         {
           "abilityID": 190501,
-          "simpleDesc": "ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴﻭ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺾﻔﺨﻨﻳ\n(3/[Laceration] ﺓﺷ) ﺭﺍﺪﻘﻤﺑ\nﺭﻭﺪﻟﺍ ﻝﺍﻮﻃ"
+          "simpleDesc": "ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺾﻔﺨﻨﻳ\nﺓﺷ) ﺭﺍﺪﻘﻤﺑ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴﻭ\nﺭﻭﺪﻟﺍ ﻝﺍﻮﻃ (3/[Laceration]"
         }
       ]
     },
@@ -1342,11 +1342,11 @@
       "simpleDesc": [
         {
           "abilityID": 29050,
-          "simpleDesc": "20+ﻭ [Laceration] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 20+ﻭ"
         },
         {
           "abilityID": 290501,
-          "simpleDesc": "ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴﻭ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺾﻔﺨﻨﻳ\n(2/[Laceration] ﺓﺷ) ﺭﺍﺪﻘﻤﺑ\nﺭﻭﺪﻟﺍ ﻝﺍﻮﻃ"
+          "simpleDesc": "ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺾﻔﺨﻨﻳ\nﺓﺷ) ﺭﺍﺪﻘﻤﺑ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴﻭ\nﺭﻭﺪﻟﺍ ﻝﺍﻮﻃ (2/[Laceration]"
         }
       ]
     },
@@ -1361,7 +1361,7 @@
         },
         {
           "abilityID": 90511,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Breath] ﺓﺷ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -1376,7 +1376,7 @@
         },
         {
           "abilityID": 190511,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Breath] ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -1391,7 +1391,7 @@
         },
         {
           "abilityID": 290511,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Breath] ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -1447,11 +1447,11 @@
       "simpleDesc": [
         {
           "abilityID": 9053,
-          "simpleDesc": "3+ﻭ [Combustion] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Combustion] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         },
         {
           "abilityID": 90531,
-          "simpleDesc": "2+ﻭ [Combustion] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Combustion] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ 2+ﻭ"
         }
       ]
     },
@@ -1462,11 +1462,11 @@
       "simpleDesc": [
         {
           "abilityID": 19053,
-          "simpleDesc": "3+ﻭ [Combustion] ﺓﺷ ﻦﻣ 6 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Combustion] ﺓﺷ ﻦﻣ 6 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         },
         {
           "abilityID": 190531,
-          "simpleDesc": "2+ﻭ [Combustion] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Combustion] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ 2+ﻭ"
         }
       ]
     },
@@ -1477,11 +1477,11 @@
       "simpleDesc": [
         {
           "abilityID": 29053,
-          "simpleDesc": "3+ﻭ [Combustion] ﺓﺷ ﻦﻣ 8 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Combustion] ﺓﺷ ﻦﻣ 8 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         },
         {
           "abilityID": 290531,
-          "simpleDesc": "3+ﻭ [Combustion] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Combustion] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Combustion] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         }
       ]
     },
@@ -1492,7 +1492,7 @@
       "simpleDesc": [
         {
           "abilityID": 9054,
-          "simpleDesc": "ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴﻭ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺾﻔﺨﻨﻳ\n3 ﺭﺍﺪﻘﻤﺑ"
+          "simpleDesc": "ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺾﻔﺨﻨﻳ\n3 ﺭﺍﺪﻘﻤﺑ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴﻭ"
         }
       ]
     },
@@ -1503,7 +1503,7 @@
       "simpleDesc": [
         {
           "abilityID": 9055,
-          "simpleDesc": "ﻦﻣ (x 2 ﻲﻟﺎﺤﻟﺍ ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ) ﻖﻟ\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Vibration] ﺓﺷ\n[Vibration]"
+          "simpleDesc": "(x 2 ﻲﻟﺎﺤﻟﺍ ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ) ﻖﻟ\nﻦﻣ 2+ﻭ [Vibration] ﺓﺷ ﻦﻣ\n[Vibration] ﺩﺪﻋ"
         },
         {
           "abilityID": 90551,
@@ -1518,7 +1518,7 @@
       "simpleDesc": [
         {
           "abilityID": 19055,
-          "simpleDesc": "x ﻲﻟﺎﺤﻟﺍ ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ + 3) ﻖﻟ\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Vibration] ﺓﺷ ﻦﻣ (2\n[Vibration]"
+          "simpleDesc": "ﻲﻟﺎﺤﻟﺍ ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ + 3) ﻖﻟ\nx\n3+ﻭ [Vibration] ﺓﺷ ﻦﻣ (2\nﺩﺪﻋ ﻦﻣ\n[Vibration]"
         },
         {
           "abilityID": 190551,
@@ -1533,7 +1533,7 @@
       "simpleDesc": [
         {
           "abilityID": 29055,
-          "simpleDesc": "x ﻲﻟﺎﺤﻟﺍ ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ + 5) ﻖﻟ\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Vibration] ﺓﺷ ﻦﻣ (2\n[Vibration]"
+          "simpleDesc": "ﻲﻟﺎﺤﻟﺍ ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ + 5) ﻖﻟ\nx\n3+ﻭ [Vibration] ﺓﺷ ﻦﻣ (2\nﺩﺪﻋ ﻦﻣ\n[Vibration]"
         },
         {
           "abilityID": 290551,
@@ -1548,11 +1548,11 @@
       "simpleDesc": [
         {
           "abilityID": 9056,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Breath] ﺓﺷ ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]\n[Breath]"
         },
         {
           "abilityID": 90561,
-          "simpleDesc": "ﻦﻣ 3+ﻭ [Breath] ﺓﺷ ﻦﻣ 7 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 7 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -1604,11 +1604,11 @@
       "simpleDesc": [
         {
           "abilityID": 9060,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 3+ﻭ [Burst] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         },
         {
           "abilityID": 90601,
-          "simpleDesc": "ﺓﺷ) ﻝﺩﺎﻌﻳ ﺔﺼﻟﺎﺑ ﺔﻫﺍﺮﺷ ﺭﺮﺿ ﻖﻟ\nﻞﻗ ﺛ ،([Burst] ﺩﺪﻋ x [Burst]\n2 ﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ"
+          "simpleDesc": "ﺔﺼﻟﺎﺑ ﺔﻫﺍﺮﺷ ﺭﺮﺿ ﻖﻟ\nﺩﺪﻋ x [Burst] ﺓﺷ) ﻝﺩﺎﻌﻳ\nﺩﺪﻋ ﻞﻗ ﺛ ،([Burst]\n2 ﺭﺍﺪﻘﻤﺑ [Burst]"
         }
       ]
     },
@@ -1619,11 +1619,11 @@
       "simpleDesc": [
         {
           "abilityID": 19060,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 3+ﻭ [Burst] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         },
         {
           "abilityID": 190601,
-          "simpleDesc": "ﺓﺷ) ﻝﺩﺎﻌﻳ ﺔﺼﻟﺎﺑ ﺔﻫﺍﺮﺷ ﺭﺮﺿ ﻖﻟ\nﻞﻗ ﺛ ،([Burst] ﺩﺪﻋ x [Burst]\n1 ﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ"
+          "simpleDesc": "ﺔﺼﻟﺎﺑ ﺔﻫﺍﺮﺷ ﺭﺮﺿ ﻖﻟ\nﺩﺪﻋ x [Burst] ﺓﺷ) ﻝﺩﺎﻌﻳ\nﺩﺪﻋ ﻞﻗ ﺛ ،([Burst]\n1 ﺭﺍﺪﻘﻤﺑ [Burst]"
         }
       ]
     },
@@ -1634,11 +1634,11 @@
       "simpleDesc": [
         {
           "abilityID": 29060,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 3+ﻭ [Burst] ﺓﺷ ﻦﻣ 6 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 6 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         },
         {
           "abilityID": 290601,
-          "simpleDesc": "ﺓﺷ) ﻝﺩﺎﻌﻳ ﺔﺼﻟﺎﺑ ﺔﻫﺍﺮﺷ ﺭﺮﺿ ﻖﻟ\n([Burst] ﺩﺪﻋ x [Burst]"
+          "simpleDesc": "ﺔﺼﻟﺎﺑ ﺔﻫﺍﺮﺷ ﺭﺮﺿ ﻖﻟ\nﺩﺪﻋ x [Burst] ﺓﺷ) ﻝﺩﺎﻌﻳ\n([Burst]"
         }
       ]
     },
@@ -1649,7 +1649,7 @@
       "simpleDesc": [
         {
           "abilityID": 9061,
-          "simpleDesc": "%12.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n12.5%+"
         },
         {
           "abilityID": 90611,
@@ -1657,7 +1657,7 @@
         },
         {
           "abilityID": 90612,
-          "simpleDesc": "%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n20%+"
         },
         {
           "abilityID": 90613,
@@ -1676,7 +1676,7 @@
         },
         {
           "abilityID": 90621,
-          "simpleDesc": "ﻦﻣ 1ﻭ [Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ResultEnhancement]"
+          "simpleDesc": "[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ResultEnhancement] ﻦﻣ 1ﻭ"
         }
       ]
     },
@@ -1691,7 +1691,7 @@
         },
         {
           "abilityID": 190621,
-          "simpleDesc": "ﻦﻣ 1ﻭ [Agility] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ResultEnhancement]"
+          "simpleDesc": "[Agility] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ResultEnhancement] ﻦﻣ 1ﻭ"
         }
       ]
     },
@@ -1706,7 +1706,7 @@
         },
         {
           "abilityID": 290621,
-          "simpleDesc": "ﻦﻣ 1ﻭ [Agility] ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ResultEnhancement]"
+          "simpleDesc": "[Agility] ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ResultEnhancement] ﻦﻣ 1ﻭ"
         }
       ]
     },
@@ -1721,7 +1721,7 @@
         },
         {
           "abilityID": 90631,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Breath] ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -1736,7 +1736,7 @@
         },
         {
           "abilityID": 190631,
-          "simpleDesc": "ﻦﻣ 3+ﻭ [Breath] ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -1751,7 +1751,7 @@
         },
         {
           "abilityID": 290631,
-          "simpleDesc": "ﻦﻣ 3+ﻭ [Breath] ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -1762,7 +1762,7 @@
       "simpleDesc": [
         {
           "abilityID": 9064,
-          "simpleDesc": "ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴﻭ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺾﻔﺨﻨﻳ\n2 ﺭﺍﺪﻘﻤﺑ"
+          "simpleDesc": "ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺾﻔﺨﻨﻳ\n2 ﺭﺍﺪﻘﻤﺑ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴﻭ"
         }
       ]
     },
@@ -1777,7 +1777,7 @@
         },
         {
           "abilityID": 90651,
-          "simpleDesc": "ﻖﻓﺍﻮﺘﻟﺍ ﻰﻟﺇ ﺭﺮﻀﻟﺍ ﻖﻓﺍﻮﺗ ﻝﺤﺘﻳ\nﺔﻴﻠﻋﺎﻓ ﺷﻷﺍ"
+          "simpleDesc": "ﻰﻟﺇ ﺭﺮﻀﻟﺍ ﻖﻓﺍﻮﺗ ﻝﺤﺘﻳ\nﺔﻴﻠﻋﺎﻓ ﺷﻷﺍ ﻖﻓﺍﻮﺘﻟﺍ"
         }
       ]
     },
@@ -1792,7 +1792,7 @@
         },
         {
           "abilityID": 90651,
-          "simpleDesc": "ﻖﻓﺍﻮﺘﻟﺍ ﻰﻟﺇ ﺭﺮﻀﻟﺍ ﻖﻓﺍﻮﺗ ﻝﺤﺘﻳ\nﺔﻴﻠﻋﺎﻓ ﺷﻷﺍ"
+          "simpleDesc": "ﻰﻟﺇ ﺭﺮﻀﻟﺍ ﻖﻓﺍﻮﺗ ﻝﺤﺘﻳ\nﺔﻴﻠﻋﺎﻓ ﺷﻷﺍ ﻖﻓﺍﻮﺘﻟﺍ"
         }
       ]
     },
@@ -1807,7 +1807,7 @@
         },
         {
           "abilityID": 90651,
-          "simpleDesc": "ﻖﻓﺍﻮﺘﻟﺍ ﻰﻟﺇ ﺭﺮﻀﻟﺍ ﻖﻓﺍﻮﺗ ﻝﺤﺘﻳ\nﺔﻴﻠﻋﺎﻓ ﺷﻷﺍ"
+          "simpleDesc": "ﻰﻟﺇ ﺭﺮﻀﻟﺍ ﻖﻓﺍﻮﺗ ﻝﺤﺘﻳ\nﺔﻴﻠﻋﺎﻓ ﺷﻷﺍ ﻖﻓﺍﻮﺘﻟﺍ"
         }
       ]
     },
@@ -1818,11 +1818,11 @@
       "simpleDesc": [
         {
           "abilityID": 9066,
-          "simpleDesc": "ﻦﻣ 4+ﻭ [Breath] ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 4+ﻭ [Breath]\n[Breath]"
         },
         {
           "abilityID": 90661,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Breath] ﺓﺷ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -1833,11 +1833,11 @@
       "simpleDesc": [
         {
           "abilityID": 19066,
-          "simpleDesc": "ﻦﻣ 4+ﻭ [Breath] ﺓﺷ ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 4+ﻭ [Breath]\n[Breath]"
         },
         {
           "abilityID": 190661,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Breath] ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -1848,11 +1848,11 @@
       "simpleDesc": [
         {
           "abilityID": 29066,
-          "simpleDesc": "ﻦﻣ 5+ﻭ [Breath] ﺓﺷ ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 5+ﻭ [Breath]\n[Breath]"
         },
         {
           "abilityID": 290661,
-          "simpleDesc": "ﻦﻣ 3+ﻭ [Breath] ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -1863,7 +1863,7 @@
       "simpleDesc": [
         {
           "abilityID": 9067,
-          "simpleDesc": "ﻦﻣ %33 ﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ ﺍﺮﺿ ﻖﻟ\nﻦﻣ 2 ﻖﻟﻭ ؛ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vulnerable]"
+          "simpleDesc": "%33 ﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ ﺍﺮﺿ ﻖﻟ\n2 ﻖﻟﻭ ؛ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ\nﺭﻭﺪﻟﺍ ﻲﻓ [Vulnerable] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
         }
       ]
     },
@@ -1874,11 +1874,11 @@
       "simpleDesc": [
         {
           "abilityID": 9068,
-          "simpleDesc": "E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 5+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺀﺎﻳﺮﺒﻜﻠﻟ"
+          "simpleDesc": "ﺩﺭﺍﻮﻣ ﻦﻣ 5+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺀﺎﻳﺮﺒﻜﻠﻟ E.G.O"
         },
         {
           "abilityID": 90681,
-          "simpleDesc": "E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ\nE.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1+ﻭ ﺀﺎﻳﺮﺒﻜﻠﻟ\nﻦﻳﺮﺧﺁ ﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻴﻘﻓﺍﻮﺘﻟ"
+          "simpleDesc": "ﺩﺭﺍﻮﻣ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺭﺍﻮﻣ ﻦﻣ 1+ﻭ ﺀﺎﻳﺮﺒﻜﻠﻟ E.G.O\nﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻴﻘﻓﺍﻮﺘﻟ E.G.O\nﻦﻳﺮﺧﺁ"
         }
       ]
     },
@@ -1967,11 +1967,11 @@
       "simpleDesc": [
         {
           "abilityID": 9071,
-          "simpleDesc": "ﺪﻌﻟﺍ ﻰﻠﻋ [Combustion] ﺓﺷ) ﻖﻟ\n[Combustion] ﺓﺷ ﻦﻣ 2/(ﻡﻭﺰﻬﻤﻟﺍ"
+          "simpleDesc": "ﻰﻠﻋ [Combustion] ﺓﺷ) ﻖﻟ\nﺓﺷ ﻦﻣ 2/(ﻡﻭﺰﻬﻤﻟﺍ ﺪﻌﻟﺍ\n[Combustion]"
         },
         {
           "abilityID": 90711,
-          "simpleDesc": "ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻦﻣ 4 ﻖﻟ"
+          "simpleDesc": "ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻦﻣ 4 ﻖﻟ\nﻡﻮﺠﻬﻟﺍ"
         }
       ]
     },
@@ -2027,11 +2027,11 @@
       "simpleDesc": [
         {
           "abilityID": 9073,
-          "simpleDesc": "ﻦﻣ 1+ﻭ [Breath] ﺓﺷ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 1+ﻭ [Breath]\n[Breath]"
         },
         {
           "abilityID": 90731,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Breath] ﺓﺷ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -2042,11 +2042,11 @@
       "simpleDesc": [
         {
           "abilityID": 19073,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Breath] ﺓﺷ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Breath]\n[Breath]"
         },
         {
           "abilityID": 190731,
-          "simpleDesc": "ﻦﻣ 3+ﻭ [Breath] ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -2057,11 +2057,11 @@
       "simpleDesc": [
         {
           "abilityID": 29073,
-          "simpleDesc": "ﻦﻣ 3+ﻭ [Breath] ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]\n[Breath]"
         },
         {
           "abilityID": 290731,
-          "simpleDesc": "ﻦﻣ 4+ﻭ [Breath] ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 4+ﻭ [Breath]\n[Breath]"
         }
       ]
     },
@@ -2091,7 +2091,7 @@
         },
         {
           "abilityID": 190741,
-          "simpleDesc": "ﻋﻮﻣ [Sinking] ﺓﺷ ﻦﻣ 2 ﻖﻟ\nﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻦﻴﺑ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 2 ﻖﻟ\nﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻦﻴﺑ ﻋﻮﻣ"
         }
       ]
     },
@@ -2102,11 +2102,11 @@
       "simpleDesc": [
         {
           "abilityID": 29074,
-          "simpleDesc": "ﻦﻣ 1+ﻭ [Sinking] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Sinking] ﺩﺪﻋ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         },
         {
           "abilityID": 290741,
-          "simpleDesc": "ﻋﻮﻣ [Sinking] ﺓﺷ ﻦﻣ 3 ﻖﻟ\nﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻦﻴﺑ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 3 ﻖﻟ\nﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻦﻴﺑ ﻋﻮﻣ"
         }
       ]
     },
@@ -2125,7 +2125,7 @@
         },
         {
           "abilityID": 90752,
-          "simpleDesc": "ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Charge] ﺩﺪﻋ ﻦﻣ 2+"
+          "simpleDesc": "ﻊﻴﻤﺟ ﻞﺼﺤﻳ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ\n[Charge]"
         }
       ]
     },
@@ -2144,7 +2144,7 @@
         },
         {
           "abilityID": 190752,
-          "simpleDesc": "ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Charge] ﺩﺪﻋ ﻦﻣ 3+"
+          "simpleDesc": "ﻊﻴﻤﺟ ﻞﺼﺤﻳ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ\n[Charge]"
         }
       ]
     },
@@ -2163,7 +2163,7 @@
         },
         {
           "abilityID": 290752,
-          "simpleDesc": "ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Charge] ﺩﺪﻋ ﻦﻣ 3+"
+          "simpleDesc": "ﻊﻴﻤﺟ ﻞﺼﺤﻳ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ\n[Charge]"
         }
       ]
     },
@@ -2185,7 +2185,7 @@
       "simpleDesc": [
         {
           "abilityID": 9077,
-          "simpleDesc": "ﻞﺼﺣﺍﻭ ؛ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %12.5 ﺪﻌﺘﺳﺍ\n[Protection] ﻦﻣ 3 ﻰﻠﻋ"
+          "simpleDesc": "ﺔﺼﻟﺍ ﻦﻣ %12.5 ﺪﻌﺘﺳﺍ\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍﻭ ؛ﻯﻮﺼﻟﺍ\n[Protection]"
         }
       ]
     },
@@ -2196,7 +2196,7 @@
       "simpleDesc": [
         {
           "abilityID": 9078,
-          "simpleDesc": "ﻛ ﻦﻋ ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻭﺰﻬﻣ ﺪﻋ"
+          "simpleDesc": "ﻦﻋ ﺔﻔﻠﻜﺘﻟﺍ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻭﺰﻬﻣ ﺪﻋ ﻛ"
         }
       ]
     },
@@ -2288,7 +2288,7 @@
         },
         {
           "abilityID": 90841,
-          "simpleDesc": "ﻕﺭﺎﻓ) ﺭﺍﺪﻘﻤﺑ ﻡﻮﺠﻫ ﻯﻮﺘﺴ ﻰﻠﻋ ﻞﺼﺣﺍ\n(2 / ﻑﺪﻬﻟﺍ ﻊﻣ ﺔﻋﺮﻟﺍ"
+          "simpleDesc": "ﻡﻮﺠﻫ ﻯﻮﺘﺴ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻊﻣ ﺔﻋﺮﻟﺍ ﻕﺭﺎﻓ) ﺭﺍﺪﻘﻤﺑ\n(2 / ﻑﺪﻬﻟﺍ"
         }
       ]
     },
@@ -2299,7 +2299,7 @@
       "simpleDesc": [
         {
           "abilityID": 9085,
-          "simpleDesc": "؛%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻦﻣ %49 ﻝﺩﺎﻌﻳ ﻉﺭﺩ ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻉﺭﺩ ﻰﻠﻋ ﻞﺼﺣﺍﻭ ؛10%+\nﺔﺼﻟﺍ ﻦﻣ %49 ﻝﺩﺎﻌﻳ\nﻯﻮﺼﻟﺍ"
         }
       ]
     },
@@ -2362,11 +2362,11 @@
         },
         {
           "abilityID": 90881,
-          "simpleDesc": "ﻞﺼﺣﺍﻭ ،1+ ﺓﺭﺎﻬﻤﻠﻟ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\n،ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ ﺓﻗ ﻰﻠﻋ\n،1+ ﺔﻘﻠﻟﺍ [Combustion] ﺓﺷﻭ\n.1+ ﻖﻠﻟﺍ [Combustion] ﺩﺪﻋﻭ"
+          "simpleDesc": "،1+ ﺓﺭﺎﻬﻤﻠﻟ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﺓﺷﻭ ،ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ\nﺩﺪﻋﻭ ،1+ ﺔﻘﻠﻟﺍ [Combustion]\n.1+ ﻖﻠﻟﺍ [Combustion]"
         },
         {
           "abilityID": 90882,
-          "simpleDesc": "(1 + ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ) ﻖﻟ\n[Combustion] ﺓﺷ ﻦﻣ"
+          "simpleDesc": "ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ) ﻖﻟ\n[Combustion] ﺓﺷ ﻦﻣ (1 +"
         }
       ]
     },
@@ -2411,7 +2411,7 @@
         },
         {
           "abilityID": 29089,
-          "simpleDesc": "1+ﻭ [Laceration] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ"
+          "simpleDesc": "[Laceration] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ﻭ"
         }
       ]
     },
@@ -2422,19 +2422,19 @@
       "simpleDesc": [
         {
           "abilityID": 9090,
-          "simpleDesc": "[Laceration] ﺓﺷ ﺭﺍﺪﻘﻣ ﻒﻌﺿ ﻖﻟ\n[Laceration] ﺩﺪﻋﻭ"
+          "simpleDesc": "ﺓﺷ ﺭﺍﺪﻘﻣ ﻒﻌﺿ ﻖﻟ\n[Laceration] ﺩﺪﻋﻭ [Laceration]"
         },
         {
           "abilityID": 90901,
-          "simpleDesc": "ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ ﺓﻗ ﻰﻠﻋ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ ﺔﺳﺎﺳﻷﺍ\n%100+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺓﻗ ﻰﻠﻋ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻖﻠﻭ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ\n%100+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
         },
         {
           "abilityID": 90902,
-          "simpleDesc": "ﺓﺷ ﻖﻠ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻒﻳﺰﻨﻟﺍ' ﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Laceration]\nﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ ﺓﻗ ﻰﻠﻋ 'ﺪﻳﺮﻔﻟﺍ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ ،ﺔﺳﺎﺳﻷﺍ\n%30+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻖﻠ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Laceration] ﺓﺷ\nﺓﻗ ﻰﻠﻋ 'ﺪﻳﺮﻔﻟﺍ ﻒﻳﺰﻨﻟﺍ'\n،ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ\n30%+"
         },
         {
           "abilityID": 90903,
-          "simpleDesc": "ﻰﻠﻋ ﻲﺘﻟﺍ [Laceration] ﺓﺷ ﻉﻭ\nﻊﻴﻤﺟ ﻰﻠﻋ ﺎﺋﺍﻮﺸﻋ ﻡﻭﺰﻬﻤﻟﺍ ﺪﻌﻟﺍ\nﺀﺍﺪﻋﻷﺍ"
+          "simpleDesc": "ﻰﻠﻋ ﻲﺘﻟﺍ [Laceration] ﺓﺷ ﻉﻭ\nﻰﻠﻋ ﺎﺋﺍﻮﺸﻋ ﻡﻭﺰﻬﻤﻟﺍ ﺪﻌﻟﺍ\nﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ"
         }
       ]
     },
@@ -2478,7 +2478,7 @@
       "simpleDesc": [
         {
           "abilityID": 9092,
-          "simpleDesc": "ﻦﻣ 2ﻭ [Vibration] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Vulnerable]"
+          "simpleDesc": "[Vibration] ﺓﺷ ﻦﻣ 5 ﻖﻟ\n[Vulnerable] ﻦﻣ 2ﻭ"
         },
         {
           "abilityID": 90921,
@@ -2497,7 +2497,7 @@
       "simpleDesc": [
         {
           "abilityID": 9093,
-          "simpleDesc": "ﻦﻣ 1 ﻭﺃ [AttackDmgUp] ﻦﻣ 1 ﺢﻨﻣﺍ\n[Agility]"
+          "simpleDesc": "1 ﻭﺃ [AttackDmgUp] ﻦﻣ 1 ﺢﻨﻣﺍ\n[Agility] ﻦﻣ"
         }
       ]
     },
@@ -2508,7 +2508,7 @@
       "simpleDesc": [
         {
           "abilityID": 19093,
-          "simpleDesc": "ﻦﻣ 1 ﻭﺃ [AttackDmgUp] ﻦﻣ 1 ﺢﻨﻣﺍ\n[Agility]"
+          "simpleDesc": "1 ﻭﺃ [AttackDmgUp] ﻦﻣ 1 ﺢﻨﻣﺍ\n[Agility] ﻦﻣ"
         }
       ]
     },
@@ -2519,7 +2519,7 @@
       "simpleDesc": [
         {
           "abilityID": 29093,
-          "simpleDesc": "ﻦﻣ 1ﻭ [AttackDmgUp] ﻦﻣ 1 ﺢﻨﻣﺍ\n[Agility]"
+          "simpleDesc": "1ﻭ [AttackDmgUp] ﻦﻣ 1 ﺢﻨﻣﺍ\n[Agility] ﻦﻣ"
         }
       ]
     },
@@ -2534,7 +2534,7 @@
         },
         {
           "abilityID": 90941,
-          "simpleDesc": "ﻦﻣ ﺪﺑ [Burst] ﺓﺷ ﻦﻣ 10 ﻚﻠﻬﺘﺳﺍ\n[Burst] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 10 ﻚﻠﻬﺘﺳﺍ\nﺩﺪﻋ ﻦﻣ ﺪﺑ [Burst]\n[Burst]"
         },
         {
           "abilityID": 90942,
@@ -2549,7 +2549,7 @@
       "simpleDesc": [
         {
           "abilityID": 9095,
-          "simpleDesc": "x ﺀﺍﺪﻋﻷﺍ ﺩﺪﻋ) + 5) ﺎﺋﺍﻮﺸﻋ ﻉﻭ\n[Sinking] ﺩﺪﻋ ﻦﻣ ((3"
+          "simpleDesc": "ﺩﺪﻋ) + 5) ﺎﺋﺍﻮﺸﻋ ﻉﻭ\nx ﺀﺍﺪﻋﻷﺍ\n[Sinking] ﺩﺪﻋ ﻦﻣ ((3"
         }
       ]
     },
@@ -2560,7 +2560,7 @@
       "simpleDesc": [
         {
           "abilityID": 19095,
-          "simpleDesc": "x ﺀﺍﺪﻋﻷﺍ ﺩﺪﻋ) + 10) ﺎﺋﺍﻮﺸﻋ ﻉﻭ\n[Sinking] ﺩﺪﻋ ﻦﻣ ((3"
+          "simpleDesc": "ﺩﺪﻋ) + 10) ﺎﺋﺍﻮﺸﻋ ﻉﻭ\nx ﺀﺍﺪﻋﻷﺍ\n[Sinking] ﺩﺪﻋ ﻦﻣ ((3"
         }
       ]
     },
@@ -2571,7 +2571,7 @@
       "simpleDesc": [
         {
           "abilityID": 29095,
-          "simpleDesc": "x ﺀﺍﺪﻋﻷﺍ ﺩﺪﻋ) + 10) ﺎﺋﺍﻮﺸﻋ ﻉﻭ\n[Sinking] ﺩﺪﻋ ﻦﻣ ((4"
+          "simpleDesc": "ﺩﺪﻋ) + 10) ﺎﺋﺍﻮﺸﻋ ﻉﻭ\nx ﺀﺍﺪﻋﻷﺍ\n[Sinking] ﺩﺪﻋ ﻦﻣ ((4"
         }
       ]
     },
@@ -2650,15 +2650,15 @@
       "simpleDesc": [
         {
           "abilityID": 9098,
-          "simpleDesc": "ﻦﻣ 7+ﻭ [Breath] ﺓﺷ ﻦﻣ 7 ﻰﻠﻋ ﻞﺼﺣﺍ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 7 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻦﻣ 7+ﻭ [Breath]\n[Breath]"
         },
         {
           "abilityID": 90981,
-          "simpleDesc": "ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍﻭ ،3+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﻖﻟﻭ ،ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ\nﺩﺪﻋ / 50)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n%(ﺕﻼﻤﻟﺍ"
+          "simpleDesc": "ﻞﺼﺣﺍﻭ ،3+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ ﺓﻗ ﻰﻠﻋ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ ،ﺔﺋﺎﻬﻨﻟﺍ\nﺩﺪﻋ / 50)+ ﺔﺒﺴﻨﺑ\n%(ﺕﻼﻤﻟﺍ"
         },
         {
           "abilityID": 90982,
-          "simpleDesc": "ﻞﺼﺤﻳﻭ .[Breath] ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻥﻮﻜﻠﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ\nﻦﻣ ﺎﻓﺎﺿﺇ 2+ ﻰﻠﻋ ﺔﺑﺂﻜﻟﺍ ﻖﻓﺍﻮﺗ ﺕﺍﺫ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺀﺎﻔﻠﻟﺍ ﻞﺼﺤﻳﻭ .[Breath]\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻥﻮﻜﻠﻤﻳ ﻦﻳﺬﻟﺍ\n2+ ﻰﻠﻋ ﺔﺑﺂﻜﻟﺍ ﻖﻓﺍﻮﺗ ﺕﺍﺫ\n[Breath] ﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -2669,7 +2669,7 @@
       "simpleDesc": [
         {
           "abilityID": 9099,
-          "simpleDesc": ".[ChargeForceField] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n.[ChargeForceField]"
         }
       ]
     },
@@ -2680,7 +2680,7 @@
       "simpleDesc": [
         {
           "abilityID": 19099,
-          "simpleDesc": ".[ChargeForceField] ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ\n.[ChargeForceField]"
         }
       ]
     },
@@ -2691,7 +2691,7 @@
       "simpleDesc": [
         {
           "abilityID": 29099,
-          "simpleDesc": ".[ChargeForceField] ﻦﻣ 7 ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻦﻣ 7 ﻰﻠﻋ ﻞﺼﺣﺍ\n.[ChargeForceField]"
         }
       ]
     },
@@ -2702,11 +2702,11 @@
       "simpleDesc": [
         {
           "abilityID": 9100,
-          "simpleDesc": "[ChargeForceField] ﻦﻣ 7 ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻦﻣ 7 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ChargeForceField]"
         },
         {
           "abilityID": 91001,
-          "simpleDesc": "[ChargeForceField] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ChargeForceField]"
         },
         {
           "abilityID": 91002,
@@ -2729,7 +2729,7 @@
       "simpleDesc": [
         {
           "abilityID": 9101,
-          "simpleDesc": "ﺩﺪﻋ) ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\nﺓﺷ ﻦﻣ (2/ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ\nﻑﺪﻬﻟﺎﺑ [Combustion]"
+          "simpleDesc": "ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\n(2/ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)\nﻑﺪﻬﻟﺎﺑ [Combustion] ﺓﺷ ﻦﻣ"
         }
       ]
     },
@@ -2740,7 +2740,7 @@
       "simpleDesc": [
         {
           "abilityID": 19101,
-          "simpleDesc": "ﺩﺪﻋ) ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\nﺓﺷ ﻦﻣ (1 + 2/ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ\nﻑﺪﻬﻟﺎﺑ [Combustion]"
+          "simpleDesc": "ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\n+ 2/ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)\nﻑﺪﻬﻟﺎﺑ [Combustion] ﺓﺷ ﻦﻣ (1"
         }
       ]
     },
@@ -2751,7 +2751,7 @@
       "simpleDesc": [
         {
           "abilityID": 29101,
-          "simpleDesc": "ﺩﺪﻋ) ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\nﺓﺷ ﻦﻣ (1 + ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ\nﻑﺪﻬﻟﺎﺑ [Combustion]"
+          "simpleDesc": "ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\n(1 + ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)\nﻑﺪﻬﻟﺎﺑ [Combustion] ﺓﺷ ﻦﻣ"
         }
       ]
     },
@@ -2762,7 +2762,7 @@
       "simpleDesc": [
         {
           "abilityID": 9102,
-          "simpleDesc": "%7.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n[Combustion] ﻖﻠ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺎﺑ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻖﻠ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺎﺑ 7.5%+\n[Combustion]"
         }
       ]
     },
@@ -2773,7 +2773,7 @@
       "simpleDesc": [
         {
           "abilityID": 19102,
-          "simpleDesc": "%12.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n[Combustion] ﻖﻠ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺎﺑ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺎﺑ 12.5%+\n[Combustion] ﻖﻠ"
         }
       ]
     },
@@ -2784,40 +2784,40 @@
       "simpleDesc": [
         {
           "abilityID": 29102,
-          "simpleDesc": "%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n[Combustion] ﻖﻠ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺎﺑ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻖﻠ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺎﺑ 20%+\n[Combustion]"
         }
       ]
     },
     {
       "id": 9103,
       "name": "<nobr>ﺕﻮﺒﻜﻤﻟﺍ ﺐﻀﻐﻟﺍ ﻢﻟﺃ</nobr>",
-      "desc": "ﻩﺩﺪﻋ ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ ﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ\nﻕﺮﺤﻟﺍ' ﻭﺃ [Combustion] ﻞﻤﺤﻳ ﻭﺪﻌﺑ\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،'ﺪﻳﺮﻔﻟﺍ\nﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ 2ﻭ ،ﺓﺭﺎﻬﻣ\n\nﻞﻤﺤﺗ ﺓﺮﺄﺘﻟﺍ ﺓﺪﺣﻮﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻞﻌﻔﻟﺎﺑ [Agility]\nﺪﺑ [AttackUp] ﻦﻣ 2ﻭ [Agility]\n.ﻚﻟﺫ ﻦﻣ",
+      "desc": "ﻕﺮﺤﻟﺍ' ﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﻭﺃ [Combustion] ﻞﻤﺤﻳ ﻭﺪﻌﺑ ﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ ﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ'\n2ﻭ ،ﺓﺭﺎﻬﻣ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ\n\n[Agility] ﻞﻤﺤﺗ ﺓﺮﺄﺘﻟﺍ ﺓﺪﺣﻮﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ\nﻦﻣ 2ﻭ [Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻞﻌﻔﻟﺎﺑ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ [AttackUp]",
       "simpleDesc": [
         {
           "abilityID": 9103,
-          "simpleDesc": "ﻩﺩﺪﻋ ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\n،ﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ ﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ\nﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n.ﻲﻟﺎﺘﻟﺍ"
+          "simpleDesc": "ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ ﻩﺩﺪﻋ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]"
         }
       ]
     },
     {
       "id": 19103,
       "name": "<nobr>+ﺕﻮﺒﻜﻤﻟﺍ ﺐﻀﻐﻟﺍ ﻢﻟﺃ</nobr>",
-      "desc": "ﻩﺩﺪﻋ ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ ﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ\nﻕﺮﺤﻟﺍ' ﻭﺃ [Combustion] ﻞﻤﺤﻳ ﻭﺪﻌﺑ\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،'ﺪﻳﺮﻔﻟﺍ\nﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\n(<style=\"upgradeHighlight\">ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ 3</style>ﻭ ،ﺓﺭﺎﻬﻣ\n\nﻞﻤﺤﺗ ﺓﺮﺄﺘﻟﺍ ﺓﺪﺣﻮﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ\n<style=\"upgradeHighlight\">ﻦﻣ 2</style> ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻞﻌﻔﻟﺎﺑ [Agility]\nﺪﺑ [AttackUp] ﻦﻣ 2ﻭ <style=\"upgradeHighlight\">[Agility]</style>\n.ﻚﻟﺫ ﻦﻣ",
+      "desc": "ﻕﺮﺤﻟﺍ' ﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﻭﺃ [Combustion] ﻞﻤﺤﻳ ﻭﺪﻌﺑ ﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ ﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ'\n<style=\"upgradeHighlight\">3</style>ﻭ ،ﺓﺭﺎﻬﻣ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\n(<style=\"upgradeHighlight\">ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ</style>\n\n[Agility] ﻞﻤﺤﺗ ﺓﺮﺄﺘﻟﺍ ﺓﺪﺣﻮﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ\nﻦﻣ 2ﻭ <style=\"upgradeHighlight\">[Agility] ﻦﻣ 2</style> ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻞﻌﻔﻟﺎﺑ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ [AttackUp]",
       "simpleDesc": [
         {
           "abilityID": 19103,
-          "simpleDesc": "ﻩﺩﺪﻋ ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\n،ﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ ﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ\nﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n.ﻲﻟﺎﺘﻟﺍ"
+          "simpleDesc": "ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ ﻩﺩﺪﻋ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]"
         }
       ]
     },
     {
       "id": 29103,
       "name": "<nobr>++ﺕﻮﺒﻜﻤﻟﺍ ﺐﻀﻐﻟﺍ ﻢﻟﺃ</nobr>",
-      "desc": "ﻩﺩﺪﻋ ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ ﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ\nﻕﺮﺤﻟﺍ' ﻭﺃ [Combustion] ﻞﻤﺤﻳ ﻭﺪﻌﺑ\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،'ﺪﻳﺮﻔﻟﺍ\nﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ 3ﻭ ،ﺓﺭﺎﻬﻣ\n\nﻞﻤﺤﺗ ﺓﺮﺄﺘﻟﺍ ﺓﺪﺣﻮﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻞﻌﻔﻟﺎﺑ [Agility]\n<style=\"upgradeHighlight\">ﻦﻣ 2</style>ﻭ [AttackUp] ﻦﻣ 2ﻭ [Agility]\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ <style=\"upgradeHighlight\">[AttackDmgUp]</style>",
+      "desc": "ﻕﺮﺤﻟﺍ' ﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﻭﺃ [Combustion] ﻞﻤﺤﻳ ﻭﺪﻌﺑ ﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ ﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ'\n3ﻭ ،ﺓﺭﺎﻬﻣ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ\n\n[Agility] ﻞﻤﺤﺗ ﺓﺮﺄﺘﻟﺍ ﺓﺪﺣﻮﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ\nﻦﻣ 2ﻭ [Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻞﻌﻔﻟﺎﺑ\n<style=\"upgradeHighlight\">ﻦﻣ 2</style>ﻭ [AttackUp]\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ <style=\"upgradeHighlight\">[AttackDmgUp]</style>",
       "simpleDesc": [
         {
           "abilityID": 29103,
-          "simpleDesc": "ﻩﺩﺪﻋ ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ ﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ\nﻕﺮﺤﻟﺍ' ﻭﺃ [Combustion] ﻞﻤﺤﻳ ﻭﺪﻌﺑ\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،'ﺪﻳﺮﻔﻟﺍ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
+          "simpleDesc": "ﻭﺃ [Combustion] ﺓﺷ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﺮﺒﻋ 'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ ﻩﺩﺪﻋ\nﻞﻤﺤﻳ ﻭﺪﻌﺑ ﺓﺭﺎﻬﻣ ﺮﻴﺛﺄﺗ\n،'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ [Combustion]\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         }
       ]
     },
@@ -2828,7 +2828,7 @@
       "simpleDesc": [
         {
           "abilityID": 9104,
-          "simpleDesc": "ﺍﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻤﺑ %50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﻭﺃ [Combustion] ﺓﺷ ﻖﻠ ﻲﺘﻟﺍ\n'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ' ﻭﺃ ﻩﺩﺪﻋ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n%50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻖﻠ ﻲﺘﻟﺍ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻤﺑ\nﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Combustion] ﺓﺷ\n'ﺪﻳﺮﻔﻟﺍ ﻕﺮﺤﻟﺍ'"
         }
       ]
     },
@@ -2839,11 +2839,11 @@
       "simpleDesc": [
         {
           "abilityID": 9105,
-          "simpleDesc": "ﺩﺭﺍﻮﻣ) ﻝﺩﺎﻌﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ + ﺐﻀﻐﻠﻟ E.G.O\nﻖﻟﻭ ،ﺔﻜﻬﺘﺴﻟﺍ (3/ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
+          "simpleDesc": "ﻝﺩﺎﻌﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n+ ﺐﻀﻐﻠﻟ E.G.O ﺩﺭﺍﻮﻣ)\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ\nﻖﻟﻭ ،ﺔﻜﻬﺘﺴﻟﺍ (3/ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
         },
         {
           "abilityID": 91051,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺪﻋ ﻖﻟ ،ﻡﻮﺠﻬﻟﺍ ﻞﺒﻗ\nﻖﻟﻭ ،[Combustion] ﻦﻣ\nﺮﺒﻛﺃ ﺍﺮﺿ"
+          "simpleDesc": "ﺍﺪﻋ ﻖﻟ ،ﻡﻮﺠﻬﻟﺍ ﻞﺒﻗ\nﻖﻟﻭ ،[Combustion] ﻦﻣ ﺎﻓﺎﺿﺇ\nﺮﺒﻛﺃ ﺍﺮﺿ"
         }
       ]
     },
@@ -2854,7 +2854,7 @@
       "simpleDesc": [
         {
           "abilityID": 9106,
-          "simpleDesc": "ﻥﻮﻠﻤﺤﻳ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻥﺎﻛ ﺍﺫﺇ\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ ،[Laceration]\nﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ 1 ﻰﻠﻋ\n.ﻲﻟﺎﺘﻟﺍ"
+          "simpleDesc": "ﻥﻮﻠﻤﺤﻳ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻥﺎﻛ ﺍﺫﺇ\nﻊﻴﻤﺟ ﻞﺼﺤﻳ ،[Laceration]\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         }
       ]
     },
@@ -2865,18 +2865,18 @@
       "simpleDesc": [
         {
           "abilityID": 19106,
-          "simpleDesc": "ﻥﻮﻠﻤﺤﻳ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻥﺎﻛ ﺍﺫﺇ\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ ،[Laceration]\nﻦﻣ 1ﻭ [Agility] ﻦﻣ 1 ﻰﻠﻋ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]"
+          "simpleDesc": "ﻥﻮﻠﻤﺤﻳ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻥﺎﻛ ﺍﺫﺇ\nﻊﻴﻤﺟ ﻞﺼﺤﻳ ،[Laceration]\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ\nﻲﻓ [AttackDmgUp] ﻦﻣ 1ﻭ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         }
       ]
     },
     {
       "id": 29106,
       "name": "<nobr>++ﺔﻓﻮﻗﻮﻣ ﺔﻤﻴﻧﺮﺗ</nobr>",
-      "desc": "ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻥﺎﻛ ﺍﺫﺇ :ﻝﺎﺘﻘﻟﺍ ﺔﻳﺍﺪﺑ\nﻥﻮﻠﻤﺤﻳ (ﺫﻭﺬﺸﻟﺍ ﺀﺍﺰﺟﺃ ﻊﻴﻤﺟ ﻭﺃ)\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ ،[Laceration]\nﻦﻣ 1ﻭ <style=\"upgradeHighlight\">[Agility] ﻦﻣ 2</style> ﻰﻠﻋ\nﻲﻓ <style=\"upgradeHighlight\">[AttackUp] ﻦﻣ 2</style>ﻭ [AttackDmgUp]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+      "desc": "ﻊﻴﻤﺟ ﻭﺃ) ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻥﺎﻛ ﺍﺫﺇ :ﻝﺎﺘﻘﻟﺍ ﺔﻳﺍﺪﺑ\nﻞﺼﺤﻳ ،[Laceration] ﻥﻮﻠﻤﺤﻳ (ﺫﻭﺬﺸﻟﺍ ﺀﺍﺰﺟﺃ\nﻦﻣ 1ﻭ <style=\"upgradeHighlight\">[Agility] ﻦﻣ 2</style> ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\n<style=\"upgradeHighlight\">ﻦﻣ 2</style>ﻭ [AttackDmgUp]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ <style=\"upgradeHighlight\">[AttackUp]</style>",
       "simpleDesc": [
         {
           "abilityID": 29106,
-          "simpleDesc": "ﻥﻮﻠﻤﺤﻳ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻥﺎﻛ ﺍﺫﺇ\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ ،[Laceration]\nﻦﻣ 1ﻭ [Agility] ﻦﻣ 2 ﻰﻠﻋ\nﻲﻓ [AttackUp] ﻦﻣ 2ﻭ [AttackDmgUp]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "ﻥﻮﻠﻤﺤﻳ ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻥﺎﻛ ﺍﺫﺇ\nﻊﻴﻤﺟ ﻞﺼﺤﻳ ،[Laceration]\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﺀﺎﻔﻠﻟﺍ\nﻦﻣ 2ﻭ [AttackDmgUp] ﻦﻣ 1ﻭ\nﻲﻓ [AttackUp]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         }
       ]
     },
@@ -2887,7 +2887,7 @@
       "simpleDesc": [
         {
           "abilityID": 9107,
-          "simpleDesc": "ﻖﻠ ﺓﺭﺎﻬﻤﺑ ﻭﺪﻌﺑ ﺭﺮﻀﻟﺍ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Laceration] ﺓﺷ\nﺍﺮﺿ ﻖﻟ ،'ﺪﻳﺮﻔﻟﺍ ﻒﻳﺰﻨﻟﺍ'\n%12.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+          "simpleDesc": "ﺓﺭﺎﻬﻤﺑ ﻭﺪﻌﺑ ﺭﺮﻀﻟﺍ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﻩﺩﺪﻋ ﻭﺃ [Laceration] ﺓﺷ ﻖﻠ\nﺍﺮﺿ ﻖﻟ ،'ﺪﻳﺮﻔﻟﺍ ﻒﻳﺰﻨﻟﺍ' ﻭﺃ\n%12.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -2898,7 +2898,7 @@
       "simpleDesc": [
         {
           "abilityID": 19107,
-          "simpleDesc": "ﻖﻠ ﺓﺭﺎﻬﻤﺑ ﻭﺪﻌﺑ ﺭﺮﻀﻟﺍ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Laceration] ﺓﺷ\nﺍﺮﺿ ﻖﻟ ،'ﺪﻳﺮﻔﻟﺍ ﻒﻳﺰﻨﻟﺍ'\n%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+          "simpleDesc": "ﺓﺭﺎﻬﻤﺑ ﻭﺪﻌﺑ ﺭﺮﻀﻟﺍ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﻩﺩﺪﻋ ﻭﺃ [Laceration] ﺓﺷ ﻖﻠ\nﺍﺮﺿ ﻖﻟ ،'ﺪﻳﺮﻔﻟﺍ ﻒﻳﺰﻨﻟﺍ' ﻭﺃ\n%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -2909,7 +2909,7 @@
       "simpleDesc": [
         {
           "abilityID": 29107,
-          "simpleDesc": "ﻖﻠ ﺓﺭﺎﻬﻤﺑ ﻭﺪﻌﺑ ﺭﺮﻀﻟﺍ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Laceration] ﺓﺷ\nﺍﺮﺿ ﻖﻟ ،'ﺪﻳﺮﻔﻟﺍ ﻒﻳﺰﻨﻟﺍ'\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+          "simpleDesc": "ﺓﺭﺎﻬﻤﺑ ﻭﺪﻌﺑ ﺭﺮﻀﻟﺍ ﻕﺎﺤﻟﺇ ﺪﻨﻋ\nﻩﺩﺪﻋ ﻭﺃ [Laceration] ﺓﺷ ﻖﻠ\nﺍﺮﺿ ﻖﻟ ،'ﺪﻳﺮﻔﻟﺍ ﻒﻳﺰﻨﻟﺍ' ﻭﺃ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -2920,7 +2920,7 @@
       "simpleDesc": [
         {
           "abilityID": 9108,
-          "simpleDesc": "ﺍﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ %10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n[Laceration] ﺩﺪﻋ ﻦﻣ +7 ﻲﺴﻴﺋﺮﻟﺍ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﺍﺫﺇ %10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻦﻣ +7 ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ\n[Laceration] ﺩﺪﻋ"
         }
       ]
     },
@@ -2931,7 +2931,7 @@
       "simpleDesc": [
         {
           "abilityID": 19108,
-          "simpleDesc": "ﺍﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ %15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n[Laceration] ﺩﺪﻋ ﻦﻣ +5 ﻲﺴﻴﺋﺮﻟﺍ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﺍﺫﺇ %15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻦﻣ +5 ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ\n[Laceration] ﺩﺪﻋ"
         }
       ]
     },
@@ -2942,22 +2942,22 @@
       "simpleDesc": [
         {
           "abilityID": 29108,
-          "simpleDesc": "ﺍﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ %20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n[Laceration] ﺩﺪﻋ ﻦﻣ +3 ﻲﺴﻴﺋﺮﻟﺍ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﺍﺫﺇ %20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻦﻣ +3 ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ\n[Laceration] ﺩﺪﻋ"
         }
       ]
     },
     {
       "id": 9109,
       "name": "ﺔﺣﺍﺮﺘﺳﺍ",
-      "desc": "ﺓﺭﺎﻬﻤﺑ ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ ﻞﻔ\nﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Laceration] ﺓﺷ ﻖﻠ\n'ﺪﻳﺮﻔﻟﺍ ﻒﻳﺰﻨﻟﺍ'\n\n(2/ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)+ ﻖﻟ\nﻞﺼﺣﺍﻭ ،ﻑﺪﻬﻟﺎﺑ [Laceration] ﺩﺪﻋ ﻦﻣ\nﻲﻓ ﻪﺴﻔﻧ ﺭﺍﺪﻘﻤﻟﺎﺑ [AttackUp] ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n\n2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻰﻟﺇ ﺔﺒﺴﻨﻟﺎﺑ\nﺭﺍﺪﻘﻤﻟﺍ ﺐﺴﺘﺤ ،ﻞﻗﺃ ﻭﺃ ﺕﻼﻤﻟﺍ ﻦﻣ\n(3+ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)ـﺑ\nﻚﻟﺫ ﻦﻣ ﺪﺑ",
+      "desc": "ﺓﺷ ﻖﻠ ﺓﺭﺎﻬﻤﺑ ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ ﻞﻔ\n'ﺪﻳﺮﻔﻟﺍ ﻒﻳﺰﻨﻟﺍ' ﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Laceration]\n\nﺩﺪﻋ ﻦﻣ (2/ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)+ ﻖﻟ\nﻰﻠﻋ ﻞﺼﺣﺍﻭ ،ﻑﺪﻬﻟﺎﺑ [Laceration]\nﻲﻓ ﻪﺴﻔﻧ ﺭﺍﺪﻘﻤﻟﺎﺑ [AttackUp]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n\nﻦﻣ 2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻰﻟﺇ ﺔﺒﺴﻨﻟﺎﺑ\nﺩﺪﻋ)ـﺑ ﺭﺍﺪﻘﻤﻟﺍ ﺐﺴﺘﺤ ،ﻞﻗﺃ ﻭﺃ ﺕﻼﻤﻟﺍ\nﻚﻟﺫ ﻦﻣ ﺪﺑ (3+ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ",
       "simpleDesc": [
         {
           "abilityID": 9109,
-          "simpleDesc": "(2/ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)+ ﻖﻟ\nﻞﺼﺣﺍﻭ ،ﻑﺪﻬﻟﺎﺑ [Laceration] ﺩﺪﻋ ﻦﻣ\nﻲﻓ ﻪﺴﻔﻧ ﺭﺍﺪﻘﻤﻟﺎﺑ [AttackUp] ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "ﺕﻼﻤﻟﺍ ﺩﺪﻋ)+ ﻖﻟ\nﺩﺪﻋ ﻦﻣ (2/ﺔﻴﺒﺘﻟﺍ\nﻞﺼﺣﺍﻭ ،ﻑﺪﻬﻟﺎﺑ [Laceration]\n[AttackUp] ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻪﺴﻔﻧ ﺭﺍﺪﻘﻤﻟﺎﺑ"
         },
         {
           "abilityID": 91091,
-          "simpleDesc": "2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻰﻟﺇ ﺔﺒﺴﻨﻟﺎﺑ\nﺭﺍﺪﻘﻤﻟﺍ ﺐﺴﺘﺤ ،ﻞﻗﺃ ﻭﺃ ﺕﻼﻤﻟﺍ ﻦﻣ\n(3+ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)ـﺑ\nﻚﻟﺫ ﻦﻣ ﺪﺑ"
+          "simpleDesc": "ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻰﻟﺇ ﺔﺒﺴﻨﻟﺎﺑ\n،ﻞﻗﺃ ﻭﺃ ﺕﻼﻤﻟﺍ ﻦﻣ 2 ﻚﻠﻤﺗ\nﺩﺪﻋ)ـﺑ ﺭﺍﺪﻘﻤﻟﺍ ﺐﺴﺘﺤ\nﺪﺑ (3+ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ\nﻚﻟﺫ ﻦﻣ"
         }
       ]
     },
@@ -2968,11 +2968,11 @@
       "simpleDesc": [
         {
           "abilityID": 9110,
-          "simpleDesc": "ﺩﺭﺍﻮﻣ) ﻝﺩﺎﻌﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ + ﻞﺴﻜﻠﻟ E.G.O\nﻖﻟﻭ ،ﺔﻜﻬﺘﺴﻟﺍ (3/ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
+          "simpleDesc": "ﻝﺩﺎﻌﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n+ ﻞﺴﻜﻠﻟ E.G.O ﺩﺭﺍﻮﻣ)\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ\nﻖﻟﻭ ،ﺔﻜﻬﺘﺴﻟﺍ (3/ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
         },
         {
           "abilityID": 91101,
-          "simpleDesc": "ﺍﺪﻋ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻖﻟﻭ ،[Laceration] ﻦﻣ ﺎﻓﺎﺿﺇ\n[Laceration] ﺓﺷ ﻝﺩﺎﻌﻳ ﺓﻮﻬﺷ ﺭﺮﺿ\n.ﻑﺪﻬﻟﺍ ﻰﻠﻋ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n،[Laceration] ﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺪﻋ\nﺓﺷ ﻝﺩﺎﻌﻳ ﺓﻮﻬﺷ ﺭﺮﺿ ﻖﻟﻭ\n.ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Laceration]"
         }
       ]
     },
@@ -2983,7 +2983,7 @@
       "simpleDesc": [
         {
           "abilityID": 9110,
-          "simpleDesc": "ﻞﺴﻛ ﺭﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻲﺋﺍﻮﺸﻋ ﻭﺪﻌﺑ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻲﻓ ﻲﺋﺍﻮﺸﻋ ﻭﺪﻌﺑ ﻞﺴﻛ ﺭﺮﺿ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         }
       ]
     },
@@ -2994,7 +2994,7 @@
       "simpleDesc": [
         {
           "abilityID": 19110,
-          "simpleDesc": "ﻞﺴﻛ ﺭﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻲﺋﺍﻮﺸﻋ ﻭﺪﻌﺑ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻲﻓ ﻲﺋﺍﻮﺸﻋ ﻭﺪﻌﺑ ﻞﺴﻛ ﺭﺮﺿ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         }
       ]
     },
@@ -3005,7 +3005,7 @@
       "simpleDesc": [
         {
           "abilityID": 29110,
-          "simpleDesc": "ﻞﺴﻛ ﺭﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻲﺋﺍﻮﺸﻋ ﻭﺪﻌﺑ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻲﻓ ﻲﺋﺍﻮﺸﻋ ﻭﺪﻌﺑ ﻞﺴﻛ ﺭﺮﺿ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         }
       ]
     },
@@ -3016,7 +3016,7 @@
       "simpleDesc": [
         {
           "abilityID": 9110,
-          "simpleDesc": "ﺩﺪﻋ) ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\nﺓﺷ ﻦﻣ (2/ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ\nﻑﺪﻬﻟﺎﺑ [Vibration]"
+          "simpleDesc": "ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\n(2/ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)\nﻑﺪﻬﻟﺎﺑ [Vibration] ﺓﺷ ﻦﻣ"
         }
       ]
     },
@@ -3027,7 +3027,7 @@
       "simpleDesc": [
         {
           "abilityID": 19110,
-          "simpleDesc": "ﺩﺪﻋ) ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\nﺓﺷ ﻦﻣ (ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ\nﻑﺪﻬﻟﺎﺑ [Vibration]"
+          "simpleDesc": "ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\nﻦﻣ (ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)\nﻑﺪﻬﻟﺎﺑ [Vibration] ﺓﺷ"
         }
       ]
     },
@@ -3038,7 +3038,7 @@
       "simpleDesc": [
         {
           "abilityID": 29110,
-          "simpleDesc": "ﺩﺪﻋ) ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\nﺓﺷ ﻦﻣ (ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ\nﺕﻼﻤﻟﺍ ﺩﺪﻋ)ﻭ [Vibration]\n[Vibration] ﺩﺪﻋ ﻦﻣ (2/ﺔﻴﺒﺘﻟﺍ\n.ﻑﺪﻬﻟﺎﺑ"
+          "simpleDesc": "ﻖﻟ :ﻙﺎﺒﺘﺷﻻﺎﺑ ﺯﻮﻔﻟﺍ ﺪﻨﻋ\nﻦﻣ (ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)\nﺩﺪﻋ)ﻭ [Vibration] ﺓﺷ\nﺩﺪﻋ ﻦﻣ (2/ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ\n.ﻑﺪﻬﻟﺎﺑ [Vibration]"
         }
       ]
     },
@@ -3049,7 +3049,7 @@
       "simpleDesc": [
         {
           "abilityID": 9113,
-          "simpleDesc": "ﺓﺷ ﺢﻨﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻯﻮﺘﺴ ﻰﻠﻋ ﻩﺩﺪﻋ ﻭﺃ [Vibration]\n2+ ﻡﻮﺠﻬﻟﺍ"
+          "simpleDesc": "ﺢﻨﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻩﺩﺪﻋ ﻭﺃ [Vibration] ﺓﺷ\n2+ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﻰﻠﻋ"
         },
         {
           "abilityID": 91131,
@@ -3057,7 +3057,7 @@
         },
         {
           "abilityID": 91132,
-          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺓﺭﺎﻬﻤﻟﺎﺑ\nﻚﻟﺫ ﻦﻣ ﺪﺑ %(x 15 ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ)+"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺓﺭﺎﻬﻤﻟﺎﺑ\n%(x 15 ﺢﺮﺘﻟﺍ ﻯﻮﺘﺴ)+\nﻚﻟﺫ ﻦﻣ ﺪﺑ"
         }
       ]
     },
@@ -3068,7 +3068,7 @@
       "simpleDesc": [
         {
           "abilityID": 19113,
-          "simpleDesc": "ﺓﺷ ﺢﻨﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻯﻮﺘﺴ ﻰﻠﻋ ﻩﺩﺪﻋ ﻭﺃ [Vibration]\n2+ ﻡﻮﺠﻬﻟﺍ"
+          "simpleDesc": "ﺢﻨﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻩﺩﺪﻋ ﻭﺃ [Vibration] ﺓﺷ\n2+ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﻰﻠﻋ"
         },
         {
           "abilityID": 191131,
@@ -3087,7 +3087,7 @@
       "simpleDesc": [
         {
           "abilityID": 29113,
-          "simpleDesc": "ﺓﺷ ﺢﻨﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻯﻮﺘﺴ ﻰﻠﻋ ﻩﺩﺪﻋ ﻭﺃ [Vibration]\n3+ ﻡﻮﺠﻬﻟﺍ"
+          "simpleDesc": "ﺢﻨﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻩﺩﺪﻋ ﻭﺃ [Vibration] ﺓﺷ\n3+ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﻰﻠﻋ"
         },
         {
           "abilityID": 291131,
@@ -3106,11 +3106,11 @@
       "simpleDesc": [
         {
           "abilityID": 9114,
-          "simpleDesc": "ﺎﺋﺍﻮﺸﻋ ﻉﻭ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻰﻠﻋ ﻲﺘﻟﺍ [Vibration] ﺓﺷ ﻦﻣ 1/3\nﺭﻭﺪﻟﺍ ﻲﻓ ﻦﻳﺮﺧﻵﺍ ﺀﺍﺪﻋﻷﺍ ﻰﻠﻋ ﻑﺪﻬﻟﺍ\n.ﻲﻟﺎﺘﻟﺍ"
+          "simpleDesc": "ﻉﻭ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﺓﺷ ﻦﻣ 1/3 ﺎﺋﺍﻮﺸﻋ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻲﺘﻟﺍ [Vibration]\nﺭﻭﺪﻟﺍ ﻲﻓ ﻦﻳﺮﺧﻵﺍ ﺀﺍﺪﻋﻷﺍ ﻰﻠﻋ\n.ﻲﻟﺎﺘﻟﺍ"
         },
         {
           "abilityID": 91141,
-          "simpleDesc": "ﻖﻴﺒﻄﺘﻟ ﻥﻭﺮﺧﺁ ﺀﺍﺪﻋﺃ ﺪﺟﻮﻳ ﻢﻟ ﺍﺫﺇ\nﺓﺷ ﺏﺮﺿﺎﻓ ،ﻢﻬﻴﻠﻋ ﻩﻼﻋﺃ ﺮﻴﺛﺄﺘﻟﺍ\nﻲﻓ 1.5 ﻲﻓ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "ﻥﻭﺮﺧﺁ ﺀﺍﺪﻋﺃ ﺪﺟﻮﻳ ﻢﻟ ﺍﺫﺇ\n،ﻢﻬﻴﻠﻋ ﻩﻼﻋﺃ ﺮﻴﺛﺄﺘﻟﺍ ﻖﻴﺒﻄﺘﻟ\nﻰﻠﻋ [Vibration] ﺓﺷ ﺏﺮﺿﺎﻓ\nﺭﻭﺪﻟﺍ ﻲﻓ 1.5 ﻲﻓ ﻑﺪﻬﻟﺍ\n.ﻲﻟﺎﺘﻟﺍ"
         }
       ]
     },
@@ -3121,15 +3121,15 @@
       "simpleDesc": [
         {
           "abilityID": 9115,
-          "simpleDesc": "ﺓﺷ ﺢﻨﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻚﻟﺫ ﻲﻓ ﺎﻤﺑ) ﻩﺩﺪﻋ ﻭﺃ [Vibration]\nﺓﻗ ﻰﻠﻋ (ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n1+ ﻙﺎﺒﺘﺷﻻﺍ"
+          "simpleDesc": "ﺢﻨﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻩﺩﺪﻋ ﻭﺃ [Vibration] ﺓﺷ\nﻩﺬﻫ ﻰﻠﻋ ﻚﻟﺫ ﻲﻓ ﺎﻤﺑ)\nﺓﻗ ﻰﻠﻋ (ﺓﺪﺣﻮﻟﺍ\n1+ ﻙﺎﺒﺘﺷﻻﺍ"
         },
         {
           "abilityID": 91151,
-          "simpleDesc": "ﺍﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n[Vibration] ﺓﺷ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n%(5 + ﻑﺪﻬﻟﺍ ﻰﻠﻋ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﺓﺷ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Vibration]\n%(5 +"
         },
         {
           "abilityID": 91152,
-          "simpleDesc": "ﺍﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﺓﺷ ﻉﻮﻤﺠﻣ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n%(5+ ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻩﺩﺪﻋﻭ [Vibration]"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻉﻮﻤﺠﻣ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻰﻠﻋ ﻩﺩﺪﻋﻭ [Vibration] ﺓﺷ\n%(5+ ﻑﺪﻬﻟﺍ"
         }
       ]
     },
@@ -3140,11 +3140,11 @@
       "simpleDesc": [
         {
           "abilityID": 9116,
-          "simpleDesc": "ﺩﺭﺍﻮﻣ) ﻝﺩﺎﻌﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ + ﻞﺴﻜﻠﻟ E.G.O\nﻖﻟﻭ ،ﺔﻜﻬﺘﺴﻟﺍ (3/ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
+          "simpleDesc": "ﻝﺩﺎﻌﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n+ ﻞﺴﻜﻠﻟ E.G.O ﺩﺭﺍﻮﻣ)\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ\nﻖﻟﻭ ،ﺔﻜﻬﺘﺴﻟﺍ (3/ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
         },
         {
           "abilityID": 91161,
-          "simpleDesc": "،ﻡﻮﺠﻬﻟﺍ ﻞﺒﻗ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺪﻋ ﻖﻟ\nﻦﻣ ZAYIN +2 ﻖﻠ) [Vibration]\nHE +4ﻭ ،ﺩﺪﻌﻟﺍ ﻦﻣ TETH +3ﻭ ،ﺩﺪﻌﻟﺍ\nﺍﺮﺿ ﻖﻟﻭ ،(ﺍﺬﻜﻫﻭ ،ﺩﺪﻌﻟﺍ ﻦﻣ\n[Vibration] ﺓﺷ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n%(x 1.5 ﻑﺪﻬﻟﺍ ﻰﻠﻋ"
+          "simpleDesc": "ﻞﺒﻗ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n،ﻡﻮﺠﻬﻟﺍ\nﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺪﻋ ﻖﻟ\nﻖﻠ) [Vibration]\nﻦﻣ ZAYIN +2\n،ﺩﺪﻌﻟﺍ ﻦﻣ TETH +3ﻭ ،ﺩﺪﻌﻟﺍ\nHE +4ﻭ\nﻖﻟﻭ ،(ﺍﺬﻜﻫﻭ ،ﺩﺪﻌﻟﺍ ﻦﻣ\nﺍﺮﺿ\nﺓﺷ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n[Vibration]\n%(x 1.5 ﻑﺪﻬﻟﺍ ﻰﻠﻋ"
         }
       ]
     },
@@ -3155,11 +3155,11 @@
       "simpleDesc": [
         {
           "abilityID": 9117,
-          "simpleDesc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]"
+          "simpleDesc": "ﻞﺼﺣﺍ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻲﻓ [Agility] ﻦﻣ 1 ﻰﻠﻋ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         },
         {
           "abilityID": 91171,
-          "simpleDesc": "ﺍﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n%12.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n%12.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
         }
       ]
     },
@@ -3170,7 +3170,7 @@
       "simpleDesc": [
         {
           "abilityID": 9118,
-          "simpleDesc": "ﺍﺮﺿ [Burst] ﺕﺍﺮﻴﺛﺄﺗ ﻖﻠ\nﺀﺍﺪﻋﻷﺍ ﻉﻭﺭﺪﺑ %100+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+          "simpleDesc": "ﺍﺮﺿ [Burst] ﺕﺍﺮﻴﺛﺄﺗ ﻖﻠ\nﻉﻭﺭﺪﺑ %100+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺀﺍﺪﻋﻷﺍ"
         }
       ]
     },
@@ -3185,7 +3185,7 @@
         },
         {
           "abilityID": 91191,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 2+ﻭ [Burst] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 3 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 2+ﻭ"
         }
       ]
     },
@@ -3196,11 +3196,11 @@
       "simpleDesc": [
         {
           "abilityID": 19119,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 2+ﻭ [Burst] ﺓﺷ ﻦﻣ 2 ﻖﻟ\nﻑﺪﻬﻟﺎﺑ [Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 2 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 2+ﻭ\nﻑﺪﻬﻟﺎﺑ"
         },
         {
           "abilityID": 191191,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 2+ﻭ [Burst] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 2+ﻭ"
         }
       ]
     },
@@ -3211,11 +3211,11 @@
       "simpleDesc": [
         {
           "abilityID": 29119,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 2+ﻭ [Burst] ﺓﺷ ﻦﻣ 4 ﻖﻟ\nﻑﺪﻬﻟﺎﺑ [Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 4 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 2+ﻭ\nﻑﺪﻬﻟﺎﺑ"
         },
         {
           "abilityID": 291191,
-          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 3+ﻭ [Burst] ﺓﺷ ﻦﻣ 6 ﻖﻟ\n[Burst]"
+          "simpleDesc": "[Burst] ﺓﺷ ﻦﻣ 6 ﻖﻟ\n[Burst] ﺩﺪﻋ ﻦﻣ 3+ﻭ"
         }
       ]
     },
@@ -3226,11 +3226,11 @@
       "simpleDesc": [
         {
           "abilityID": 9120,
-          "simpleDesc": "،2+ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴﻭ ،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ"
+          "simpleDesc": "ﻯﻮﺘﺴﻭ ،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺍﺮﺿ ﻖﻟﻭ ،2+ ﻡﻮﺠﻬﻟﺍ\n%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 91201,
-          "simpleDesc": "،2+ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴﻭ ،2+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n%40+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ"
+          "simpleDesc": "ﻯﻮﺘﺴﻭ ،2+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺍﺮﺿ ﻖﻟﻭ ،2+ ﻡﻮﺠﻬﻟﺍ\n%40+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -3241,11 +3241,11 @@
       "simpleDesc": [
         {
           "abilityID": 9121,
-          "simpleDesc": "ﺩﺭﻮﻣ) ﺭﺪﻘﺑ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ + ﺔﻫﺍﺮﺸﻟﺍ E.G.O\nﻖﻟﻭ ،ﻚﻬﺘﺴﻤﻟﺍ (3 ÷ ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
+          "simpleDesc": "ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\n+ ﺔﻫﺍﺮﺸﻟﺍ E.G.O ﺩﺭﻮﻣ) ﺭﺪﻘﺑ\nﻯﺮﺧﻷﺍ E.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ\nﻖﻟﻭ ،ﻚﻬﺘﺴﻤﻟﺍ (3 ÷\nﺮﺒﻛﺃ ﺍﺮﺿ"
         },
         {
           "abilityID": 91211,
-          "simpleDesc": "[Burst] ﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺪﻋ ﻖﻟ\n2+ ﻖﻠ E.G.O (ZAYIN ﺔﺒﺗ ﺐﺴﺤﺑ\nHEﻭ ،3+ ﻖﻠ TETHﻭ ،ﺩﺪﻌﻟﺍ ﻦﻣ\nﺍﺮﺿ ﻖﻟﻭ ،(ﺍﺬﻜﻫﻭ ،4+ ﻖﻠ\nE.G.O ﺩﺭﺍﻮﻣ ﺩﺪﻋ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n%(15 × ﺔﻣﺪﺨﺘﺴﻟﺍ ﺔﻔﻠﺘﺨﻟﺍ"
+          "simpleDesc": "ﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺪﻋ ﻖﻟ\n[Burst]\nE.G.O (ZAYIN ﺔﺒﺗ ﺐﺴﺤﺑ\n2+ ﻖﻠ\n،3+ ﻖﻠ TETHﻭ ،ﺩﺪﻌﻟﺍ ﻦﻣ\nHEﻭ\nﻖﻟﻭ ،(ﺍﺬﻜﻫﻭ ،4+ ﻖﻠ\nﺍﺮﺿ\nﺩﺭﺍﻮﻣ ﺩﺪﻋ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nE.G.O\nﺔﻣﺪﺨﺘﺴﻟﺍ ﺔﻔﻠﺘﺨﻟﺍ\n%(15 ×"
         }
       ]
     },
@@ -3256,11 +3256,11 @@
       "simpleDesc": [
         {
           "abilityID": 9122,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ\n%5+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻖﻠ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ\n%5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 91221,
-          "simpleDesc": "ﻖﻟﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻚﻟﺫ ﻦﻣ ﺪﺑ"
+          "simpleDesc": "1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻚﻟﺫ ﻦﻣ ﺪﺑ 10%+"
         }
       ]
     },
@@ -3271,11 +3271,11 @@
       "simpleDesc": [
         {
           "abilityID": 19122,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ\n%7.5+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻖﻠ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ\n%7.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 191221,
-          "simpleDesc": "ﻖﻟﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n%12.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻚﻟﺫ ﻦﻣ ﺪﺑ"
+          "simpleDesc": "1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻚﻟﺫ ﻦﻣ ﺪﺑ 12.5%+"
         }
       ]
     },
@@ -3286,11 +3286,11 @@
       "simpleDesc": [
         {
           "abilityID": 29122,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ\n%10+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻖﻠ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 291221,
-          "simpleDesc": "ﻖﻟﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻚﻟﺫ ﻦﻣ ﺪﺑ"
+          "simpleDesc": "1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﻚﻟﺫ ﻦﻣ ﺪﺑ 15%+"
         }
       ]
     },
@@ -3301,11 +3301,11 @@
       "simpleDesc": [
         {
           "abilityID": 9123,
-          "simpleDesc": "ﻖﻟ ،ﻰﺼﻗﻷﺍ ﻩﺪﺣ ﻞﻘﻌﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ\n%7.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
+          "simpleDesc": "،ﻰﺼﻗﻷﺍ ﻩﺪﺣ ﻞﻘﻌﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n7.5%+"
         },
         {
           "abilityID": 91231,
-          "simpleDesc": "،ﻰﻠﻋﺃ ﻭﺃ 15- ﺪﻨﻋ ﻞﻘﻌﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺍﺮﺿ ﻖﻟﻭ 15- ﻰﻟﺇ ﻪﻀﻔﺧﺎﻓ\nﻞﻘﻌﻟﺍ ﺭﺍﺪﻘﻣ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n15- ﻦﻣ ﻞﻗﺃ ﻥﺎﻛ ﺍﺫﺇﻭ ؛%(ﺩﻮﻘﻔﻤﻟﺍ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻓ ،ﺻﺃ\n%15+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻭﺃ 15- ﺪﻨﻋ ﻞﻘﻌﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\n15- ﻰﻟﺇ ﻪﻀﻔﺧﺎﻓ ،ﻰﻠﻋﺃ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\n؛%(ﺩﻮﻘﻔﻤﻟﺍ ﻞﻘﻌﻟﺍ ﺭﺍﺪﻘﻣ)+\n،ﺻﺃ 15- ﻦﻣ ﻞﻗﺃ ﻥﺎﻛ ﺍﺫﺇﻭ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻓ\n15%+"
         }
       ]
     },
@@ -3316,11 +3316,11 @@
       "simpleDesc": [
         {
           "abilityID": 19123,
-          "simpleDesc": "ﻖﻟ ،ﻰﺼﻗﻷﺍ ﻩﺪﺣ ﻞﻘﻌﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
+          "simpleDesc": "،ﻰﺼﻗﻷﺍ ﻩﺪﺣ ﻞﻘﻌﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n10%+"
         },
         {
           "abilityID": 191231,
-          "simpleDesc": "،ﻰﻠﻋﺃ ﻭﺃ 15- ﺪﻨﻋ ﻞﻘﻌﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺍﺮﺿ ﻖﻟﻭ 15- ﻰﻟﺇ ﻪﻀﻔﺧﺎﻓ\nﻞﻘﻌﻟﺍ ﺭﺍﺪﻘﻣ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n15- ﻦﻣ ﻞﻗﺃ ﻥﺎﻛ ﺍﺫﺇﻭ ؛%(5 + ﺩﻮﻘﻔﻤﻟﺍ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻓ ،ﺻﺃ\n%20+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻭﺃ 15- ﺪﻨﻋ ﻞﻘﻌﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\n15- ﻰﻟﺇ ﻪﻀﻔﺧﺎﻓ ،ﻰﻠﻋﺃ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\n+ ﺩﻮﻘﻔﻤﻟﺍ ﻞﻘﻌﻟﺍ ﺭﺍﺪﻘﻣ)+\n15- ﻦﻣ ﻞﻗﺃ ﻥﺎﻛ ﺍﺫﺇﻭ ؛%(5\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻓ ،ﺻﺃ\n%20+ ﺔﺒﺴﻨﺑ"
         }
       ]
     },
@@ -3331,11 +3331,11 @@
       "simpleDesc": [
         {
           "abilityID": 29123,
-          "simpleDesc": "ﻖﻟ ،ﻰﺼﻗﻷﺍ ﻩﺪﺣ ﻞﻘﻌﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ\n%12.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
+          "simpleDesc": "،ﻰﺼﻗﻷﺍ ﻩﺪﺣ ﻞﻘﻌﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n12.5%+"
         },
         {
           "abilityID": 291231,
-          "simpleDesc": "،ﻰﻠﻋﺃ ﻭﺃ 15- ﺪﻨﻋ ﻞﻘﻌﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺍﺮﺿ ﻖﻟﻭ 15- ﻰﻟﺇ ﻪﻀﻔﺧﺎﻓ\nﻞﻘﻌﻟﺍ ﺭﺍﺪﻘﻣ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﻦﻣ ﻞﻗﺃ ﻥﺎﻛ ﺍﺫﺇﻭ ؛%(10 + ﺩﻮﻘﻔﻤﻟﺍ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻓ ،ﺻﺃ 15-\n%25+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻭﺃ 15- ﺪﻨﻋ ﻞﻘﻌﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\n15- ﻰﻟﺇ ﻪﻀﻔﺧﺎﻓ ،ﻰﻠﻋﺃ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\n+ ﺩﻮﻘﻔﻤﻟﺍ ﻞﻘﻌﻟﺍ ﺭﺍﺪﻘﻣ)+\n15- ﻦﻣ ﻞﻗﺃ ﻥﺎﻛ ﺍﺫﺇﻭ ؛%(10\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻓ ،ﺻﺃ\n%25+ ﺔﺒﺴﻨﺑ"
         }
       ]
     },
@@ -3346,7 +3346,7 @@
       "simpleDesc": [
         {
           "abilityID": 9124,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Sinking] ﺓﺷ ﻦﻣ 2 ﻖﻟ\nﻲﺋﺍﻮﺸﻋ ﺪﺣﺍﻭ ﺪﻋ ﻰﻠﻋ [Sinking] ﺩﺪﻋ\nﻞﻘﻋ ﻞﻗﺃ ﻪﻳﺪﻟ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 2 ﻖﻟ\nﻰﻠﻋ [Sinking] ﺩﺪﻋ ﻦﻣ 2+ﻭ\nﻪﻳﺪﻟ ﻲﺋﺍﻮﺸﻋ ﺪﺣﺍﻭ ﺪﻋ\nﻞﻘﻋ ﻞﻗﺃ"
         }
       ]
     },
@@ -3357,7 +3357,7 @@
       "simpleDesc": [
         {
           "abilityID": 19124,
-          "simpleDesc": "ﻦﻣ 2+ﻭ [Sinking] ﺓﺷ ﻦﻣ 3 ﻖﻟ\nﻲﺋﺍﻮﺸﻋ ﺪﺣﺍﻭ ﺪﻋ ﻰﻠﻋ [Sinking] ﺩﺪﻋ\nﻞﻘﻋ ﻞﻗﺃ ﻪﻳﺪﻟ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 3 ﻖﻟ\nﻰﻠﻋ [Sinking] ﺩﺪﻋ ﻦﻣ 2+ﻭ\nﻪﻳﺪﻟ ﻲﺋﺍﻮﺸﻋ ﺪﺣﺍﻭ ﺪﻋ\nﻞﻘﻋ ﻞﻗﺃ"
         }
       ]
     },
@@ -3368,7 +3368,7 @@
       "simpleDesc": [
         {
           "abilityID": 29124,
-          "simpleDesc": "ﻦﻣ 3+ﻭ [Sinking] ﺓﺷ ﻦﻣ 4 ﻖﻟ\nﻲﺋﺍﻮﺸﻋ ﺪﺣﺍﻭ ﺪﻋ ﻰﻠﻋ [Sinking] ﺩﺪﻋ\nﻞﻘﻋ ﻞﻗﺃ ﻪﻳﺪﻟ"
+          "simpleDesc": "[Sinking] ﺓﺷ ﻦﻣ 4 ﻖﻟ\nﻰﻠﻋ [Sinking] ﺩﺪﻋ ﻦﻣ 3+ﻭ\nﻪﻳﺪﻟ ﻲﺋﺍﻮﺸﻋ ﺪﺣﺍﻭ ﺪﻋ\nﻞﻘﻋ ﻞﻗﺃ"
         }
       ]
     },
@@ -3390,11 +3390,11 @@
       "simpleDesc": [
         {
           "abilityID": 9126,
-          "simpleDesc": "ﺩﺭﻮﻣ) ﺭﺪﻘﺑ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ + ﺔﺑﺂﻜﻟﺍ E.G.O\nﻖﻟﻭ ،ﻚﻬﺘﺴﻤﻟﺍ (3 ÷ ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
+          "simpleDesc": "ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ\n+ ﺔﺑﺂﻜﻟﺍ E.G.O ﺩﺭﻮﻣ) ﺭﺪﻘﺑ\nﻯﺮﺧﻷﺍ E.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ\nﻖﻟﻭ ،ﻚﻬﺘﺴﻤﻟﺍ (3 ÷\nﺮﺒﻛﺃ ﺍﺮﺿ"
         },
         {
           "abilityID": 91261,
-          "simpleDesc": "ﺍﺪﻋ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻡﻮﺠﻬﻟﺍ ﻞﺒﻗ [Sinking] ﻦﻣ ﺎﻓﺎﺿﺇ\n2+ ﻖﻠ E.G.O (ZAYIN ﺔﺒﺗ ﺐﺴﺤﺑ\nHEﻭ ،3+ ﻖﻠ TETHﻭ ،ﺩﺪﻌﻟﺍ ﻦﻣ\nﺍﺮﺿ ﻖﻟﻭ ،(ﺍﺬﻜﻫﻭ ،4+ ﻖﻠ\nﻚﻬﺘﺴﻤﻟﺍ ﻞﻘﻌﻟﺍ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n%(E.G.O × 2.5 ﺓﺭﺎﻬﻣ ﻞﻴﻌﻔﺘﻟ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﺍﺪﻋ\nﻞﺒﻗ [Sinking] ﻦﻣ ﺎﻓﺎﺿﺇ\nﻡﻮﺠﻬﻟﺍ\nE.G.O (ZAYIN ﺔﺒﺗ ﺐﺴﺤﺑ\n2+ ﻖﻠ\n،3+ ﻖﻠ TETHﻭ ،ﺩﺪﻌﻟﺍ ﻦﻣ\nHEﻭ\nﻖﻟﻭ ،(ﺍﺬﻜﻫﻭ ،4+ ﻖﻠ\nﺍﺮﺿ\nﻞﻘﻌﻟﺍ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﻚﻬﺘﺴﻤﻟﺍ\nﺓﺭﺎﻬﻣ ﻞﻴﻌﻔﺘﻟ\n%(E.G.O × 2.5"
         }
       ]
     },
@@ -3405,25 +3405,25 @@
       "simpleDesc": [
         {
           "abilityID": 9127,
-          "simpleDesc": "ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ 1 ﺢﻨﻣﺍ\n.ﻲﻟﺎﺘﻟﺍ"
+          "simpleDesc": "ﻲﻓ [Agility] ﻦﻣ 1 ﺢﻨﻣﺍ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         }
       ]
     },
     {
       "id": 19127,
       "name": "<nobr>+ﻥﺎﻄﻴﺸﻟﺍ ﺔﺣ</nobr>",
-      "desc": "[Agility] ﻦﻣ 1 ﺢﻨﻣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ <style=\"upgradeHighlight\">[AttackUp] ﻦﻣ 1ﻭ</style>\n[Breath] ﺓﺷ ﻰﻠﻋﺃ ﻪﻳﺪﻟ ﺪﺣﺍﻭ ﻒﻴﻠﺤﻟ\n[Breath] ﺩﺪﻋ ﻰﻠﻋﺃ ﻪﻳﺪﻟ ﺪﺣﺍﻭ ﻒﻴﻠﺤﻟﻭ\nﺔﻮﻟﺍ ﻰﻠﻋ ﻥﺍﺮﻴﺛﺄﺘﻟﺍ ﻱﺮﺴﻳ ﻥﺃ ﻦﻜﻤ)\n.(ﺎﻬﺴﻔﻧ\n\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻒﻴﻠﺤﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻦﻣ 2 ﻪﺤﻨﻣﺎﻓ ،ﺓﻮﻬﺸﻟﺍ ﻖﻓﺍﻮﺘﺑ\nﺪﺑ <style=\"upgradeHighlight\">[AttackUp] ﻦﻣ 2ﻭ</style> [Agility]\n.(E.G.O ﺕﺍﺭﺎﻬﻣ ﺍﺪﻋ) ﻚﻟﺫ ﻦﻣ",
+      "desc": "<style=\"upgradeHighlight\">ﻦﻣ 1ﻭ</style> [Agility] ﻦﻣ 1 ﺢﻨﻣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ <style=\"upgradeHighlight\">[AttackUp]</style>\n[Breath] ﺓﺷ ﻰﻠﻋﺃ ﻪﻳﺪﻟ ﺪﺣﺍﻭ ﻒﻴﻠﺤﻟ\n[Breath] ﺩﺪﻋ ﻰﻠﻋﺃ ﻪﻳﺪﻟ ﺪﺣﺍﻭ ﻒﻴﻠﺤﻟﻭ\n.(ﺎﻬﺴﻔﻧ ﺔﻮﻟﺍ ﻰﻠﻋ ﻥﺍﺮﻴﺛﺄﺘﻟﺍ ﻱﺮﺴﻳ ﻥﺃ ﻦﻜﻤ)\n\nﻖﻓﺍﻮﺘﺑ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻒﻴﻠﺤﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\n<style=\"upgradeHighlight\">ﻦﻣ 2ﻭ</style> [Agility] ﻦﻣ 2 ﻪﺤﻨﻣﺎﻓ ،ﺓﻮﻬﺸﻟﺍ\nﺍﺪﻋ) ﻚﻟﺫ ﻦﻣ ﺪﺑ <style=\"upgradeHighlight\">[AttackUp]</style>\n.(E.G.O ﺕﺍﺭﺎﻬﻣ",
       "simpleDesc": [
         {
           "abilityID": 19127,
-          "simpleDesc": "ﻦﻣ 1ﻭ [Agility] ﻦﻣ 1 ﺢﻨﻣﺍ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]"
+          "simpleDesc": "ﻦﻣ 1ﻭ [Agility] ﻦﻣ 1 ﺢﻨﻣﺍ\nﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]\n.ﻲﻟﺎﺘﻟﺍ"
         }
       ]
     },
     {
       "id": 29127,
       "name": "<nobr>++ﻥﺎﻄﻴﺸﻟﺍ ﺔﺣ</nobr>",
-      "desc": "[Agility] ﻦﻣ 1 ﺢﻨﻣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\n<style=\"upgradeHighlight\">ﻦﻣ 1ﻭ</style> [AttackUp] ﻦﻣ 1ﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ <style=\"upgradeHighlight\">[AttackDmgUp]</style>\n[Breath] ﺓﺷ ﻰﻠﻋﺃ ﺐﺣﺎﺻ ﻒﻴﻠﺤﻠﻟ\n.[Breath] ﺩﺪﻋ ﻰﻠﻋﺃ ﺐﺣﺎﺻ ﻒﻴﻠﺤﻠﻟﻭ\nﻰﻠﻋ ﻥﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻄ ﻥﺃ ﻦﻜﻤ)\n(ﺎﻬﺴﻔﻧ ﺔﻮﻟﺍ\n\nﺕﺍﺫ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻒﻴﻠﺤﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\nﻦﻣ 2 ﻪﺤﻨﻣﺎﻓ ،ﺓﻮﻬﺸﻟﺍ ﻖﻓﺍﻮﺗ\n<style=\"upgradeHighlight\">ﻦﻣ 2ﻭ</style> [AttackUp] ﻦﻣ 2ﻭ [Agility]\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ <style=\"upgradeHighlight\">[AttackDmgUp]</style>\n(E.G.O ﺕﺍﺭﺎﻬﻣ ﺀﺎﻨﺜﺘﺳﺎﺑ)",
+      "desc": "ﻦﻣ 1ﻭ [Agility] ﻦﻣ 1 ﺢﻨﻣﺍ :ﺭﻭﺪﻟﺍ ﺔﻳﺎﻬﻧ\n<style=\"upgradeHighlight\">ﻦﻣ 1ﻭ</style> [AttackUp]\nﻒﻴﻠﺤﻠﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ <style=\"upgradeHighlight\">[AttackDmgUp]</style>\nﺐﺣﺎﺻ ﻒﻴﻠﺤﻠﻟﻭ [Breath] ﺓﺷ ﻰﻠﻋﺃ ﺐﺣﺎﺻ\nﻥﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻄ ﻥﺃ ﻦﻜﻤ) .[Breath] ﺩﺪﻋ ﻰﻠﻋﺃ\n(ﺎﻬﺴﻔﻧ ﺔﻮﻟﺍ ﻰﻠﻋ\n\nﻖﻓﺍﻮﺗ ﺕﺍﺫ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻒﻴﻠﺤﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\nﻦﻣ 2ﻭ [Agility] ﻦﻣ 2 ﻪﺤﻨﻣﺎﻓ ،ﺓﻮﻬﺸﻟﺍ\n<style=\"upgradeHighlight\">ﻦﻣ 2ﻭ</style> [AttackUp]\nﺕﺍﺭﺎﻬﻣ ﺀﺎﻨﺜﺘﺳﺎﺑ) .ﻚﻟﺫ ﻦﻣ ﺪﺑ <style=\"upgradeHighlight\">[AttackDmgUp]</style>\n(E.G.O",
       "simpleDesc": [
         {
           "abilityID": 29127,
@@ -3438,7 +3438,7 @@
       "simpleDesc": [
         {
           "abilityID": 9128,
-          "simpleDesc": "ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻒﻴﻠﺣ ﻉﺮﺳﺃ ﻞﺼﺤﻳ\n.[Breath] ﺩﺪﻋ ﻦﻣ 2ﻭ [Breath]"
+          "simpleDesc": "3 ﻰﻠﻋ ﻒﻴﻠﺣ ﻉﺮﺳﺃ ﻞﺼﺤﻳ\nﻦﻣ 2ﻭ [Breath] ﺓﺷ ﻦﻣ\n.[Breath] ﺩﺪﻋ"
         }
       ]
     },
@@ -3449,7 +3449,7 @@
       "simpleDesc": [
         {
           "abilityID": 19128,
-          "simpleDesc": "ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻒﻴﻠﺣ ﻉﺮﺳﺃ ﻞﺼﺤﻳ\n.[Breath] ﺩﺪﻋ ﻦﻣ 4ﻭ [Breath]"
+          "simpleDesc": "4 ﻰﻠﻋ ﻒﻴﻠﺣ ﻉﺮﺳﺃ ﻞﺼﺤﻳ\nﻦﻣ 4ﻭ [Breath] ﺓﺷ ﻦﻣ\n.[Breath] ﺩﺪﻋ"
         }
       ]
     },
@@ -3460,18 +3460,18 @@
       "simpleDesc": [
         {
           "abilityID": 29128,
-          "simpleDesc": "ﺓﺷ ﻦﻣ 4 ﻰﻠﻋ ﻒﻴﻠﺣ ﻉﺮﺳﺃ ﻞﺼﺤﻳ\n[Breath] ﺩﺪﻋ ﻦﻣ 4ﻭ [Breath]"
+          "simpleDesc": "4 ﻰﻠﻋ ﻒﻴﻠﺣ ﻉﺮﺳﺃ ﻞﺼﺤﻳ\nﻦﻣ 4ﻭ [Breath] ﺓﺷ ﻦﻣ\n[Breath] ﺩﺪﻋ"
         }
       ]
     },
     {
       "id": 9129,
       "name": "<nobr>ﺔﻤﻳﺪﻗ ﺔﺒﺸﺧ ﺔﻴﻣ</nobr>",
-      "desc": "ﻦﻴﺘﻳﻮﻬﻟﺍ ﻰﻠﻋ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻄ]\n[ﻂﻘﻓ 2#ﻭ 1# ﻦﻴﺗﺭﻮﺸﻨﻤﻟﺍ\n\nﻦﻣ 1 ﻖﻟ ،ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ\n3) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]\n(ﺔﻮ ﻜﻟ ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ\nﺍﺬﻫ ﻞﻔ ﻻ [ﻢﻛﺍﺮﺘﻠﻟ ﻞﺑﺎﻗ ﺮﻴﻏ]\nﺔﺒﻠﺴﻟﺍ ﺓﺭﺪﻟﺍ ﻞﻴﻌﻔﺗ ﺪﻨﻋ ﺮﻴﺛﺄﺘﻟﺍ\nﺔﺎﺨﻟﺍ ﺀﺍﺮﻤﺤﻟﺍ ﺓﺀﻼﻤﻟﺍ E.G.Oـﻟ\n.ﻲﺗﻮﺨﻴﻛ ﻥﻭﺪﺑ",
+      "desc": "ﻦﻴﺘﻳﻮﻬﻟﺍ ﻰﻠﻋ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻄ]\n[ﻂﻘﻓ 2#ﻭ 1# ﻦﻴﺗﺭﻮﺸﻨﻤﻟﺍ\n\nﻦﻣ 1 ﻖﻟ ،ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺪﻨﻋ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]\n3)\n(ﺔﻮ ﻜﻟ ﺭﻭﺩ ﻛ ﻲﻓ ﺕﺍﻣ\nﺍﺬﻫ ﻞﻔ ﻻ [ﻢﻛﺍﺮﺘﻠﻟ ﻞﺑﺎﻗ ﺮﻴﻏ]\nﺔﺒﻠﺴﻟﺍ ﺓﺭﺪﻟﺍ ﻞﻴﻌﻔﺗ ﺪﻨﻋ ﺮﻴﺛﺄﺘﻟﺍ\nﺔﺎﺨﻟﺍ ﺀﺍﺮﻤﺤﻟﺍ ﺓﺀﻼﻤﻟﺍ E.G.Oـﻟ\n.ﻲﺗﻮﺨﻴﻛ ﻥﻭﺪﺑ",
       "simpleDesc": [
         {
           "abilityID": 9129,
-          "simpleDesc": "ﻲﻓ [DefenseDown] ﻦﻣ 1 ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "ﻦﻣ 1 ﻖﻟ\n[DefenseDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         }
       ]
     },
@@ -3482,7 +3482,7 @@
       "simpleDesc": [
         {
           "abilityID": 19129,
-          "simpleDesc": "ﻲﻓ [DefenseDown] ﻦﻣ 1 ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "ﻦﻣ 1 ﻖﻟ\n[DefenseDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         }
       ]
     },
@@ -3493,7 +3493,7 @@
       "simpleDesc": [
         {
           "abilityID": 29129,
-          "simpleDesc": "ﻲﻓ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻦﻣ 1 ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻦﻣ 1 ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻉﺎﻓﺪﻟﺍ"
         }
       ]
     },
@@ -3504,15 +3504,15 @@
       "simpleDesc": [
         {
           "abilityID": 9130,
-          "simpleDesc": "1ﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻒﻴﻠﺤﻟﺍ ﻞﺼﺤﻳ\n.[AttackDmgUp] ﻦﻣ"
+          "simpleDesc": "ﺓﻗ ﻰﻠﻋ ﻒﻴﻠﺤﻟﺍ ﻞﺼﺤﻳ\nﻦﻣ 1ﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ\n.[AttackDmgUp]"
         },
         {
           "abilityID": 91301,
-          "simpleDesc": "ﻦﻣ 3ﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n.[AttackDmgUp]"
+          "simpleDesc": "1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n.[AttackDmgUp] ﻦﻣ 3ﻭ"
         },
         {
           "abilityID": 91302,
-          "simpleDesc": "ﻦﻣ 3ﻭ 2+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n.[AttackDmgUp]"
+          "simpleDesc": "2+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n.[AttackDmgUp] ﻦﻣ 3ﻭ"
         }
       ]
     },
@@ -3523,11 +3523,11 @@
       "simpleDesc": [
         {
           "abilityID": 9131,
-          "simpleDesc": "ﺩﺭﺍﻮﻣ) ﻝﺩﺎﻌﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ + ﺀﺎﻳﺮﺒﻜﻠﻟ E.G.O\nﻖﻟﻭ ،ﺔﻜﻠﻬﺘﺴﻟﺍ (3/ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
+          "simpleDesc": "ﻝﺩﺎﻌﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n+ ﺀﺎﻳﺮﺒﻜﻠﻟ E.G.O ﺩﺭﺍﻮﻣ)\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ\nﻖﻟﻭ ،ﺔﻜﻠﻬﺘﺴﻟﺍ (3/ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
         },
         {
           "abilityID": 91311,
-          "simpleDesc": "ﺔﻠﺻ ﻦﻣ E.G.O ﻅﺎﻘﻳﺇ ﺕﺍﺭﺎﻬﻣ\nﻦﻣ ﻲﻓﺎﺿﺇ ﺩﺪﻋ ﻰﻠﻋ ﻞﺼﺣﺍ :ﺀﺎﻳﺮﺒﻜﻟﺍ\nZAYIN ﻞﺼﺤﺗ) ﻡﻮﺠﻬﻟﺍ ﻞﺒﻗ [Breath]\nHEﻭ ،3+ ﻰﻠﻋ TETHﻭ ،ﺩﺪﻌﻟﺍ ﻦﻣ 2+ ﻰﻠﻋ\nﺍﺮﺿ ﻖﻟﻭ ،(ﺍﺬﻜﻫﻭ ،4+ ﻰﻠﻋ\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n.%(x 8 ﺔﻜﻠﻬﺘﺴﻟﺍ"
+          "simpleDesc": "ﺔﻠﺻ ﻦﻣ E.G.O ﻅﺎﻘﻳﺇ ﺕﺍﺭﺎﻬﻣ\nﺩﺪﻋ ﻰﻠﻋ ﻞﺼﺣﺍ :ﺀﺎﻳﺮﺒﻜﻟﺍ\nﻞﺒﻗ [Breath] ﻦﻣ ﻲﻓﺎﺿﺇ\nﻰﻠﻋ ZAYIN ﻞﺼﺤﺗ) ﻡﻮﺠﻬﻟﺍ\nﻰﻠﻋ TETHﻭ ،ﺩﺪﻌﻟﺍ ﻦﻣ 2+\n،(ﺍﺬﻜﻫﻭ ،4+ ﻰﻠﻋ HEﻭ ،3+\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ)+\n.%(x 8 ﺔﻜﻠﻬﺘﺴﻟﺍ"
         }
       ]
     },
@@ -3538,11 +3538,11 @@
       "simpleDesc": [
         {
           "abilityID": 9132,
-          "simpleDesc": "ﻲﻓ [Charge] ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ"
+          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [Charge]\nﻲﻟﺎﺘﻟﺍ"
         },
         {
           "abilityID": 91321,
-          "simpleDesc": "ﻲﻓ [AttackDmgUp] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ"
+          "simpleDesc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [AttackDmgUp]\nﻲﻟﺎﺘﻟﺍ"
         }
       ]
     },
@@ -3553,11 +3553,11 @@
       "simpleDesc": [
         {
           "abilityID": 19132,
-          "simpleDesc": "ﻲﻓ [Charge] ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ"
+          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [Charge]\nﻲﻟﺎﺘﻟﺍ"
         },
         {
           "abilityID": 191321,
-          "simpleDesc": "ﻲﻓ [AttackDmgUp] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ"
+          "simpleDesc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [AttackDmgUp]\nﻲﻟﺎﺘﻟﺍ"
         }
       ]
     },
@@ -3568,11 +3568,11 @@
       "simpleDesc": [
         {
           "abilityID": 29132,
-          "simpleDesc": "ﻲﻓ [Charge] ﺩﺪﻋ ﻦﻣ 4+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ"
+          "simpleDesc": "ﺩﺪﻋ ﻦﻣ 4+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [Charge]\nﻲﻟﺎﺘﻟﺍ"
         },
         {
           "abilityID": 291321,
-          "simpleDesc": "ﻲﻓ [AttackDmgUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ"
+          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [AttackDmgUp]\nﻲﻟﺎﺘﻟﺍ"
         }
       ]
     },
@@ -3583,7 +3583,7 @@
       "simpleDesc": [
         {
           "abilityID": 9133,
-          "simpleDesc": "ﺩﺪﻋ ﺭﺍﺪﻘﻤﺑ ﻞﻘﻌﻟﺍﻭ ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ\nﻚﻠﻬﺘﺴﻟﺍ [Charge]"
+          "simpleDesc": "ﻞﻘﻌﻟﺍﻭ ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ\n[Charge] ﺩﺪﻋ ﺭﺍﺪﻘﻤﺑ\nﻚﻠﻬﺘﺴﻟﺍ"
         }
       ]
     },
@@ -3594,7 +3594,7 @@
       "simpleDesc": [
         {
           "abilityID": 19133,
-          "simpleDesc": "ﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ ﻞﻘﻌﻟﺍﻭ ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ\n(1 + ﻚﻠﻬﺘﺴﻟﺍ [Charge]"
+          "simpleDesc": "ﻞﻘﻌﻟﺍﻭ ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ\n[Charge] ﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ\n(1 + ﻚﻠﻬﺘﺴﻟﺍ"
         }
       ]
     },
@@ -3605,7 +3605,7 @@
       "simpleDesc": [
         {
           "abilityID": 29133,
-          "simpleDesc": "ﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ ﻞﻘﻌﻟﺍﻭ ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ\n(2 + ﻚﻠﻬﺘﺴﻟﺍ [Charge]"
+          "simpleDesc": "ﻞﻘﻌﻟﺍﻭ ﺔﺼﻟﺍ ﻦﻣ ﺪﻌﺘﺳﺍ\n[Charge] ﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ\n(2 + ﻚﻠﻬﺘﺴﻟﺍ"
         }
       ]
     },
@@ -3616,11 +3616,11 @@
       "simpleDesc": [
         {
           "abilityID": 9134,
-          "simpleDesc": "1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ"
+          "simpleDesc": "ﺓﻗ ﻰﻠﻋ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﺍﺮﺿ ﻖﻠﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 91341,
-          "simpleDesc": "ﻲﻓ [ChargeForceField] ﻦﻣ 2 ﺢﻨﻣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "[ChargeForceField] ﻦﻣ 2 ﺢﻨﻣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         }
       ]
     },
@@ -3631,11 +3631,11 @@
       "simpleDesc": [
         {
           "abilityID": 19134,
-          "simpleDesc": "1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\n%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ"
+          "simpleDesc": "ﺓﻗ ﻰﻠﻋ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﺍﺮﺿ ﻖﻠﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ\n%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 191341,
-          "simpleDesc": "ﻲﻓ [ChargeForceField] ﻦﻣ 3 ﺢﻨﻣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "[ChargeForceField] ﻦﻣ 3 ﺢﻨﻣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         }
       ]
     },
@@ -3646,11 +3646,11 @@
       "simpleDesc": [
         {
           "abilityID": 29134,
-          "simpleDesc": "1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\n%25+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ"
+          "simpleDesc": "ﺓﻗ ﻰﻠﻋ 1 ﺓﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﺍﺮﺿ ﻖﻠﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ\n%25+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 291341,
-          "simpleDesc": "ﻲﻓ [ChargeForceField] ﻦﻣ 4 ﺢﻨﻣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "[ChargeForceField] ﻦﻣ 4 ﺢﻨﻣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         }
       ]
     },
@@ -3661,11 +3661,11 @@
       "simpleDesc": [
         {
           "abilityID": 9135,
-          "simpleDesc": "ﺩﺪﻋ ﻚﻠﻬﺘﺴﺗ ﻲﺘﻟﺍ 3 ﺓﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﺓﻗ ﻰﻠﻋ 'ﺪﻳﺮﻔﻟﺍ ﻦﺤﺸﻟﺍ' ﻭﺃ [Charge]\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ"
+          "simpleDesc": "ﻲﺘﻟﺍ 3 ﺓﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻭﺃ [Charge] ﺩﺪﻋ ﻚﻠﻬﺘﺴﺗ\nﺓﻗ ﻰﻠﻋ 'ﺪﻳﺮﻔﻟﺍ ﻦﺤﺸﻟﺍ'\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ"
         },
         {
           "abilityID": 91351,
-          "simpleDesc": "ﻭﺃ %25+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺓﻗ/ﺔﻠﻤ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﻓﺎﺿﺇ ﺔﺳﺎﺳﺃ"
+          "simpleDesc": "ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ ﻭﺃ 25%+\nﺔﻓﺎﺿﺇ ﺔﺳﺎﺳﺃ ﺓﻗ/ﺔﻠﻤ"
         }
       ]
     },
@@ -3676,11 +3676,11 @@
       "simpleDesc": [
         {
           "abilityID": 9136,
-          "simpleDesc": "ﺩﺭﺍﻮﻣ) ﻝﺩﺎﻌﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ + ﺪﺴﺤﻠﻟ E.G.O\nﻖﻟﻭ ،ﺔﻜﻠﻬﺘﺴﻟﺍ (3/ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
+          "simpleDesc": "ﻝﺩﺎﻌﺗ ﺔﺋﺎﻬﻧ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n+ ﺪﺴﺤﻠﻟ E.G.O ﺩﺭﺍﻮﻣ)\nE.G.O ﺩﺭﺍﻮﻣ ﻉﻮﻤﺠﻣ\nﻖﻟﻭ ،ﺔﻜﻠﻬﺘﺴﻟﺍ (3/ﻯﺮﺧﻷﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ"
         },
         {
           "abilityID": 91361,
-          "simpleDesc": "[Charge] ﻦﻣ ﻲﻓﺎﺿﺇ ﺩﺪﻋ ﻰﻠﻋ ﻞﺼﺣﺍ\nTETHﻭ ،ﺩﺪﻌﻟﺍ ﻦﻣ 2+ ﻰﻠﻋ ZAYIN ﻞﺼﺤﺗ)\n،(ﺍﺬﻜﻫﻭ ،4+ ﻰﻠﻋ HEﻭ ،3+ ﻰﻠﻋ\nﺩﺪﻋ)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\n.%(x 5 ﻚﺴﻔﻧ ﻰﻠﻋ [Charge]"
+          "simpleDesc": "ﻦﻣ ﻲﻓﺎﺿﺇ ﺩﺪﻋ ﻰﻠﻋ ﻞﺼﺣﺍ\nZAYIN ﻞﺼﺤﺗ) [Charge]\nTETHﻭ ،ﺩﺪﻌﻟﺍ ﻦﻣ 2+ ﻰﻠﻋ\n،4+ ﻰﻠﻋ HEﻭ ،3+ ﻰﻠﻋ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ ،(ﺍﺬﻜﻫﻭ\nﻰﻠﻋ [Charge] ﺩﺪﻋ)+ ﺔﺒﺴﻨﺑ\n.%(x 5 ﻚﺴﻔﻧ"
         }
       ]
     },
@@ -3691,7 +3691,7 @@
       "simpleDesc": [
         {
           "abilityID": 9137,
-          "simpleDesc": "ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻲﻓ [Agility] ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         }
       ]
     },
@@ -3702,7 +3702,7 @@
       "simpleDesc": [
         {
           "abilityID": 19137,
-          "simpleDesc": "ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻲﻓ [Agility] ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         }
       ]
     },
@@ -3713,7 +3713,7 @@
       "simpleDesc": [
         {
           "abilityID": 29137,
-          "simpleDesc": "ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻲﻓ [Agility] ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         }
       ]
     },
@@ -3724,7 +3724,7 @@
       "simpleDesc": [
         {
           "abilityID": 9138,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%15+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -3735,7 +3735,7 @@
       "simpleDesc": [
         {
           "abilityID": 19138,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%20+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -3746,7 +3746,7 @@
       "simpleDesc": [
         {
           "abilityID": 29138,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%20+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -3757,11 +3757,11 @@
       "simpleDesc": [
         {
           "abilityID": 9139,
-          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ 1+\n%10+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺍﺮﺿ ﻖﻠﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 91391,
-          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ 1+\n%20+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺍﺮﺿ ﻖﻠﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -3772,11 +3772,11 @@
       "simpleDesc": [
         {
           "abilityID": 19139,
-          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ 1+\n%15+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺍﺮﺿ ﻖﻠﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 191391,
-          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ 1+\n%25+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺍﺮﺿ ﻖﻠﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n%25+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -3787,11 +3787,11 @@
       "simpleDesc": [
         {
           "abilityID": 29139,
-          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ 1+\n%20+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺍﺮﺿ ﻖﻠﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 29139,
-          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ 1+\n%30+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺍﺮﺿ ﻖﻠﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -3802,11 +3802,11 @@
       "simpleDesc": [
         {
           "abilityID": 9140,
-          "simpleDesc": "2 ﻥﻮﻜﻠﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ\nﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ\nﻙﺎﺒﺘﺷﻻﺍ"
+          "simpleDesc": "ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ\nﺕﺍﺭﺎﻬﻣ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 2 ﻥﻮﻜﻠﻤﻳ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ"
         },
         {
           "abilityID": 91401,
-          "simpleDesc": "ﺔﺼﻟﺍ ﻦﻣ %75 ﺪﻨﻋ ﺔﺼﻟﺍ ﺪﻘ\nﺍﺮﺿ ﻠﺗ ،ﻞﺑﺎﻘﻟﺍ ﻲﻓﻭ .ﻯﻮﺼﻟﺍ\nﻞﻗﺃ ﺎﻔﺸﺘﺳﺍﻭ %50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\n.%50 ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻦﻣ %75 ﺪﻨﻋ ﺔﺼﻟﺍ ﺪﻘ\nﻲﻓﻭ .ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ\nﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﻠﺗ ،ﻞﺑﺎﻘﻟﺍ\nﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺎﻔﺸﺘﺳﺍﻭ 50%\n.50%"
         }
       ]
     },
@@ -3817,11 +3817,11 @@
       "simpleDesc": [
         {
           "abilityID": 19140,
-          "simpleDesc": "2 ﻥﻮﻜﻠﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ\nﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ\nﻙﺎﺒﺘﺷﻻﺍ"
+          "simpleDesc": "ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ\nﺕﺍﺭﺎﻬﻣ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 2 ﻥﻮﻜﻠﻤﻳ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ"
         },
         {
           "abilityID": 191401,
-          "simpleDesc": "ﺔﺼﻟﺍ ﻦﻣ %50 ﺪﻨﻋ ﺔﺼﻟﺍ ﺪﻘ\nﺍﺮﺿ ﻠﺗ ،ﻞﺑﺎﻘﻟﺍ ﻲﻓﻭ .ﻯﻮﺼﻟﺍ\nﻞﻗﺃ ﺎﻔﺸﺘﺳﺍﻭ %75 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\n.%75 ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻦﻣ %50 ﺪﻨﻋ ﺔﺼﻟﺍ ﺪﻘ\nﻲﻓﻭ .ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ\nﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﻠﺗ ،ﻞﺑﺎﻘﻟﺍ\nﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺎﻔﺸﺘﺳﺍﻭ 75%\n.75%"
         }
       ]
     },
@@ -3832,11 +3832,11 @@
       "simpleDesc": [
         {
           "abilityID": 29140,
-          "simpleDesc": "2 ﻥﻮﻜﻠﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ\nﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ\nﻙﺎﺒﺘﺷﻻﺍ"
+          "simpleDesc": "ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﻳ\nﺕﺍﺭﺎﻬﻣ ﻦﻣ ﺮﺜﻛﺃ ﻭﺃ 2 ﻥﻮﻜﻠﻤﻳ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻊﻄﻘﻟﺍ"
         },
         {
           "abilityID": 291401,
-          "simpleDesc": "ﺔﺼﻟﺍ ﻦﻣ %49 ﺪﻨﻋ ﺔﺼﻟﺍ ﺪﻘ\nﺍﺮﺿ ﻠﺗ ،ﻞﺑﺎﻘﻟﺍ ﻲﻓﻭ .ﻯﻮﺼﻟﺍ\nﻞﻗﺃ ﺎﻔﺸﺘﺳﺍﻭ %75 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\n.%75 ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻦﻣ %49 ﺪﻨﻋ ﺔﺼﻟﺍ ﺪﻘ\nﻲﻓﻭ .ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ\nﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﻠﺗ ،ﻞﺑﺎﻘﻟﺍ\nﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺎﻔﺸﺘﺳﺍﻭ 75%\n.75%"
         }
       ]
     },
@@ -3847,11 +3847,11 @@
       "simpleDesc": [
         {
           "abilityID": 9141,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%10+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 91411,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%(ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ/40)+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\nﺩﺪﻋ/40)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n%(ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ"
         }
       ]
     },
@@ -3862,11 +3862,11 @@
       "simpleDesc": [
         {
           "abilityID": 19141,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%10+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 191411,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%(ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ/40)+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\nﺩﺪﻋ/40)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n%(ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ"
         }
       ]
     },
@@ -3877,11 +3877,11 @@
       "simpleDesc": [
         {
           "abilityID": 29141,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%12.5+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%12.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 291411,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\n%(ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ/50)+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\nﺩﺪﻋ/50)+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n%(ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ"
         }
       ]
     },
@@ -3896,7 +3896,7 @@
         },
         {
           "abilityID": 91421,
-          "simpleDesc": "،ﺮﺒﻛﺃ ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\nﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﺐﺴﺤﺑ ﺭﺮﻀﻟﺍ ﺩﺍﺩﺰﻳﻭ"
+          "simpleDesc": "،ﺮﺒﻛﺃ ﺍﺮﺿ ﻊﻄﻘﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\nﺔﺼﻟﺍ ﺐﺴﺤﺑ ﺭﺮﻀﻟﺍ ﺩﺍﺩﺰﻳﻭ\nﺓﺩﻮﻘﻔﻤﻟﺍ"
         }
       ]
     },
@@ -3907,7 +3907,7 @@
       "simpleDesc": [
         {
           "abilityID": 9143,
-          "simpleDesc": "[PenetrateDamageUp] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n[PenetrateDamageUp]"
         }
       ]
     },
@@ -3918,7 +3918,7 @@
       "simpleDesc": [
         {
           "abilityID": 19143,
-          "simpleDesc": "[PenetrateDamageUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[PenetrateDamageUp]"
         }
       ]
     },
@@ -3929,7 +3929,7 @@
       "simpleDesc": [
         {
           "abilityID": 29143,
-          "simpleDesc": "[PenetrateDamageUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[PenetrateDamageUp]"
         }
       ]
     },
@@ -3973,15 +3973,15 @@
       "simpleDesc": [
         {
           "abilityID": 9145,
-          "simpleDesc": "ﺓﻗ ﻰﻠﻋ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\n1+ ﻙﺎﺒﺘﺷﻻﺍ"
+          "simpleDesc": "ﻰﻠﻋ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ"
         },
         {
           "abilityID": 91451,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻖﻠ\n%(ﺕﻼﻤﻟﺍ ﺩﺪﻋ/40)+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻖﻠ\nﺩﺪﻋ/40)+ ﺔﺒﺴﻨﺑ\n%(ﺕﻼﻤﻟﺍ"
         },
         {
           "abilityID": 91452,
-          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Bullet]"
+          "simpleDesc": "ﻰﻠﻋ ﻞﺼﺣﺍ :ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Bullet] ﻦﻣ 2"
         }
       ]
     },
@@ -3992,15 +3992,15 @@
       "simpleDesc": [
         {
           "abilityID": 19145,
-          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\n%5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ 1+"
+          "simpleDesc": "ﻰﻠﻋ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺍﺮﺿ ﻖﻠﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n%5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 191451,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻖﻠ\n%(ﺕﻼﻤﻟﺍ ﺩﺪﻋ/40)+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻖﻠ\nﺩﺪﻋ/40)+ ﺔﺒﺴﻨﺑ\n%(ﺕﻼﻤﻟﺍ"
         },
         {
           "abilityID": 191452,
-          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Bullet]"
+          "simpleDesc": "ﻰﻠﻋ ﻞﺼﺣﺍ :ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Bullet] ﻦﻣ 2"
         }
       ]
     },
@@ -4011,15 +4011,15 @@
       "simpleDesc": [
         {
           "abilityID": 29145,
-          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ 1+\n%10+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻰﻠﻋ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻞﺼﺤﺗ\nﺍﺮﺿ ﻖﻠﻭ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
         },
         {
           "abilityID": 291451,
-          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻖﻠ\n%(ﺕﻼﻤﻟﺍ ﺩﺪﻋ/40)+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻖﻠ\nﺩﺪﻋ/40)+ ﺔﺒﺴﻨﺑ\n%(ﺕﻼﻤﻟﺍ"
         },
         {
           "abilityID": 291452,
-          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ :ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Bullet]"
+          "simpleDesc": "ﻰﻠﻋ ﻞﺼﺣﺍ :ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n[Bullet] ﻦﻣ 2"
         }
       ]
     },
@@ -4030,7 +4030,7 @@
       "simpleDesc": [
         {
           "abilityID": 9146,
-          "simpleDesc": "،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ :ﻙﺎﺒﺘﺷﻻﺍ ﻲﻓ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠﻭ\n%20+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ :ﻙﺎﺒﺘﺷﻻﺍ ﻲﻓ\nﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠﻭ ،1+\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
         },
         {
           "abilityID": 91461,
@@ -4045,7 +4045,7 @@
       "simpleDesc": [
         {
           "abilityID": 19146,
-          "simpleDesc": "،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ :ﻙﺎﺒﺘﺷﻻﺍ ﻲﻓ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠﻭ\n%20+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ :ﻙﺎﺒﺘﺷﻻﺍ ﻲﻓ\nﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠﻭ ،1+\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
         },
         {
           "abilityID": 191461,
@@ -4060,11 +4060,11 @@
       "simpleDesc": [
         {
           "abilityID": 29146,
-          "simpleDesc": "،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ :ﻙﺎﺒﺘﺷﻻﺍ ﻲﻓ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠﻭ\n%25+ ﺔﺒﺴﻨﺑ"
+          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ :ﻙﺎﺒﺘﺷﻻﺍ ﻲﻓ\nﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠﻭ ،1+\n%25+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
         },
         {
           "abilityID": 291461,
-          "simpleDesc": "ﻖﻠ ،ﺔﻬﺟﺍﻮ ﻼﺑ ﻡﻮﺠﻬﻟﺍ ﻲﻓ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ\n.12.5%+"
+          "simpleDesc": "ﻖﻠ ،ﺔﻬﺟﺍﻮ ﻼﺑ ﻡﻮﺠﻬﻟﺍ ﻲﻓ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ\n.%12.5+ ﺔﺒﺴﻨﺑ"
         }
       ]
     },
@@ -4079,7 +4079,7 @@
         },
         {
           "abilityID": 91471,
-          "simpleDesc": "ﺍﺮﺿ ﻦﻌﻄﻟﺍ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\nﺐﺴﺤﺑ ﺭﺮﻀﻟﺍ ﺩﺍﺩﺰﻳﻭ ،ﺮﺒﻛﺃ\nﺔﻋﺮﻟﺍ ﻕﺭﺎﻓ"
+          "simpleDesc": "ﻦﻌﻄﻟﺍ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\nﺭﺮﻀﻟﺍ ﺩﺍﺩﺰﻳﻭ ،ﺮﺒﻛﺃ ﺍﺮﺿ\nﺔﻋﺮﻟﺍ ﻕﺭﺎﻓ ﺐﺴﺤﺑ"
         }
       ]
     },
@@ -4090,11 +4090,11 @@
       "simpleDesc": [
         {
           "abilityID": 9148,
-          "simpleDesc": "ﻲﻓ [Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         },
         {
           "abilityID": 91481,
-          "simpleDesc": "ﻲﻓ [Agility] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "[Agility] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         }
       ]
     },
@@ -4105,11 +4105,11 @@
       "simpleDesc": [
         {
           "abilityID": 19148,
-          "simpleDesc": "ﻲﻓ [Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         },
         {
           "abilityID": 191481,
-          "simpleDesc": "ﻲﻓ [Agility] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "[Agility] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         }
       ]
     },
@@ -4120,11 +4120,11 @@
       "simpleDesc": [
         {
           "abilityID": 29148,
-          "simpleDesc": "ﻦﻣ 1ﻭ [Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [HitDamageUp]"
+          "simpleDesc": "[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n[HitDamageUp] ﻦﻣ 1ﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         },
         {
           "abilityID": 291481,
-          "simpleDesc": "ﻦﻣ 2ﻭ [Agility] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [HitDamageUp]"
+          "simpleDesc": "[Agility] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[HitDamageUp] ﻦﻣ 2ﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         }
       ]
     },
@@ -4150,7 +4150,7 @@
       "simpleDesc": [
         {
           "abilityID": 19149,
-          "simpleDesc": "ﻲﻓﺎﺿﻹﺍ ﻖﺤﺴﻟﺍ ﺭﺮﺿ ﻦﻣ 5~3 ﻖﻟ"
+          "simpleDesc": "ﻖﺤﺴﻟﺍ ﺭﺮﺿ ﻦﻣ 5~3 ﻖﻟ\nﻲﻓﺎﺿﻹﺍ"
         },
         {
           "abilityID": 191491,
@@ -4165,7 +4165,7 @@
       "simpleDesc": [
         {
           "abilityID": 29149,
-          "simpleDesc": "ﻲﻓﺎﺿﻹﺍ ﻖﺤﺴﻟﺍ ﺭﺮﺿ ﻦﻣ 7~5 ﻖﻟ"
+          "simpleDesc": "ﻖﺤﺴﻟﺍ ﺭﺮﺿ ﻦﻣ 7~5 ﻖﻟ\nﻲﻓﺎﺿﻹﺍ"
         },
         {
           "abilityID": 291491,
@@ -4176,7 +4176,7 @@
     {
       "id": 9150,
       "name": "<nobr>ﻲﻨﻣﺰﻟﺍ ﻡﺎﺠﻠﻟﺍ</nobr>",
-      "desc": "ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻞﺼﺤﺗ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺀﺎﻨﺜﺘﺳﺎﺑ) ﻖﺤﺳ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻚﻠﻤﺗ\n.[AttackUp] ﻦﻣ 1 ﻰﻠﻋ (E.G.O ﺕﺍﺭﺎﻬﻣ\n\nﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺎﻣﺃ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺤﺘﻓ ﻖﺤﺴﻟﺍ ﻡﻮﺠﻫ\n[HitDamageUp] ﻦﻣ 1ﻭ [AttackUp]\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ\n\nﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍﻭ\nﺔﺒﻟﺎﺴﻟﺍ ﺕﻼﻤﻟﺍ ﺕﺍﺫ ﻖﺤﺴﻟﺍ ﻡﻮﺠﻫ\nﻦﻣ 2ﻭ [AttackUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺤﺗ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ [HitDamageUp]",
+      "desc": "ﺓﺭﺎﻬﻣ ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻞﺼﺤﺗ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n1 ﻰﻠﻋ (E.G.O ﺕﺍﺭﺎﻬﻣ ﺀﺎﻨﺜﺘﺳﺎﺑ) ﻖﺤﺳ ﻡﻮﺠﻫ\n.[AttackUp] ﻦﻣ\n\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺎﻣﺃ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺤﺘﻓ ﻖﺤﺴﻟﺍ\nﻦﻣ 1ﻭ [AttackUp]\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ [HitDamageUp]\n\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍﻭ\n2 ﻰﻠﻋ ﻞﺼﺤﺗ ﺔﺒﻟﺎﺴﻟﺍ ﺕﻼﻤﻟﺍ ﺕﺍﺫ ﻖﺤﺴﻟﺍ\nﻦﻣ 2ﻭ [AttackUp] ﻦﻣ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ [HitDamageUp]",
       "simpleDesc": [
         {
           "abilityID": 9150,
@@ -4184,18 +4184,18 @@
         },
         {
           "abilityID": 91501,
-          "simpleDesc": "ﻦﻣ 1ﻭ [AttackUp] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n[HitDamageUp]"
+          "simpleDesc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n1ﻭ [AttackUp]\n[HitDamageUp] ﻦﻣ"
         },
         {
           "abilityID": 91502,
-          "simpleDesc": "ﻦﻣ 2ﻭ [AttackUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[HitDamageUp]"
+          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n2ﻭ [AttackUp]\n[HitDamageUp] ﻦﻣ"
         }
       ]
     },
     {
       "id": 19150,
       "name": "<nobr>+ﻲﻨﻣﺰﻟﺍ ﻡﺎﺠﻠﻟﺍ</nobr>",
-      "desc": "ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻞﺼﺤﺗ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺀﺎﻨﺜﺘﺳﺎﺑ) ﻖﺤﺳ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻚﻠﻤﺗ\n.[AttackUp] ﻦﻣ <style=\"upgradeHighlight\">2</style> ﻰﻠﻋ (E.G.O ﺕﺍﺭﺎﻬﻣ\n\nﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺎﻣﺃ\nﻦﻣ <style=\"upgradeHighlight\">2</style> ﻰﻠﻋ ﻞﺼﺤﺘﻓ ﻖﺤﺴﻟﺍ ﻡﻮﺠﻫ\n[HitDamageUp] ﻦﻣ 1ﻭ [AttackUp]\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ\n\nﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍﻭ\nﺔﺒﻟﺎﺴﻟﺍ ﺕﻼﻤﻟﺍ ﺕﺍﺫ ﻖﺤﺴﻟﺍ ﻡﻮﺠﻫ\nﻦﻣ 2ﻭ [AttackUp] ﻦﻣ <style=\"upgradeHighlight\">3</style> ﻰﻠﻋ ﻞﺼﺤﺗ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ [HitDamageUp]",
+      "desc": "ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻞﺼﺤﺗ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺕﺍﺭﺎﻬﻣ ﺀﺎﻨﺜﺘﺳﺎﺑ) ﻖﺤﺳ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ\n.[AttackUp] ﻦﻣ <style=\"upgradeHighlight\">2</style> ﻰﻠﻋ (E.G.O\n\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺎﻣﺃ\nﻦﻣ <style=\"upgradeHighlight\">2</style> ﻰﻠﻋ ﻞﺼﺤﺘﻓ ﻖﺤﺴﻟﺍ\nﻦﻣ 1ﻭ [AttackUp]\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ [HitDamageUp]\n\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍﻭ\n<style=\"upgradeHighlight\">3</style> ﻰﻠﻋ ﻞﺼﺤﺗ ﺔﺒﻟﺎﺴﻟﺍ ﺕﻼﻤﻟﺍ ﺕﺍﺫ ﻖﺤﺴﻟﺍ\nﻦﻣ 2ﻭ [AttackUp] ﻦﻣ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ [HitDamageUp]",
       "simpleDesc": [
         {
           "abilityID": 19150,
@@ -4203,30 +4203,30 @@
         },
         {
           "abilityID": 191501,
-          "simpleDesc": "ﻦﻣ 1ﻭ [AttackUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[HitDamageUp]"
+          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n1ﻭ [AttackUp]\n[HitDamageUp] ﻦﻣ"
         },
         {
           "abilityID": 191502,
-          "simpleDesc": "ﻦﻣ 2ﻭ [AttackUp] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[HitDamageUp]"
+          "simpleDesc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n2ﻭ [AttackUp]\n[HitDamageUp] ﻦﻣ"
         }
       ]
     },
     {
       "id": 29150,
       "name": "<nobr>++ﻲﻨﻣﺰﻟﺍ ﻡﺎﺠﻠﻟﺍ</nobr>",
-      "desc": "ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻞﺼﺤﺗ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺀﺎﻨﺜﺘﺳﺎﺑ) ﻖﺤﺳ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻚﻠﻤﺗ\n[AttackUp] ﻦﻣ 2 ﻰﻠﻋ (E.G.O ﺕﺍﺭﺎﻬﻣ\n.<style=\"upgradeHighlight\">[HitDamageUp] ﻦﻣ 1ﻭ</style>\n\nﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺎﻣﺃ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺤﺘﻓ ﻖﺤﺴﻟﺍ ﻡﻮﺠﻫ\n[HitDamageUp] ﻦﻣ <style=\"upgradeHighlight\">2</style>ﻭ [AttackUp]\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ\n\nﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍﻭ\nﺔﺒﻟﺎﺴﻟﺍ ﺕﻼﻤﻟﺍ ﺕﺍﺫ ﻖﺤﺴﻟﺍ ﻡﻮﺠﻫ\nﻦﻣ <style=\"upgradeHighlight\">3</style>ﻭ [AttackUp] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺤﺗ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ [HitDamageUp]",
+      "desc": "ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻞﺼﺤﺗ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺕﺍﺭﺎﻬﻣ ﺀﺎﻨﺜﺘﺳﺎﺑ) ﻖﺤﺳ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ\n[AttackUp] ﻦﻣ 2 ﻰﻠﻋ (E.G.O\n.<style=\"upgradeHighlight\">[HitDamageUp] ﻦﻣ 1ﻭ</style>\n\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺎﻣﺃ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺤﺘﻓ ﻖﺤﺴﻟﺍ\nﻦﻣ <style=\"upgradeHighlight\">2</style>ﻭ [AttackUp]\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ [HitDamageUp]\n\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻦﻣ +2 ﻚﻠﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍﻭ\n3 ﻰﻠﻋ ﻞﺼﺤﺗ ﺔﺒﻟﺎﺴﻟﺍ ﺕﻼﻤﻟﺍ ﺕﺍﺫ ﻖﺤﺴﻟﺍ\nﻦﻣ <style=\"upgradeHighlight\">3</style>ﻭ [AttackUp] ﻦﻣ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ [HitDamageUp]",
       "simpleDesc": [
         {
           "abilityID": 29150,
-          "simpleDesc": "ﻦﻣ 1ﻭ [AttackUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[HitDamageUp]"
+          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n1ﻭ [AttackUp]\n[HitDamageUp] ﻦﻣ"
         },
         {
           "abilityID": 291501,
-          "simpleDesc": "ﻦﻣ 2ﻭ [AttackUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n[HitDamageUp]"
+          "simpleDesc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\n2ﻭ [AttackUp]\n[HitDamageUp] ﻦﻣ"
         },
         {
           "abilityID": 291502,
-          "simpleDesc": "ﻦﻣ 3ﻭ [AttackUp] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n[HitDamageUp]"
+          "simpleDesc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\n3ﻭ [AttackUp]\n[HitDamageUp] ﻦﻣ"
         }
       ]
     },
@@ -4274,7 +4274,7 @@
         },
         {
           "abilityID": 91521,
-          "simpleDesc": "،ﺮﺒﻛﺃ ﺍﺮﺿ ﻖﺤﺴﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\nﺎﻫﺭﺮﺿ ﺩﺍﺩﺯﺍ ﺎﻬﺗﻼﻤ ﺖﻗ ﺎﻤﻛﻭ"
+          "simpleDesc": "ﺍﺮﺿ ﻖﺤﺴﻟﺍ ﺕﺍﺭﺎﻬﻣ ﻖﻠ\nﺩﺍﺩﺯﺍ ﺎﻬﺗﻼﻤ ﺖﻗ ﺎﻤﻛﻭ ،ﺮﺒﻛﺃ\nﺎﻫﺭﺮﺿ"
         }
       ]
     },
@@ -4285,7 +4285,7 @@
       "simpleDesc": [
         {
           "abilityID": 9153,
-          "simpleDesc": "ﺎﺋﺍﻮﺸﻋ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1 ﻰﻟﺇ ﻝﺣ"
+          "simpleDesc": "E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ 1 ﻰﻟﺇ ﻝﺣ\nﺎﺋﺍﻮﺸﻋ"
         }
       ]
     },
@@ -4296,7 +4296,7 @@
       "simpleDesc": [
         {
           "abilityID": 9154,
-          "simpleDesc": "ﻲﻓ ﺔﻴﺒﺘﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %5 ﻚﻠﻬﺘﺳﺍ\nﻦﻣ 2 ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n[Enhancement]"
+          "simpleDesc": "ﺔﺼﻟﺍ ﻦﻣ %5 ﻚﻠﻬﺘﺳﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﻴﺒﺘﻟﺍ\nﻦﻣ 2 ﻰﻠﻋ ﻝﻮﺼﺤﻠﻟ\n[Enhancement]"
         }
       ]
     },
@@ -4311,7 +4311,7 @@
         },
         {
           "abilityID": 190861,
-          "simpleDesc": "ﻦﻣ 1ﻭ [Binding] ﻦﻣ 2 ﻖﻟ\n.[DefenseDown] ﻦﻣ 2ﻭ [Paralysis]"
+          "simpleDesc": "ﻦﻣ 1ﻭ [Binding] ﻦﻣ 2 ﻖﻟ\nﻦﻣ 2ﻭ [Paralysis]\n.[DefenseDown]"
         }
       ]
     },
@@ -4326,7 +4326,7 @@
         },
         {
           "abilityID": 290861,
-          "simpleDesc": "ﻦﻣ 1ﻭ [Binding] ﻦﻣ 2 ﻖﻟ\n.[DefenseDown] ﻦﻣ 4ﻭ [Paralysis]"
+          "simpleDesc": "ﻦﻣ 1ﻭ [Binding] ﻦﻣ 2 ﻖﻟ\nﻦﻣ 4ﻭ [Paralysis]\n.[DefenseDown]"
         }
       ]
     },
@@ -4337,11 +4337,11 @@
       "simpleDesc": [
         {
           "abilityID": 19117,
-          "simpleDesc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]"
+          "simpleDesc": "ﻞﺼﺣﺍ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻲﻓ [Agility] ﻦﻣ 1 ﻰﻠﻋ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         },
         {
           "abilityID": 191171,
-          "simpleDesc": "ﺍﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n%15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
         }
       ]
     },
@@ -4352,11 +4352,11 @@
       "simpleDesc": [
         {
           "abilityID": 29117,
-          "simpleDesc": "2~1 ﻰﻠﻋ ﻞﺼﺣﺍ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ"
+          "simpleDesc": "ﻞﺼﺣﺍ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\nﻲﻓ [Agility] ﻦﻣ 2~1 ﻰﻠﻋ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
         },
         {
           "abilityID": 291171,
-          "simpleDesc": "ﺍﺮﺿ ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+          "simpleDesc": "ﻖﻟ :ﻁﻭﺮﺸﻟﺍ ﺀﺎﻔﻴﺘﺳﺍ ﺪﻨﻋ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
         }
       ]
     },
@@ -4382,7 +4382,7 @@
         },
         {
           "abilityID": 91571,
-          "simpleDesc": "(2 / ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)) ﻖﻟ\n[Combustion] ﺓﺷ ﻦﻣ (1+"
+          "simpleDesc": "ﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ)) ﻖﻟ\n[Combustion] ﺓﺷ ﻦﻣ (1+ (2 /"
         }
       ]
     },
@@ -4404,11 +4404,11 @@
       "simpleDesc": [
         {
           "abilityID": 9161,
-          "simpleDesc": "ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n%50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ"
+          "simpleDesc": "ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ ﺔﺳﺎﺳﻷﺍ\n%50+ ﺔﺒﺴﻨﺑ"
         },
         {
           "abilityID": 91611,
-          "simpleDesc": "ﺓﺷ ﻖﻠ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻒﻳﺰﻨﻟﺍ' ﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Laceration]\n.1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ﻰﻠﻋ 'ﺪﻳﺮﻔﻟﺍ"
+          "simpleDesc": "ﻖﻠ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻞﺼﺤﺗ\nﻭﺃ ﻩﺩﺪﻋ ﻭﺃ [Laceration] ﺓﺷ\nﺓﻘﻟﺍ ﻰﻠﻋ 'ﺪﻳﺮﻔﻟﺍ ﻒﻳﺰﻨﻟﺍ'\n.1+ ﺔﺋﺎﻬﻨﻟﺍ"
         }
       ]
     },
@@ -4434,11 +4434,11 @@
       "simpleDesc": [
         {
           "abilityID": 9169,
-          "simpleDesc": "ﻩﺩﺪﻋ ﻦﻣ ﺪﺑ ﻕﻤﺘﻟﺍ ﺓﺷ ﻚﻠﻬﺘﺳﺍ"
+          "simpleDesc": "ﻦﻣ ﺪﺑ ﻕﻤﺘﻟﺍ ﺓﺷ ﻚﻠﻬﺘﺳﺍ\nﻩﺩﺪﻋ"
         },
         {
           "abilityID": 91691,
-          "simpleDesc": "ﻕﻤﺘﻟﺍ ﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﻖﻟ"
+          "simpleDesc": "ﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﻖﻟ\nﻕﻤﺘﻟﺍ"
         }
       ]
     },
@@ -4475,11 +4475,11 @@
       "simpleDesc": [
         {
           "abilityID": 9179,
-          "simpleDesc": "ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﺓﻘﻟﺍ/ﺔﻠﻤﻟﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺳﺎﺳﻷﺍ"
         },
         {
           "abilityID": 91791,
-          "simpleDesc": "ﻞﺼﺤﻳﻭ .[Breath] ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻥﻮﻜﻠﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ\nﻦﻣ ﺎﻓﺎﺿﺇ 2+ ﻰﻠﻋ ﺔﺑﺂﻜﻟﺍ ﻖﻓﺍﻮﺗ ﺕﺍﺫ\n[Breath] ﺩﺪﻋ"
+          "simpleDesc": "ﺓﺷ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺀﺎﻔﻠﻟﺍ ﻞﺼﺤﻳﻭ .[Breath]\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻥﻮﻜﻠﻤﻳ ﻦﻳﺬﻟﺍ\n2+ ﻰﻠﻋ ﺔﺑﺂﻜﻟﺍ ﻖﻓﺍﻮﺗ ﺕﺍﺫ\n[Breath] ﺩﺪﻋ ﻦﻣ ﺎﻓﺎﺿﺇ"
         }
       ]
     },
@@ -4490,11 +4490,11 @@
       "simpleDesc": [
         {
           "abilityID": 9182,
-          "simpleDesc": "ﻦﻣ (10 ÷ ﺩﺪﻌﻟﺍ [Charge]) ﻰﻠﻋ ﻞﺼﺣﺍ\n[AttackDmgUp]"
+          "simpleDesc": "ﺩﺪﻌﻟﺍ [Charge]) ﻰﻠﻋ ﻞﺼﺣﺍ\n[AttackDmgUp] ﻦﻣ (10 ÷"
         },
         {
           "abilityID": 91821,
-          "simpleDesc": "[ChargeForceField] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ"
+          "simpleDesc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ChargeForceField]"
         },
         {
           "abilityID": 91822,
@@ -4641,7 +4641,7 @@
       "simpleDesc": [
         {
           "abilityID": 9192,
-          "simpleDesc": "ﻒﻳﺰﻨﻟﺎﺑ ﺏﺎﺼ ﺪﺣﺍﻭ ﻒﻴﻠﺣ ﺔﺻ ﺪﻌﺘﺳﺍ"
+          "simpleDesc": "ﺪﺣﺍﻭ ﻒﻴﻠﺣ ﺔﺻ ﺪﻌﺘﺳﺍ\nﻒﻳﺰﻨﻟﺎﺑ ﺏﺎﺼ"
         }
       ]
     },
@@ -4652,7 +4652,7 @@
       "simpleDesc": [
         {
           "abilityID": 19192,
-          "simpleDesc": "ﻒﻳﺰﻨﻟﺎﺑ ﻦﻴﺑﺎﺼ ﻦﻴﻔﻴﻠﺣ ﺔﺻ ﺪﻌﺘﺳﺍ"
+          "simpleDesc": "ﻦﻴﺑﺎﺼ ﻦﻴﻔﻴﻠﺣ ﺔﺻ ﺪﻌﺘﺳﺍ\nﻒﻳﺰﻨﻟﺎﺑ"
         }
       ]
     },
@@ -4678,7 +4678,7 @@
       "simpleDesc": [
         {
           "abilityID": 9193,
-          "simpleDesc": "ﻞﺼﺤﺗ .ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﺕﺎﻮ"
+          "simpleDesc": "ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﺔﻌﻤﺟ ﺕﺎﻮ ﻞﺼﺤﺗ .ﻉﺎﻓﺪﻟﺍ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻦﻔﻴﺳ"
         },
         {
           "abilityID": 91931,
@@ -4693,7 +4693,7 @@
       "simpleDesc": [
         {
           "abilityID": 19193,
-          "simpleDesc": "ﻞﺼﺤﺗ .ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﺕﺎﻮ\nﺎﻳﺃ «ﻒﻌﻀﻟﺍ ﻁﺎﻘﻧ ﻞﻴﻠﺤﺗ» ﻖﻠﻭ"
+          "simpleDesc": "ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﺔﻌﻤﺟ ﺕﺎﻮ ﻞﺼﺤﺗ .ﻉﺎﻓﺪﻟﺍ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻦﻔﻴﺳ\nﻁﺎﻘﻧ ﻞﻴﻠﺤﺗ» ﻖﻠﻭ\nﺎﻳﺃ «ﻒﻌﻀﻟﺍ"
         },
         {
           "abilityID": 191931,
@@ -4708,11 +4708,11 @@
       "simpleDesc": [
         {
           "abilityID": 29193,
-          "simpleDesc": "ﻞﺼﺤﺗ .ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻦﻔﻴﺳ ﺔﻌﻤﺟ ﺕﺎﻮ\nﺎﻳﺃ «ﻒﻌﻀﻟﺍ ﻁﺎﻘﻧ ﻞﻴﻠﺤﺗ» ﻖﻠﻭ"
+          "simpleDesc": "ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﺔﻌﻤﺟ ﺕﺎﻮ ﻞﺼﺤﺗ .ﻉﺎﻓﺪﻟﺍ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻦﻔﻴﺳ\nﻁﺎﻘﻧ ﻞﻴﻠﺤﺗ» ﻖﻠﻭ\nﺎﻳﺃ «ﻒﻌﻀﻟﺍ"
         },
         {
           "abilityID": 291931,
-          "simpleDesc": "ﺍﺮﺿ ﻖﻟﻭ ،ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﺓﺩﺎﻳﺯ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+          "simpleDesc": "ﻖﻟﻭ ،ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﺓﺩﺎﻳﺯ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ"
         }
       ]
     },
@@ -4723,11 +4723,11 @@
       "simpleDesc": [
         {
           "abilityID": 9195,
-          "simpleDesc": "ﺽﺎﻔﺨﻧﺍ ﻖﻟﻭ ،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ"
+          "simpleDesc": "ﻖﻟﻭ ،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺪﻨﻋ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ\nﺔﺑﺎﺻﻹﺍ"
         },
         {
           "abilityID": 91951,
-          "simpleDesc": "ﻞﺼﺣﺍﻭ ؛ﺓﻘﻟﺍ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻳﺰﻨﻟﺍ ﻕﺎﺤﻟﺇ ﺪﻨﻋ ﻥﺍﺰﻻﺍ ﻰﻠﻋ"
+          "simpleDesc": "؛ﺓﻘﻟﺍ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺪﻨﻋ ﻥﺍﺰﻻﺍ ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻒﻳﺰﻨﻟﺍ ﻕﺎﺤﻟﺇ"
         }
       ]
     },
@@ -4738,11 +4738,11 @@
       "simpleDesc": [
         {
           "abilityID": 19195,
-          "simpleDesc": "ﺽﺎﻔﺨﻧﺍ ﻖﻟﻭ ،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ"
+          "simpleDesc": "ﻖﻟﻭ ،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺪﻨﻋ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ\nﺔﺑﺎﺻﻹﺍ"
         },
         {
           "abilityID": 191951,
-          "simpleDesc": "ﻞﺼﺣﺍﻭ ؛ﺓﻘﻟﺍ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻳﺰﻨﻟﺍ ﻕﺎﺤﻟﺇ ﺪﻨﻋ ﻥﺍﺰﻻﺍ ﻰﻠﻋ"
+          "simpleDesc": "؛ﺓﻘﻟﺍ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺪﻨﻋ ﻥﺍﺰﻻﺍ ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻒﻳﺰﻨﻟﺍ ﻕﺎﺤﻟﺇ"
         }
       ]
     },
@@ -4753,18 +4753,18 @@
       "simpleDesc": [
         {
           "abilityID": 29195,
-          "simpleDesc": "ﺽﺎﻔﺨﻧﺍ ﻖﻟﻭ ،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ"
+          "simpleDesc": "ﻖﻟﻭ ،1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺪﻨﻋ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ\nﺔﺑﺎﺻﻹﺍ"
         },
         {
           "abilityID": 291951,
-          "simpleDesc": "ﻞﺼﺣﺍﻭ ؛ﺓﻘﻟﺍ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻒﻳﺰﻨﻟﺍ ﻕﺎﺤﻟﺇ ﺪﻨﻋ ﻥﺍﺰﻻﺍ ﻰﻠﻋ"
+          "simpleDesc": "؛ﺓﻘﻟﺍ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺪﻨﻋ ﻥﺍﺰﻻﺍ ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻒﻳﺰﻨﻟﺍ ﻕﺎﺤﻟﺇ"
         }
       ]
     },
     {
       "id": 9196,
       "name": "<nobr>ﺭﻮﺴﻜﻣ ﻢﻴﻈﻋ ﻒﻴﺳ</nobr>",
-      "desc": "ﻦﻣ ﺔﺳﺎﺳﻷﺍ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ ﺐﺴﺘﻜﺗ\nﺔﻳﺍﺪﺑ ﺪﻨﻋ .2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻊﻄﻘﻟﺍ ﻉﻮﻧ\nﺩﺪﻌﺑ [AttackUp] ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻝﺎﺘﻘﻟﺍ\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻡﺪﺨﺘﺴﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ\n.ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﻊﻄﻘﻟﺍ ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﺃ\n(3 ﻰﺼﻗﺃ ﺤﺑ)\n\nﺕﺍﺭﺎﻬﻣ ﻊﻴﻤﺟ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻞﺼﺤﻳ\n2 ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﻷﺍ ﻢﻬﻣﻮﺠﻫ\n.ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [SlashDamageUp] ﻦﻣ\nﻭﺃ ﺓﺯﻌﻤﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﺍﺪﻋ)\n(ﺔﺎﺨﻟﺍ ﻁﻭﺮﺸﻟﺍ ﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ\n\nﺔﻳﺎﻤﺣ ﺍﺪﻋ) ﺔﻳﺎﻤﺤﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ\n[Protection] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،(ﺓﻘﻟﺍ\nﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) [DefenseUp] ﻦﻣ 3ﻭ\nﺔﻮ ﻰﻠﺘﺗ ﺎﻣﺪﻨﻋﻭ .(ﺭﻭﺩ ﻛ ﻲﻓ ﺔﻮ\nﻲﻓ ﻦﻴﺗﻣ ﺍﺮﺿ ﺪﺣﺍﻭ ﺭﻭﺩ ﻲﻓ ﺔﻔﻴﻠﺣ\nﻱﺩﺎﺣﺃ ﻡﻮﺠﻫ ﻦﻣ ﺔﺼﻟﺍ ﻉﺭﺩ ﻭﺃ ﺔﺼﻟﺍ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺪﻌﻟﺍ ﻯﺪﻟ ﻑﺪﻬﻟﺍ\nﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseUp]\n(3 ﻰﺼﻗﺃ\n\nﺔﻌﻤﺟ ﺕﺎﻮ ﻞﺼﺤﺗ ،ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ\nﻦﻣ 1ﻭ [Enhancement] ﻦﻣ 2 ﻰﻠﻋ ﻱﺎﻔﺴﺗ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺤﺗ ﺛ ؛[SlashResultUp]\nﺔﻌﻤﺟ ﻦﻣ ﻯﺮﺧﺃ ﺔﻮ ﻜﻟ [DefenseUp]\n(8 ﻰﺼﻗﺃ ﺤﺑ) ﻱﺎﻔﺴﺗ",
+      "desc": "ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﻷﺍ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ ﺐﺴﺘﻜﺗ\n،ﻝﺎﺘﻘﻟﺍ ﺔﻳﺍﺪﺑ ﺪﻨﻋ .2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻊﻄﻘﻟﺍ\nﺩﺪﻌﺑ [AttackUp] ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺳﺎﺳﺃ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻡﺪﺨﺘﺴﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ) .ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﻊﻄﻘﻟﺍ ﻉﻮﻧ ﻦﻣ\n\nﻢﻬﻣﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻊﻴﻤﺟ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻞﺼﺤﻳ\nﻦﻣ 2 ﻰﻠﻋ ﻊﻄﻘﻟﺍ ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﻷﺍ\nﺍﺪﻋ) .ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [SlashDamageUp]\nﻁﻭﺮﺸﻟﺍ ﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻭﺃ ﺓﺯﻌﻤﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ\n(ﺔﺎﺨﻟﺍ\n\n،(ﺓﻘﻟﺍ ﺔﻳﺎﻤﺣ ﺍﺪﻋ) ﺔﻳﺎﻤﺤﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ\nﻦﻣ 3ﻭ [Protection] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﻮ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) [DefenseUp]\nﻲﻓ ﺔﻔﻴﻠﺣ ﺔﻮ ﻰﻠﺘﺗ ﺎﻣﺪﻨﻋﻭ .(ﺭﻭﺩ ﻛ ﻲﻓ\nﻉﺭﺩ ﻭﺃ ﺔﺼﻟﺍ ﻲﻓ ﻦﻴﺗﻣ ﺍﺮﺿ ﺪﺣﺍﻭ ﺭﻭﺩ\n،ﺪﻌﻟﺍ ﻯﺪﻟ ﻑﺪﻬﻟﺍ ﻱﺩﺎﺣﺃ ﻡﻮﺠﻫ ﻦﻣ ﺔﺼﻟﺍ\nﻲﻓ [DefenseUp] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n\nﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ ﺕﺎﻮ ﻞﺼﺤﺗ ،ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ\nﻦﻣ 1ﻭ [Enhancement] ﻦﻣ 2 ﻰﻠﻋ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺤﺗ ﺛ ؛[SlashResultUp]\nﻦﻣ ﻯﺮﺧﺃ ﺔﻮ ﻜﻟ [DefenseUp]\n(8 ﻰﺼﻗﺃ ﺤﺑ) ﻱﺎﻔﺴﺗ ﺔﻌﻤﺟ",
       "simpleDesc": [
         {
           "abilityID": 9196,
@@ -4776,7 +4776,7 @@
         },
         {
           "abilityID": 91962,
-          "simpleDesc": "ﺓﺩﺎﻳﺯﻭ ﻡﻮﺠﻬﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ"
+          "simpleDesc": "ﻡﻮﺠﻬﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯﻭ"
         }
       ]
     },
@@ -4787,11 +4787,11 @@
       "simpleDesc": [
         {
           "abilityID": 9197,
-          "simpleDesc": "ﺕﺍﺭﺎﻬﻣ ﺩﺪﻋ)+ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﺐﺴﺘﻜﺗ\nﻦﻣ (ﻦﻌﻄﻟﺍ ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﻷﺍ ﻡﻮﺠﻬﻟﺍ\nﺓﺭﺎﻬﻤﻟﺍ ﺐﺴﺘﺤ ﻻ) .ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ\n(3 ﻰﺼﻗﺃ ﺤﺑ ؛ﻦﻴﺗﻣ ﺎﻬﺴﻔﻧ"
+          "simpleDesc": "ﺩﺪﻋ)+ ﻦﻌﻄﻟﺍ ﺕﺍﺭﺎﻬﻣ ﺐﺴﺘﻜﺗ\nﻦﻣ ﺔﺳﺎﺳﻷﺍ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ\nﻯﻮﺘﺴ ﻦﻣ (ﻦﻌﻄﻟﺍ ﻉﻮﻧ\nﺓﺭﺎﻬﻤﻟﺍ ﺐﺴﺘﺤ ﻻ) .ﻡﻮﺠﻬﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ ؛ﻦﻴﺗﻣ ﺎﻬﺴﻔﻧ"
         },
         {
           "abilityID": 91971,
-          "simpleDesc": "ﺪﻨﻋ :ﻉﺭﺎﺴﺘﻟﺍ ﻦﻣ +3 ﻙﻼﺘﻣﺍ ﺪﻨﻋ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،ﺪﻋ ﺔﻤﺟﺎﻬ\nﻯﺪﻟ ﻉﺭﺎﺴﺘﻟﺍ) + 10)+ ﺔﺒﺴﻨﺑ ﻦﻌﻄﻟﺍ ﻦﻣ\n.(%25 ﻰﺼﻗﺃ ﺤﺑ) %((3 × ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+          "simpleDesc": ":ﻉﺭﺎﺴﺘﻟﺍ ﻦﻣ +3 ﻙﻼﺘﻣﺍ ﺪﻨﻋ\nﺍﺮﺿ ﻖﻟ ،ﺪﻋ ﺔﻤﺟﺎﻬ ﺪﻨﻋ\nﺔﺒﺴﻨﺑ ﻦﻌﻄﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ\nﻩﺬﻫ ﻯﺪﻟ ﻉﺭﺎﺴﺘﻟﺍ) + 10)+\nﻰﺼﻗﺃ ﺤﺑ) %((3 × ﺓﺪﺣﻮﻟﺍ\n.(25%"
         }
       ]
     },
@@ -4802,7 +4802,7 @@
       "simpleDesc": [
         {
           "abilityID": 9198,
-          "simpleDesc": "ﺔﻌﻤﺟ ﺕﺎﻮ ﻞﺼﺤﺗﻭ ؛ﺪﻴﻴﻘﺘﻟﺍ ﻖﻟ\nﺎﻳﺃ ﻉﺭﺎﺴﺘﻟﺍ ﻰﻠﻋ ﻚﻧﺎﺳ"
+          "simpleDesc": "ﺕﺎﻮ ﻞﺼﺤﺗﻭ ؛ﺪﻴﻴﻘﺘﻟﺍ ﻖﻟ\nﻰﻠﻋ ﻚﻧﺎﺳ ﺔﻌﻤﺟ\nﺎﻳﺃ ﻉﺭﺎﺴﺘﻟﺍ"
         },
         {
           "abilityID": 91981,
@@ -4817,7 +4817,7 @@
       "simpleDesc": [
         {
           "abilityID": 19198,
-          "simpleDesc": "ﺔﻌﻤﺟ ﺕﺎﻮ ﻞﺼﺤﺗﻭ ؛ﺪﻴﻴﻘﺘﻟﺍ ﻖﻟ\nﺎﻳﺃ ﻉﺭﺎﺴﺘﻟﺍ ﻰﻠﻋ ﻚﻧﺎﺳ"
+          "simpleDesc": "ﺕﺎﻮ ﻞﺼﺤﺗﻭ ؛ﺪﻴﻴﻘﺘﻟﺍ ﻖﻟ\nﻰﻠﻋ ﻚﻧﺎﺳ ﺔﻌﻤﺟ\nﺎﻳﺃ ﻉﺭﺎﺴﺘﻟﺍ"
         },
         {
           "abilityID": 191981,
@@ -4832,7 +4832,7 @@
       "simpleDesc": [
         {
           "abilityID": 29198,
-          "simpleDesc": "ﺔﻌﻤﺟ ﺕﺎﻮ ﻞﺼﺤﺗﻭ ؛ﺪﻴﻴﻘﺘﻟﺍ ﻖﻟ\nﺎﻳﺃ ﻉﺭﺎﺴﺘﻟﺍ ﻰﻠﻋ ﻚﻧﺎﺳ"
+          "simpleDesc": "ﺕﺎﻮ ﻞﺼﺤﺗﻭ ؛ﺪﻴﻴﻘﺘﻟﺍ ﻖﻟ\nﻰﻠﻋ ﻚﻧﺎﺳ ﺔﻌﻤﺟ\nﺎﻳﺃ ﻉﺭﺎﺴﺘﻟﺍ"
         },
         {
           "abilityID": 291981,
@@ -4847,7 +4847,7 @@
       "simpleDesc": [
         {
           "abilityID": 9199,
-          "simpleDesc": "ﺐﺴﺘﻜﺗﻭ ؛ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ\nﺓﻗ ﻞﻗﺃ ﻭﺃ ﻦﻴﺘﻠﻤﻌﻟﺍ ﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ\nﻙﺎﺒﺘﺷﻻﺍ"
+          "simpleDesc": "؛ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ\nﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ ﺐﺴﺘﻜﺗﻭ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻞﻗﺃ ﻭﺃ ﻦﻴﺘﻠﻤﻌﻟﺍ"
         },
         {
           "abilityID": 91991,
@@ -4862,7 +4862,7 @@
       "simpleDesc": [
         {
           "abilityID": 19199,
-          "simpleDesc": "ﺐﺴﺘﻜﺗﻭ ؛ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ\nﺓﻗ ﻞﻗﺃ ﻭﺃ ﻦﻴﺘﻠﻤﻌﻟﺍ ﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ\nﻙﺎﺒﺘﺷﻻﺍ"
+          "simpleDesc": "؛ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ\nﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ ﺐﺴﺘﻜﺗﻭ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻞﻗﺃ ﻭﺃ ﻦﻴﺘﻠﻤﻌﻟﺍ"
         },
         {
           "abilityID": 191991,
@@ -4873,22 +4873,22 @@
     {
       "id": 29199,
       "name": "<nobr>++ﺔﻗﻤ ﻑﺍﺮﻃﺃ</nobr>",
-      "desc": "ﻯﻮﺘﺴ :ﻦﻌﻄﻟﺍ ﻡﻮﺠﻫ ﻉﻮﻧ ﻦﻣ 2 ﺓﺭﺎﻬﻤﻟﺍ\nﺓﺭﺎﻬﻤﻠﻟ ﺖﻧﺎﻛ ﺍﺫﺇﻭ ؛2+ ﻡﻮﺠﻬﻟﺍ\n2+ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴﻓ ،ﻞﻗﺃ ﻭﺃ ﻥﺎﺘﻠﻤﻋ\n(ﺕﻼﻤﻟﺍ ﺩﺪﻋ ÷ 2)+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗﻭ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ\nﻱﺮﺴﻳ :ﺔﻴﻨﻘﺘﻟﺍ ﺮﻳﺮﺤﺗ ﻒﻟﺎﺤﺗ ﺕﺎﻮﻟ -\nﺕﺍﺭﺎﻬﻣ <style=\"upgradeHighlight\">ﻊﻴﻤﺟ</style> ﻰﻠﻋ ﻩﻼﻋﺃ ﺮﻴﺛﺄﺘﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﻡﻮﺠﻬﻟﺍ\n\nﻒﻟﺎﺤﺗ ﺕﺎﻮ ﻞﺼﺤﺗ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\n<style=\"upgradeHighlight\">ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1</style> ﻰﻠﻋ ﺔﻴﻨﻘﺘﻟﺍ ﺮﻳﺮﺤﺗ\nﻦﻴﺑ ﻢﻛﺍﺮﺗ ﻰﻠﻋﺃ ﺔﻤﻴﻗ)ﻭ <style=\"upgradeHighlight\">ﻙﺎﺒﺘﺷﻻﺍ</style>\n+ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ\n(<style=\"upgradeHighlight\">5</style> ﻰﺼﻗﺃ ﺤﺑ) .[AttackUp] ﻦﻣ (1",
+      "desc": "ﻯﻮﺘﺴ :ﻦﻌﻄﻟﺍ ﻡﻮﺠﻫ ﻉﻮﻧ ﻦﻣ 2 ﺓﺭﺎﻬﻤﻟﺍ\n،ﻞﻗﺃ ﻭﺃ ﻥﺎﺘﻠﻤﻋ ﺓﺭﺎﻬﻤﻠﻟ ﺖﻧﺎﻛ ﺍﺫﺇﻭ ؛2+ ﻡﻮﺠﻬﻟﺍ\n÷ 2)+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗﻭ 2+ ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴﻓ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ (ﺕﻼﻤﻟﺍ ﺩﺪﻋ\nﺮﻴﺛﺄﺘﻟﺍ ﻱﺮﺴﻳ :ﺔﻴﻨﻘﺘﻟﺍ ﺮﻳﺮﺤﺗ ﻒﻟﺎﺤﺗ ﺕﺎﻮﻟ -\nﺔﺳﺎﺳﻷﺍ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ <style=\"upgradeHighlight\">ﻊﻴﻤﺟ</style> ﻰﻠﻋ ﻩﻼﻋﺃ\n\nﺮﻳﺮﺤﺗ ﻒﻟﺎﺤﺗ ﺕﺎﻮ ﻞﺼﺤﺗ :ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ\nﺔﻤﻴﻗ)ﻭ <style=\"upgradeHighlight\">ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1</style> ﻰﻠﻋ ﺔﻴﻨﻘﺘﻟﺍ\nﻩﺬﻫ ﻰﻠﻋ ﺔﺒﻠﺴﻟﺍ ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻦﻴﺑ ﻢﻛﺍﺮﺗ ﻰﻠﻋﺃ\n.[AttackUp] ﻦﻣ (1 + ﺓﺪﺣﻮﻟﺍ\n(<style=\"upgradeHighlight\">5</style> ﻰﺼﻗﺃ ﺤﺑ)",
       "simpleDesc": [
         {
           "abilityID": 29199,
-          "simpleDesc": "ﺐﺴﺘﻜﺗﻭ ؛ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ\nﺓﻗ ﻞﻗﺃ ﻭﺃ ﻦﻴﺘﻠﻤﻌﻟﺍ ﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ\nﻙﺎﺒﺘﺷﻻﺍ"
+          "simpleDesc": "؛ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ\nﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ ﺐﺴﺘﻜﺗﻭ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻞﻗﺃ ﻭﺃ ﻦﻴﺘﻠﻤﻌﻟﺍ"
         },
         {
           "abilityID": 291991,
-          "simpleDesc": "ﺓﺩﺎﻳﺯﻭ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ"
+          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯﻭ"
         }
       ]
     },
     {
       "id": 9200,
       "name": "<nobr>3 ﺏﺎﺘﻜﻟﺍ - ﺓﺯﺭﺎﺒﻟﺍ ﻞﻴﻟﺩ</nobr>",
-      "desc": "ﻦﻣ ﺔﺳﺎﺳﻷﺍ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ ﺐﺴﺘﻜﺗ\nﺔﻳﺍﺪﺑ ﺪﻨﻋ .2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻦﻌﻄﻟﺍ ﻉﻮﻧ\nﺩﺪﻌﺑ [AttackUp] ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻝﺎﺘﻘﻟﺍ\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻡﺪﺨﺘﺴﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ\n.ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﻦﻌﻄﻟﺍ ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﺃ\n(3 ﻰﺼﻗﺃ ﺤﺑ)\n\nﺕﺍﺭﺎﻬﻣ ﻊﻴﻤﺟ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻞﺼﺤﻳ\n2 ﻰﻠﻋ ﻦﻌﻄﻟﺍ ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﻷﺍ ﻢﻬﻣﻮﺠﻫ\nﺔﻳﺍﺪﺑ ﻲﻓ [PenetrateDamageUp] ﻦﻣ\nﻭﺃ ﺓﺯﻌﻤﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﺍﺪﻋ) .ﺭﻭﺪﻟﺍ\n(ﺔﺎﺨﻟﺍ ﻁﻭﺮﺸﻟﺍ ﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ\n\nﺓﻣ ﻛ ﻲﻓ .2+ ﺔﻏﻭﺍﺮﻟﺍ ﺓﺭﺎﻬﻣ ﺓﻗ\nﻝﻼﺧ ﻦﻴﺗﻣ ﺡﺎﺠﻨﺑ ﺔﻔﻴﻠﺣ ﺔﻮ ﻍﻭﺍﺮﺗ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺤﺗ ،ﺪﺣﺍﻭ ﺭﻭﺩ\nﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]\n(3 ﻰﺼﻗﺃ\n\nﺔﻌﻤﺟ ﺕﺎﻮ ﻞﺼﺤﺗ ،ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ\n[PenetrateResultUp] ﻦﻣ 1 ﻰﻠﻋ ﻚﻧﺎﺳ\nﺍﺫﺇﻭ ؛[PenetrateDamageUp] ﻦﻣ 2ﻭ\nﻲﻫﻭ ،ﻚﻧﺎﺳ ﺔﻌﻤﺟ ﻦﻣ ﺔﻮ ﺖﻘﺤﻟﺃ\nﺍﺮﺿ ،ﺔﺳﺎﺳﻷﺍ ﺕﺍﺭﺎﻬﻤﻟﺎﺑ ﻢﺟﺎﻬ\nﺓﺯﺭﺎﺒ» ﻪﻴﻠﻋ ﻭﺪﻌﺑ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ\nﻡﻮﺠﻫ» ﻭﺃ «ﺔﻴﺒﺼﻋ ﺔﺑﺮﺿ» ﻭﺃ «ﺔﻨﻠﻌ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﺎﻬﻨﻣ «ﺰﺮﻣ\nﻦﻣ 1ﻭ [PenetrateDamageUp]\nﺓﻣ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺔﻮ ﻜﻟ ﺓﺪﺣﺍﻭ",
+      "desc": "ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﻷﺍ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ ﺐﺴﺘﻜﺗ\n،ﻝﺎﺘﻘﻟﺍ ﺔﻳﺍﺪﺑ ﺪﻨﻋ .2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻦﻌﻄﻟﺍ\nﺩﺪﻌﺑ [AttackUp] ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺳﺎﺳﺃ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻡﺪﺨﺘﺴﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ) .ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﻦﻌﻄﻟﺍ ﻉﻮﻧ ﻦﻣ\n\nﻢﻬﻣﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻊﻴﻤﺟ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻞﺼﺤﻳ\nﻦﻣ 2 ﻰﻠﻋ ﻦﻌﻄﻟﺍ ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﻷﺍ\nﺍﺪﻋ) .ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [PenetrateDamageUp]\nﻁﻭﺮﺸﻟﺍ ﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻭﺃ ﺓﺯﻌﻤﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ\n(ﺔﺎﺨﻟﺍ\n\nﻍﻭﺍﺮﺗ ﺓﻣ ﻛ ﻲﻓ .2+ ﺔﻏﻭﺍﺮﻟﺍ ﺓﺭﺎﻬﻣ ﺓﻗ\n،ﺪﺣﺍﻭ ﺭﻭﺩ ﻝﻼﺧ ﻦﻴﺗﻣ ﺡﺎﺠﻨﺑ ﺔﻔﻴﻠﺣ ﺔﻮ\nﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺤﺗ\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻲﻟﺎﺘﻟﺍ\n\nﻚﻧﺎﺳ ﺔﻌﻤﺟ ﺕﺎﻮ ﻞﺼﺤﺗ ،ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ\nﻦﻣ 2ﻭ [PenetrateResultUp] ﻦﻣ 1 ﻰﻠﻋ\nﻦﻣ ﺔﻮ ﺖﻘﺤﻟﺃ ﺍﺫﺇﻭ ؛[PenetrateDamageUp]\nﺕﺍﺭﺎﻬﻤﻟﺎﺑ ﻢﺟﺎﻬ ﻲﻫﻭ ،ﻚﻧﺎﺳ ﺔﻌﻤﺟ\nﺓﺯﺭﺎﺒ» ﻪﻴﻠﻋ ﻭﺪﻌﺑ ﺔﺑﺎﺻﻹﺍ ﺪﻨﻋ ﺍﺮﺿ ،ﺔﺳﺎﺳﻷﺍ\n«ﺰﺮﻣ ﻡﻮﺠﻫ» ﻭﺃ «ﺔﻴﺒﺼﻋ ﺔﺑﺮﺿ» ﻭﺃ «ﺔﻨﻠﻌ\n[PenetrateDamageUp] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﺎﻬﻨﻣ\nﺓﻣ) .ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ 1ﻭ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺔﻮ ﻜﻟ ﺓﺪﺣﺍﻭ",
       "simpleDesc": [
         {
           "abilityID": 9200,
@@ -4900,11 +4900,11 @@
         },
         {
           "abilityID": 92002,
-          "simpleDesc": "ﻞﺼﺣﺍ .ﺔﻏﻭﺍﺮﻟﺍ ﺓﺭﺎﻬﻣ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\n3 ﻛ ﺪﻌﺑ ﻦﻌﻄﻟﺍ ﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻰﻠﻋ\nﺔﺤﺟﺎﻧ ﺕﺎﻏﻭﺍﺮ"
+          "simpleDesc": "ﺓﺭﺎﻬﻣ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻞﺼﺣﺍ .ﺔﻏﻭﺍﺮﻟﺍ\n3 ﻛ ﺪﻌﺑ ﻦﻌﻄﻟﺍ ﺭﺮﺿ\nﺔﺤﺟﺎﻧ ﺕﺎﻏﻭﺍﺮ"
         },
         {
           "abilityID": 92003,
-          "simpleDesc": "ﻖﻟﻭ ﻦﻌﻄﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﻌﻄﻟﺎﺑ ﺮﺒﻛﺃ ﺍﺮﺿ"
+          "simpleDesc": "ﻦﻌﻄﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﻌﻄﻟﺎﺑ ﺮﺒﻛﺃ ﺍﺮﺿ ﻖﻟﻭ"
         }
       ]
     },
@@ -4930,11 +4930,11 @@
       "simpleDesc": [
         {
           "abilityID": 9202,
-          "simpleDesc": "ﻲﻓ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         },
         {
           "abilityID": 92021,
-          "simpleDesc": "ﺺﺨﺘﻤﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﺔﺒﺗ) ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ ﻦﻣ (ﺎﻬﻨﻣ"
+          "simpleDesc": "ﺓﺭﺎﻬﻤﻟﺍ ﺔﺒﺗ) ﻰﻠﻋ ﻞﺼﺣﺍ\nﺓﺩﺎﻳﺯ ﻦﻣ (ﺎﻬﻨﻣ ﺺﺨﺘﻤﻟﺍ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ"
         }
       ]
     },
@@ -4945,11 +4945,11 @@
       "simpleDesc": [
         {
           "abilityID": 19202,
-          "simpleDesc": "ﻲﻓ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         },
         {
           "abilityID": 192021,
-          "simpleDesc": "ﺺﺨﺘﻤﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﺔﺒﺗ) ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ ﻦﻣ (ﺎﻬﻨﻣ"
+          "simpleDesc": "ﺓﺭﺎﻬﻤﻟﺍ ﺔﺒﺗ) ﻰﻠﻋ ﻞﺼﺣﺍ\nﺓﺩﺎﻳﺯ ﻦﻣ (ﺎﻬﻨﻣ ﺺﺨﺘﻤﻟﺍ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ"
         }
       ]
     },
@@ -4960,11 +4960,11 @@
       "simpleDesc": [
         {
           "abilityID": 29202,
-          "simpleDesc": "ﻲﻓ ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+          "simpleDesc": "ﻉﺎﻓﺪﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
         },
         {
           "abilityID": 292021,
-          "simpleDesc": "ﺺﺨﺘﻤﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﺔﺒﺗ) ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯ ﻦﻣ (ﺎﻬﻨﻣ"
+          "simpleDesc": "ﺓﺭﺎﻬﻤﻟﺍ ﺔﺒﺗ) ﻰﻠﻋ ﻞﺼﺣﺍ\nﺓﺩﺎﻳﺯ ﻦﻣ (ﺎﻬﻨﻣ ﺺﺨﺘﻤﻟﺍ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ"
         }
       ]
     },
@@ -4979,18 +4979,18 @@
         },
         {
           "abilityID": 92031,
-          "simpleDesc": "ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯﻭ ﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺓﺭﺎﻬﻣ ﻦﻣ ﺺﺨﺘﻟﺍ ﻯﺮﺟ ﺍﺫﺇﻭ .ﻡﻮﺠﻬﻟﺍ\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻖﺤﺳ\nﺎﻳﺃ ﻖﺤﺴﻟﺍ"
+          "simpleDesc": "ﺓﺩﺎﻳﺯﻭ ﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻯﺮﺟ ﺍﺫﺇﻭ .ﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ\n،ﻖﺤﺳ ﺓﺭﺎﻬﻣ ﻦﻣ ﺺﺨﺘﻟﺍ\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻞﺼﺣﺎﻓ\nﺎﻳﺃ ﻖﺤﺴﻟﺍ"
         }
       ]
     },
     {
       "id": 9204,
       "name": "<nobr>ﺭﺄﺜﻟﺍ ﺏﺎﺘﻛ</nobr>",
-      "desc": "ﻦﻣ ﺔﺳﺎﺳﻷﺍ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ ﺐﺴﺘﻜﺗ\nﺔﻳﺍﺪﺑ ﺪﻨﻋ .2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻖﺤﺴﻟﺍ ﻉﻮﻧ\nﺩﺪﻌﺑ [AttackUp] ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻝﺎﺘﻘﻟﺍ\nﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻡﺪﺨﺘﺴﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ\n.ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﻖﺤﺴﻟﺍ ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﺃ\n(3 ﻰﺼﻗﺃ ﺤﺑ)\n\nﺕﺍﺭﺎﻬﻣ ﻊﻴﻤﺟ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻞﺼﺤﻳ\n2 ﻰﻠﻋ ﻖﺤﺴﻟﺍ ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﻷﺍ ﻢﻬﻣﻮﺠﻫ\n.ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [HitDamageUp] ﻦﻣ\nﻭﺃ ﺓﺯﻌﻤﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ ﺍﺪﻋ)\n(ﺔﺎﺨﻟﺍ ﻁﻭﺮﺸﻟﺍ ﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ\n\nﺍﺪﻋ) ﺎﻀ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ\nﻰﻠﻋ ﻞﺼﺣﺍ ،(ﺔﻮﻘﻟﺍ ﺓﺎﻀﻟﺍ ﺕﺎﻤﺠﻬﻟﺍ\nﻩﺬﻫ ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ %7.5 ﻝﺩﺎﻌﻳ ﺔﺻ ﻉﺭﺩ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ ،ﺓﺪﺣﻮﻟﺍ\nﺭﺮﻀﻟﺍ ﻞﻌﻔﺑ ﺢﺮﺘﺗ ﻻﻭ .%20+ ﺔﺒﺴﻨﺑ\nﺓﻣ) ﺎﻀ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ\n(ﺔﻬﺟﺍﻮ ﻛ ﻲﻓ ﺔﻮ ﻜﻟ ﺓﺪﺣﺍﻭ\n\nﺕﺎﻮ ﻞﺼﺤﺗ ،ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ\n2ﻭ [HitResultUp] ﻦﻣ 1 ﻰﻠﻋ «ﻰﻄﺳﻮﻟﺍ»\nﺔﻮ ﻡﺪﺨﺘﺴﺗ ﺎﻣﺪﻨﻋﻭ ؛[Endurance] ﻦﻣ\n،ﺎﻀ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ «ﻰﻄﺳﻮﻟﺍ» ﻦﻣ\nﻩﻼﻋﺃ ﺎﻀﻟﺍ ﻡﻮﺠﻬﻟﺍ ﺰﻳﺰﻌﺗ ﻞﻔ\nﺍﺮﺿ ﻖﻠﻭ ،ﺔﻬﺟﺍﻮ ﻛ ﻲﻓ ﻦﻴﺗﻣ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ %40+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ",
+      "desc": "ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﻷﺍ ﻡﻮﺠﻬﻟﺍ ﺕﺍﺭﺎﻬﻣ ﺐﺴﺘﻜﺗ\n،ﻝﺎﺘﻘﻟﺍ ﺔﻳﺍﺪﺑ ﺪﻨﻋ .2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻖﺤﺴﻟﺍ\nﺩﺪﻌﺑ [AttackUp] ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺳﺎﺳﺃ ﻡﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻡﺪﺨﺘﺴﺗ ﻲﺘﻟﺍ ﺕﺎﻮﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ) .ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﻖﺤﺴﻟﺍ ﻉﻮﻧ ﻦﻣ\n\nﻢﻬﻣﻮﺠﻫ ﺕﺍﺭﺎﻬﻣ ﻊﻴﻤﺟ ﻦﻳﺬﻟﺍ ﺀﺎﻔﻠﻟﺍ ﻞﺼﺤﻳ\nﻦﻣ 2 ﻰﻠﻋ ﻖﺤﺴﻟﺍ ﻉﻮﻧ ﻦﻣ ﺔﺳﺎﺳﻷﺍ\nﺍﺪﻋ) .ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [HitDamageUp]\nﻁﻭﺮﺸﻟﺍ ﺕﺍﺫ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻭﺃ ﺓﺯﻌﻤﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺍ\n(ﺔﺎﺨﻟﺍ\n\nﺍﺪﻋ) ﺎﻀ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ\nﻉﺭﺩ ﻰﻠﻋ ﻞﺼﺣﺍ ،(ﺔﻮﻘﻟﺍ ﺓﺎﻀﻟﺍ ﺕﺎﻤﺠﻬﻟﺍ\nﻩﺬﻫ ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ %7.5 ﻝﺩﺎﻌﻳ ﺔﺻ\n.%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ ،ﺓﺪﺣﻮﻟﺍ\nﺓﺭﺎﻬﻣ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ ﺭﺮﻀﻟﺍ ﻞﻌﻔﺑ ﺢﺮﺘﺗ ﻻﻭ\nﻛ ﻲﻓ ﺔﻮ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) ﺎﻀ ﻡﻮﺠﻫ\n(ﺔﻬﺟﺍﻮ\n\n«ﻰﻄﺳﻮﻟﺍ» ﺕﺎﻮ ﻞﺼﺤﺗ ،ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ\nﻦﻣ 2ﻭ [HitResultUp] ﻦﻣ 1 ﻰﻠﻋ\nﺔﻮ ﻡﺪﺨﺘﺴﺗ ﺎﻣﺪﻨﻋﻭ ؛[Endurance]\nﻞﻔ ،ﺎﻀ ﻡﻮﺠﻫ ﺓﺭﺎﻬﻣ «ﻰﻄﺳﻮﻟﺍ» ﻦﻣ\nﻛ ﻲﻓ ﻦﻴﺗﻣ ﻩﻼﻋﺃ ﺎﻀﻟﺍ ﻡﻮﺠﻬﻟﺍ ﺰﻳﺰﻌﺗ\n%40+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻭ ،ﺔﻬﺟﺍﻮ\n.ﻚﻟﺫ ﻦﻣ ﺪﺑ",
       "simpleDesc": [
         {
           "abilityID": 9204,
-          "simpleDesc": "ﺓﺩﺎﻳﺯﻭ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ"
+          "simpleDesc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺓﺩﺎﻳﺯﻭ"
         },
         {
           "abilityID": 92041,
@@ -5002,7 +5002,7 @@
         },
         {
           "abilityID": 92042,
-          "simpleDesc": "ﺓﺩﺎﻳﺯﻭ ﻖﺤﺴﻟﺍ ﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺮﺒﻛﺃ ﺍﺮﺿ ﻖﻟﻭ ،ﻉﺎﻓﺪﻟﺍ ﺓﻗ\nﺓﺎﻀﻟﺍ ﺕﺎﻤﺠﻬﻟﺎﺑ"
+          "simpleDesc": "ﻖﺤﺴﻟﺍ ﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻖﻟﻭ ،ﻉﺎﻓﺪﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯﻭ\nﺓﺎﻀﻟﺍ ﺕﺎﻤﺠﻬﻟﺎﺑ ﺮﺒﻛﺃ ﺍﺮﺿ"
         }
       ]
     }

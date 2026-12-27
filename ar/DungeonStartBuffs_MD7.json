@@ -10,11 +10,11 @@
     },
     {
       "id": "ADDITIONAL_SHOP_EGO_GIFT_SLOT",
-      "description": "{0}+ <color=#627eff>ﺮﺠﺘﻤﻟﺍ ﻲﻓ E.G.O ﺔﺪﻫ</color> ﺭﺎﻴﺘﺧﺍ"
+      "description": "<color=#627eff>ﻲﻓ E.G.O ﺔﺪﻫ</color> ﺭﺎﻴﺘﺧﺍ\n{0}+ <color=#627eff>ﺮﺠﺘﻤﻟﺍ</color>"
     },
     {
       "id": "FREE_SHOP_REFRESH_EGO_GIFT_ONCE",
-      "description": "<color=#627eff>ﺮﺟﺎﺘﻤﻠﻟ ﺔﻧﺎﻣ ﺔﺩﺎﻋ ﺕﺎﺜﻳﺪﺤﺗ</color> {0}"
+      "description": "<color=#627eff>ﺔﺩﺎﻋ ﺕﺎﺜﻳﺪﺤﺗ</color> {0}\n<color=#627eff>ﺮﺟﺎﺘﻤﻠﻟ ﺔﻧﺎﻣ</color>"
     },
     {
       "id": "ADDITIONAL_START_COST_TEXT_HIGHLIGHT",
@@ -22,103 +22,103 @@
     },
     {
       "id": "FREE_SHOP_REFRESH_EGO_GIFT_ONCE_TEXT_HIGHLIGHT",
-      "description": "<color=#627eff>ﺮﺟﺎﺘﻤﻠﻟ ﺔﺩﺎﻋ </color> ﺔﻧﺎﻣ ﺕﺎﺜﻳﺪﺤﺗ <color=#f8c200>{0}</color>"
+      "description": "<color=#627eff></color> ﺔﻧﺎﻣ ﺕﺎﺜﻳﺪﺤﺗ <color=#f8c200>{0}</color>\n<color=#627eff>ﺮﺟﺎﺘﻤﻠﻟ ﺔﺩﺎﻋ</color>"
     },
     {
       "id": "ADDITIONAL_COST_RATE_ON_CLEAR_FLOOR",
-      "description": "<color=#627eff>ﺪﻴﺻﺭ</color> ﺩﺯ ،ﻲﻟﺎﺘﻟﺍ ﻖﺑﺎﻄﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍ ﺪﻨﻋ\n({1} ﻰﺼﻗﺃ ﺤﺑ) %{0} ﺔﺒﺴﻨﺑ ﻲﻟﺎﺤﻟﺍ <color=#627eff>ﺔﻔﻠﻜﺘﻟﺍ</color>"
+      "description": "ﻖﺑﺎﻄﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍ ﺪﻨﻋ\n<color=#627eff>ﺔﻔﻠﻜﺘﻟﺍ ﺪﻴﺻﺭ</color> ﺩﺯ ،ﻲﻟﺎﺘﻟﺍ\n%{0} ﺔﺒﺴﻨﺑ ﻲﻟﺎﺤﻟﺍ\n({1} ﻰﺼﻗﺃ ﺤﺑ)"
     },
     {
       "id": "ADDITIONAL_SHOP_SELL_EGO_GIFT_COST_RATE_ONCE",
-      "description": "ﺓﻣ) %{0} ﺔﺒﺴﻨﺑ <color=#627eff>E.G.O</color> ﺎﻳﺍﺪﻫ ﻊﻴﺑ ﺮﻌﺳ ﺓﺩﺎﻳﺯ\n(ﺮﺠﺘﻣ ﻜﻟ ﺓﺪﺣﺍﻭ"
+      "description": "ﺎﻳﺍﺪﻫ ﻊﻴﺑ ﺮﻌﺳ ﺓﺩﺎﻳﺯ\n%{0} ﺔﺒﺴﻨﺑ <color=#627eff>E.G.O</color>\n(ﺮﺠﺘﻣ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ)"
     },
     {
       "id": "ADDITIONAL_COST_RATE_ON_CLEAR_FLOOR_TEXT_HIGHLIGHT",
-      "description": "<color=#627eff>ﺪﻴﺻﺭ</color> ﺩﺯ ،ﻲﻟﺎﺘﻟﺍ ﻖﺑﺎﻄﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍ ﺪﻨﻋ\n(<color=#f8c200>{1}</color> ﻰﺼﻗﺃ ﺤﺑ) <color=#f8c200>%{0}</color> ﺔﺒﺴﻨﺑ ﻲﻟﺎﺤﻟﺍ <color=#627eff>ﺔﻔﻠﻜﺘﻟﺍ</color>"
+      "description": "ﻖﺑﺎﻄﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍ ﺪﻨﻋ\n<color=#627eff>ﺔﻔﻠﻜﺘﻟﺍ ﺪﻴﺻﺭ</color> ﺩﺯ ،ﻲﻟﺎﺘﻟﺍ\n<color=#f8c200>%{0}</color> ﺔﺒﺴﻨﺑ ﻲﻟﺎﺤﻟﺍ\n(<color=#f8c200>{1}</color> ﻰﺼﻗﺃ ﺤﺑ)"
     },
     {
       "id": "ADDITIONAL_SHOP_SELL_EGO_GIFT_COST_RATE_ONCE_TEXT_HIGHLIGHT",
-      "description": "ﺓﻣ) <color=#f8c200>%{0}</color> ﺔﺒﺴﻨﺑ <color=#627eff>E.G.O</color> ﺎﻳﺍﺪﻫ ﻊﻴﺑ ﺮﻌﺳ ﺓﺩﺎﻳﺯ\n(ﺮﺠﺘﻣ ﻜﻟ ﺓﺪﺣﺍﻭ"
+      "description": "ﺎﻳﺍﺪﻫ ﻊﻴﺑ ﺮﻌﺳ ﺓﺩﺎﻳﺯ\n<color=#f8c200>%{0}</color> ﺔﺒﺴﻨﺑ <color=#627eff>E.G.O</color>\n(ﺮﺠﺘﻣ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ)"
     },
     {
       "id": "ADDITIONAL_FLOOR_THEME_REFRESH",
-      "description": "<color=#f8c200>{0}+</color> <color=#627eff>ﺔﻤﺴﻟﺍ ﺔﻣﺰ ﺚﻳﺪﺤﺗ ﺕﻻﻭﺎﺤ</color>"
+      "description": "<color=#627eff>ﺔﻣﺰ ﺚﻳﺪﺤﺗ ﺕﻻﻭﺎﺤ</color>\n<color=#f8c200>{0}+</color> <color=#627eff>ﺔﻤﺴﻟﺍ</color>"
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_SELECT_NEW_FLOOR_THEME",
-      "description": "ﺐﺴﺘﻜﺗ ،ﺓﻣ ﻝﻷ ﺓﺪﻳﺪﺟ ﺔﻤﺳ ﺔﻣﺰ ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ\n(9 ﻰﺼﻗﺃ ﺤﺑ) <color=#627eff>ﻯﻮﺘﺴ</color> {0}+ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ"
+      "description": "ﺔﻤﺳ ﺔﻣﺰ ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ\n،ﺓﻣ ﻝﻷ ﺓﺪﻳﺪﺟ\nﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺐﺴﺘﻜﺗ\nﺤﺑ) <color=#627eff>ﻯﻮﺘﺴ</color> {0}+\n(9 ﻰﺼﻗﺃ"
     },
     {
       "id": "ADDITIONAL_FLOOR_THEME_REFRESH_TEXT_HIGHLIGHT",
-      "description": "<color=#f8c200>{0}+</color> <color=#627eff>ﺔﻤﺴﻟﺍ ﺔﻣﺰ ﺚﻳﺪﺤﺗ ﺕﻻﻭﺎﺤ</color>"
+      "description": "<color=#627eff>ﺔﻣﺰ ﺚﻳﺪﺤﺗ ﺕﻻﻭﺎﺤ</color>\n<color=#f8c200>{0}+</color> <color=#627eff>ﺔﻤﺴﻟﺍ</color>"
     },
     {
       "id": "GiveBuffOnRSOnNewFloorTheme",
-      "description": "<color=#f8c200>ﻖﺑﺎﻄﻟﺍ ﻲﻓ) ﺓﻣ ﻝﻷ ﺓﺪﻳﺪﺟ ﺔﻤﺳ ﺔﻣﺰ ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ</color>\n<color=#f8c200>ﻲﻓ {1} ﻦﻣ {2} ﻰﻠﻋ ﻞﺼﺣﺍ ،(ﻂﻘﻓ ﻰﻧﺩﺃ ﻭﺃ {4}</color>\n<color=#f8c200>ﺔﻟﺎﺘﻘﻟﺍ ﺎﻬﺗﺎﻬﺟﺍﻮ</color>"
+      "description": "<color=#f8c200>ﺔﻤﺳ ﺔﻣﺰ ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ</color>\n<color=#f8c200>ﻲﻓ) ﺓﻣ ﻝﻷ ﺓﺪﻳﺪﺟ</color>\n<color=#f8c200>ﻰﻧﺩﺃ ﻭﺃ {4} ﻖﺑﺎﻄﻟﺍ</color>\n<color=#f8c200>{2} ﻰﻠﻋ ﻞﺼﺣﺍ ،(ﻂﻘﻓ</color>\n<color=#f8c200>ﺎﻬﺗﺎﻬﺟﺍﻮ ﻲﻓ {1} ﻦﻣ</color>\n<color=#f8c200>ﺔﻟﺎﺘﻘﻟﺍ</color>"
     },
     {
       "id": "GiveBuffOnRSOnThemePackUnlockCount",
-      "description": "<color=#f8c200>ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﺔﺣﻮﺘﻔﻣ ﺕﺎﻤﺴﻟﺍ ﻡﺰﺣ ﻦﻣ +{4} ﺖﻧﺎﻛ ﺍﺫﺇ</color>\n<color=#f8c200>{1} ﻦﻣ {2} ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺕﺎﻤﺴﻟﺍ ﻡﺰﺣ</color>"
+      "description": "<color=#f8c200>ﻡﺰﺣ ﻦﻣ +{4} ﺖﻧﺎﻛ ﺍﺫﺇ</color>\n<color=#f8c200>ﻲﻓ ﺔﺣﻮﺘﻔﻣ ﺕﺎﻤﺴﻟﺍ</color>\n<color=#f8c200>،ﺕﺎﻤﺴﻟﺍ ﻡﺰﺣ ﺔﻋﻮﺳﻮﻣ</color>\n<color=#f8c200>{1} ﻦﻣ {2} ﻰﻠﻋ ﻞﺼﺣﺍ</color>"
     },
     {
       "id": "ADDITIONAL_START_EGO_GIFT_SELECT",
-      "description": "{0}+ ﺔﺋﺍﺪﺘﺑﻻﺍ <color=#627eff>E.G.O ﺔﺪﻫ</color> ﺭﺎﻴﺘﺧﺍ"
+      "description": "<color=#627eff>E.G.O ﺔﺪﻫ</color> ﺭﺎﻴﺘﺧﺍ\n{0}+ ﺔﺋﺍﺪﺘﺑﻻﺍ"
     },
     {
       "id": "ACQUIRE_COST_AFTER_SELECT_STARLIGHT_BATTLE_REWARD",
-      "description": "<color=#f8c200>ﺕﺂﻓﺎﻜ ﺕﺎﻗﺎﻄﺑ ﻦﻣ «ﻡﻮﺠﻨﻟﺍ ﺀﻮﺿ» ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ</color>\n<color=#f8c200>{0}+ ﺔﻔﻠﻜﺘﻟﺍ ،ﺔﻬﺟﺍﻮﻟﺍ</color>"
+      "description": "<color=#f8c200>ﺀﻮﺿ» ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ</color>\n<color=#f8c200>ﺕﺎﻗﺎﻄﺑ ﻦﻣ «ﻡﻮﺠﻨﻟﺍ</color>\n<color=#f8c200>،ﺔﻬﺟﺍﻮﻟﺍ ﺕﺂﻓﺎﻜ</color>\n<color=#f8c200>{0}+ ﺔﻔﻠﻜﺘﻟﺍ</color>"
     },
     {
       "id": "ADDITIONAL_COST_AFTER_WIN_BATTLE",
-      "description": "%{0}+ ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ <color=#627eff>ﺔﻔﻠﻜﺗ</color>"
+      "description": "ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ <color=#627eff>ﺔﻔﻠﻜﺗ</color>\n{0}%+"
     },
     {
       "id": "ADDITIONAL_SHOP_HIGH_TIER_EGO_GIFT_CHANCE",
-      "description": "ﻲﻓ <color=#627eff> ﻯﻮﺘﺴﻟﺍ ﺔﻴﻟﺎﻋ E.G.O ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ ﺹﺮ ﺓﺩﺎﻳﺯ</color>\nﺮﺟﺎﺘﻤﻟﺍ"
+      "description": "<color=#627eff>ﺎﻳﺍﺪﻫ ﺭﻮﻬﻇ ﺹﺮ ﺓﺩﺎﻳﺯ</color>\n<color=#627eff> ﻯﻮﺘﺴﻟﺍ ﺔﻴﻟﺎﻋ E.G.O</color>\nﺮﺟﺎﺘﻤﻟﺍ ﻲﻓ"
     },
     {
       "id": "ADDITIONAL_COST_AFTER_WIN_BATTLE_TEXT_HIGHLIGHT",
-      "description": "<color=#f8c200>%{0}+</color> ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ <color=#627eff>ﺔﻔﻠﻜﺗ</color>"
+      "description": "ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ <color=#627eff>ﺔﻔﻠﻜﺗ</color>\n<color=#f8c200>{0}%+</color>"
     },
     {
       "id": "ACQUIRE_COST_BY_EGOGIFT_TIER_TOTAL_ON_ENTER_SHOP",
-      "description": "<color=#f8c200>ﺎﻳﺍﺪﻫ ﻊﻴﻤﺟ ﺕﺎﺟﺭﺩ ﻡﺎﻗﺭﺃ ﻊﻤﺟﺍ ،ﺮﺠﺘﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ</color>\n<color=#f8c200>ﺔﻔﻠﻜﺗ ﺞﺗﺎﻨﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍﻭ ﺎﻟﺎﺣ ﺔﻛﻮﻠﻤﻤﻟﺍ E.G.O</color>\n<color=#f8c200>({1} ﻰﺼﻗﺃ ﺤﺑ)</color>"
+      "description": "<color=#f8c200>ﻊﻤﺟﺍ ،ﺮﺠﺘﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ</color>\n<color=#f8c200>ﻊﻴﻤﺟ ﺕﺎﺟﺭﺩ ﻡﺎﻗﺭﺃ</color>\n<color=#f8c200>ﺔﻛﻮﻠﻤﻤﻟﺍ E.G.O ﺎﻳﺍﺪﻫ</color>\n<color=#f8c200>ﺞﺗﺎﻨﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍﻭ ﺎﻟﺎﺣ</color>\n<color=#f8c200>({1} ﻰﺼﻗﺃ ﺤﺑ) ﺔﻔﻠﻜﺗ</color>"
     },
     {
       "id": "FREE_SHOP_KEYWORD_REFRESH_EGO_GIFT_ONCE",
-      "description": "<color=#627eff>ﻲﻓ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻠﻟ ﺔﻧﺎﻣ ﺕﺎﺜﻳﺪﺤﺗ</color> {0}\n<color=#627eff>ﺮﺟﺎﺘﻤﻟﺍ</color>"
+      "description": "<color=#627eff>ﺔﻧﺎﻣ ﺕﺎﺜﻳﺪﺤﺗ</color> {0}\n<color=#627eff>ﻲﻓ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻠﻟ</color>\n<color=#627eff>ﺮﺟﺎﺘﻤﻟﺍ</color>"
     },
     {
       "id": "ACQUIRE_1_TIER_RANDOM_EGO_GIFT_ON_ENTER_1ST_FLOOR",
-      "description": "<color=#627eff>ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ ،1 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\n1 ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺔﺋﺍﻮﺸﻋ <color=#627eff>E.G.O</color>"
+      "description": "،1 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺋﺍﻮﺸﻋ <color=#627eff>E.G.O ﺎﻳﺍﺪﻫ</color>\n1 ﺔﺟﺭﺪﻟﺍ ﻦﻣ"
     },
     {
       "id": "FREE_SHOP_KEYWORD_REFRESH_EGO_GIFT_ONCE_TEXT_HIGHLIGHT",
-      "description": "<color=#627eff>ﺮﺟﺎﺘﻤﻠﻟ </color> ﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻠﻟ ﺔﻧﺎﻣ ﺕﺎﺜﻳﺪﺤﺗ <color=#f8c200>{0}</color>"
+      "description": "ﺔﻧﺎﻣ ﺕﺎﺜﻳﺪﺤﺗ <color=#f8c200>{0}</color>\n<color=#627eff></color> ﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻠﻟ\n<color=#627eff>ﺮﺟﺎﺘﻤﻠﻟ</color>"
     },
     {
       "id": "ACQUIRE_1_TIER_RANDOM_EGO_GIFT_ON_ENTER_1ST_FLOOR_TEXT_HIGHLIGHT",
-      "description": "<color=#627eff>ﺎﻳﺍﺪﻫ</color> ﻦﻣ <color=#f8c200>{0}</color> ﻰﻠﻋ ﻞﺼﺣﺍ ،1 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\n1 ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺔﺋﺍﻮﺸﻋ <color=#627eff>E.G.O</color>"
+      "description": "،1 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻦﻣ <color=#f8c200>{0}</color> ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺋﺍﻮﺸﻋ <color=#627eff>E.G.O ﺎﻳﺍﺪﻫ</color>\n1 ﺔﺟﺭﺪﻟﺍ ﻦﻣ"
     },
     {
       "id": "ADDITIONAL_ENHANCED_SHOP_APPEARANCE_PROB",
-      "description": "<color=#f8c200>ﺎﺨﻟﺍ ﺮﺠﺘﻤﻟﺍ ﺭﻮﻬﻈﻟ %{0}+</color> ﺔﺻﺮ"
+      "description": "<color=#f8c200>ﺭﻮﻬﻈﻟ %{0}+</color> ﺔﺻﺮ\n<color=#f8c200>ﺎﺨﻟﺍ ﺮﺠﺘﻤﻟﺍ</color>"
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_ENTER_1ST_FLOOR",
-      "description": "{0} ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺐﺴﺘﻜﺗ ،1 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\n<color=#627eff>ﻯﻮﺘﺴ</color>"
+      "description": "،1 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺐﺴﺘﻜﺗ\n<color=#627eff>ﻯﻮﺘﺴ</color> {0}"
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_CLEAR_FLOOR",
-      "description": "{0} ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺐﺴﺘﻜﺗ ،ﻖﺑﺎﻄﻟﺍ ﺯﺎﻴﺘﺟﺍ ﺪﻨﻋ\n({1} ﻰﺼﻗﺃ ﺤﺑ) <color=#627eff>ﻯﻮﺘﺴ</color>"
+      "description": "،ﻖﺑﺎﻄﻟﺍ ﺯﺎﻴﺘﺟﺍ ﺪﻨﻋ\nﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺐﺴﺘﻜﺗ\nﺤﺑ) <color=#627eff>ﻯﻮﺘﺴ</color> {0}\n({1} ﻰﺼﻗﺃ"
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_CLEAR_FLOOR_TEXT_HIGHLIGHT",
-      "description": "{0} ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺐﺴﺘﻜﺗ ،ﻖﺑﺎﻄﻟﺍ ﺯﺎﻴﺘﺟﺍ ﺪﻨﻋ\n(<color=#f8c200>{1}</color> ﻰﺼﻗﺃ ﺤﺑ) <color=#627eff>ﻯﻮﺘﺴ</color>"
+      "description": "،ﻖﺑﺎﻄﻟﺍ ﺯﺎﻴﺘﺟﺍ ﺪﻨﻋ\nﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺐﺴﺘﻜﺗ\nﺤﺑ) <color=#627eff>ﻯﻮﺘﺴ</color> {0}\n(<color=#f8c200>{1}</color> ﻰﺼﻗﺃ"
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_ENTER_6TH_FLOOR",
-      "description": "<color=#f8c200>{0} ﻰﻠﻋ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﺗ ،6 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ</color>\n<color=#f8c200>ﺕﺎﻳﻮﺘﺴﻟﺍ ﻦﻣ</color>"
+      "description": "<color=#f8c200>،6 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ</color>\n<color=#f8c200>ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﻞﺼﺤﺗ</color>\n<color=#f8c200>ﺕﺎﻳﻮﺘﺴﻟﺍ ﻦﻣ {0} ﻰﻠﻋ</color>"
     },
     {
       "id": "MaxSpeedUpAdder",
@@ -138,55 +138,55 @@
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_MATERIAL_EGO_GIFT_ON_ENTER_SHOP",
-      "description": "<color=#627eff>E.G.O ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺮﺠﺘﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻭﺃ 3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺎﺋﺍﻮﺸﻋ <color=#627eff>ﻂﻘﻓ ﻊﻴﺒﻟﺍ ﻭﺃ ﺞﻣﺪﻠﻟ</color>\nﻰﻧﺩﺃ"
+      "description": "،ﺮﺠﺘﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\n<color=#627eff>ﻭﺃ ﺞﻣﺪﻠﻟ E.G.O ﺎﻳﺍﺪﻫ</color>\nﻦﻣ ﺎﺋﺍﻮﺸﻋ <color=#627eff>ﻂﻘﻓ ﻊﻴﺒﻟﺍ</color>\nﻰﻧﺩﺃ ﻭﺃ 3 ﺔﺟﺭﺪﻟﺍ"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_EGO_GIFT_ON_ENTER_3RD_FLOOR",
-      "description": "<color=#627eff>ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ ،3 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\n3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺔﺋﺍﻮﺸﻋ <color=#627eff>E.G.O</color>"
+      "description": "،3 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\nﺔﺋﺍﻮﺸﻋ <color=#627eff>E.G.O ﺎﻳﺍﺪﻫ</color>\n3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ"
     },
     {
       "id": "ACQUIRE_LOWER_TIER_RANDOM_EGO_GIFT_ON_COMBINE",
-      "description": "<color=#627eff>ﺔﺋﺍﻮﺸﻋ ﺔﻓﺎﺿﺇ E.G.O ﺔﺪﻫ</color> ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺞﻣﺪﻟﺍ ﺪﻨﻋ\nﻦﻣ ﻥﻮﻜﺗ ﻥﺃ ﺐﺠﻳ) ﺞﻣﺪﻟﺍ ﺞﺗﺎﻧ ﻦﻣ ﻦﻴﺘﺟﺭﺪﺑ ﻰﻧﺩﺃ\n(ﺮﺠﺘﻣ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) (ﻰﻠﻋﺃ ﻭﺃ 3 ﺔﺟﺭﺪﻟﺍ"
+      "description": "ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺞﻣﺪﻟﺍ ﺪﻨﻋ\n<color=#627eff>ﺔﻓﺎﺿﺇ E.G.O ﺔﺪﻫ</color>\nﻦﻴﺘﺟﺭﺪﺑ ﻰﻧﺩﺃ <color=#627eff>ﺔﺋﺍﻮﺸﻋ</color>\nﻥﺃ ﺐﺠﻳ) ﺞﻣﺪﻟﺍ ﺞﺗﺎﻧ ﻦﻣ\nﻭﺃ 3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﻥﻮﻜﺗ\nﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) (ﻰﻠﻋﺃ\n(ﺮﺠﺘﻣ"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_MATERIAL_EGO_GIFT_ON_ENTER_SHOP_2",
-      "description": "<color=#627eff>ﺞﻣﺪﻠﻟ E.G.O ﺔﺪﻫ‘</color> 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺮﺠﺘﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\n<color=#627eff>’ﻂﻘﻓ ﻊﻴﺒﻟﺍ ﻭﺃ</color>\n<color=#f8c200>3~1 ﺔﺟﺭﺪﻟﺍ : ﻰﻧﺩﺃ ﻭﺃ 5 ﻖﺑﺎﻄﻟﺍ ·</color>\n</color>3~2 ﺔﺟﺭﺪﻟﺍ : ﻰﻠﻋﺃ ﻭﺃ 6 ﻖﺑﺎﻄﻟﺍ ·"
+      "description": "،ﺮﺠﺘﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\n<color=#627eff>ﺔﺪﻫ‘</color> 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n<color=#627eff>ﻊﻴﺒﻟﺍ ﻭﺃ ﺞﻣﺪﻠﻟ E.G.O</color>\n<color=#627eff>’ﻂﻘﻓ</color>\n<color=#f8c200>: ﻰﻧﺩﺃ ﻭﺃ 5 ﻖﺑﺎﻄﻟﺍ ·</color>\n<color=#f8c200>3~1 ﺔﺟﺭﺪﻟﺍ</color>\n: ﻰﻠﻋﺃ ﻭﺃ 6 ﻖﺑﺎﻄﻟﺍ ·\n</color>3~2 ﺔﺟﺭﺪﻟﺍ"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_MATERIAL_EGO_GIFT_ON_ENTER_SHOP_3",
-      "description": "<color=#627eff>ﺞﻣﺪﻠﻟ E.G.O ﺔﺪﻫ‘</color> 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺮﺠﺘﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\n<color=#627eff>’ﻂﻘﻓ ﻊﻴﺒﻟﺍ ﻭﺃ</color>\n<color=#f8c200>3~2 ﺔﺟﺭﺪﻟﺍ : ﻰﻧﺩﺃ ﻭﺃ 5 ﻖﺑﺎﻄﻟﺍ ·</color>\n</color>4~3 ﺔﺟﺭﺪﻟﺍ : ﻰﻠﻋﺃ ﻭﺃ 6 ﻖﺑﺎﻄﻟﺍ ·"
+      "description": "،ﺮﺠﺘﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\n<color=#627eff>ﺔﺪﻫ‘</color> 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n<color=#627eff>ﻊﻴﺒﻟﺍ ﻭﺃ ﺞﻣﺪﻠﻟ E.G.O</color>\n<color=#627eff>’ﻂﻘﻓ</color>\n<color=#f8c200>: ﻰﻧﺩﺃ ﻭﺃ 5 ﻖﺑﺎﻄﻟﺍ ·</color>\n<color=#f8c200>3~2 ﺔﺟﺭﺪﻟﺍ</color>\n: ﻰﻠﻋﺃ ﻭﺃ 6 ﻖﺑﺎﻄﻟﺍ ·\n</color>4~3 ﺔﺟﺭﺪﻟﺍ"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_EGO_GIFT_ON_ENTER_3F_5F",
-      "description": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،<color=#f8c200>5 ﻖﺑﺎﻄﻟﺍ/</color>3 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\n<color=#f8c200>ﺔﻤﻠﻜﻟﺍ ﺔﺌﻓ</color> ﻦﻣ 3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ <color=#627eff>E.G.O ﺎﻳﺍﺪﻫ</color>\n<color=#f8c200>ﺓﺭﺎﺘﺨﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ</color>"
+      "description": "ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻰﻠﻋ ﻞﺼﺣﺍ ،<color=#f8c200>5 ﻖﺑﺎﻄﻟﺍ/</color>3\nﻦﻣ <color=#627eff>E.G.O ﺎﻳﺍﺪﻫ</color> ﻦﻣ 1\n<color=#f8c200>ﺔﻤﻠﻜﻟﺍ ﺔﺌﻓ</color> ﻦﻣ 3 ﺔﺟﺭﺪﻟﺍ\n<color=#f8c200>ﺓﺭﺎﺘﺨﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ</color>"
     },
     {
       "id": "ACQUIRE_4_TIER_RANDOM_EGO_GIFT_ON_ENTER_3F_5F_7F",
-      "description": "ﻰﻠﻋ ﻞﺼﺣﺍ ،<color=#f8c200>7 ﻖﺑﺎﻄﻟﺍ/5 ﻖﺑﺎﻄﻟﺍ/</color>3 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻦﻣ ﺎﺋﺍﻮﺸﻋ <color=#f8c200>4 ﺔﺟﺭﺪﻟﺍ ﻦﻣ</color> <color=#627eff>E.G.O ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0}\n<color=#f8c200>ﺓﺭﺎﺘﺨﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺔﺌﻓ</color>"
+      "description": "ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\n،<color=#f8c200>7 ﻖﺑﺎﻄﻟﺍ/5 ﻖﺑﺎﻄﻟﺍ/</color>3\nﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\n<color=#f8c200>ﺔﺟﺭﺪﻟﺍ ﻦﻣ</color> <color=#627eff>E.G.O ﺎﻳﺍﺪﻫ</color>\n<color=#f8c200>ﺔﺌﻓ</color> ﻦﻣ ﺎﺋﺍﻮﺸﻋ <color=#f8c200>4</color>\n<color=#f8c200>ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ</color>\n<color=#f8c200>ﺓﺭﺎﺘﺨﻟﺍ</color>"
     },
     {
       "id": "ACQUIRE_LOWER_TIER_RANDOM_EGO_GIFT_ON_COMBINE_1",
-      "description": "<color=#627eff>ﺔﺋﺍﻮﺸﻋ ﺔﻓﺎﺿﺇ E.G.O ﺔﺪﻫ</color> ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺞﻣﺪﻟﺍ ﺪﻨﻋ\nﻥﻮﻜﺗ ﻥﺃ ﺐﺠﻳ) <color=#f8c200>ﺓﺪﺣﺍﻭ ﺔﺟﺭﺪ</color>ـﺑ ﺞﻣﺪﻟﺍ ﺔﺠﻴﺘﻧ ﻦﻣ ﻰﻧﺩﺃ\n(ﺮﺠﺘﻣ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) (ﻰﻠﻋﺃ ﻭﺃ 3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ"
+      "description": "ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺞﻣﺪﻟﺍ ﺪﻨﻋ\n<color=#627eff>ﺔﻓﺎﺿﺇ E.G.O ﺔﺪﻫ</color>\nﺔﺠﻴﺘﻧ ﻦﻣ ﻰﻧﺩﺃ <color=#627eff>ﺔﺋﺍﻮﺸﻋ</color>\n<color=#f8c200>ﺓﺪﺣﺍﻭ ﺔﺟﺭﺪ</color>ـﺑ ﺞﻣﺪﻟﺍ\nﻦﻣ ﻥﻮﻜﺗ ﻥﺃ ﺐﺠﻳ)\nﺓﻣ) (ﻰﻠﻋﺃ ﻭﺃ 3 ﺔﺟﺭﺪﻟﺍ\n(ﺮﺠﺘﻣ ﻜﻟ ﺓﺪﺣﺍﻭ"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_KEYWORD_EGO_GIFT_ON_ENTER_1ST_FLOOR",
-      "description": "ﻦﻣ <color=#627eff>E.G.O ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\nﺓﺭﺎﺘﺨﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻠﻟ ﺎﻫﺭﺎﺘﺨﺗ 3 ﺔﺟﺭﺪﻟﺍ\nﺔﺪﻫ ﺮﻬﻈﺗ ،ﻁﻭﺮﺸﻟﺍ ﻲﻓﻮﺘﺴﺗ ﺎﻳﺍﺪﻫ ﻖﺒﺘﺗ ﻢﻟ ﻥﺇ)\n(ﺎﻬﻨﻣ ﺪﺑ ﻰﻧﺩﺃ ﺔﺟﺭﺩ ﻦﻣ"
+      "description": "ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\n<color=#627eff>ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0} ﻰﻠﻋ\n3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ <color=#627eff>E.G.O</color>\nﺔﻤﻠﻜﻠﻟ ﺎﻫﺭﺎﺘﺨﺗ\nﻥﺇ) ﺓﺭﺎﺘﺨﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ\nﻲﻓﻮﺘﺴﺗ ﺎﻳﺍﺪﻫ ﻖﺒﺘﺗ ﻢﻟ\nﻦﻣ ﺔﺪﻫ ﺮﻬﻈﺗ ،ﻁﻭﺮﺸﻟﺍ\n(ﺎﻬﻨﻣ ﺪﺑ ﻰﻧﺩﺃ ﺔﺟﺭﺩ"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_KEYWORD_EGO_GIFT_ON_ENTER_1ST_FLOOR_TEXT_HIGHLIGHT",
-      "description": "<color=#627eff>ﺎﻳﺍﺪﻫ</color> ﻦﻣ <color=#f8c200>3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ {0}</color> ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\nﻥﺇ) ﺓﺭﺎﺘﺨﻟﺍ ﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻠﻟ <color=#f8c200>ﺎﻫﺭﺎﺘﺨﺗ</color> <color=#627eff>E.G.O</color>\nﻦﻣ ﺔﺪﻫ ﺮﻬﻈﺗ ،ﻁﻭﺮﺸﻟﺍ ﻲﻓﻮﺘﺴﺗ ﺎﻳﺍﺪﻫ ﻖﺒﺘﺗ ﻢﻟ\n(ﺎﻬﻨﻣ ﺪﺑ ﻰﻧﺩﺃ ﺔﺟﺭﺩ"
+      "description": "ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\nﻦﻣ <color=#f8c200>3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ {0}</color>\n<color=#f8c200>ﺎﻫﺭﺎﺘﺨﺗ</color> <color=#627eff>E.G.O ﺎﻳﺍﺪﻫ</color>\nﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻠﻟ\nﻖﺒﺘﺗ ﻢﻟ ﻥﺇ) ﺓﺭﺎﺘﺨﻟﺍ\n،ﻁﻭﺮﺸﻟﺍ ﻲﻓﻮﺘﺴﺗ ﺎﻳﺍﺪﻫ\nﺔﺟﺭﺩ ﻦﻣ ﺔﺪﻫ ﺮﻬﻈﺗ\n(ﺎﻬﻨﻣ ﺪﺑ ﻰﻧﺩﺃ"
     },
     {
       "id": "ACQUIRE_1_TIER_MATERIAL_EGO_GIFT_ON_ENTER_1ST_FLOOR",
-      "description": "<color=#627eff>ﻢﻠﻈ ﺮﺛﺃ</color> 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ"
+      "description": "ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\n<color=#627eff>ﻢﻠﻈ ﺮﺛﺃ</color> 1 ﻰﻠﻋ"
     },
     {
       "id": "ACQUIRE_12_TIER_MATERIAL_EGO_GIFT_ON_ENTER_1ST_FLOOR",
-      "description": "<color=#f8c200>ﺖﻓﺎﺧ ﺮﺛﺃ</color> 1ﻭ <color=#627eff>ﻢﻠﻈ ﺮﺛﺃ</color> 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ"
+      "description": "ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\n<color=#f8c200>ﺮﺛﺃ</color> 1ﻭ <color=#627eff>ﻢﻠﻈ ﺮﺛﺃ</color> 1 ﻰﻠﻋ\n<color=#f8c200>ﺖﻓﺎﺧ</color>"
     },
     {
       "id": "ACQUIRE_123_TIER_MATERIAL_EGO_GIFT_ON_ENTER_1ST_FLOOR",
-      "description": "<color=#f8c200>،ﺖﻓﺎﺧ ﺮﺛﺃ</color> 1ﻭ ،<color=#627eff>ﻢﻠﻈ ﺮﺛﺃ</color> 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\n<color=#f8c200>ﺊﻟﻸﺘ ﺮﺛﺃ 1ﻭ</color>"
+      "description": "ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\n<color=#f8c200>ﺮﺛﺃ</color> 1ﻭ ،<color=#627eff>ﻢﻠﻈ ﺮﺛﺃ</color> 1 ﻰﻠﻋ\n<color=#f8c200>ﺊﻟﻸﺘ ﺮﺛﺃ 1ﻭ ،ﺖﻓﺎﺧ</color>"
     }
   ]
 }

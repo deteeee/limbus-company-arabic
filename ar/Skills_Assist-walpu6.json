@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "<nobr>!ﻟﺍ ﻊﻣ</nobr>",
-          "desc": "5 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ([Burst] + [Sinking]) ﻦﻣ\n(2 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[PowerOfLoveAndJustice]",
+          "desc": "ﺓﻘﻟﺍ [WhenUse]\nﻦﻣ 5 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﻰﻠﻋ ([Burst] + [Sinking])\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[PowerOfLoveAndJustice] ﻦﻣ 10+",
           "coinlist": [
             {
               "coindescs": [
@@ -32,15 +32,15 @@
         {
           "level": 1,
           "name": "<nobr>!ﺔﻟﺍﺪﻌﻟﺍ ﻢﺳﺎﺑ</nobr>",
-          "desc": "ﻦﻣ 7 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ([Burst] + [Sinking])\n(2 ﻰﺼﻗﺃ ﺤﺑ)\nﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[PowerOfLoveAndJustice]",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n+ [Sinking]) ﻦﻣ 7 ﻜﻟ 1+\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ ([Burst]\n(2 ﻰﺼﻗﺃ\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[PowerOfLoveAndJustice] ﺩﺪﻋ ﻦﻣ 10+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Burst] ﺩﺪﻋ"
                 },
                 {
-                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\n+ [Burst]) ﻦﻣ +10 ﻑﺪﻬﻟﺍ\n[Binding] ﻦﻣ 1 ﻖﻟ ،([Sinking]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\n[Burst]) ﻦﻣ +10 ﻑﺪﻬﻟﺍ\nﻦﻣ 1 ﻖﻟ ،([Sinking] +\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
                 }
               ]
             }
@@ -54,35 +54,35 @@
         {
           "level": 1,
           "name": "<nobr>ﺎﻧﺎﻛﺭﻷﺍ ﺕﺎﻀﺒﻧ</nobr>",
-          "desc": "«ﺱﺄﻴﻟﺍ ﺔﺳﺭﺎﻓ» ﺎﺎﺳﺃ ﻑﺪﻬﺘﺴﺗ\nﺮﺒﻛﺃ ﺐﺣﺎﺻ ﻒﻴﻠﺤﻟﺍ ﺎﻮﻧﺎﺛ ﻑﺪﻬﺘﺴﺗ\n[ColdBlackTear] ﻦﻣ ﺩﺪﻋ\nﺎﻮﻧﺎﺛ ﻑﺪﻬﺘﺴﺗ ،ﺪﺟﻮﻳ ﻢﻟ ﻥﺇﻭ -\nﺔﺻ ﻞﻗﺃ ﺐﺣﺎﺻ ﻒﻴﻠﺤﻟﺍ\nﺕﺍﺮﻴﺛﺄﺗ ﻞﻔ ﻻﻭ ﺍﺮﺿ ﻖﺤﻠ ﻻ\nﻰﻠﻋ [ColdBlackTear]ﻭ [Sinking]\nﺀﺎﻔﻠﻟﺍ\n\nﻦﻣ 1 ﻝﺃ [WinDuel]\nﻒﻴﻠﺤﻟﺍ ﻦﻋ [ColdBlackTear]\nﺎﻮﻧﺎﺛ ﻑﻬﺘﺴﻤﻟﺍ",
+          "desc": "ﺔﺳﺭﺎﻓ» ﺎﺎﺳﺃ ﻑﺪﻬﺘﺴﺗ\n«ﺱﺄﻴﻟﺍ\nﺐﺣﺎﺻ ﻒﻴﻠﺤﻟﺍ ﺎﻮﻧﺎﺛ ﻑﺪﻬﺘﺴﺗ\nﻦﻣ ﺩﺪﻋ ﺮﺒﻛﺃ\n[ColdBlackTear]\nﺎﻮﻧﺎﺛ ﻑﺪﻬﺘﺴﺗ ،ﺪﺟﻮﻳ ﻢﻟ ﻥﺇﻭ -\nﺔﺻ ﻞﻗﺃ ﺐﺣﺎﺻ ﻒﻴﻠﺤﻟﺍ\nﺕﺍﺮﻴﺛﺄﺗ ﻞﻔ ﻻﻭ ﺍﺮﺿ ﻖﺤﻠ ﻻ\n[ColdBlackTear]ﻭ [Sinking]\nﺀﺎﻔﻠﻟﺍ ﻰﻠﻋ\n\nﻦﻣ 1 ﻝﺃ [WinDuel]\nﻦﻋ [ColdBlackTear]\nﺎﻮﻧﺎﺛ ﻑﻬﺘﺴﻤﻟﺍ ﻒﻴﻠﺤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\n[Burst] ﻦﻣ 1 ﻖﻟ ،ﺍﺪﻋ"
+                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻖﻟ ،ﺍﺪﻋ ﻑﺪﻬﻟﺍ\n[Burst]"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﺔﺼﻟﺍ ﻦﻣ 5 ﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ"
+                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 5 ﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\nﺔﺼﻟﺍ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\n[Burst] ﻦﻣ 1 ﻖﻟ ،ﺍﺪﻋ"
+                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻖﻟ ،ﺍﺪﻋ ﻑﺪﻬﻟﺍ\n[Burst]"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﺔﺼﻟﺍ ﻦﻣ 5 ﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ"
+                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 5 ﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\nﺔﺼﻟﺍ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\n[Burst] ﻦﻣ 1 ﻖﻟ ،ﺍﺪﻋ"
+                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻖﻟ ،ﺍﺪﻋ ﻑﺪﻬﻟﺍ\n[Burst]"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﺔﺼﻟﺍ ﻦﻣ 5 ﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ"
+                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 5 ﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\nﺔﺼﻟﺍ"
                 }
               ]
             }
@@ -96,7 +96,7 @@
         {
           "level": 1,
           "name": "ﻡﺍﺪﺨﺘﺳﻻ ﺓﻄﻀ ﻲﻨﺃ ﻭﺪﺒﻳ\n!ﺓﻘﻟﺍ ﻩﺬﻫ",
-          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[ChasingArcana]\nﻉﺭﺪﻟﺍ ﻦﻣ 50 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻦﻣ 20 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Aggro]",
+          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[ChasingArcana]\n50 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻞﺼﺣﺍ [StartBattle] ﻉﺭﺪﻟﺍ ﻦﻣ\nﻦﻣ 20 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Aggro]",
           "coinlist": [
             {
               "coindescs": [
@@ -113,7 +113,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺎﻧﺎﻛﺭﻷﺍ ﺪﺒﻋ - ﻞﻴﺗﺮﺘﻟﺍ</nobr>",
-          "desc": "ﻉﺭﺪﻟﺍ ﻦﻣ 50 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻦﻣ 20 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Aggro]\nﻉﺭﺪﻟﺍ ﺩﺎﻔﻧ ﺪﻨﻋ [EndBattle]\nﺐﺤﺴﻨﺗ ،(0)",
+          "desc": "50 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻞﺼﺣﺍ [StartBattle] ﻉﺭﺪﻟﺍ ﻦﻣ\nﻲﻓ [Aggro] ﻦﻣ 20 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﻉﺭﺪﻟﺍ ﺩﺎﻔﻧ ﺪﻨﻋ [EndBattle]\nﺐﺤﺴﻨﺗ ،(0)",
           "coinlist": [
             {
               "coindescs": [
@@ -135,7 +135,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﺔﺻ ﺾﻔﺧﺍ [OnSucceedAttack]\n[CollapsedPride] ﻢﻛﺍﺮﺗ) - 100) ﻰﻟﺇ\n%((33 ×"
+                  "desc": "ﺔﺻ ﺾﻔﺧﺍ [OnSucceedAttack]\nﻢﻛﺍﺮﺗ) - 100) ﻰﻟﺇ ﻑﺪﻬﻟﺍ\n%((33 × [CollapsedPride]"
                 }
               ]
             }
@@ -149,12 +149,12 @@
         {
           "level": 1,
           "name": "<nobr>ﺎﻧﺎﻛﺭﻷﺍ ﺓﺪﺒﻋ</nobr>",
-          "desc": "[CantDuel]\nﺕﺍﺮﻴﺛﺄﺗ ﺮﺒﻋ ﺭﺮﻀﻟﺍ ﻖﺤﻠ\nﻂﻘﻓ ﺕﻼﻤﻟﺍ\nﻒﻴﺳﻭ ﺐﻠﻘﻟﺍ ﺮﺴﻛ ﻒﻴﺴﺑ ﺍﺮﺿ ﻖﺤﻠ ﻻ\nﺐﻠﻘﻟﺍ ﻕﺍﺮﺘﺧﺍ ﻒﻴﺳﻭ ﺐﻠﻘﻟﺍ ﻖﻳﺰﻤﺗ\nﺀﺍﺪﻋﻷﺍ ﺔﺑﺎﺻﺇ ﺪﻨﻋ ﺭﻭﺪﻟﺍ ﻲﻬﺘﻨﻳ\nﻢﻬﺘﺻ ﻦﻤﻣ [WornOutKnight] ﻦﻴﻠﻣﺎﺤﻟﺍ\nﻞﻗﺃ ﻭﺃ 600\nﻰﻠﻋ ﻞﺼﺣﺍ [EndBattle]\n[UsedTooMuchPower]",
+          "desc": "[CantDuel]\nﺕﺍﺮﻴﺛﺄﺗ ﺮﺒﻋ ﺭﺮﻀﻟﺍ ﻖﺤﻠ\nﻂﻘﻓ ﺕﻼﻤﻟﺍ\nﺐﻠﻘﻟﺍ ﺮﺴﻛ ﻒﻴﺴﺑ ﺍﺮﺿ ﻖﺤﻠ ﻻ\nﻒﻴﺳﻭ ﺐﻠﻘﻟﺍ ﻖﻳﺰﻤﺗ ﻒﻴﺳﻭ\nﺪﻨﻋ ﺭﻭﺪﻟﺍ ﻲﻬﺘﻨﻳ ﺐﻠﻘﻟﺍ ﻕﺍﺮﺘﺧﺍ\nﻦﻴﻠﻣﺎﺤﻟﺍ ﺀﺍﺪﻋﻷﺍ ﺔﺑﺎﺻﺇ\nﻦﻤﻣ [WornOutKnight]\nﻞﻗﺃ ﻭﺃ 600 ﻢﻬﺘﺻ\nﻰﻠﻋ ﻞﺼﺣﺍ [EndBattle]\n[UsedTooMuchPower]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\n[CollapsedPride]) ﻩﺭﺍﺪﻘﻣ ﺎﺑﺎﺛ\n(200 ×"
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﻩﺭﺍﺪﻘﻣ ﺎﺑﺎﺛ\n(200 × [CollapsedPride])"
                 }
               ]
             }
@@ -168,7 +168,7 @@
         {
           "level": 1,
           "name": "ﻡﺍﺪﺨﺘﺳﻻ ﺓﻄﻀ ﻲﻨﺃ ﻭﺪﺒﻳ\n!ﺓﻘﻟﺍ ﻩﺬﻫ",
-          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[ChasingArcanahard]\nﻉﺭﺪﻟﺍ ﻦﻣ 50 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻦﻣ 20 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Aggro]",
+          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[ChasingArcanahard]\n50 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻞﺼﺣﺍ [StartBattle] ﻉﺭﺪﻟﺍ ﻦﻣ\nﻦﻣ 20 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Aggro]",
           "coinlist": [
             {
               "coindescs": [

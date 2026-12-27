@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻒﻴﻠﻐﺘﻟﺍ ﺃﺪﺒﻨﻟ</nobr>",
-          "desc": "،[AaCeSeBa] ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻲﻓ [Paralysis] ﻦﻣ 1 ﻖﻟ\" ﻒﺄﻓ\nﺕﻼﻤﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ ﻰﻟﺇ \"ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺔﻋﺮ ﺄﻄﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n[Charge] ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [EndBattle]",
+          "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻖﻟ\" ﻒﺄﻓ ،[AaCeSeBa]\nﻲﻓ [Paralysis] ﻦﻣ 1\nﺕﺍﺮﻴﺛﺄﺗ ﻰﻟﺇ \"ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ ﺕﻼﻤﻟﺍ\nﺔﻋﺮ ﺄﻄﺑﻷﺍ\nﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [EndBattle]\n[Charge]",
           "coinlist": [
             {
               "coindescs": [
@@ -14,7 +14,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.[Breath]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.[Breath] ﻦﻣ 3"
                 }
               ]
             },
@@ -24,10 +24,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﻯﺪﻟ [Breath] ﻱﻭﺎﺴﻳ ﺎﻓﺎﺿﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\n[Breath] ﻱﻭﺎﺴﻳ ﺎﻓﺎﺿﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 3+ﻭ [Breath] ﻦﻣ 1\n[Breath] ﺩﺪﻋ"
                 }
               ]
             },
@@ -37,16 +37,16 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﺎﺋﺍﻮﺸﻋ ﺮﺘﺧﺍ [OnSucceedAttack]\nﺕﺍﺮﻴﺛﺄﺗ 4 ﻦﻣ ﺍﺣﺍﻭ ﺍﻴﺛﺄﺗ\n[Enhancement]ﻭ [Protection])\n.([Paralysis]ﻭ [Vulnerable]ﻭ\nﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ 3 ﻖﻃ ﻭﺃ ﻖﻟ\n.ﺭﺎﺘﺨﻟﺍ"
+                  "desc": "ﺎﺋﺍﻮﺸﻋ ﺮﺘﺧﺍ [OnSucceedAttack]\nﺕﺍﺮﻴﺛﺄﺗ 4 ﻦﻣ ﺍﺣﺍﻭ ﺍﻴﺛﺄﺗ\n[Protection])\n[Enhancement]ﻭ\n.([Paralysis]ﻭ [Vulnerable]ﻭ\nﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ 3 ﻖﻃ ﻭﺃ ﻖﻟ\n.ﺭﺎﺘﺨﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [OnSucceedAttack]\nﻯﺪﻟ [Charge] ﺩﺪﻋ ﺭﺍﺪﻘﻤﺑ ﻞﻘﻌﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                  "desc": "ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [OnSucceedAttack]\nﺩﺪﻋ ﺭﺍﺪﻘﻤﺑ ﻞﻘﻌﻟﺍ ﻦﻣ\nﻩﺬﻫ ﻯﺪﻟ [Charge]\nﺓﺪﺣﻮﻟﺍ"
                 },
                 {
-                  "desc": "10 ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﺮﺴﺨﻳ [EnemyKill]\n.ﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﻊﻴﻤﺟ ﺮﺴﺨﻳ [EnemyKill]\n.ﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺀﺍﺪﻋﻷﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]"
+                  "desc": "2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\nﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ\n.ﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }

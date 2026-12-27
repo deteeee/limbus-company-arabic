@@ -32,12 +32,12 @@
         {
           "level": 1,
           "name": "ﻡﺎﺤﺘﻗﺍ",
-          "desc": "،[Sinking] ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ",
+          "desc": "ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Sinking]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ ﻦﻣ 2+ﻭ [Sinking]"
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Sinking]\n[Sinking]"
                 }
               ]
             }
@@ -51,7 +51,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺎﺭﺃ ﺡﺮﻃ</nobr>",
-          "desc": "،[Sinking] ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﻭﺃ %33 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [StartBattle]\nﻩﺬﻫ ﺕﻼﻤ ﻊﻴﻤﺟ ﻝﺣ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\n[SuperCoin] ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Sinking]\n%33 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [StartBattle]\nﻊﻴﻤﺟ ﻝﺣ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ ﻭﺃ\nﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺕﻼﻤ\n[SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -73,12 +73,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻕﻤﻣ ﻪﻳﻮﺸﺗ</nobr>",
-          "desc": "،[Sinking] ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﻭﺃ %33 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [StartBattle]\nﺓﺮﻴﺧﻷﺍ ﺔﻠﻤﻟﺍ ﻝﺣ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\n[SuperCoin] ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻲﻓ",
+          "desc": "ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Sinking]\n%33 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [StartBattle]\nﺔﻠﻤﻟﺍ ﻝﺣ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ ﻭﺃ\nﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻲﻓ ﺓﺮﻴﺧﻷﺍ\n[SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 },
                 {
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"
@@ -105,7 +105,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺓﺎﻴﺤﻟﺍ ﺷ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ %50 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [StartBattle]\nﻩﺬﻫ ﺕﻼﻤ ﻊﻴﻤﺟ ﻝﺣ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\n[SuperCoin] ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﺪﻨﻋ [StartBattle] (3 ﻰﺼﻗﺃ\nﻭﺃ %50 ﻙﻼﺘﻣﺍ\nﻊﻴﻤﺟ ﻝﺣ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\nﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺕﻼﻤ\n[SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -140,7 +140,7 @@
         {
           "level": 1,
           "name": "ﻥﻮﻨﻟﺍ",
-          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ %50 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [StartBattle]\nﻩﺬﻫ ﺕﻼﻤ ﻊﻴﻤﺟ ﻝﺣ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\n[SuperCoin] ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﺪﻨﻋ [StartBattle] (3 ﻰﺼﻗﺃ\nﻭﺃ %50 ﻙﻼﺘﻣﺍ\nﻊﻴﻤﺟ ﻝﺣ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\nﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺕﻼﻤ\n[SuperCoin]",
           "coinlist": [
             {
               "coindescs": [
@@ -211,12 +211,12 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﻗﻤ ﺔﻋ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 },
                 {
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"
@@ -246,12 +246,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻜﻳ ﻻ ﻡﺎﻬﺘﻟﺍ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 },
                 {
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"
@@ -261,7 +261,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 },
                 {
                   "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"
@@ -291,7 +291,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺓﺎﻴﺤﻟﺍ ﺐﻘﺛ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
@@ -316,7 +316,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Sinking] ﻦﻣ 3 ﻖﻟ\n[Sinking]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n2+ﻭ [Sinking] ﻦﻣ 3 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 },
                 {
                   "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"
@@ -333,7 +333,7 @@
         {
           "level": 1,
           "name": "ﻎﻳﺮﻔﺗ",
-          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
@@ -358,7 +358,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 3+ﻭ [Sinking] ﻦﻣ 2 ﻖﻟ\n[Sinking]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n3+ﻭ [Sinking] ﻦﻣ 2 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 },
                 {
                   "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"

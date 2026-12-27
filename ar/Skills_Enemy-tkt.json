@@ -6,18 +6,18 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﻬﺟﻭ ﻦﻋ ﺏﺮﻏﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ﺩﺪﻌﻟ ﺎﺴﻣ [Vibration]\nﻑﺪﻬﻟﺍ ﻯﺪﻟ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﺎﺴﻣ [Vibration] ﺩﺪﻋ\nﻯﺪﻟ [Vibration] ﺩﺪﻌﻟ\nﻑﺪﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 },
                 {
-                  "desc": "2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Vibration] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+"
                 }
               ]
             }
@@ -31,33 +31,33 @@
         {
           "level": 1,
           "name": "<nobr>ﻱﺴﻟﺍ ﻲﺣﻼﺳ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -71,19 +71,19 @@
         {
           "level": 1,
           "name": "<nobr>!ﺓﺭﺬﻗ ﺕﺎﻋﺎﺳ ﻞﺳﻼﺳ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 5 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n(2 ﻰﺼﻗﺃ\n[Switch_Vibration] ﻞﻓ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration] ﻞﻳﻮﺤﺘﻟ\n[VibrationDistribution] ﻰﻟﺇ",
+          "desc": "ﻦﻣ 5 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺪﺣﻮﻟﺍ\nﻞﻓ [WhenUse]\nﻞﻳﻮﺤﺘﻟ [Switch_Vibration]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[VibrationDistribution] ﻰﻟﺇ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻖﻟ [OnSucceedAttack]\nﺩﺪﻌﻟ ﺎﻭﺎﺴﻣ [Vibration]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]"
+                  "desc": "ﺩﺪﻋ ﻖﻟ [OnSucceedAttack]\nﺩﺪﻌﻟ ﺎﻭﺎﺴﻣ [Vibration]\nﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺓﺪﺣﻮﻟﺍ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -97,7 +97,7 @@
         {
           "level": 1,
           "name": "ﺔﻳﺎﻤﺣ",
-          "desc": "ﺩﺪﻋ) x 2 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻦﻣ (ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n(20 ﻰﺼﻗﺃ ﺤﺑ) ﻉﺭﺪﻟﺍ ﻁﺎﻘﻧ",
+          "desc": "x 2 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ)\nﺤﺑ) ﻉﺭﺪﻟﺍ ﻁﺎﻘﻧ ﻦﻣ (ﺓﺪﺣﻮﻟﺍ\n(20 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -116,18 +116,18 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﻘﻳﺮﻃ ﻦﻋ ﺪﻌﺘﺑﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ـﻟ ﺎﺴﻣ [Vibration]\nﻑﺪﻬﻟﺍ ﻯﺪﻟ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nـﻟ ﺎﺴﻣ [Vibration]\nﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
                 },
                 {
                   "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
                 },
                 {
-                  "desc": "2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Vibration] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+"
                 }
               ]
             }
@@ -141,7 +141,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻢﻠﻌﺗ ﺎﻤﻛ ،ﺎﻣ ﺎﻮﻧ ﻉﺭﺎﺑ ﺎﻧﺃ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
@@ -181,19 +181,19 @@
         {
           "level": 1,
           "name": "<nobr>!ﺓﺮﻴﻘﺣ ﺕﺎﻋﺎﺳ ﻞﺳﻼﺳ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 5 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n(2 ﻰﺼﻗﺃ\n[Switch_Vibration] ﻞﻓ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration] ﻞﻳﻮﺤﺘﻟ\n[VibrationDistribution] ﻰﻟﺇ",
+          "desc": "ﻦﻣ 5 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺪﺣﻮﻟﺍ\nﻞﻓ [WhenUse]\nﻞﻳﻮﺤﺘﻟ [Switch_Vibration]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[VibrationDistribution] ﻰﻟﺇ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ـﻟ ﺎﺴﻣ [Vibration]\nﻑﺪﻬﻟﺍ ﻯﺪﻟ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nـﻟ ﺎﺴﻣ [Vibration]\nﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -207,7 +207,7 @@
         {
           "level": 1,
           "name": "ﺔﻳﺎﻤﺣ",
-          "desc": "ﺩﺪﻋ) x 2 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻦﻣ (ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n(20 ﻰﺼﻗﺃ ﺤﺑ) ﻉﺭﺪﻟﺍ ﻁﺎﻘﻧ",
+          "desc": "x 2 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ)\nﺤﺑ) ﻉﺭﺪﻟﺍ ﻁﺎﻘﻧ ﻦﻣ (ﺓﺪﺣﻮﻟﺍ\n(20 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -226,7 +226,7 @@
         {
           "level": 1,
           "name": "<nobr>؟ﺀﺎﻴﺣ ﻚﻳﺪﻟ ﺲﻴﻟﺃ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 1+",
           "coinlist": [
             {
               "coindescs": [
@@ -252,7 +252,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻚﻳﺪﻟ ﺀﺎﻴﺣ ﻻ ،ﺖﻤﻬﻓ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 1+",
           "coinlist": [
             {
               "coindescs": [
@@ -278,7 +278,7 @@
         {
           "level": 1,
           "name": "<nobr>؟ﻢﻬﺘﻳﺎﻤﺣ ﻊﻴﻄﺘﺴﺗﺃ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 1+",
           "coinlist": [
             {
               "coindescs": [
@@ -290,10 +290,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "+10 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻞﻗ ﺛ ؛[VibrationExplosion] ﻞﻓ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration] ﺩﺪﻋ"
+                  "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ ﻦﻣ +10\nﻞﻓ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻞﻓ ،[Vibration] ﺓﺷ ﻦﻣ +15\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺓﺷ ﻦﻣ +15 ﻑﺪﻬﻟﺍ\nﻞﻓ ،[Vibration]\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -307,7 +307,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻥﻵﺍ ﺡﻼﺴﻟﺍ ﺍﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ ﻚﻨﻜﻤ ﻻ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
@@ -340,7 +340,7 @@
         {
           "level": 1,
           "name": "<nobr>؟ﺔﻨﺧﺎﺳ ﺔﻘﻠﻌﻟ ﻌﺘﺴ</nobr>",
-          "desc": "ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[VibrationCollapse]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ [WhenUse]\nﺎﻭﺎﺴﻣ [Vibration] ﺩﺪﻋ ﻦﻳﺮﺧﻵﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻌﻟ\n[Switch_Vibration] ﻞﻓ [WhenUse]\nﻩﺬﻫ ﻢﻬﻴﻓ ﻦﻤﺑ) ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻰﻠﻋ\nﻢﻬﻳﺪﻟ [Vibration] ﻞﻳﻮﺤﺘﻟ (ﺓﺪﺣﻮﻟﺍ\n[VibrationDistribution] ﻰﻟﺇ",
+          "desc": "ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\nﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ\n[VibrationCollapse]\nﻊﻴﻤﺟ ﺢﻨﻣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ\nﺩﺪﻌﻟ ﺎﻭﺎﺴﻣ [Vibration]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﻞﻓ [WhenUse]\nﻊﻴﻤﺟ ﻰﻠﻋ [Switch_Vibration]\nﻩﺬﻫ ﻢﻬﻴﻓ ﻦﻤﺑ) ﺀﺎﻔﻠﻟﺍ\n[Vibration] ﻞﻳﻮﺤﺘﻟ (ﺓﺪﺣﻮﻟﺍ\n[VibrationDistribution] ﻰﻟﺇ ﻢﻬﻳﺪﻟ",
           "coinlist": [
             {},
             {},
@@ -368,7 +368,7 @@
         {
           "level": 1,
           "name": "ﺔﻳﺎﻤﺣ",
-          "desc": "ﺩﺪﻋ) x 3 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻦﻣ (ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n(30 ﻰﺼﻗﺃ ﺤﺑ) ﻉﺭﺪﻟﺍ ﻁﺎﻘﻧ",
+          "desc": "x 3 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ)\nﺤﺑ) ﻉﺭﺪﻟﺍ ﻁﺎﻘﻧ ﻦﻣ (ﺓﺪﺣﻮﻟﺍ\n(30 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -387,7 +387,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻡﺎﻌﻟﺍ ﺢﻟﺎﺼﻟﺍ ﻞﺟﺃ ﻦﻣ</nobr>",
-          "desc": "[CantDuel]\n[Vibration] ﺩﺪﻋ ﺐﺤﺳﺍ [StartBattle]\nﻰﻟﺇ ﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻯﺪﻟ\nﻊﻴﻤﺟ ﻯﺪﻟ [Vibration] ﻲﻬﺘﻨﻳﻭ ؛ﺲﻔﻨﻟﺍ\nﺀﺎﻔﻠﻟﺍ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﺩﺪﻋ ﻦﻣ 3 ﻜﻟ [AttackUp]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺩﺪﻋ ﻦﻣ 9 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "[CantDuel]\nﺩﺪﻋ ﺐﺤﺳﺍ [StartBattle]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻯﺪﻟ [Vibration]\nﻲﻬﺘﻨﻳﻭ ؛ﺲﻔﻨﻟﺍ ﻰﻟﺇ ﻦﻳﺮﺧﻵﺍ\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﻯﺪﻟ [Vibration]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n3 ﻜﻟ [AttackUp]\nﺩﺪﻋ ﻦﻣ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n9 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ\n[Vibration]",
           "coinlist": [
             {
               "coindescs": [
@@ -395,30 +395,30 @@
                   "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
                 },
                 {
-                  "desc": "ﻞﺴﻛ ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻜﻟ %10 ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]"
+                  "desc": "ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\n%10 ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﻞﺴﻛ\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻜﻟ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 },
                 {
-                  "desc": "ﻞﺴﻛ ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻜﻟ %10 ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]"
+                  "desc": "ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\n%10 ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﻞﺴﻛ\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻜﻟ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "3 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "3 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺩﺪﻋ ﻞﻗ ﺛ ؛[VibrationExplosion]\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "3 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻞﻓﻭ ،ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻞﻗ ﺛ ؛[VibrationExplosion]\nﻯﺪﻟ [Vibration] ﺩﺪﻋ\n1 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -432,22 +432,22 @@
         {
           "level": 1,
           "name": "<nobr>ﻞﻴﺼﺤﺘﻠﻟ ﺶﻴﺘﻔﺗﻭ ﻑﺎﻘﻳﺇ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 1+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻖﻟ ،[Vibration] ﺩﺪﻋ ﻦﻣ +4\n[InterlockingTime_Re]"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ +4 ﻑﺪﻬﻟﺍ\nﻦﻣ 1 ﻖﻟ ،[Vibration]\n[InterlockingTime_Re]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻖﻟ ،[Vibration] ﺩﺪﻋ ﻦﻣ +4\n[InterlockingTime_Re]"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ +4 ﻑﺪﻬﻟﺍ\nﻦﻣ 1 ﻖﻟ ،[Vibration]\n[InterlockingTime_Re]"
                 },
                 {
-                  "desc": "ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ ﻦﻣ 1+"
                 }
               ]
             }
@@ -461,7 +461,7 @@
         {
           "level": 1,
           "name": "<nobr>.ﻚﻠﻀﻓ ﻦﻣ ﻒﻮﺗ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]\nﺩﺪﻋ ﻦﻣ +4 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺓﻗ ،[Vibration] ﺩﺪﻋ ﻦﻣ +4\n1+ ﻙﺎﺒﺘﺷﻻﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -469,20 +469,20 @@
                   "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]"
                 },
                 {
-                  "desc": "ﻦﻣ +4 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 8 ﻖﻟ ،[Vibration] ﺩﺪﻋ\n[Vibration]"
+                  "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n،[Vibration] ﺩﺪﻋ ﻦﻣ +4\n[Vibration] ﻦﻣ 8 ﻖﻟ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+"
                 },
                 {
                   "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
                 },
                 {
-                  "desc": "ﻦﻣ +4 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 8 ﻖﻟ ،[Vibration] ﺩﺪﻋ\n[Vibration]"
+                  "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n،[Vibration] ﺩﺪﻋ ﻦﻣ +4\nﺩﺪﻋ ﻦﻣ 8 ﻖﻟ\n[Vibration]"
                 }
               ]
             }
@@ -496,44 +496,44 @@
         {
           "level": 1,
           "name": "<nobr>.ﻞﻴﺼﺤﺘﻟﺍ ﺬﻴﻔﻨﺗ</nobr>",
-          "desc": "ﻦﻣ 5 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ\n(2 ﻰﺼﻗﺃ ﺤﺑ)\nﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،[Vibration]\n[Vibration] ﺩﺪﻋ ﻜﻟ %10+ ﺔﺒﺴﻨﺑ\n(%100 ﻰﺼﻗﺃ ﺤﺑ)\nﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [EndSkill]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 5 ﻜﻟ 1+\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(2 ﻰﺼﻗﺃ\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻖﻟ ،[Vibration] ﺩﺪﻋ ﻦﻣ +5\nﻜﻟ %10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻰﺼﻗﺃ ﺤﺑ) [Vibration] ﺩﺪﻋ\n(100%\nﻛ ﻚﻠﻬﺘﺳﺍ [EndSkill]\nﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ\nﺓﺪﺣﻮﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vibration] ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻖﻟ ،[Vibration] ﻦﻣ +8\n[InterlockingTime_Re]"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\n،[Vibration] ﻦﻣ +8 ﻑﺪﻬﻟﺍ\nﻦﻣ 1 ﻖﻟ\n[InterlockingTime_Re]"
                 },
                 {
-                  "desc": "ﻦﻣ +4 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 8 ﻖﻟ ،[Vibration] ﺩﺪﻋ\n[Vibration]"
+                  "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n،[Vibration] ﺩﺪﻋ ﻦﻣ +4\n[Vibration] ﻦﻣ 8 ﻖﻟ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vibration] ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 1 ﻖﻟ ،[Vibration] ﺩﺪﻋ ﻦﻣ +4\n[InterlockingTime_Re]"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ +4 ﻑﺪﻬﻟﺍ\nﻦﻣ 1 ﻖﻟ ،[Vibration]\n[InterlockingTime_Re]"
                 },
                 {
-                  "desc": "ﻦﻣ +4 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 5 ﻖﻟ ،[Vibration] ﺩﺪﻋ\n[Vibration]"
+                  "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n،[Vibration] ﺩﺪﻋ ﻦﻣ +4\nﺩﺪﻋ ﻦﻣ 5 ﻖﻟ\n[Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ +7 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 1 ﻖﻟ ،[Vibration] ﺩﺪﻋ\n[InterlockingTime_Re]"
+                  "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n،[Vibration] ﺩﺪﻋ ﻦﻣ +7\nﻦﻣ 1 ﻖﻟ\n[InterlockingTime_Re]"
                 },
                 {
                   "desc": "ﻞﻓ [OnSucceedAttack]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﻦﻣ +4 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻞﻌﻓ ،[Vibration] ﺩﺪﻋ\nﻰﻟﺇ ﻪﻟﻮﺣﻭ [Switch_Vibration]\n[VibrationChain]"
+                  "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n،[Vibration] ﺩﺪﻋ ﻦﻣ +4\n[Switch_Vibration] ﻞﻌﻓ\nﻰﻟﺇ ﻪﻟﻮﺣﻭ\n[VibrationChain]"
                 }
               ]
             }
@@ -547,7 +547,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺖﻗﻮﻟﺍ ﺽﺍﺮﺘﻗﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍﻭ [Vibration]\n[TimeRentalTwo]",
+          "desc": "ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﻰﻠﻋ ﻞﺼﺣﺍﻭ [Vibration] ﺩﺪﻋ\nﺩﺪﻋ ﻦﻣ 3+\n[TimeRentalTwo]",
           "coinlist": [
             {
               "coindescs": [
@@ -566,15 +566,15 @@
         {
           "level": 1,
           "name": "<nobr>ﻞﻴﺼﺤﺘﻠﻟ ﺪﻌﺘﺳﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ +3 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 3 ﻖﻟ ،[Vibration] ﺩﺪﻋ\n[Vibration]"
+                  "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n،[Vibration] ﺩﺪﻋ ﻦﻣ +3\n[Vibration] ﻦﻣ 3 ﻖﻟ"
                 },
                 {
-                  "desc": "1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Vibration] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Vibration] ﺩﺪﻋ ﻦﻣ 1+"
                 }
               ]
             }
@@ -588,7 +588,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻉﺴﻟﺍ T ﺔﻛﺮﺷ ﺮﺒ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
@@ -599,7 +599,7 @@
                   "desc": "<nobr>[Vibration] ﻦﻣ 2 ﻖﻟ</nobr>"
                 },
                 {
-                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+"
                 }
               ]
             },
@@ -623,7 +623,7 @@
         {
           "level": 1,
           "name": "<nobr>.ﺖﺤﻤﺳ ﻮﻟ ،ﻚﺘﻋﺎﺳ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Vibration]\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]\nﺩﺪﻋ ﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [WinDuel]\nﻞﺼﺣﺍﻭ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[TimeRentalTwo] ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺓﻗ ،[Vibration] ﺩﺪﻋ ﻦﻣ +5\n[WhenUse] 1+ ﻙﺎﺒﺘﺷﻻﺍ\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ\n[Vibration]\nﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [WinDuel]\nﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ\nﻞﺼﺣﺍﻭ ﺓﺪﺣﻮﻟﺍ\nﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ\n[TimeRentalTwo]",
           "coinlist": [
             {
               "coindescs": [
@@ -635,10 +635,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻡﻮﺠﻬﻟﺍ ﺓﻗ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻓ ﻡﻮﺠﻬﻟﺍ ﺓﻗ ﺽﺎﻔﺨﻧﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻞﻌﻓ ،[Vibration] ﺩﺪﻋ\nﻰﻟﺇ ﻪﻟﻮﺣﻭ [Switch_Vibration]\n[VibrationChain]"
+                  "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n،[Vibration] ﺩﺪﻋ ﻦﻣ +5\n[Switch_Vibration] ﻞﻌﻓ\nﻰﻟﺇ ﻪﻟﻮﺣﻭ\n[VibrationChain]"
                 }
               ]
             }
@@ -652,36 +652,36 @@
         {
           "level": 1,
           "name": "<nobr>.ﻞﻴﺼﺤﺘﻟﺍ ﺬﻴﻔﻨﺗ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]\n4 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)\nﺩﺪﻋ ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ [WinDuel]\nﻞﺼﺣﺍﻭ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[TimeRentalTwo] ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 3+\nﺓﻘﻟﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 4 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n(3 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ [WinDuel]\nﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ\nﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍﻭ ﺓﺪﺣﻮﻟﺍ\nﺩﺪﻋ\n[TimeRentalTwo]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 1"
+                  "desc": "1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 1 ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﺔﺷﺎﺸﻬﻟﺍ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[Vibration] ﺩﺪﻋ ﻦﻣ 3+"
+                  "desc": "1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 3+ ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[Vibration] ﻦﻣ 8"
+                  "desc": "1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 8 ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n[Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻞﻔﺘﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺪﻋﺃ ﺛ ؛[VibrationExplosion]\nﺓﺪﺣﺍﻭ ﺓﻣ) ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ\n(ﻰﺼﻗﺃ ﺪﺤﻛ"
+                  "desc": "2 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻞﻔﺘﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﺪﻋﺃ ﺛ ؛[VibrationExplosion]\nﺓﻣ) ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ\n(ﻰﺼﻗﺃ ﺪﺤﻛ ﺓﺪﺣﺍﻭ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[TimeAccumulation] ﻦﻣ 2"
+                  "desc": "5 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 2 ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n[TimeAccumulation]"
                 }
               ]
             }
@@ -695,7 +695,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺖﻗﻮﻟﺍ ﺽﺍﺮﺘﻗﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 4 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍﻭ [Vibration]\n[TimeRentalTwo]\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Vibration]",
+          "desc": "ﻦﻣ 4 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﻰﻠﻋ ﻞﺼﺣﺍﻭ [Vibration] ﺩﺪﻋ\nﺩﺪﻋ ﻦﻣ 3+\n[TimeRentalTwo]\n2+ ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Vibration] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
@@ -714,15 +714,15 @@
         {
           "level": 1,
           "name": "<nobr>ﻞﻴﺼﺤﺘﻠﻟ ﺪﻌﺘﺳﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ +3 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 3 ﻖﻟ ،[Vibration] ﺩﺪﻋ\n[Vibration]"
+                  "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [OnSucceedAttack]\n،[Vibration] ﺩﺪﻋ ﻦﻣ +3\n[Vibration] ﻦﻣ 3 ﻖﻟ"
                 },
                 {
-                  "desc": "1+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Vibration] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Vibration] ﺩﺪﻋ ﻦﻣ 1+"
                 }
               ]
             }
@@ -736,22 +736,22 @@
         {
           "level": 1,
           "name": "<nobr>T ﺔﻛﺮﺷ ﻦﻣ ﻦﻣﺰﻟﺍ ﻓ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ 2\n[Vibration] ﻦﻣ 2 ﻖﻟ"
+                  "desc": "1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 2 ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]\n[Vibration] ﻦﻣ 2 ﻖﻟ"
                 },
                 {
-                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ ﻦﻣ 2+"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ 2\n[Vibration] ﻦﻣ 2 ﻖﻟ"
+                  "desc": "1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 2 ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]\n[Vibration] ﻦﻣ 2 ﻖﻟ"
                 }
               ]
             }
@@ -765,19 +765,19 @@
         {
           "level": 1,
           "name": "<nobr>.ﻚﻧﺎﻜﻣ ﺖﺒﺛﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ +5 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Vibration]\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]\nﺩﺪﻋ ﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [WinDuel]\nﻞﺼﺣﺍﻭ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[TimeRentalTwo] ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺓﻗ ،[Vibration] ﺩﺪﻋ ﻦﻣ +5\n[WhenUse] 1+ ﻙﺎﺒﺘﺷﻻﺍ\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ\n[Vibration]\nﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [WinDuel]\nﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ\nﻞﺼﺣﺍﻭ ﺓﺪﺣﻮﻟﺍ\nﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ\n[TimeRentalTwo]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ 2"
+                  "desc": "2 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 2 ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﻲﻓ [ParryingResultDown] ﻦﻣ 2\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "2 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 2 ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n[ParryingResultDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -791,36 +791,36 @@
         {
           "level": 1,
           "name": "<nobr>.ﻞﻴﺼﺤﺘﻟﺍ ﺬﻴﻔﻨﺗ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration]\n4 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)\nﺩﺪﻋ ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ [WinDuel]\nﻞﺼﺣﺍﻭ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[TimeRentalTwo] ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Vibration] ﺩﺪﻋ ﻦﻣ 3+\nﺓﻘﻟﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 4 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n(3 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ [WinDuel]\nﻩﺬﻫ ﻰﻠﻋ [Vibration] ﺩﺪﻋ\nﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍﻭ ﺓﺪﺣﻮﻟﺍ\nﺩﺪﻋ\n[TimeRentalTwo]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 1"
+                  "desc": "1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 1 ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﺔﺷﺎﺸﻬﻟﺍ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[Vibration] ﺩﺪﻋ ﻦﻣ 3+"
+                  "desc": "1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 3+ ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[Vibration] ﻦﻣ 8"
+                  "desc": "1 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 8 ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n[Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻞﻔﺘﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\nﺪﻋﺃ ﺛ ؛[VibrationExplosion]\nﺓﺪﺣﺍﻭ ﺓﻣ) ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ\n(ﻰﺼﻗﺃ ﺪﺤﻛ"
+                  "desc": "2 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻞﻔﺘﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﺪﻋﺃ ﺛ ؛[VibrationExplosion]\nﺓﻣ) ﺔﻠﻤﻟﺍ ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﺍ\n(ﻰﺼﻗﺃ ﺪﺤﻛ ﺓﺪﺣﺍﻭ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Vibration]\n[TimeAccumulation] ﻦﻣ 2"
+                  "desc": "5 ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻰﻠﻋ [Vibration] ﺩﺪﻋ ﻦﻣ\nﻦﻣ 2 ﻖﻠﻟ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\n[TimeAccumulation]"
                 }
               ]
             }
@@ -834,7 +834,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺖﻗﻮﻟﺍ ﺽﺍﺮﺘﻗﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 4 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍﻭ [Vibration]\n[TimeRentalTwo]\nﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Vibration]",
+          "desc": "ﻦﻣ 4 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﻰﻠﻋ ﻞﺼﺣﺍﻭ [Vibration] ﺩﺪﻋ\nﺩﺪﻋ ﻦﻣ 3+\n[TimeRentalTwo]\n2+ ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Vibration] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [

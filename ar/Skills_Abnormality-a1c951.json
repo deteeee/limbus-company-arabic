@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﺠﻬﺒﻟﺍ ﻦﻛ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
@@ -14,7 +14,7 @@
                   "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻓ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Binding]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﻦﻣ 2"
                 }
               ]
             }
@@ -28,25 +28,25 @@
         {
           "level": 1,
           "name": "<nobr>ﻯﻮﻠﺴﻟﺍ ﻦﻛ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﻦﻣ 3"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [CriticalOnSucceedAttack]\nﻯﺪﻟ [Breath] ﻱﻭﺎﺴﻳ [Breath]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                  "desc": "[CriticalOnSucceedAttack]\n[Breath] ﻰﻠﻋ ﻞﺼﺣﺍ\nﻩﺬﻫ ﻯﺪﻟ [Breath] ﻱﻭﺎﺴﻳ\nﺓﺪﺣﻮﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+"
                 }
               ]
             }
@@ -60,18 +60,18 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﺪﻫ ﻚﻴﻟﺇ</nobr>",
-          "desc": "ﺖﻧﺎﻛﻭ ،[Binding] ﻑﺪﻬﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻰﻠﻋﺃ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﻋﺮ\nﺔﻋﺮﻟﺍ ﻕﺭﺎﻓ ﻱﻭﺎﺴﺗ ﻙﺎﺒﺘﺷﺍ ﺓﻗ",
+          "desc": "،[Binding] ﻑﺪﻬﻟﺍ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﻋﺮ ﺖﻧﺎﻛﻭ\nﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻰﻠﻋﺃ\nﺔﻋﺮﻟﺍ ﻕﺭﺎﻓ ﻱﻭﺎﺴﺗ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﺮﺴﺧﺍ [OnSucceedAttack]"
+                  "desc": "ﻦﻣ 5 ﺮﺴﺧﺍ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 3+ﻭ [Breath] ﻦﻣ 2\n[Breath] ﺩﺪﻋ"
                 },
                 {
-                  "desc": "3 ﻖﻟ [CriticalOnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ"
+                  "desc": "ﻖﻟ [CriticalOnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ 3\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -85,38 +85,38 @@
         {
           "level": 1,
           "name": "<nobr>ﻒﻴﻠﻐﺘﻟﺍ ﺃﺪﺒﻨﻟ</nobr>",
-          "desc": "،[AaCeSeBa] ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻲﻓ [Paralysis] ﻦﻣ 1 ﻖﻟ\" ﻒﺄﻓ\nﺕﻼﻤﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ ﻰﻟﺇ \"ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺔﻋﺮ ﺄﻄﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n[Charge] ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [EndBattle]",
+          "desc": "ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻥﺎﻛ ﺍﺫﺇ\nﻖﻟ\" ﻒﺄﻓ ،[AaCeSeBa]\nﻲﻓ [Paralysis] ﻦﻣ 1\nﺕﺍﺮﻴﺛﺄﺗ ﻰﻟﺇ \"ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ ﺕﻼﻤﻟﺍ\nﺔﻋﺮ ﺄﻄﺑﻷﺍ\nﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [EndBattle]\n[Charge]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.[Breath]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.[Breath] ﻦﻣ 3"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﻯﺪﻟ [Breath] ﻱﻭﺎﺴﻳ ﺎﻓﺎﺿﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\n[Breath] ﻱﻭﺎﺴﻳ ﺎﻓﺎﺿﺇ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ 3+ﻭ [Breath]"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 3+ﻭ [Breath] ﻦﻣ 1\n[Breath] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺎﺋﺍﻮﺸﻋ ﺮﺘﺧﺍ [OnSucceedAttack]\nﺕﺍﺮﻴﺛﺄﺗ 4 ﻦﻣ ﺍﺣﺍﻭ ﺍﻴﺛﺄﺗ\n[Enhancement]ﻭ [Protection])\n.([Paralysis]ﻭ [Vulnerable]ﻭ\nﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ 3 ﻖﻃ ﻭﺃ ﻖﻟ\n.ﺭﺎﺘﺨﻟﺍ"
+                  "desc": "ﺎﺋﺍﻮﺸﻋ ﺮﺘﺧﺍ [OnSucceedAttack]\nﺕﺍﺮﻴﺛﺄﺗ 4 ﻦﻣ ﺍﺣﺍﻭ ﺍﻴﺛﺄﺗ\n[Protection])\n[Enhancement]ﻭ\n.([Paralysis]ﻭ [Vulnerable]ﻭ\nﺮﻴﺛﺄﺘﻟﺍ ﻦﻣ 3 ﻖﻃ ﻭﺃ ﻖﻟ\n.ﺭﺎﺘﺨﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [OnSucceedAttack]\nﻯﺪﻟ [Charge] ﺩﺪﻋ ﺭﺍﺪﻘﻤﺑ ﻞﻘﻌﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ"
+                  "desc": "ﻑﺪﻬﻟﺍ ﺮﺴﺨﻳ [OnSucceedAttack]\nﺩﺪﻋ ﺭﺍﺪﻘﻤﺑ ﻞﻘﻌﻟﺍ ﻦﻣ\nﻩﺬﻫ ﻯﺪﻟ [Charge]\nﺓﺪﺣﻮﻟﺍ"
                 },
                 {
-                  "desc": "10 ﺀﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﺮﺴﺨﻳ [EnemyKill]\n.ﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﻊﻴﻤﺟ ﺮﺴﺨﻳ [EnemyKill]\n.ﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺀﺍﺪﻋﻷﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]"
+                  "desc": "2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\nﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ\n.ﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -130,7 +130,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺐﻴﻠﻌﺘﻟﺍ ﺖﻗﻭ ﻥﺎﺣ</nobr>",
-          "desc": "،ﻞﻣﺎﻜﻟﺎﺑ ﻉﺭﺪﻟﺍ ﺔﺻ ﺕﺪﻔﻧ ﺍﺫﺇ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺢﻧﺮﺘﺘﺴﻓ\nﻰﻠﻋ ﻞﺼﺣﺎﻓ ،ﻉﺭﺪﻟﺍ ﻲﻓ ﺔﺻ ﺖﻴﻘﺑ ﺍﺫﺇﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement] ﻦﻣ 2",
+          "desc": "،ﻞﻣﺎﻜﻟﺎﺑ ﻉﺭﺪﻟﺍ ﺔﺻ ﺕﺪﻔﻧ ﺍﺫﺇ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺢﻧﺮﺘﺘﺴﻓ\n،ﻉﺭﺪﻟﺍ ﻲﻓ ﺔﺻ ﺖﻴﻘﺑ ﺍﺫﺇﻭ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺎﻓ\nﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻲﻟﺎﺘﻟﺍ",
           "coinlist": [
             {}
           ]

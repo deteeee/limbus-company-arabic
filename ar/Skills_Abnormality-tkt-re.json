@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "<nobr>؟ﻒﺋﺎﺧ ﺖﻧﺃ ﻞﻫ</nobr>",
-          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n1+ ﻙﺎﺒﺘﺷﻻﺍ\nﻦﻣ ﻞﻗﺃ ﻭﺃ %75 ﺪﻨﻋ [DefeatDuel]\n[LimitedTime] ﻦﻣ 40 ﻚﻠﻬﺘﺳﺍ ،ﺔﺼﻟﺍ\nﺓﻣ) [Protection] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ",
+          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n1+ ﻙﺎﺒﺘﺷﻻﺍ\nﻭﺃ %75 ﺪﻨﻋ [DefeatDuel]\n40 ﻚﻠﻬﺘﺳﺍ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\n[LimitedTime] ﻦﻣ\n[Protection] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)",
           "coinlist": [
             {
               "coindescs": [
@@ -32,7 +32,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺖﻗﻮﻟﺍ ﺔﻠﺘﻗ ﺏﺎﻘﻋ</nobr>",
-          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n2+ ﻙﺎﺒﺘﺷﻻﺍ\nﻦﻣ +700 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ ،[LimitedTime]\n[Laceration]\nﻦﻣ +500 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ ،[LimitedTime]\n[Laceration]\nﻦﻣ +400 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻦﻣ 20 ﻚﻠﻬﺘﺳﺍ ،[LimitedTime]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻖﻠﻟ [LimitedTime]\nـﻟ ﺩﺪﻌﻟﺍﻭ ﺓﺸﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ 1+\n[Laceration]",
+          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n2+ ﻙﺎﺒﺘﺷﻻﺍ\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n،[LimitedTime] ﻦﻣ +700\n[Laceration] ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n،[LimitedTime] ﻦﻣ +500\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n،[LimitedTime] ﻦﻣ +400\nﻦﻣ 20 ﻚﻠﻬﺘﺳﺍ\nﻩﺬﻫ ﻖﻠﻟ [LimitedTime]\nﺓﺸﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﺓﺭﺎﻬﻤﻟﺍ\n[Laceration] ـﻟ ﺩﺪﻌﻟﺍﻭ",
           "coinlist": [
             {
               "coindescs": [
@@ -44,14 +44,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -65,7 +65,7 @@
         {
           "level": 1,
           "name": "ﺝﺍﺮﺨﺘﺳﻻﺍ",
-          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n1+ ﺔﻠﻤﻟﺍ\n،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ ﻭﺃ %75 ﺪﻨﻋ [WhenUse]\nﻞﺼﺣﺍﻭ [LimitedTime] ﻦﻣ 40 ﻚﻠﻬﺘﺳﺍ\n2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻﻭ ،%80 ﺔﺒﺴﻨﺑ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n1+ ﺔﻠﻤﻟﺍ\nﻭﺃ %75 ﺪﻨﻋ [WhenUse]\n40 ﻚﻠﻬﺘﺳﺍ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\n[LimitedTime] ﻦﻣ\n2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﺭﺮﺿ ﺢﺮ ﻻﻭ ،%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ",
           "coinlist": [
             {
               "coindescs": [
@@ -103,7 +103,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -117,7 +117,7 @@
         {
           "level": 1,
           "name": "ﻞﻴﻜﻨﺗ",
-          "desc": "،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ ﻭﺃ %75 ﺪﻨﻋ [WhenUse]\nﻞﺼﺣﺍﻭ [LimitedTime] ﻦﻣ 60 ﻚﻠﻬﺘﺳﺍ\n2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ\nﺔﻟﺎﺣ ﻲﻓ [BeforeAttack]\nﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ ،[TimeAcceleration]\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ",
+          "desc": "ﻭﺃ %75 ﺪﻨﻋ [WhenUse]\n60 ﻚﻠﻬﺘﺳﺍ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\n[LimitedTime] ﻦﻣ\n2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﺔﻟﺎﺣ ﻲﻓ [BeforeAttack]\nﻰﻠﻋ ﻞﺼﺣﺍ ،[TimeAcceleration]\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 1+",
           "coinlist": [
             {
               "coindescs": [
@@ -125,7 +125,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
@@ -149,7 +149,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺹﻼﺨﻟﺍ ﺖﻗﻭ ﻥﺎﺣ</nobr>",
-          "desc": "[CantDuel]\nﻑﺪﻬﻟﺎﺑ [TimeKillerWatch] ﻖﻟ\nﺿ ﺔﻣﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ﻱﺬﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻦﻣ 200 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﻰﻠﻋ ﻞﺼﺣﺍﻭ [LimitedTime]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [TimeAcceleration]",
+          "desc": "[CantDuel]\n[TimeKillerWatch] ﻖﻟ\nﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ﻱﺬﻟﺍ ﻑﺪﻬﻟﺎﺑ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺿ ﺔﻣﻮﺠﻫ\nﻦﻣ 200 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﻞﺼﺣﺍﻭ [LimitedTime]\nﺭﻭﺪﻟﺍ ﻲﻓ [TimeAcceleration] ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -168,7 +168,7 @@
         {
           "level": 1,
           "name": "ﺔﻏﻭﺍﺮ",
-          "desc": "ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\n(3 ﻰﺼﻗﺃ ﺤﺑ) [LimitedTime] ﻦﻣ 100",
+          "desc": "ﺓﻘﻟﺍ [WhenUse]\nﻦﻣ 100 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﺤﺑ) [LimitedTime]\n(3 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -187,7 +187,7 @@
         {
           "level": 1,
           "name": "...ﺎﻳ",
-          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\n[Vulnerable]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\n[Vulnerable] ﻦﻣ 1",
           "coinlist": [
             {
               "coindescs": [
@@ -213,7 +213,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺪﻔﻨﻳ ﺖﻗﻮﻟﺍ</nobr>",
-          "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\n[Vulnerable]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [DefeatDuel]\n[Vulnerable] ﻦﻣ 1",
           "coinlist": [
             {
               "coindescs": [
@@ -239,7 +239,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -253,7 +253,7 @@
         {
           "level": 1,
           "name": "<nobr>؟ﻒﺋﺎﺧ ﺖﻧﺃ ﻞﻫ</nobr>",
-          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n1+ ﻙﺎﺒﺘﺷﻻﺍ\nﻦﻣ ﻞﻗﺃ ﻭﺃ %75 ﺪﻨﻋ [DefeatDuel]\n[OwnTime] ﻦﻣ 40 ﻚﻠﻬﺘﺳﺍ ،ﺔﺼﻟﺍ\nﺓﻣ) [Protection] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ",
+          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n1+ ﻙﺎﺒﺘﺷﻻﺍ\nﻭﺃ %75 ﺪﻨﻋ [DefeatDuel]\n40 ﻚﻠﻬﺘﺳﺍ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\nﻞﺼﺣﺍﻭ [OwnTime] ﻦﻣ\nﺓﻣ) [Protection] ﻦﻣ 1 ﻰﻠﻋ\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ",
           "coinlist": [
             {
               "coindescs": [
@@ -279,7 +279,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺖﻗﻮﻟﺍ ﺔﻠﺘﻗ ﺏﺎﻘﻋ</nobr>",
-          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n2+ ﻙﺎﺒﺘﺷﻻﺍ\nﻉﻮﻤﺠﻣ) +600 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n،(ﺀﺍﺰﺟﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [OwnTime]\n[Laceration] ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ\nﻉﻮﻤﺠﻣ) +500 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n،(ﺀﺍﺰﺟﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [OwnTime]\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ\nﻉﻮﻤﺠﻣ) +400 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n،(ﺀﺍﺰﺟﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [OwnTime]\nﻩﺬﻫ ﻖﻠﻟ [OwnTime] ﻦﻣ 20 ﻚﻠﻬﺘﺳﺍ\nﺩﺪﻌﻟﺍﻭ ﺓﺸﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﺓﺭﺎﻬﻤﻟﺍ\n[Laceration] ـﻟ",
+          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n2+ ﻙﺎﺒﺘﺷﻻﺍ\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻉﻮﻤﺠﻣ) +600\nﻊﻴﻤﺟ ﻰﻠﻋ [OwnTime]\n،(ﺀﺍﺰﺟﻷﺍ\n[Laceration] ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻉﻮﻤﺠﻣ) +500\nﻊﻴﻤﺟ ﻰﻠﻋ [OwnTime]\n،(ﺀﺍﺰﺟﻷﺍ\n[Laceration] ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ\nﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻉﻮﻤﺠﻣ) +400\nﻊﻴﻤﺟ ﻰﻠﻋ [OwnTime]\n،(ﺀﺍﺰﺟﻷﺍ\nﻦﻣ 20 ﻚﻠﻬﺘﺳﺍ\nﻩﺬﻫ ﻖﻠﻟ [OwnTime]\nﺓﺸﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﺓﺭﺎﻬﻤﻟﺍ\n[Laceration] ـﻟ ﺩﺪﻌﻟﺍﻭ",
           "coinlist": [
             {
               "coindescs": [
@@ -291,14 +291,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -312,7 +312,7 @@
         {
           "level": 1,
           "name": "ﺝﺍﺮﺨﺘﺳﻻﺍ",
-          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n1+ ﺔﻠﻤﻟﺍ\n،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ ﻭﺃ %75 ﺪﻨﻋ [WhenUse]\nﻰﻠﻋ ﻞﺼﺣﺍﻭ [OwnTime] ﻦﻣ 40 ﻚﻠﻬﺘﺳﺍ\n2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻﻭ ،%80 ﺔﺒﺴﻨﺑ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﺓﻗ ،[TimeAcceleration] ﺔﻟﺎﺣ ﻲﻓ\n1+ ﺔﻠﻤﻟﺍ\nﻭﺃ %75 ﺪﻨﻋ [WhenUse]\n40 ﻚﻠﻬﺘﺳﺍ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\nﻞﺼﺣﺍﻭ [OwnTime] ﻦﻣ\n2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ\nﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﺭﺮﺿ ﺢﺮ ﻻﻭ ،%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ",
           "coinlist": [
             {
               "coindescs": [
@@ -350,7 +350,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -364,7 +364,7 @@
         {
           "level": 1,
           "name": "ﻞﻴﻜﻨﺗ",
-          "desc": "،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ ﻭﺃ %75 ﺪﻨﻋ [WhenUse]\nﻰﻠﻋ ﻞﺼﺣﺍﻭ [OwnTime] ﻦﻣ 60 ﻚﻠﻬﺘﺳﺍ\n2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ\nﺔﻟﺎﺣ ﻲﻓ [BeforeAttack]\nﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ ،[TimeAcceleration]\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ\nﻦﻣ ﻞﻗﺃ ﻭﺃ %60 ﺪﻨﻋ [BeforeAttack]\n[OwnTime] ﻦﻣ 10 ﻚﻠﻬﺘﺳﺍ ،ﺔﺼﻟﺍ\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍﻭ",
+          "desc": "ﻭﺃ %75 ﺪﻨﻋ [WhenUse]\n60 ﻚﻠﻬﺘﺳﺍ ،ﺔﺼﻟﺍ ﻦﻣ ﻞﻗﺃ\nﻞﺼﺣﺍﻭ [OwnTime] ﻦﻣ\n2+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ\nﺔﻟﺎﺣ ﻲﻓ [BeforeAttack]\nﻰﻠﻋ ﻞﺼﺣﺍ ،[TimeAcceleration]\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 3+\nﻞﻗﺃ ﻭﺃ %60 ﺪﻨﻋ [BeforeAttack]\nﻦﻣ 10 ﻚﻠﻬﺘﺳﺍ ،ﺔﺼﻟﺍ ﻦﻣ\nﻞﺼﺣﺍﻭ [OwnTime]\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 1+ ﻰﻠﻋ",
           "coinlist": [
             {
               "coindescs": [
@@ -372,7 +372,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Laceration] ﺩﺪﻋ"
                 }
               ]
             },
@@ -396,7 +396,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺹﻼﺨﻟﺍ ﺖﻗﻭ ﻥﺎﺣ</nobr>",
-          "desc": "[CantDuel]\nﻑﺪﻬﻟﺎﺑ [TimeKillerWatch] ﻖﻟ\nﺿ ﺔﻣﻮﺠﻫ ﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ﻱﺬﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻦﻣ 200 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﻰﻠﻋ ﻞﺼﺣﺍﻭ [OwnTime]\nﺭﻭﺪﻟﺍ ﻲﻓ [TimeAcceleration]\n(ﻲﻟﺎﺘﻟﺍ",
+          "desc": "[CantDuel]\n[TimeKillerWatch] ﻖﻟ\nﺓﺭﺎﻬﻣ ﻡﺪﺨﺘﺳﺍ ﻱﺬﻟﺍ ﻑﺪﻬﻟﺎﺑ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺿ ﺔﻣﻮﺠﻫ\nﻦﻣ 200 ﻚﻠﻬﺘﺳﺍ [StartBattle]\nﻞﺼﺣﺍﻭ [OwnTime]\nﺭﻭﺪﻟﺍ ﻲﻓ [TimeAcceleration] ﻰﻠﻋ\n(ﻲﻟﺎﺘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -415,7 +415,7 @@
         {
           "level": 1,
           "name": "ﺔﻏﻭﺍﺮ",
-          "desc": "50 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﻊﻴﻤﺟ ﻰﻠﻋ [OwnTime] ﻉﻮﻤﺠﻣ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﺀﺍﺰﺟﻷﺍ",
+          "desc": "ﺓﻘﻟﺍ [WhenUse]\nﻦﻣ 50 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\n[OwnTime] ﻉﻮﻤﺠﻣ\nﺤﺑ) ﺀﺍﺰﺟﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ\n(3 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -434,12 +434,12 @@
         {
           "level": 1,
           "name": "<nobr>ﺖﻗﻮﻟﺍ ﻞﺘﻗ ﺖﻗﻭ</nobr>",
-          "desc": "[CantDuel]\n.24 ﺪﻨﻋ ﺔﺘﺑﺎﺛ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﻋﺮ\n.ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﺢﺮﺘﺗ ﻻ\nﺎﻣ ﻊﻴﻤﺠﻟﺍ ﻦﻣ ﻉﺰﺘﻨﺗ [WhenUse]\nﺛ ،[OwnTime] ﻦﻣ 400 ﻪﻋﻮﻤﺠﻣ\n.ﻪﻜﻠﻬﺘﺴﺗ",
+          "desc": "[CantDuel]\nﺔﺘﺑﺎﺛ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﻋﺮ\n.24 ﺪﻨﻋ\n.ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﺢﺮﺘﺗ ﻻ\nﻦﻣ ﻉﺰﺘﻨﺗ [WhenUse]\nﻦﻣ 400 ﻪﻋﻮﻤﺠﻣ ﺎﻣ ﻊﻴﻤﺠﻟﺍ\nﺛ ،[OwnTime]\n.ﻪﻜﻠﻬﺘﺴﺗ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": ".ﻑﺪﻬﻟﺍ ﻦﻣﺯ ﻣﺍ [OnSucceedAttack]\n،ﻑﺪﻬﻟﺍ ﻦﻣﺯ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻮﺤﻤﺗ ﺎﻣﺪﻨﻋ\nﻰﺣ [OwnTime] ﺀﺍﺰﺟﻷﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﺗ\nﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺤﺗﻭ ،ﻰﺼﻗﻷﺍ ﺎﻫﺪﺣ\nﻲﻓ ﻡﻮﺠﻬﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 10ﻭ ﻉﺭﺎﺴﺘﻟﺍ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "ﻦﻣﺯ ﻣﺍ [OnSucceedAttack]\nﻩﺬﻫ ﻮﺤﻤﺗ ﺎﻣﺪﻨﻋ .ﻑﺪﻬﻟﺍ\n،ﻑﺪﻬﻟﺍ ﻦﻣﺯ ﺓﺪﺣﻮﻟﺍ\nﺀﺍﺰﺟﻷﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﺗ\nﻰﺣ [OwnTime]\nﻞﺼﺤﺗﻭ ،ﻰﺼﻗﻷﺍ ﺎﻫﺪﺣ\n10ﻭ ﻉﺭﺎﺴﺘﻟﺍ ﻦﻣ 10 ﻰﻠﻋ\nﻲﻓ ﻡﻮﺠﻬﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
                 }
               ]
             }

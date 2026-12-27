@@ -12,10 +12,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Reduction]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttackHead]\nﻦﻣ\n[Reduction]"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﺢﻨﻣﺍ [OnSucceedAttack]\nﻲﻓ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺠﻟ [Agility]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "1 ﺢﻨﻣﺍ [OnSucceedAttack]\nﻊﻴﻤﺠﻟ [Agility] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺀﺎﻔﻠﻟﺍ"
                 }
               ]
             }
@@ -30,10 +30,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Reduction]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[Reduction]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﺢﻨﻣﺍ [OnSucceedAttack]\nﻲﻓ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺠﻟ [Agility]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "3 ﺢﻨﻣﺍ [OnSucceedAttack]\nﻊﻴﻤﺠﻟ [Agility] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺀﺎﻔﻠﻟﺍ"
                 }
               ]
             }
@@ -48,13 +48,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Reduction]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[Reduction]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﺢﻨﻣﺍ [OnSucceedAttack]\nﻲﻓ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺠﻟ [Agility]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "3 ﺢﻨﻣﺍ [OnSucceedAttack]\nﻊﻴﻤﺠﻟ [Agility] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺀﺎﻔﻠﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -74,7 +74,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Combustion]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttackHead]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -89,7 +89,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttackHead]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttackHead]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -104,10 +104,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttackHead]\n[Combustion]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttackHead]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -117,15 +117,15 @@
           "level": 5,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "<style=\"highlight\">ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻃ [BeforeAttack]</style>\n<style=\"highlight\">:ﺔﻴﻟﺎﺘﻟﺍ</style>\nﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ -\nﺤﺑ) ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [Combustion]\n(4 ﻰﺼﻗﺃ\n%1+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ -\nﻊﻴﻤﺟ ﻰﻠﻋ [Combustion] ﻦﻣ 1 ﻜﻟ\n</style>(%30 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺍﺪﻫﻷﺍ",
+          "desc": "<style=\"highlight\">ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻃ [BeforeAttack]</style>\n<style=\"highlight\">:ﺔﻴﻟﺎﺘﻟﺍ</style>\nﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ -\nﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [Combustion]\n(4 ﻰﺼﻗﺃ ﺤﺑ)\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ -\n[Combustion] ﻦﻣ 1 ﻜﻟ 1%+\nﺤﺑ) ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ\n</style>(%30 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttackHead]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttackHead]\n<style=\"highlight\"></style>[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -145,7 +145,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -160,7 +160,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -175,10 +175,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttackHead]\n[Combustion]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttackHead]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -188,7 +188,7 @@
           "level": 5,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ\n<style=\"highlight\">ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻃ [BeforeAttack]</style>\n<style=\"highlight\">:ﺔﻴﻟﺎﺘﻟﺍ</style>\nﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ -\nﺤﺑ) ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [Combustion]\n(6 ﻰﺼﻗﺃ\n%1.5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ -\nﻊﻴﻤﺟ ﻰﻠﻋ [Combustion] ﻦﻣ 1 ﻜﻟ\n(%45 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺍﺪﻫﻷﺍ\n12- ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [DefeatDuel]\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺭﻭﺪﻟﺍ ﻲﻓ [MatchesPersonality]\n</style>(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) ﻲﻟﺎﺘﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ\n<style=\"highlight\">ﺕﺍﺮﻴﺛﺄﺘﻟﺍ ﻖﻃ [BeforeAttack]</style>\n<style=\"highlight\">:ﺔﻴﻟﺎﺘﻟﺍ</style>\nﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ -\nﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [Combustion]\n(6 ﻰﺼﻗﺃ ﺤﺑ)\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ -\n[Combustion] ﻦﻣ 1 ﻜﻟ 1.5%+\nﺤﺑ) ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ\n(%45 ﻰﺼﻗﺃ\nﺓﻘﻟﺍ [DefeatDuel]\n[EndSkill] 12- ﺔﺳﺎﺳﻷﺍ\nﺭﻭﺪﻟﺍ ﻲﻓ [MatchesPersonality] ﻰﻠﻋ ﻞﺼﺣﺍ\n</style>(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) ﻲﻟﺎﺘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -196,7 +196,7 @@
                   "desc": "<style=\"highlight\">[SuperCoin]</style>"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion] ﻦﻣ"
                 },
                 {
                   "desc": "<style=\"highlight\">[UnBrokenCoinOnSucceedAttack]</style>\n[Combustion] ﻦﻣ 6 ﻖﻟ"
@@ -214,15 +214,15 @@
           "level": 1,
           "name": "<nobr>ﺕﺎﻨﻣﻷﺍ ﻡﺎﻛﺭ</nobr>",
           "abName": "<nobr>ﺍﺩﻮﻏﺎﺒﻟﺍ ﻞﻴﺠﺒﺗ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[AmberTakeDamageUp]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[AmberTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -232,15 +232,15 @@
           "level": 3,
           "name": "<nobr>ﺕﺎﻨﻣﻷﺍ ﻡﺎﻛﺭ</nobr>",
           "abName": "<nobr>ﺍﺩﻮﻏﺎﺒﻟﺍ ﻞﻴﺠﺒﺗ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[AmberTakeDamageUp]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[AmberTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -260,10 +260,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[AmberTakeDamageUp]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[AmberTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -278,13 +278,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[AmberTakeDamageUp]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[AmberTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -304,7 +304,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻗﻷﺍ ﻢﻫ ﺀﺎﻔﻠ 4 ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻞﻘﻌﻟﺍ ﻦﻣ 8 ﻘﻋ"
+                  "desc": "ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻘﻋ ﻗﻷﺍ ﻢﻫ ﺀﺎﻔﻠ 4\nﻞﻘﻌﻟﺍ ﻦﻣ 8"
                 }
               ]
             }
@@ -319,7 +319,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻗﻷﺍ ﻢﻫ ﺀﺎﻔﻠ 4 ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻞﻘﻌﻟﺍ ﻦﻣ 10 ﻘﻋ"
+                  "desc": "ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻘﻋ ﻗﻷﺍ ﻢﻫ ﺀﺎﻔﻠ 4\nﻞﻘﻌﻟﺍ ﻦﻣ 10"
                 }
               ]
             }
@@ -334,7 +334,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻗﻷﺍ ﻢﻫ ﺀﺎﻔﻠ 4 ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻞﻘﻌﻟﺍ ﻦﻣ 12 ﻘﻋ"
+                  "desc": "ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻘﻋ ﻗﻷﺍ ﻢﻫ ﺀﺎﻔﻠ 4\nﻞﻘﻌﻟﺍ ﻦﻣ 12"
                 }
               ]
             }
@@ -354,10 +354,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "10 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻦﻣ 10 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻞﻘﻌﻟﺍ"
                 },
                 {
-                  "desc": "%10 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﺔﺼﻠﻟ ﻰﺼﻗﻷﺍ ﻢﻫﺪﺣ ﻦﻣ"
+                  "desc": "ﺪﻴﻌﺘﺴﻳ [EndSkill]\n%10 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻰﺼﻗﻷﺍ ﻢﻫﺪﺣ ﻦﻣ\nﺔﺼﻠﻟ"
                 }
               ]
             }
@@ -372,10 +372,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "15 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻦﻣ 15 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻞﻘﻌﻟﺍ"
                 },
                 {
-                  "desc": "%15 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﺔﺼﻠﻟ ﻰﺼﻗﻷﺍ ﻢﻫﺪﺣ ﻦﻣ"
+                  "desc": "ﺪﻴﻌﺘﺴﻳ [EndSkill]\n%15 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻰﺼﻗﻷﺍ ﻢﻫﺪﺣ ﻦﻣ\nﺔﺼﻠﻟ"
                 }
               ]
             }
@@ -390,13 +390,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "15 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﻦﻣ 15 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻞﻘﻌﻟﺍ"
                 },
                 {
-                  "desc": "%15 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ [EndSkill]\nﺔﺼﻠﻟ ﻰﺼﻗﻷﺍ ﻢﻫﺪﺣ ﻦﻣ"
+                  "desc": "ﺪﻴﻌﺘﺴﻳ [EndSkill]\n%15 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻰﺼﻗﻷﺍ ﻢﻫﺪﺣ ﻦﻣ\nﺔﺼﻠﻟ"
                 },
                 {
-                  "desc": "ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ [EndSkillHead]\nﻞﻘﻌﻟﺍ ﻦﻣ 10"
+                  "desc": "[EndSkillHead]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺪﻴﻌﺘﺴﻳ\nﻞﻘﻌﻟﺍ ﻦﻣ 10"
                 }
               ]
             }
@@ -416,10 +416,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ"
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -434,10 +434,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 20 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ"
+                  "desc": "20 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -452,13 +452,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 20 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ"
+                  "desc": "20 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttackTail]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ"
+                  "desc": "ﻖﻟ [OnSucceedAttackTail]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ 10"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -478,10 +478,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[PenetrateTakeDamageUp]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[PenetrateTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[VioletTakeDamageUp]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[VioletTakeDamageUp]"
                 }
               ]
             }
@@ -496,13 +496,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[PenetrateTakeDamageUp]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[PenetrateTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[VioletTakeDamageUp]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[VioletTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Curse]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\n[Curse] ﻦﻣ"
                 }
               ]
             }
@@ -517,19 +517,19 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[PenetrateTakeDamageUp]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[PenetrateTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[VioletTakeDamageUp]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[VioletTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Curse]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\n[Curse] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\nﺮﻴﻣﺎﺴﻤﻟﺍ"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\nﺮﻴﻣﺎﺴﻤﻟﺍ ﻦﻣ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،[Curse]\n%50+ ﺔﺒﺴﻨﺑ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟ ،[Curse] ﻑﺪﻬﻟﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n50%+"
                 }
               ]
             }
@@ -549,10 +549,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[PenetrateTakeDamageUp]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[PenetrateTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[VioletTakeDamageUp]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[VioletTakeDamageUp]"
                 }
               ]
             }
@@ -567,13 +567,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[PenetrateTakeDamageUp]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[PenetrateTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[VioletTakeDamageUp]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[VioletTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Curse]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Curse] ﻦﻣ"
                 }
               ]
             }
@@ -588,19 +588,19 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[PenetrateTakeDamageUp]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[PenetrateTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[VioletTakeDamageUp]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[VioletTakeDamageUp]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Curse]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Curse] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﺮﻴﻣﺎﺴﻤﻟﺍ"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﺮﻴﻣﺎﺴﻤﻟﺍ ﻦﻣ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،[Curse]\n%50+ ﺔﺒﺴﻨﺑ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟ ،[Curse] ﻑﺪﻬﻟﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n50%+"
                 }
               ]
             }
@@ -620,7 +620,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttackHead]\n[Laceration]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttackHead]\n[Laceration] ﻦﻣ"
                 }
               ]
             }
@@ -635,10 +635,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ %50 ﺪﻌﺘﺳﺍ [OnSucceedAttackHead]\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
+                  "desc": "ﺪﻌﺘﺳﺍ [OnSucceedAttackHead]\nﺭﺮﻀﻟﺍ ﻦﻣ 50%\nﻖﻠﻟﺍ"
                 }
               ]
             }
@@ -653,10 +653,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 8 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "8 ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ %50 ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
+                  "desc": "ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﺭﺮﻀﻟﺍ ﻦﻣ 50%\nﻖﻠﻟﺍ"
                 }
               ]
             }
@@ -679,7 +679,7 @@
                   "desc": "ﻞﻓ [OnSucceedAttackHead]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﻦﻣ 15 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ"
+                  "desc": "15 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ"
                 }
               ]
             }
@@ -697,10 +697,10 @@
                   "desc": "ﻞﻓ [OnSucceedAttack]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﻦﻣ 25 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ"
+                  "desc": "25 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ"
                 },
                 {
-                  "desc": "ﺔﻟﺎﺣ ﻲﻓ ﻭﺃ ﺎﻧﺮﺘﻣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﻖﻟ ،ﺮﻋ ﻭﺃ ﺔﻀﻔﺨﻨ ﺕﺎﻮﻨﻌﻣ\nﺭﺮﻀﻟﺍ ﻦﻣ %30 ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻖﻠﻟﺍ"
+                  "desc": "ﻭﺃ ﺎﻧﺮﺘﻣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺕﺎﻮﻨﻌﻣ ﺔﻟﺎﺣ ﻲﻓ\nﻖﻟ ،ﺮﻋ ﻭﺃ ﺔﻀﻔﺨﻨ\nﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﺭﺮﻀﻟﺍ ﻦﻣ 30%\nﻖﻠﻟﺍ"
                 }
               ]
             }
@@ -718,13 +718,13 @@
                   "desc": "ﻞﻓ [OnSucceedAttack]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﻦﻣ 25 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ"
+                  "desc": "25 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ"
                 },
                 {
-                  "desc": "ﺔﻟﺎﺣ ﻲﻓ ﻭﺃ ﺎﻧﺮﺘﻣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﻖﻟ ،ﺮﻋ ﻭﺃ ﺔﻀﻔﺨﻨ ﺕﺎﻮﻨﻌﻣ\nﺭﺮﻀﻟﺍ ﻦﻣ %30 ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﻖﻠﻟﺍ"
+                  "desc": "ﻭﺃ ﺎﻧﺮﺘﻣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺕﺎﻮﻨﻌﻣ ﺔﻟﺎﺣ ﻲﻓ\nﻖﻟ ،ﺮﻋ ﻭﺃ ﺔﻀﻔﺨﻨ\nﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\nﺭﺮﻀﻟﺍ ﻦﻣ 30%\nﻖﻠﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ"
                 }
               ]
             }
@@ -744,10 +744,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ"
                 }
               ]
             }
@@ -762,13 +762,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 7 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "7 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 7 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "7 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻲﻓ ﻻﻭ ﺎﻧﺮﺘﻣ ﻑﺪﻬﻟﺍ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ\n،ﺮﻋ ﻻﻭ ﺔﻀﻔﺨﻨ ﺕﺎﻮﻨﻌﻣ ﺔﻟﺎﺣ\nﻦﻣ %50 ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
+                  "desc": "ﻑﺪﻬﻟﺍ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ\nﺔﻟﺎﺣ ﻲﻓ ﻻﻭ ﺎﻧﺮﺘﻣ\nﻻﻭ ﺔﻀﻔﺨﻨ ﺕﺎﻮﻨﻌﻣ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،ﺮﻋ\nﺭﺮﻀﻟﺍ ﻦﻣ %50 ﻝﺩﺎﻌﻳ\nﻖﻠﻟﺍ"
                 }
               ]
             }
@@ -783,13 +783,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻲﻓ ﻻﻭ ﺎﻧﺮﺘﻣ ﻑﺪﻬﻟﺍ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ\n،ﺮﻋ ﻻﻭ ﺔﻀﻔﺨﻨ ﺕﺎﻮﻨﻌﻣ ﺔﻟﺎﺣ\nﻦﻣ %50 ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
+                  "desc": "ﻑﺪﻬﻟﺍ ﻦﻜﻳ ﻢﻟ ﺍﺫﺇ\nﺔﻟﺎﺣ ﻲﻓ ﻻﻭ ﺎﻧﺮﺘﻣ\nﻻﻭ ﺔﻀﻔﺨﻨ ﺕﺎﻮﻨﻌﻣ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،ﺮﻋ\nﺭﺮﻀﻟﺍ ﻦﻣ %50 ﻝﺩﺎﻌﻳ\nﻖﻠﻟﺍ"
                 }
               ]
             }
@@ -809,7 +809,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttackHead]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttackHead]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -824,10 +824,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vulnerable]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttackHead]\nﻲﻓ [Vulnerable] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
                 }
               ]
             }
@@ -842,13 +842,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vulnerable]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻲﻓ [Vulnerable] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vulnerable]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttackHead]\nﻲﻓ [Vulnerable] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
                 }
               ]
             }
@@ -863,12 +863,12 @@
           "level": 1,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺿ 2+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﺎﻬﻴﻠﻋ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]",
+          "desc": "ﺕﺍﺪﺣﻮﻟﺍ ﺿ 2+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﺎﻬﻴﻠﻋ ﻲﺘﻟﺍ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻲﻟﺎﺘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -878,12 +878,12 @@
           "level": 3,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺿ 2+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﺎﻬﻴﻠﻋ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]",
+          "desc": "ﺕﺍﺪﺣﻮﻟﺍ ﺿ 2+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﺎﻬﻴﻠﻋ ﻲﺘﻟﺍ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻲﻟﺎﺘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -893,12 +893,12 @@
           "level": 4,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺿ 2+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﺎﻬﻴﻠﻋ\nﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Combustion] ﻦﻣ 1\n(%100 ﻰﺼﻗﺃ\nﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]",
+          "desc": "ﺕﺍﺪﺣﻮﻟﺍ ﺿ 2+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﺎﻬﻴﻠﻋ ﻲﺘﻟﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n[Combustion] ﻦﻣ 1 ﻜﻟ 5%+\nﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ\n(100%\n2+ ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻓ [Enhancement] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -908,15 +908,15 @@
           "level": 5,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺿ 2+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﺎﻬﻴﻠﻋ\nﺍﺮﺿ ﻖﻟ <style=\"highlight\">[BeforeAttack]</style>\n<style=\"highlight\">ﻉﻮﻤﺠﻣ ﻦﻣ 1</style> ﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺤﺑ) <style=\"highlight\">ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [Combustion]</style>\n(%100 ﻰﺼﻗﺃ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]",
+          "desc": "ﺕﺍﺪﺣﻮﻟﺍ ﺿ 2+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﺎﻬﻴﻠﻋ ﻲﺘﻟﺍ\nﺍﺮﺿ ﻖﻟ <style=\"highlight\">[BeforeAttack]</style>\n<style=\"highlight\">1</style> ﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n<style=\"highlight\">ﻰﻠﻋ [Combustion] ﻉﻮﻤﺠﻣ ﻦﻣ</style>\nﻰﺼﻗﺃ ﺤﺑ) <style=\"highlight\">ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ</style>\n(100%\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻲﻟﺎﺘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">ﻦﻣ ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">ﻰﻠﻋ [Combustion])) ﻩﺭﺍﺪﻘﻣ ﺐﻀﻐﻟﺍ</style>\n<style=\"highlight\">ﻩﺬﻬﻟ ﻲﺋﺎﻬﻨﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ %(2 × ﻑﺪﻬﻟﺍ</style>\n<style=\"highlight\">(%20 ﻰﺼﻗﺃ ﺤﺑ) (ﺔﻠﻤﻟﺍ</style>"
+                  "desc": "<style=\"highlight\">ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">ﺐﻀﻐﻟﺍ ﻦﻣ ﺍﺮﺿ</style>\n<style=\"highlight\">ﻰﻠﻋ [Combustion])) ﻩﺭﺍﺪﻘﻣ</style>\n<style=\"highlight\">ﻦﻣ %(2 × ﻑﺪﻬﻟﺍ</style>\n<style=\"highlight\">ﻩﺬﻬﻟ ﻲﺋﺎﻬﻨﻟﺍ ﺭﺮﻀﻟﺍ</style>\n<style=\"highlight\">ﻰﺼﻗﺃ ﺤﺑ) (ﺔﻠﻤﻟﺍ</style>\n<style=\"highlight\">(20%</style>"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -931,12 +931,12 @@
           "level": 1,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ\nﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺿ 2+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﺎﻬﻴﻠﻋ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Combustion]",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ\nﺿ 2+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\nﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ\n[Combustion] ﺎﻬﻴﻠﻋ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻞﺼﺣﺍ [EnemyKillFail] ﻲﻟﺎﺘﻟﺍ\nﻲﻓ [Combustion] ﻦﻣ 10 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -946,12 +946,12 @@
           "level": 3,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺿ 4+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﻚﻠﺘﻤﺗ\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\n[Combustion] ﻦﻣ 10ﻭ [Enhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺕﺍﺪﺣﻮﻟﺍ ﺿ 4+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﻚﻠﺘﻤﺗ ﻲﺘﻟﺍ\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻞﺼﺣﺍ [EnemyKillFail] ﻲﻟﺎﺘﻟﺍ\nﻦﻣ 3 ﻰﻠﻋ\nﻦﻣ 10ﻭ [Enhancement]\n[Combustion]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -961,12 +961,12 @@
           "level": 4,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺿ 4+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﻚﻠﺘﻤﺗ\nﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Combustion] ﻦﻣ 1\n(%100 ﻰﺼﻗﺃ\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\n[Combustion] ﻦﻣ 10ﻭ [Enhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺕﺍﺪﺣﻮﻟﺍ ﺿ 4+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﻚﻠﺘﻤﺗ ﻲﺘﻟﺍ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ\n[Combustion] ﻦﻣ 1 ﻜﻟ 5%+\nﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ\n(100%\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻞﺼﺣﺍ [EnemyKillFail] ﻲﻟﺎﺘﻟﺍ\nﻦﻣ 3 ﻰﻠﻋ\nﻦﻣ 10ﻭ [Enhancement]\n[Combustion]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -976,7 +976,7 @@
           "level": 5,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﺿ 4+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﻚﻠﺘﻤﺗ\nﺍﺮﺿ ﻖﻟ <style=\"highlight\">[BeforeAttack]</style>\n<style=\"highlight\">ﻉﻮﻤﺠﻣ ﻦﻣ 1</style> ﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺤﺑ) <style=\"highlight\">ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [Combustion]</style>\n(%100 ﻰﺼﻗﺃ\n<style=\"highlight\">16- ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [DefeatDuel]</style>\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\n[Combustion] ﻦﻣ 10ﻭ [Enhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺕﺍﺪﺣﻮﻟﺍ ﺿ 4+ ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ\n[Combustion] ﻚﻠﺘﻤﺗ ﻲﺘﻟﺍ\nﺍﺮﺿ ﻖﻟ <style=\"highlight\">[BeforeAttack]</style>\n<style=\"highlight\">1</style> ﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n<style=\"highlight\">ﻰﻠﻋ [Combustion] ﻉﻮﻤﺠﻣ ﻦﻣ</style>\nﻰﺼﻗﺃ ﺤﺑ) <style=\"highlight\">ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ</style>\n(100%\n<style=\"highlight\">ﺓﻘﻟﺍ [DefeatDuel]</style>\n[EnemyKill] <style=\"highlight\">16- ﺔﺳﺎﺳﻷﺍ</style>\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ\nﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻞﺼﺣﺍ [EnemyKillFail] ﻲﻟﺎﺘﻟﺍ\nﻦﻣ 3 ﻰﻠﻋ\nﻦﻣ 10ﻭ [Enhancement]\n[Combustion]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
           "coinlist": [
             {
               "coindescs": [
@@ -984,10 +984,10 @@
                   "desc": "<style=\"highlight\">[SuperCoin]</style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﻦﻣ ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">ﻰﻠﻋ [Combustion])) ﻝﺩﺎﻌﻳ ﺐﻀﻐﻟﺍ</style>\n<style=\"highlight\">ﻩﺬﻬﻟ ﻲﺋﺎﻬﻨﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ %(3 × ﻑﺪﻬﻟﺍ</style>\n<style=\"highlight\">(%30 ﻰﺼﻗﺃ ﺤﺑ) (ﺔﻠﻤﻟﺍ</style>"
+                  "desc": "<style=\"highlight\">ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">ﻝﺩﺎﻌﻳ ﺐﻀﻐﻟﺍ ﻦﻣ ﺍﺮﺿ</style>\n<style=\"highlight\">ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Combustion]))</style>\n<style=\"highlight\">ﺭﺮﻀﻟﺍ ﻦﻣ %(3 ×</style>\n<style=\"highlight\">(ﺔﻠﻤﻟﺍ ﻩﺬﻬﻟ ﻲﺋﺎﻬﻨﻟﺍ</style>\n<style=\"highlight\">(%30 ﻰﺼﻗﺃ ﺤﺑ)</style>"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -1007,16 +1007,16 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\n[Binding] ﻦﻣ 3 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 2 ﻰﻠﻋ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -1031,19 +1031,19 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\n[Binding] ﻦﻣ 5 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 4 ﻰﻠﻋ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 2 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
                 }
               ]
             }
@@ -1058,19 +1058,19 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\n[Binding] ﻦﻣ 3 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 3 ﻰﻠﻋ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 2 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
                 }
               ]
             }
@@ -1085,12 +1085,12 @@
           "level": 1,
           "name": "<nobr>ﺔﺘﺨﻣ ﺔﺑﺮﺿ</nobr>",
           "abName": "<nobr>؟ﺎﺟﻮﻣ ﺎﺮﺿ ؟ﺏﻀ ﻥﺃ ﺪﻳﺮﺗﺃ</nobr>",
-          "desc": "ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]",
+          "desc": "3 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -1100,12 +1100,12 @@
           "level": 3,
           "name": "<nobr>ﺔﺘﺨﻣ ﺔﺑﺮﺿ</nobr>",
           "abName": "<nobr>؟ﺎﺟﻮﻣ ﺎﺮﺿ ؟ﺏﻀ ﻥﺃ ﺪﻳﺮﺗﺃ</nobr>",
-          "desc": "ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺔﺣﺍﺮﺠﻟﺍ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "desc": "3 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[EndSkill] ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ\nﺔﺣﺍﺮﺠﻟﺍ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -1120,12 +1120,12 @@
           "level": 1,
           "name": "<nobr>ﺔﺘﺨﻣ ﺔﺑﺮﺿ</nobr>",
           "abName": "<nobr>؟ﺎﺟﻮﻣ ﺎﺮﺿ ؟ﺏﻀ ﻥﺃ ﺪﻳﺮﺗﺃ</nobr>",
-          "desc": "ﺔﺣﺍﺮﺠﻟﺍ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "desc": "2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺣﺍﺮﺠﻟﺍ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -1135,15 +1135,15 @@
           "level": 3,
           "name": "<nobr>ﺔﺘﺨﻣ ﺔﺑﺮﺿ</nobr>",
           "abName": "<nobr>؟ﺎﺟﻮﻣ ﺎﺮﺿ ؟ﺏﻀ ﻥﺃ ﺪﻳﺮﺗﺃ</nobr>",
-          "desc": "ﺔﺣﺍﺮﺠﻟﺍ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "desc": "2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺣﺍﺮﺠﻟﺍ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ %30 ﺭﺍﺪﻘﻤﺑ ﺢﺮﺘﻟﺍ ﺔﺒﺘﻋ ﺩ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
+                  "desc": "ﺭﺍﺪﻘﻤﺑ ﺢﺮﺘﻟﺍ ﺔﺒﺘﻋ ﺩ\nﺭﺮﻀﻟﺍ ﻦﻣ 30%\nﻖﻠﻟﺍ"
                 }
               ]
             }
@@ -1158,7 +1158,7 @@
           "level": 1,
           "name": "ﺓﺩﺭﺎﻄﻟﺍ",
           "abName": "<nobr>ﻱﻭﺎﻤﺴﻟﺍ ﺩﺠﻟﺍ ﺐﺗﺎﻛ</nobr>",
-          "desc": "ﺀﺎﻔﻠﻟﺍ ﻦﻣ 2 ﺔﺻ ﺪﻌﺘﺳﺍ [EndSkill]\nﻦﻣ %15 ﺭﺍﺪﻘﻤﺑ ﺻ ﻗﻷﺍ ﻦﻳﺮﺧﻵﺍ\nﻢﻬﺘﺻ ﻰﺼﻗﺃ",
+          "desc": "2 ﺔﺻ ﺪﻌﺘﺳﺍ [EndSkill]\nﻗﻷﺍ ﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ ﻦﻣ\nﻰﺼﻗﺃ ﻦﻣ %15 ﺭﺍﺪﻘﻤﺑ ﺻ\nﻢﻬﺘﺻ",
           "coinlist": [
             {
               "coindescs": [
@@ -1173,7 +1173,7 @@
           "level": 3,
           "name": "ﺓﺩﺭﺎﻄﻟﺍ",
           "abName": "<nobr>ﻱﻭﺎﻤﺴﻟﺍ ﺩﺠﻟﺍ ﺐﺗﺎﻛ</nobr>",
-          "desc": "ﺀﺎﻔﻠﻟﺍ ﻦﻣ 2 ﺔﺻ ﺪﻌﺘﺳﺍ [EndSkill]\nﻦﻣ %30 ﺭﺍﺪﻘﻤﺑ ﺻ ﻗﻷﺍ ﻦﻳﺮﺧﻵﺍ\nﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 2 ﻢﻬﺤﻨﻣﺍﻭ ؛ﻢﻬﺘﺻ ﻰﺼﻗﺃ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "desc": "2 ﺔﺻ ﺪﻌﺘﺳﺍ [EndSkill]\nﻗﻷﺍ ﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ ﻦﻣ\nﻰﺼﻗﺃ ﻦﻣ %30 ﺭﺍﺪﻘﻤﺑ ﺻ\nﻦﻣ 2 ﻢﻬﺤﻨﻣﺍﻭ ؛ﻢﻬﺘﺻ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -1193,7 +1193,7 @@
           "level": 1,
           "name": "ﺓﺩﺭﺎﻄﻟﺍ",
           "abName": "<nobr>ﻱﻭﺎﻤﺴﻟﺍ ﺩﺠﻟﺍ ﺐﺗﺎﻛ</nobr>",
-          "desc": "ﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ [CantIdentify]\n[Vulnerable] ﻦﻣ 1 ﺢﻨﻣﺍ [EndSkill]\nﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp] ﻦﻣ 2ﻭ\nﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ ﻦﻣ 2ـﻟ ﻲﻟﺎﺘﻟﺍ\nﺻ ﻗﻷﺍ",
+          "desc": "ﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ [CantIdentify]\nﻦﻣ 1 ﺢﻨﻣﺍ [EndSkill]\nﻦﻣ 2ﻭ [Vulnerable]\nﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]\nﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ ﻦﻣ 2ـﻟ ﻲﻟﺎﺘﻟﺍ\nﺻ ﻗﻷﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -1208,7 +1208,7 @@
           "level": 3,
           "name": "ﺓﺩﺭﺎﻄﻟﺍ",
           "abName": "<nobr>ﻱﻭﺎﻤﺴﻟﺍ ﺩﺠﻟﺍ ﺐﺗﺎﻛ</nobr>",
-          "desc": "ﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ [CantIdentify]\n[Vulnerable] ﻦﻣ 2 ﺢﻨﻣﺍ [EndSkill]\nﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp] ﻦﻣ 3ﻭ\nﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ ﻦﻣ 2ـﻟ ﻲﻟﺎﺘﻟﺍ\nﺻ ﻗﻷﺍ",
+          "desc": "ﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ [CantIdentify]\nﻦﻣ 2 ﺢﻨﻣﺍ [EndSkill]\nﻦﻣ 3ﻭ [Vulnerable]\nﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]\nﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ ﻦﻣ 2ـﻟ ﻲﻟﺎﺘﻟﺍ\nﺻ ﻗﻷﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -1233,7 +1233,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Sinking]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttackHead]\n[Sinking] ﻦﻣ"
                 }
               ]
             }
@@ -1248,7 +1248,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ"
                 }
               ]
             }
@@ -1263,10 +1263,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 2- :ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [EndSkill]\n؛ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺠﻟ ﻞﻘﻌﻟﺍ ﻥﺍﺪﻘﻓ ﺔﻴﻟﺎﻌﻓ\nﺪﻨﻋ ﺩﻮﻘﻔﻤﻟﺍ ﻞﻘﻌﻟﺍ ﻦﻣ 2-\nE.G.O ﻡﺍﺪﺨﺘﺳﺍ"
+                  "desc": "ﻲﻓ [EndSkill]\nﻦﻣ 2- :ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﻞﻘﻌﻟﺍ ﻥﺍﺪﻘﻓ ﺔﻴﻟﺎﻌﻓ\nﻦﻣ 2- ؛ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺠﻟ\nﺪﻨﻋ ﺩﻮﻘﻔﻤﻟﺍ ﻞﻘﻌﻟﺍ\nE.G.O ﻡﺍﺪﺨﺘﺳﺍ"
                 }
               ]
             }
@@ -1286,10 +1286,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻉﺎﻓﺪﻟﺍ ﺓﻗ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﺓﻗ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻉﺎﻓﺪﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[DefenseDown]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[DefenseDown]"
                 }
               ]
             }
@@ -1304,10 +1304,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻉﺎﻓﺪﻟﺍ ﺓﻗ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﺓﻗ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻉﺎﻓﺪﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[DefenseDown]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[DefenseDown]"
                 }
               ]
             }
@@ -1322,10 +1322,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻉﺎﻓﺪﻟﺍ ﺓﻗ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﺓﻗ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻉﺎﻓﺪﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[DefenseDown]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[DefenseDown]"
                 }
               ]
             }
@@ -1340,18 +1340,18 @@
           "level": 1,
           "name": "<nobr>ﺔﺩﺭﻭ ﺔﺒﻏﺭ</nobr>",
           "abName": "<nobr>ﻱﺩﺭﻮﻟﺍ ﺀﺍﺬﺤﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﻋﺮ ﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ",
+          "desc": "[CantIdentify]\nﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻋﺮ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻉﺎﻓﺪﻟﺍ ﺓﻗ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﺓﻗ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻉﺎﻓﺪﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[DefenseDown]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[DefenseDown]"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttackTail]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttackTail]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -1361,18 +1361,18 @@
           "level": 3,
           "name": "<nobr>ﺔﺩﺭﻭ ﺔﺒﻏﺭ</nobr>",
           "abName": "<nobr>ﻱﺩﺭﻮﻟﺍ ﺀﺍﺬﺤﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﻋﺮ ﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ",
+          "desc": "[CantIdentify]\nﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻋﺮ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻉﺎﻓﺪﻟﺍ ﺓﻗ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﺓﻗ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻉﺎﻓﺪﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[DefenseDown]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[DefenseDown]"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -1382,18 +1382,18 @@
           "level": 4,
           "name": "<nobr>ﺔﺩﺭﻭ ﺔﺒﻏﺭ</nobr>",
           "abName": "<nobr>ﻱﺩﺭﻮﻟﺍ ﺀﺍﺬﺤﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﻋﺮ ﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ",
+          "desc": "[CantIdentify]\nﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻋﺮ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻉﺎﻓﺪﻟﺍ ﺓﻗ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﺓﻗ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻉﺎﻓﺪﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[DefenseDown]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[DefenseDown]"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -1413,10 +1413,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement] ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻦﻣ 1 ﻰﻠﻋ\n[Enhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Agility] ﻦﻣ 2 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -1431,10 +1431,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ\n[Enhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\n[Agility] ﻦﻣ 3 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -1449,13 +1449,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ\n[Enhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\n[Agility] ﻦﻣ 3 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKill]\nﻦﻣ 2 ﻰﻠﻋ\n[Enhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -1470,12 +1470,12 @@
           "level": 1,
           "name": "ﻝﻮﺒﻴﻠﻴﺗ",
           "abName": "<nobr>ﻕﺎﻗﻟﺍ ﺔﺳﺍﺮﺣ ﺐﻠﻛ</nobr>",
-          "desc": "ﻰﻠﻋ ﻞﺼﺤﺘﻟ [Charge] ﺩﺪﻋ ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ\nﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ ﻦﻣ 3+",
+          "desc": "[Charge] ﺩﺪﻋ ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ\nﺓﻗ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺤﺘﻟ\nﺓﺭﺎﻬﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "3+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackTail]\n[Charge] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackTail]\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ\n[Charge]"
                 }
               ]
             }
@@ -1485,12 +1485,12 @@
           "level": 3,
           "name": "ﻝﻮﺒﻴﻠﻴﺗ",
           "abName": "<nobr>ﻕﺎﻗﻟﺍ ﺔﺳﺍﺮﺣ ﺐﻠﻛ</nobr>",
-          "desc": "[Charge] ﺩﺪﻋ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺪﺴﺤﻟﺍ ﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [Charge] ﺩﺪﻋ ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ\nﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ ﻦﻣ 3+",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Charge] ﺩﺪﻋ\nﺪﺴﺤﻟﺍ\n[Charge] ﺩﺪﻋ ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ\nﺓﻗ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺤﺘﻟ\nﺓﺭﺎﻬﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "5+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackTail]\n[Charge] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackTail]\nﺩﺪﻋ ﻦﻣ 5+ ﻰﻠﻋ\n[Charge]"
                 }
               ]
             }
@@ -1500,12 +1500,12 @@
           "level": 4,
           "name": "ﻝﻮﺒﻴﻠﻴﺗ",
           "abName": "<nobr>ﻕﺎﻗﻟﺍ ﺔﺳﺍﺮﺣ ﺐﻠﻛ</nobr>",
-          "desc": "[Charge] ﺩﺪﻋ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺪﺴﺤﻟﺍ ﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [Charge] ﺩﺪﻋ ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ\n(12 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ ﻦﻣ 3+",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Charge] ﺩﺪﻋ\nﺪﺴﺤﻟﺍ\n[Charge] ﺩﺪﻋ ﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ\nﺓﻗ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺤﺘﻟ\n(12 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺭﺎﻬﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "5+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackTail]\n[Charge] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackTail]\nﺩﺪﻋ ﻦﻣ 5+ ﻰﻠﻋ\n[Charge]"
                 }
               ]
             }
@@ -1520,12 +1520,12 @@
           "level": 1,
           "name": "ﻝﻮﺒﻴﻠﻴﺗ",
           "abName": "<nobr>ﻕﺎﻗﻟﺍ ﺔﺳﺍﺮﺣ ﺐﻠﻛ</nobr>",
-          "desc": "ﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ [CantIdentify]\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [Charge] ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ\nﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ ﻦﻣ 6+",
+          "desc": "ﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ [CantIdentify]\n[Charge] ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ ﻦﻣ 6+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vulnerable] ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Vulnerable] ﻦﻣ 3 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -1535,12 +1535,12 @@
           "level": 3,
           "name": "ﻝﻮﺒﻴﻠﻴﺗ",
           "abName": "<nobr>ﻕﺎﻗﻟﺍ ﺔﺳﺍﺮﺣ ﺐﻠﻛ</nobr>",
-          "desc": "ﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ [CantIdentify]\n[Charge] ﺩﺪﻋ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺪﺴﺤﻟﺍ ﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [Charge] ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ\nﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ ﻦﻣ 10+",
+          "desc": "ﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ [CantIdentify]\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Charge] ﺩﺪﻋ\nﺪﺴﺤﻟﺍ\n[Charge] ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ ﻦﻣ 10+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vulnerable] ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Vulnerable] ﻦﻣ 3 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -1550,12 +1550,12 @@
           "level": 4,
           "name": "ﻝﻮﺒﻴﻠﻴﺗ",
           "abName": "<nobr>ﻕﺎﻗﻟﺍ ﺔﺳﺍﺮﺣ ﺐﻠﻛ</nobr>",
-          "desc": "ﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ [CantIdentify]\n[Charge] ﺩﺪﻋ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺪﺴﺤﻟﺍ ﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [Charge] ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ\nﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ ﻦﻣ 15+",
+          "desc": "ﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﺗ [CantIdentify]\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Charge] ﺩﺪﻋ\nﺪﺴﺤﻟﺍ\n[Charge] ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ ﻦﻣ 15+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Vulnerable] ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackHead]\n[Vulnerable] ﻦﻣ 3 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -1570,15 +1570,15 @@
           "level": 1,
           "name": "<nobr>ﺔﻔﻃﺎﺨﻟﺍ ﺔﺑﺮﺤﻟﺍ</nobr>",
           "abName": "ﻞﻴﻋﺎﻤﺳﺇ",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackHead]\n[Vibration]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttackHead]\n[Vibration] ﻦﻣ"
                 }
               ]
             }
@@ -1588,15 +1588,15 @@
           "level": 3,
           "name": "<nobr>ﺔﻔﻃﺎﺨﻟﺍ ﺔﺑﺮﺤﻟﺍ</nobr>",
           "abName": "ﻞﻴﻋﺎﻤﺳﺇ",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﻦﻣ"
                 }
               ]
             }
@@ -1606,15 +1606,15 @@
           "level": 4,
           "name": "<nobr>ﺔﻔﻃﺎﺨﻟﺍ ﺔﺑﺮﺤﻟﺍ</nobr>",
           "abName": "ﻞﻴﻋﺎﻤﺳﺇ",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﻦﻣ"
                 },
                 {
                   "desc": "ﻞﻓ [OnSucceedAttack]\n[VibrationExplosion]"
@@ -1632,15 +1632,15 @@
           "level": 1,
           "name": "<nobr>ﺔﺩﺭﻭ ﺔﺒﻏﺭ</nobr>",
           "abName": "<nobr>ﻱﺩﺭﻮﻟﺍ ﺀﺍﺬﺤﻟﺍ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\nﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻡﻮﺠﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -1650,15 +1650,15 @@
           "level": 3,
           "name": "<nobr>ﺔﺩﺭﻭ ﺔﺒﻏﺭ</nobr>",
           "abName": "<nobr>ﻱﺩﺭﻮﻟﺍ ﺀﺍﺬﺤﻟﺍ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 7 ﻖﻟ [OnSucceedAttack]\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "7 ﻖﻟ [OnSucceedAttack]\nﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻡﻮﺠﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -1668,18 +1668,18 @@
           "level": 4,
           "name": "<nobr>ﺔﺩﺭﻭ ﺔﺒﻏﺭ</nobr>",
           "abName": "<nobr>ﻱﺩﺭﻮﻟﺍ ﺀﺍﺬﺤﻟﺍ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\nﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻡﻮﺠﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -1694,18 +1694,18 @@
           "level": 1,
           "name": "<nobr>ﺔﺩﺭﻭ ﺔﺒﻏﺭ</nobr>",
           "abName": "<nobr>ﻱﺩﺭﻮﻟﺍ ﺀﺍﺬﺤﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﻋﺮ ﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ",
+          "desc": "[CantIdentify]\nﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻋﺮ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\nﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻡﻮﺠﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttackHead]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttackHead]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -1715,18 +1715,18 @@
           "level": 3,
           "name": "<nobr>ﺔﺩﺭﻭ ﺔﺒﻏﺭ</nobr>",
           "abName": "<nobr>ﻱﺩﺭﻮﻟﺍ ﺀﺍﺬﺤﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﻋﺮ ﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ",
+          "desc": "[CantIdentify]\nﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻋﺮ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 7 ﻖﻟ [OnSucceedAttack]\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "7 ﻖﻟ [OnSucceedAttack]\nﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻡﻮﺠﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -1736,18 +1736,18 @@
           "level": 4,
           "name": "<nobr>ﺔﺩﺭﻭ ﺔﺒﻏﺭ</nobr>",
           "abName": "<nobr>ﻱﺩﺭﻮﻟﺍ ﺀﺍﺬﺤﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﻋﺮ ﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ",
+          "desc": "[CantIdentify]\nﻉﺮﺳﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻋﺮ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\nﻡﻮﺠﻬﻟﺍ ﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ"
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\nﻯﻮﺘﺴ ﺽﺎﻔﺨﻧﺍ ﻦﻣ\nﻡﻮﺠﻬﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -1762,15 +1762,15 @@
           "level": 1,
           "name": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻤﺠﻧ</nobr>",
           "abName": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻋ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻒﺼﻧ ﺭﺍﺪﻘﻤﺑ [Combustion] ﻖﻟ\nﺐﻀﻐﻟﺍ ﻦﻴﻧﺭ"
+                  "desc": "ﺭﺍﺪﻘﻤﺑ [Combustion] ﻖﻟ\nﺐﻀﻐﻟﺍ ﻦﻴﻧﺭ ﻒﺼﻧ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 3 ﻰﻠﻋ [Combustion]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\n3 ﻰﻠﻋ [Combustion] ﻦﻣ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ"
                 }
               ]
             }
@@ -1780,18 +1780,18 @@
           "level": 3,
           "name": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻤﺠﻧ</nobr>",
           "abName": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻋ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺔﺒﺘﻋ ﻊﻔﺗﺮﺗ [OnSucceedAttackHead]\nﺭﺮﻀﻟﺍ ﻦﻣ %40 ﺭﺍﺪﻘﻤﺑ ﺢﺮﺘﻟﺍ\nﻖﻠﻟﺍ"
+                  "desc": "ﻊﻔﺗﺮﺗ [OnSucceedAttackHead]\nﺭﺍﺪﻘﻤﺑ ﺢﺮﺘﻟﺍ ﺔﺒﺘﻋ\nﺭﺮﻀﻟﺍ ﻦﻣ 40%\nﻖﻠﻟﺍ"
                 },
                 {
-                  "desc": "ﻖﻟ [OnSucceedAttack]\nﺐﻀﻐﻟﺍ ﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Combustion]"
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Combustion]\nﺐﻀﻐﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 3 ﻰﻠﻋ [Combustion]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\n3 ﻰﻠﻋ [Combustion] ﻦﻣ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ"
                 }
               ]
             }
@@ -1801,18 +1801,18 @@
           "level": 4,
           "name": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻤﺠﻧ</nobr>",
           "abName": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻋ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺔﺒﺘﻋ ﻊﻔﺗﺮﺗ [OnSucceedAttackHead]\nﺭﺮﻀﻟﺍ ﻦﻣ %40 ﺭﺍﺪﻘﻤﺑ ﺢﺮﺘﻟﺍ\nﻖﻠﻟﺍ"
+                  "desc": "ﻊﻔﺗﺮﺗ [OnSucceedAttackHead]\nﺭﺍﺪﻘﻤﺑ ﺢﺮﺘﻟﺍ ﺔﺒﺘﻋ\nﺭﺮﻀﻟﺍ ﻦﻣ 40%\nﻖﻠﻟﺍ"
                 },
                 {
-                  "desc": "ﻖﻟ [OnSucceedAttack]\nﺐﻀﻐﻟﺍ ﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Combustion]"
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Combustion]\nﺐﻀﻐﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [EndSkillHead]\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 3 ﻰﻠﻋ [Combustion]"
+                  "desc": "[EndSkillHead]\n[Combustion] ﻦﻣ 5 ﻖﻟ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 3 ﻰﻠﻋ"
                 }
               ]
             }
@@ -1827,12 +1827,12 @@
           "level": 1,
           "name": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻤﺠﻧ</nobr>",
           "abName": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻋ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ ﺔﺻ ﺮﺴﺧﺍ [WhenUse]\nﻚﺘﺻ ﻰﺼﻗﺃ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺔﺻ ﺮﺴﺧﺍ [WhenUse]\nﻰﺼﻗﺃ ﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ\nﻚﺘﺻ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻖﻟ [OnSucceedAttack]\nﻰﻠﻋ ﺐﻀﻐﻟﺍ ﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Combustion]\nﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ"
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Combustion]\nﻊﻴﻤﺟ ﻰﻠﻋ ﺐﻀﻐﻟﺍ\nﺕﺍﺪﺣﻮﻟﺍ"
                 }
               ]
             }
@@ -1842,15 +1842,15 @@
           "level": 3,
           "name": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻤﺠﻧ</nobr>",
           "abName": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻋ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ ﺔﺻ ﺮﺴﺧﺍ [WhenUse]\nﻚﺘﺻ ﻰﺼﻗﺃ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺔﺻ ﺮﺴﺧﺍ [WhenUse]\nﻰﺼﻗﺃ ﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ\nﻚﺘﺻ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻖﻟ [OnSucceedAttack]\nﻦﻴﻧﺭ ﻦﻣ (2x) ﺭﺍﺪﻘﻤﺑ [Combustion]\nﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ﺐﻀﻐﻟﺍ"
+                  "desc": "ﻖﻟ [OnSucceedAttack]\n(2x) ﺭﺍﺪﻘﻤﺑ [Combustion]\nﻰﻠﻋ ﺐﻀﻐﻟﺍ ﻦﻴﻧﺭ ﻦﻣ\nﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ"
                 },
                 {
-                  "desc": "ﺢﺮﺘﻟﺍ ﺔﺒﺘﻋ ﻊﻓﺭﺍ [OnSucceedAttack]\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ %60 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "ﺔﺒﺘﻋ ﻊﻓﺭﺍ [OnSucceedAttack]\nﻦﻣ %60 ﺭﺍﺪﻘﻤﺑ ﺢﺮﺘﻟﺍ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
                 }
               ]
             }
@@ -1860,15 +1860,15 @@
           "level": 4,
           "name": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻤﺠﻧ</nobr>",
           "abName": "<nobr>ﻒﻐﺸﻟﺍ ﺓﺮﻫﺯ ﺔﻋ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ ﺔﺻ ﺮﺴﺧﺍ [WhenUse]\nﻚﺘﺻ ﻰﺼﻗﺃ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺔﺻ ﺮﺴﺧﺍ [WhenUse]\nﻰﺼﻗﺃ ﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ\nﻚﺘﺻ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[Combustion] ﻖﻟ [EndSkill]\nﻊﻴﻤﺟ ﻰﻠﻋ (ﺐﻀﻐﻟﺍ ﻦﻴﻧﺭ * 2) ﺭﺍﺪﻘﻤﺑ\nﺕﺍﺪﺣﻮﻟﺍ"
+                  "desc": "ﻖﻟ [EndSkill]\n* 2) ﺭﺍﺪﻘﻤﺑ [Combustion]\nﻰﻠﻋ (ﺐﻀﻐﻟﺍ ﻦﻴﻧﺭ\nﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ"
                 },
                 {
-                  "desc": "ﺢﺮﺘﻟﺍ ﺔﺒﺘﻋ ﻊﻓﺭﺍ [OnSucceedAttack]\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ %60 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "ﺔﺒﺘﻋ ﻊﻓﺭﺍ [OnSucceedAttack]\nﻦﻣ %60 ﺭﺍﺪﻘﻤﺑ ﺢﺮﺘﻟﺍ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
                 }
               ]
             }
@@ -1883,12 +1883,12 @@
           "level": 1,
           "name": "<nobr>ﻰﻘﻠ ﺎﻣ</nobr>",
           "abName": "ﻥﻮﻳﺩﻭﺭ",
-          "desc": "ﻖﻟ ،+%50 ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ",
+          "desc": "ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،+50%\n%10+ ﺔﺒﺴﻨﺑ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ"
                 }
               ]
             }
@@ -1898,12 +1898,12 @@
           "level": 3,
           "name": "<nobr>ﻰﻘﻠ ﺎﻣ</nobr>",
           "abName": "ﻥﻮﻳﺩﻭﺭ",
-          "desc": "ﻖﻟ ،+%50 ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ",
+          "desc": "ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،+50%\n%30+ ﺔﺒﺴﻨﺑ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ"
                 }
               ]
             }
@@ -1913,18 +1913,18 @@
           "level": 4,
           "name": "<nobr>ﻰﻘﻠ ﺎﻣ</nobr>",
           "abName": "ﻥﻮﻳﺩﻭﺭ",
-          "desc": "ﻖﻟ ،+%50 ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ",
+          "desc": "ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،+50%\n%30+ ﺔﺒﺴﻨﺑ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻓ ﻞﻘﻌﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ ﺔﻴﻟﺎﻌﻓ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺔﻴﻟﺎﻌﻓ ﻦﻣ 2+ ﻰﻠﻋ\nﻲﻓ ﻞﻘﻌﻟﺍ ﺓﺩﺎﻌﺘﺳﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2- ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻞﻘﻌﻟﺍ ﻥﺍﺪﻘﻓ ﺔﻴﻟﺎﻌﻓ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺔﻴﻟﺎﻌﻓ ﻦﻣ 2- ﻰﻠﻋ\nﺭﻭﺪﻟﺍ ﻲﻓ ﻞﻘﻌﻟﺍ ﻥﺍﺪﻘﻓ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -1944,7 +1944,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -1959,10 +1959,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ"
                 }
               ]
             }
@@ -1972,7 +1972,7 @@
           "level": 5,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "<style=\"highlight\">ﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</style>\n<style=\"highlight\">(%30 ﻰﺼﻗﺃ ﺤﺑ) ﻦﻴﻧﺭ ﻰﻠﻋﺃ ﻦﻣ ﺔﻄﻘ</style>\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻦﻣ 1ﻭ [CrimsonResultUp]\n</style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [CrimsonDamageUp]",
+          "desc": "<style=\"highlight\">ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</style>\n<style=\"highlight\">ﻰﻠﻋﺃ ﻦﻣ ﺔﻄﻘ ﻜﻟ 5%+</style>\n<style=\"highlight\">(%30 ﻰﺼﻗﺃ ﺤﺑ) ﻦﻴﻧﺭ</style>\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻦﻣ 1\nﻦﻣ 1ﻭ [CrimsonResultUp]\nﺭﻭﺪﻟﺍ ﻲﻓ [CrimsonDamageUp]\n</style>ﻲﻟﺎﺘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -1983,7 +1983,7 @@
                   "desc": "<style=\"highlight\">[UnBrokenCoinOnSucceedAttack]</style>\n[Combustion] ﻦﻣ 6 ﻖﻟ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻓ [CrimsonTakeDamageUp]\n<style=\"highlight\"></style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[CrimsonTakeDamageUp]\n<style=\"highlight\"></style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -2003,7 +2003,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -2018,10 +2018,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ"
                 }
               ]
             }
@@ -2031,7 +2031,7 @@
           "level": 5,
           "name": "<nobr>ﻊﺑﺍﺮﻟﺍ ﺏﺎﻘﺜﻟﺍ ﺩﻮﻋ ﺐﻬﻟ</nobr>",
           "abName": "<nobr>ﺔﻗﺮﺘﺤﻟﺍ ﺓﺎﺘﻔﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n<style=\"highlight\">ﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</style>\n<style=\"highlight\">(%30 ﻰﺼﻗﺃ ﺤﺑ) ﻦﻴﻧﺭ ﻰﻠﻋﺃ ﻦﻣ ﺔﻄﻘ</style>\n18- ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [DefeatDuel]\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻦﻣ 1ﻭ [CrimsonResultUp]\n</style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [CrimsonDamageUp]",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n<style=\"highlight\">ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ</style>\n<style=\"highlight\">ﻜﻟ 5%+</style>\n<style=\"highlight\">ﺤﺑ) ﻦﻴﻧﺭ ﻰﻠﻋﺃ ﻦﻣ ﺔﻄﻘ</style>\n<style=\"highlight\">(%30 ﻰﺼﻗﺃ</style>\nﺓﻘﻟﺍ [DefeatDuel]\n[EndSkill] 18- ﺔﺳﺎﺳﻷﺍ\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ\nﻦﻣ 1ﻭ [CrimsonResultUp]\nﺭﻭﺪﻟﺍ ﻲﻓ [CrimsonDamageUp]\n</style>ﻲﻟﺎﺘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -2039,10 +2039,10 @@
                   "desc": "<style=\"highlight\">[SuperCoin]</style>"
                 },
                 {
-                  "desc": "ﻦﻣ <style=\"highlight\">10</style> ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "<style=\"highlight\">10</style> ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻓ [CrimsonTakeDamageUp]\n<style=\"highlight\"></style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[CrimsonTakeDamageUp]\n<style=\"highlight\"></style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -2057,7 +2057,7 @@
           "level": 1,
           "name": "<nobr>ﻊﻴﻘﺼﻟﺍ ﻞﺼﻧ</nobr>",
           "abName": "<nobr>ﺎﻏﺎﻳ ﺎﺑﺎﺑ</nobr>",
-          "desc": "،%50 ﻦﻣ ﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ",
+          "desc": "ﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،%50 ﻦﻣ\n%10+ ﺔﺒﺴﻨﺑ",
           "coinlist": [
             {
               "coindescs": [
@@ -2065,7 +2065,7 @@
                   "desc": "ﻞﻓ [OnSucceedAttackHead]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -2075,7 +2075,7 @@
           "level": 3,
           "name": "<nobr>ﻊﻴﻘﺼﻟﺍ ﻞﺼﻧ</nobr>",
           "abName": "<nobr>ﺎﻏﺎﻳ ﺎﺑﺎﺑ</nobr>",
-          "desc": "،%50 ﻦﻣ ﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ",
+          "desc": "ﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،%50 ﻦﻣ\n%30+ ﺔﺒﺴﻨﺑ",
           "coinlist": [
             {
               "coindescs": [
@@ -2083,7 +2083,7 @@
                   "desc": "ﻞﻓ [OnSucceedAttack]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "3+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -2093,7 +2093,7 @@
           "level": 4,
           "name": "<nobr>ﻊﻴﻘﺼﻟﺍ ﻞﺼﻧ</nobr>",
           "abName": "<nobr>ﺎﻏﺎﻳ ﺎﺑﺎﺑ</nobr>",
-          "desc": "،%50 ﻦﻣ ﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ",
+          "desc": "ﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،%50 ﻦﻣ\n%30+ ﺔﺒﺴﻨﺑ",
           "coinlist": [
             {
               "coindescs": [
@@ -2101,7 +2101,7 @@
                   "desc": "ﻞﻓ [OnSucceedAttack]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Sinking]\nﺩﺪﻋ ﻦﻣ 5+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ\n5+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -2116,7 +2116,7 @@
           "level": 1,
           "name": "<nobr>ﻊﻴﻘﺼﻟﺍ ﻞﺼﻧ</nobr>",
           "abName": "<nobr>ﺎﻏﺎﻳ ﺎﺑﺎﺑ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n،%50 ﻦﻣ ﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%10+ ﺭﺮﻀﻟﺍ",
+          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%10+ ﺭﺮﻀﻟﺍ ،%50 ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
@@ -2124,7 +2124,7 @@
                   "desc": "ﻞﻓ [OnSucceedAttackHead]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "4+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -2134,7 +2134,7 @@
           "level": 3,
           "name": "<nobr>ﻊﻴﻘﺼﻟﺍ ﻞﺼﻧ</nobr>",
           "abName": "<nobr>ﺎﻏﺎﻳ ﺎﺑﺎﺑ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n،%50 ﻦﻣ ﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%30+ ﺭﺮﻀﻟﺍ",
+          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%30+ ﺭﺮﻀﻟﺍ ،%50 ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
@@ -2142,7 +2142,7 @@
                   "desc": "ﻞﻓ [OnSucceedAttack]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 6+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "6+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -2152,7 +2152,7 @@
           "level": 4,
           "name": "<nobr>ﻊﻴﻘﺼﻟﺍ ﻞﺼﻧ</nobr>",
           "abName": "<nobr>ﺎﻏﺎﻳ ﺎﺑﺎﺑ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n،%50 ﻦﻣ ﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%30+ ﺭﺮﻀﻟﺍ",
+          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﻰﻠﻋﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%30+ ﺭﺮﻀﻟﺍ ،%50 ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
@@ -2160,7 +2160,7 @@
                   "desc": "ﻞﻓ [OnSucceedAttack]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\n[Sinking]\nﺩﺪﻋ ﻦﻣ 8+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ\n8+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -2180,10 +2180,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttackHead]\n[Burst]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttackHead]\n[Burst] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺮﺴﺧﺍ [OnSucceedAttack]"
+                  "desc": "10 ﺮﺴﺧﺍ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﻦﻣ"
                 }
               ]
             }
@@ -2198,13 +2198,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 12 ﻖﻟ [OnSucceedAttackHead]\n[Burst]"
+                  "desc": "ﻖﻟ [OnSucceedAttackHead]\n[Burst] ﻦﻣ 12"
                 },
                 {
-                  "desc": "10 ﺮﺴﺧﺍ [OnSucceedAttackHead]\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﺮﺴﺧﺍ [OnSucceedAttackHead]\nﻞﻘﻌﻟﺍ ﻦﻣ 10"
                 },
                 {
-                  "desc": "10 ﺪﻌﺘﺳﺍ [OnSucceedAttackTail]\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﺪﻌﺘﺳﺍ [OnSucceedAttackTail]\nﻞﻘﻌﻟﺍ ﻦﻣ 10"
                 }
               ]
             }
@@ -2219,14 +2219,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 12 ﻖﻟ [OnSucceedAttackHead]\n[Burst]"
+                  "desc": "ﻖﻟ [OnSucceedAttackHead]\n[Burst] ﻦﻣ 12"
                 },
                 {
-                  "desc": "ﻦﻣ 10 ﺮﺴﺧﺍ [OnSucceedAttackHead]\n<style=\"highlight\">[Enhancement] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ</style> .ﻞﻘﻌﻟﺍ\n<style=\"highlight\">ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ</style>"
+                  "desc": "ﺮﺴﺧﺍ [OnSucceedAttackHead]\n<style=\"highlight\">ﻞﺼﺣﺍ</style> .ﻞﻘﻌﻟﺍ ﻦﻣ 10\n<style=\"highlight\">ﻦﻣ 1 ﻰﻠﻋ</style>\n<style=\"highlight\">[Enhancement]</style>\n<style=\"highlight\">ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ</style>"
                 },
                 {},
                 {
-                  "desc": "10 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackTail]\n<style=\"highlight\">ﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ</style> .ﻞﻘﻌﻟﺍ ﻦﻣ\n<style=\"highlight\">ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ</style>"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackTail]\n.ﻞﻘﻌﻟﺍ ﻦﻣ 10 ﻰﻠﻋ\n<style=\"highlight\">ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ</style>\n<style=\"highlight\">ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ</style>"
                 },
                 {}
               ]
@@ -2242,12 +2242,12 @@
           "level": 1,
           "name": "<nobr>ﻚﻴﺷﻮﻟﺍ ﻡﻮﻴﻟﺍ</nobr>",
           "abName": "<nobr>ﺔﻣﺎﻴﻘﻟﺍ ﻡﻮﻳ ﻢﻳﻮﻘﺗ</nobr>",
-          "desc": "،%25 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ",
+          "desc": "ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،25%\n%10+ ﺔﺒﺴﻨﺑ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺔﺻ ﺪﻌﺘﺳﺍ [EnemyKill]\nﻢﻬﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "ﺪﻌﺘﺳﺍ [EnemyKill]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺔﺻ\nﻰﺼﻗﺃ ﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ\nﻢﻬﺘﺻ"
                 }
               ]
             }
@@ -2257,15 +2257,15 @@
           "level": 3,
           "name": "<nobr>ﻚﻴﺷﻮﻟﺍ ﻡﻮﻴﻟﺍ</nobr>",
           "abName": "<nobr>ﺔﻣﺎﻴﻘﻟﺍ ﻡﻮﻳ ﻢﻳﻮﻘﺗ</nobr>",
-          "desc": "،%25 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ",
+          "desc": "ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،25%\n%20+ ﺔﺒﺴﻨﺑ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKill]\nﻦﻣ 1 ﻰﻠﻋ\n[Enhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺔﺻ ﺪﻌﺘﺳﺍ [EnemyKill]\nﻢﻬﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %15 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "ﺪﻌﺘﺳﺍ [EnemyKill]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺔﺻ\nﻰﺼﻗﺃ ﻦﻣ %15 ﺭﺍﺪﻘﻤﺑ\nﻢﻬﺘﺻ"
                 }
               ]
             }
@@ -2275,15 +2275,15 @@
           "level": 4,
           "name": "<nobr>ﻚﻴﺷﻮﻟﺍ ﻡﻮﻴﻟﺍ</nobr>",
           "abName": "<nobr>ﺔﻣﺎﻴﻘﻟﺍ ﻡﻮﻳ ﻢﻳﻮﻘﺗ</nobr>",
-          "desc": "،%25 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%40+ ﺭﺮﻀﻟﺍ",
+          "desc": "ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%40+ ﺭﺮﻀﻟﺍ ،25%",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKill]\nﻦﻣ 1 ﻰﻠﻋ\n[Enhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺔﺻ ﺪﻌﺘﺳﺍ [EnemyKill]\nﻢﻬﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %15 ﺭﺍﺪﻘﻤﺑ"
+                  "desc": "ﺪﻌﺘﺳﺍ [EnemyKill]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺔﺻ\nﻰﺼﻗﺃ ﻦﻣ %15 ﺭﺍﺪﻘﻤﺑ\nﻢﻬﺘﺻ"
                 }
               ]
             }
@@ -2298,12 +2298,12 @@
           "level": 1,
           "name": "<nobr>ﻚﻴﺷﻮﻟﺍ ﻡﻮﻴﻟﺍ</nobr>",
           "abName": "<nobr>ﺔﻣﺎﻴﻘﻟﺍ ﻡﻮﻳ ﻢﻳﻮﻘﺗ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n،%25 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%15+ ﺭﺮﻀﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%15+ ﺭﺮﻀﻟﺍ ،25%",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Laceration]"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKillFail]\n[Laceration] ﻦﻣ 10 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -2313,15 +2313,15 @@
           "level": 3,
           "name": "<nobr>ﻚﻴﺷﻮﻟﺍ ﻡﻮﻴﻟﺍ</nobr>",
           "abName": "<nobr>ﺔﻣﺎﻴﻘﻟﺍ ﻡﻮﻳ ﻢﻳﻮﻘﺗ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n،%25 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%25+ ﺭﺮﻀﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%25+ ﺭﺮﻀﻟﺍ ،25%",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Laceration]"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKillFail]\n[Laceration] ﻦﻣ 10 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKillFail]\nﻦﻣ 3 ﻰﻠﻋ\n[Enhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -2331,15 +2331,15 @@
           "level": 4,
           "name": "<nobr>ﻚﻴﺷﻮﻟﺍ ﻡﻮﻴﻟﺍ</nobr>",
           "abName": "<nobr>ﺔﻣﺎﻴﻘﻟﺍ ﻡﻮﻳ ﻢﻳﻮﻘﺗ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n،%25 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%50+ ﺭﺮﻀﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%50+ ﺭﺮﻀﻟﺍ ،25%",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Laceration]"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKillFail]\n[Laceration] ﻦﻣ 10 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ [EnemyKillFail]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]"
+                  "desc": "ﻞﺼﺣﺍ [EnemyKillFail]\nﻦﻣ 3 ﻰﻠﻋ\n[Enhancement]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -2354,12 +2354,12 @@
           "level": 1,
           "name": "<nobr>ﺱﻮﺛﺎﻣ ﺱﻮﺛﺎﺑ ﻮﺗ</nobr>",
           "abName": "ﺲﻴﺗﻭﺃ",
-          "desc": "،%50 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ",
+          "desc": "ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،50%\n%10+ ﺔﺒﺴﻨﺑ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ"
                 }
               ]
             }
@@ -2369,12 +2369,12 @@
           "level": 3,
           "name": "<nobr>ﺱﻮﺛﺎﻣ ﺱﻮﺛﺎﺑ ﻮﺗ</nobr>",
           "abName": "ﺲﻴﺗﻭﺃ",
-          "desc": "،%50 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ",
+          "desc": "ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،50%\n%30+ ﺔﺒﺴﻨﺑ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ"
                 }
               ]
             }
@@ -2384,15 +2384,15 @@
           "level": 4,
           "name": "<nobr>ﺱﻮﺛﺎﻣ ﺱﻮﺛﺎﺑ ﻮﺗ</nobr>",
           "abName": "ﺲﻴﺗﻭﺃ",
-          "desc": "،%50 ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ",
+          "desc": "ﻦﻣ ﻞﻗﺃ ﻑﺪﻬﻟﺍ ﺔﺻ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ ،50%\n%30+ ﺔﺒﺴﻨﺑ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﺢﻨﻣﺍ [EnemyKill]\nﻲﺋﺍﻮﺸﻋ ﻒﻴﻠﺤﻟ [AttackDmgUp]"
+                  "desc": "ﻦﻣ 1 ﺢﻨﻣﺍ [EnemyKill]\nﻒﻴﻠﺤﻟ [AttackDmgUp]\nﻲﺋﺍﻮﺸﻋ"
                 }
               ]
             }
@@ -2412,10 +2412,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Laceration]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttackHead]\n[Laceration] ﻦﻣ"
                 }
               ]
             }
@@ -2430,13 +2430,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Laceration]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttackHead]\n[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺔﻫﺍﺮﺸﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ\nﺔﻫﺍﺮﺸﻟﺍ"
                 }
               ]
             }
@@ -2456,10 +2456,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Laceration]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\n[Laceration] ﻦﻣ"
                 }
               ]
             }
@@ -2474,13 +2474,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﺔﻫﺍﺮﺸﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ\nﺔﻫﺍﺮﺸﻟﺍ"
                 }
               ]
             }
@@ -2500,7 +2500,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﺓﻮﻬﺸﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ\nﺓﻮﻬﺸﻟﺍ"
                 }
               ]
             }
@@ -2510,12 +2510,12 @@
           "level": 3,
           "name": "<nobr>ﻡﺎﺑﻭﺭ ﺩﺎﺗ ﺎﺗﺎﻴﻧﻮﺷ ﺎﻳ</nobr>",
           "abName": "<nobr>ﻍﺮﻔﺗ ﻲﺘﺌﻴﻫ</nobr>",
-          "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 18 ﺪﻌﺘﺳﺍ [EndSkill]\n[Enhancement] ﻦﻣ 1 ﺢﻨﻣﺍ [EndSkill]\nﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻳﺮﺧﺁ ﻦﻴﻔﻴﻠﺤﻟ",
+          "desc": "ﻦﻣ 18 ﺪﻌﺘﺳﺍ [EndSkill]\nﻞﻘﻌﻟﺍ\nﻦﻣ 1 ﺢﻨﻣﺍ [EndSkill]\nﻦﻴﻔﻴﻠﺤﻟ [Enhancement]\nﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻳﺮﺧﺁ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺓﻮﻬﺸﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ\nﺓﻮﻬﺸﻟﺍ"
                 }
               ]
             }
@@ -2535,13 +2535,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﺓﻮﻬﺸﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ\nﺓﻮﻬﺸﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackTail]\n[Vulnerable]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttackTail]\n[Vulnerable] ﻦﻣ"
                 },
                 {
-                  "desc": "1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackTail]\n[Vulnerable] ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackTail]\n[Vulnerable] ﻦﻣ 1 ﻰﻠﻋ"
                 }
               ]
             }
@@ -2551,18 +2551,18 @@
           "level": 3,
           "name": "<nobr>ﻡﺎﺑﻭﺭ ﺩﺎﺗ ﺎﺗﺎﻴﻧﻮﺷ ﺎﻳ</nobr>",
           "abName": "<nobr>ﻍﺮﻔﺗ ﻲﺘﺌﻴﻫ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n[Enhancement] ﻦﻣ 1 ﺢﻨﻣﺍ [EndSkill]\nﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻳﺮﺧﺁ ﻦﻴﻔﻴﻠﺤﻟ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ 1 ﺢﻨﻣﺍ [EndSkill]\nﻦﻴﻔﻴﻠﺤﻟ [Enhancement]\nﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻳﺮﺧﺁ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺓﻮﻬﺸﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ\nﺓﻮﻬﺸﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Vulnerable]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Vulnerable] ﻦﻣ"
                 },
                 {
-                  "desc": "2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackTail]\n[Vulnerable] ﻦﻣ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttackTail]\n[Vulnerable] ﻦﻣ 2 ﻰﻠﻋ"
                 }
               ]
             }
@@ -2582,7 +2582,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺔﻟﺎﺣ ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻴﺑ ﻦﻣ ﺭﺎﺘﺨ ﺔﺋﺍﻮﺸﻋ\n[Vibration]ﻭ [Laceration]ﻭ\n[Sinking]ﻭ [Burst]ﻭ"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﺭﺎﺘﺨ ﺔﺋﺍﻮﺸﻋ ﺔﻟﺎﺣ ﻦﻣ\n[Combustion] ﻦﻴﺑ ﻦﻣ\n[Laceration]ﻭ\n[Vibration]ﻭ\n[Sinking]ﻭ [Burst]ﻭ"
                 }
               ]
             }
@@ -2597,7 +2597,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺔﻟﺎﺣ ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻴﺑ ﻦﻣ ﺭﺎﺘﺨ ﺔﺋﺍﻮﺸﻋ\n[Vibration]ﻭ [Laceration]ﻭ\n[Sinking]ﻭ [Burst]ﻭ"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\nﺭﺎﺘﺨ ﺔﺋﺍﻮﺸﻋ ﺔﻟﺎﺣ ﻦﻣ\n[Combustion] ﻦﻴﺑ ﻦﻣ\n[Laceration]ﻭ\n[Vibration]ﻭ\n[Sinking]ﻭ [Burst]ﻭ"
                 }
               ]
             }
@@ -2612,7 +2612,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\nﻦﻴﺑ ﻦﻣ ﺭﺎﺘﺨ ﺔﺋﺍﻮﺸﻋ ﺔﻟﺎﺣ\n[Laceration]ﻭ [Combustion]\n[Sinking]ﻭ [Burst]ﻭ [Vibration]ﻭ"
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\nﺭﺎﺘﺨ ﺔﺋﺍﻮﺸﻋ ﺔﻟﺎﺣ ﻦﻣ\n[Combustion] ﻦﻴﺑ ﻦﻣ\n[Laceration]ﻭ\n[Vibration]ﻭ\n[Sinking]ﻭ [Burst]ﻭ"
                 }
               ]
             }
@@ -2632,10 +2632,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -2653,10 +2653,10 @@
                   "desc": "ﻞﻓ [OnSucceedAttack]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -2674,10 +2674,10 @@
                   "desc": "ﻞﻓ [OnSucceedAttack]\n[VibrationExplosion]"
                 },
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n[Vibration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -2697,10 +2697,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttackHead]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -2715,13 +2715,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Muckworm]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Muckworm] ﻦﻣ"
                 }
               ]
             }
@@ -2736,13 +2736,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Laceration]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Laceration] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Muckworm]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n[Muckworm] ﻦﻣ"
                 }
               ]
             }
@@ -2762,7 +2762,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺭﺍﺪﻘﻤﺑ ﺔﺻ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ 40%"
+                  "desc": "ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻦﻣ %40 ﺭﺍﺪﻘﻤﺑ ﺔﺻ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
                 }
               ]
             }
@@ -2777,7 +2777,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺭﺍﺪﻘﻤﺑ ﺔﺻ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ 60%"
+                  "desc": "ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻦﻣ %60 ﺭﺍﺪﻘﻤﺑ ﺔﺻ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
                 }
               ]
             }
@@ -2797,10 +2797,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺭﺍﺪﻘﻤﺑ ﺔﺻ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ 20%"
+                  "desc": "ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻦﻣ %20 ﺭﺍﺪﻘﻤﺑ ﺔﺻ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttackHead]\n[Burst]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttackHead]\n[Burst] ﻦﻣ"
                 }
               ]
             }
@@ -2815,10 +2815,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺭﺍﺪﻘﻤﺑ ﺔﺻ ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ 30%"
+                  "desc": "ﺪﻌﺘﺳﺍ [OnSucceedAttack]\nﻦﻣ %30 ﺭﺍﺪﻘﻤﺑ ﺔﺻ\nﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttackHead]\n[Burst]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttackHead]\n[Burst] ﻦﻣ"
                 }
               ]
             }
@@ -2838,7 +2838,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Charge] ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ\n[Charge]"
                 }
               ]
             }
@@ -2853,10 +2853,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Charge] ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ\n[Charge]"
                 },
                 {
-                  "desc": "ﻊﻴﻤﺟ ﺢﻨﻣﺍ [OnSucceedAttackHead]\nﺭﺍﺪﻘﻤﺑ [Charge] ﺩﺪﻋ ﺀﺎﻔﻠﻟﺍ\nﺪﺴﺤﻟﺍ ﻦﻴﻧﺭ"
+                  "desc": "ﺢﻨﻣﺍ [OnSucceedAttackHead]\nﺩﺪﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Charge]\nﺪﺴﺤﻟﺍ"
                 }
               ]
             }
@@ -2871,10 +2871,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Charge] ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ\n[Charge]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ [EndSkill]\nﺪﺴﺤﻟﺍ ﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Charge]"
+                  "desc": "ﺢﻨﻣﺍ [EndSkill]\nﺩﺪﻋ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻦﻴﻧﺭ ﺭﺍﺪﻘﻤﺑ [Charge]\nﺪﺴﺤﻟﺍ"
                 }
               ]
             }
@@ -2894,7 +2894,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Burst] ﻦﻣ 10ﻭ [Charge] ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ\nﻦﻣ 10ﻭ [Charge]\n[Burst]"
                 }
               ]
             }
@@ -2909,10 +2909,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Burst] ﻦﻣ 10ﻭ [Charge] ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ\nﻦﻣ 10ﻭ [Charge]\n[Burst]"
                 },
                 {
-                  "desc": "ﻊﻴﻤﺟ ﺢﻨﻣﺍ [OnSucceedAttackHead]\nﻦﻣ 5ﻭ [Charge] ﺩﺪﻋ ﻦﻣ 10+ ﺀﺎﻔﻠﻟﺍ\n[Burst] ﻦﻣ 10ﻭ [Vulnerable]"
+                  "desc": "ﺢﻨﻣﺍ [OnSucceedAttackHead]\nﻦﻣ 10+ ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻦﻣ 5ﻭ [Charge] ﺩﺪﻋ\nﻦﻣ 10ﻭ [Vulnerable]\n[Burst]"
                 }
               ]
             }
@@ -2927,10 +2927,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Burst] ﻦﻣ 10ﻭ [Charge] ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ\nﻦﻣ 10ﻭ [Charge]\n[Burst]"
                 },
                 {
-                  "desc": "ﻦﻣ 5 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ [EndSkill]\n12+ﻭ [Burst] ﻦﻣ 10ﻭ [Vulnerable]\n[Charge] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "ﺢﻨﻣﺍ [EndSkill]\nﻦﻣ 5 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ\nﻦﻣ 10ﻭ [Vulnerable]\nﻦﻣ 12+ﻭ [Burst]\n[Charge] ﺩﺪﻋ"
                 }
               ]
             }
@@ -2950,10 +2950,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 5+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Charge] ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 5+ ﻰﻠﻋ\n[Charge]"
                 }
               ]
             }
@@ -2968,13 +2968,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 7+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Charge] ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 7+ ﻰﻠﻋ\n[Charge]"
                 },
                 {
-                  "desc": "ﻦﻴﻔﻴﻠﺣ ﺢﻨﻣﺍ [OnSucceedAttackHead]\n1ﻭ ﺪﺴﺤﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﻦﻴﻴﺋﺍﻮﺸﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ"
+                  "desc": "ﺢﻨﻣﺍ [OnSucceedAttackHead]\n1 ﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻴﻔﻴﻠﺣ\nﺪﺴﺤﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ\nﻲﻓ [Agility] ﻦﻣ 1ﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
                 }
               ]
             }
@@ -2989,13 +2989,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 7+ ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[Charge]"
+                  "desc": "ﻞﺼﺣﺍ [EndSkill]\nﺩﺪﻋ ﻦﻣ 7+ ﻰﻠﻋ\n[Charge]"
                 },
                 {
-                  "desc": "ﻦﻴﻔﻴﻠﺣ ﺢﻨﻣﺍ [EndSkillHead]\n1ﻭ ﺪﺴﺤﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﻦﻴﻴﺋﺍﻮﺸﻋ\n،ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻡﺪﺨﺘﺴﻟﺍ ﻞﺼﺤﻳﻭ\n[Charge]"
+                  "desc": "[EndSkillHead]\nﻦﻴﻴﺋﺍﻮﺸﻋ ﻦﻴﻔﻴﻠﺣ ﺢﻨﻣﺍ\nﺪﺴﺤﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1\nﻲﻓ [Agility] ﻦﻣ 1ﻭ\nﻞﺼﺤﻳﻭ ،ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﻦﻣ 3+ ﻰﻠﻋ ﻡﺪﺨﺘﺴﻟﺍ\n[Charge] ﺩﺪﻋ"
                 }
               ]
             }
@@ -3015,10 +3015,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 7+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Charge] ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 7+ ﻰﻠﻋ\n[Charge]"
                 }
               ]
             }
@@ -3033,13 +3033,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n[Charge] ﺩﺪﻋ"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ\n[Charge]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttackTail]\nﻰﻠﻋ [Binding] ﻦﻣ 2ﻭ [Paralysis]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻦﻴﺘﻴﺋﺍﻮﺸﻋ ﻦﻴﺗﺪﺣﻭ"
+                  "desc": "2 ﻖﻟ [OnSucceedAttackTail]\nﻦﻣ 2ﻭ [Paralysis] ﻦﻣ\nﻦﻴﺗﺪﺣﻭ ﻰﻠﻋ [Binding]\nﺭﻭﺪﻟﺍ ﻲﻓ ﻦﻴﺘﻴﺋﺍﻮﺸﻋ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -3054,13 +3054,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[Charge]"
+                  "desc": "ﻞﺼﺣﺍ [EndSkill]\nﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ\n[Charge]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [EndSkillTail]\nﻰﻠﻋ [Binding] ﻦﻣ 2ﻭ [Paralysis]\n،ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻦﻴﺘﻴﺋﺍﻮﺸﻋ ﻦﻴﺗﺪﺣﻭ\n[Charge] ﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍﻭ"
+                  "desc": "[EndSkillTail]\n[Paralysis] ﻦﻣ 2 ﻖﻟ\nﻰﻠﻋ [Binding] ﻦﻣ 2ﻭ\nﻲﻓ ﻦﻴﺘﻴﺋﺍﻮﺸﻋ ﻦﻴﺗﺪﺣﻭ\nﻞﺼﺣﺍﻭ ،ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ\n[Charge]"
                 }
               ]
             }
@@ -3075,12 +3075,12 @@
           "level": 1,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "ﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\n(%25 ﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ",
+          "desc": "ﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\nﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ\n(25%",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "1+ ﻖﻟ [OnSucceedAttack]\n[Combustion] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -3090,12 +3090,12 @@
           "level": 3,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "ﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\n(%50 ﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ",
+          "desc": "ﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\nﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ\n(50%",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "3+ ﻖﻟ [OnSucceedAttack]\n[Combustion] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -3105,12 +3105,12 @@
           "level": 4,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "ﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\n(%50 ﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ",
+          "desc": "ﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\nﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ\n(50%",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "3+ ﻖﻟ [OnSucceedAttack]\n[Combustion] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -3120,15 +3120,15 @@
           "level": 5,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "<style=\"highlight\">ﻦﻣ 4 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ</style>\n<style=\"highlight\">ﻰﻠﻋ ([Combustion] + [Laceration])</style>\n<style=\"highlight\">(3 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ</style>\nﻦﻣ 1 ﺢﻨﻣﺍ [BeforeAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [ScarletResultUp]\nﻦﻣ 6 ﻜﻟ ،ﻢﻫﺮﺸﻧ ﺐﻴﺗﺮﺗ ﺐﺴﺤﺑ ﺀﺎﻔﻠﻠﻟ\nﺤﺑ) ﺔﻛﻮﻠﻤﻤﻟﺍ ﺓﻮﻬﺸﻠﻟ E.G.O ﺩﺭﺍﻮﻣ\n(ﺕﺍﺪﺣﻭ 5 ﻰﺼﻗﺃ\nﺍﺮﺿ ﻖﻟ [BeforeAttack]\nﺩﺭﺍﻮﻣ ﻦﻣ 1 ﻜﻟ %6+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺤﺑ) ﺔﻛﻮﻠﻤﻤﻟﺍ ﺓﻮﻬﺸﻠﻟ E.G.O\n</style>(%120 ﻰﺼﻗﺃ",
+          "desc": "<style=\"highlight\">ﻦﻣ 4 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ</style>\n<style=\"highlight\">ﻰﻠﻋ ([Combustion] + [Laceration])</style>\n<style=\"highlight\">ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ</style>\nﻦﻣ 1 ﺢﻨﻣﺍ [BeforeAttack] <style=\"highlight\">(3</style>\nﺭﻭﺪﻟﺍ ﻲﻓ [ScarletResultUp]\nﺐﻴﺗﺮﺗ ﺐﺴﺤﺑ ﺀﺎﻔﻠﻠﻟ ﻲﻟﺎﺘﻟﺍ\nﺩﺭﺍﻮﻣ ﻦﻣ 6 ﻜﻟ ،ﻢﻫﺮﺸﻧ\nﺔﻛﻮﻠﻤﻤﻟﺍ ﺓﻮﻬﺸﻠﻟ E.G.O\n(ﺕﺍﺪﺣﻭ 5 ﻰﺼﻗﺃ ﺤﺑ)\nﺍﺮﺿ ﻖﻟ [BeforeAttack]\n1 ﻜﻟ %6+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺓﻮﻬﺸﻠﻟ E.G.O ﺩﺭﺍﻮﻣ ﻦﻣ\nﺤﺑ) ﺔﻛﻮﻠﻤﻤﻟﺍ\n</style>(%120 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "3+ ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion] ﺩﺪﻋ ﻦﻣ"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">[Laceration]</style>"
+                  "desc": "<style=\"highlight\">3+ ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">[Laceration] ﺩﺪﻋ ﻦﻣ</style>"
                 }
               ]
             }
@@ -3143,12 +3143,12 @@
           "level": 1,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\n(%25 ﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ\nﺭﺍﺪﻘﻤﺑ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻣ ﻚﻠﻬﺘﺳﺍ ﺛ\nﺮﺜﻛﺃ ﺭﺮﻀﻟﺍ ﺩﻭ ؛(ﺓﻮﻬﺸﻟﺍ ﻦﻴﻧﺭ)\nﻚﻠﻬﺘﺴ ﺩﺭﻮﻣ ﻜﻟ %5 ﺔﺒﺴﻨﺑ",
+          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\nﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ\nﺩﺭﺍﻮﻣ ﻚﻠﻬﺘﺳﺍ ﺛ (25%\nﺭﺍﺪﻘﻤﺑ ﺓﻮﻬﺸﻟﺍ\nﺮﺜﻛﺃ ﺭﺮﻀﻟﺍ ﺩﻭ ؛(ﺓﻮﻬﺸﻟﺍ ﻦﻴﻧﺭ)\nﺩﺭﻮﻣ ﻜﻟ %5 ﺔﺒﺴﻨﺑ\nﻚﻠﻬﺘﺴ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "2+ ﻖﻟ [OnSucceedAttack]\n[Combustion] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -3158,12 +3158,12 @@
           "level": 3,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\n(%50 ﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ\nﺭﺍﺪﻘﻤﺑ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻣ ﻚﻠﻬﺘﺳﺍ ﺛ\nﺮﺜﻛﺃ ﺭﺮﻀﻟﺍ ﺩﻭ ؛(ﺓﻮﻬﺸﻟﺍ ﻦﻴﻧﺭ)\nﻚﻠﻬﺘﺴ ﺩﺭﻮﻣ ﻜﻟ %10 ﺔﺒﺴﻨﺑ",
+          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\nﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ\nﺩﺭﺍﻮﻣ ﻚﻠﻬﺘﺳﺍ ﺛ (50%\nﺭﺍﺪﻘﻤﺑ ﺓﻮﻬﺸﻟﺍ\nﺮﺜﻛﺃ ﺭﺮﻀﻟﺍ ﺩﻭ ؛(ﺓﻮﻬﺸﻟﺍ ﻦﻴﻧﺭ)\nﺩﺭﻮﻣ ﻜﻟ %10 ﺔﺒﺴﻨﺑ\nﻚﻠﻬﺘﺴ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4+ ﻖﻟ [OnSucceedAttack]\n[Combustion] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -3173,12 +3173,12 @@
           "level": 4,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\n(%50 ﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ\nﺭﺍﺪﻘﻤﺑ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻣ ﻚﻠﻬﺘﺳﺍ ﺛ\nﺮﺜﻛﺃ ﺭﺮﻀﻟﺍ ﺩﻭ ؛(ﺓﻮﻬﺸﻟﺍ ﻦﻴﻧﺭ)\nﻚﻠﻬﺘﺴ ﺩﺭﻮﻣ ﻜﻟ %10 ﺔﺒﺴﻨﺑ",
+          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﺎﻓﻭ ﺭﺮﻀﻟﺍ ﺩ [BeforeAttack]\nﻰﺣ) ﺔﻟﺎﺤﻟﺍ ﺓﻮﻬﺸﻟﺍ ﺩﺭﺍﻮﻤﻟ\nﺩﺭﺍﻮﻣ ﻚﻠﻬﺘﺳﺍ ﺛ (50%\nﺭﺍﺪﻘﻤﺑ ﺓﻮﻬﺸﻟﺍ\nﺮﺜﻛﺃ ﺭﺮﻀﻟﺍ ﺩﻭ ؛(ﺓﻮﻬﺸﻟﺍ ﻦﻴﻧﺭ)\nﺩﺭﻮﻣ ﻜﻟ %10 ﺔﺒﺴﻨﺑ\nﻚﻠﻬﺘﺴ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4+ ﻖﻟ [OnSucceedAttack]\n[Combustion] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -3196,10 +3196,10 @@
                   "desc": "<style=\"highlight\">[SuperCoin]</style>"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "4+ ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion] ﺩﺪﻋ ﻦﻣ"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﺩﺪﻋ ﻦﻣ 4+ ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">[Laceration]</style>"
+                  "desc": "<style=\"highlight\">4+ ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">[Laceration] ﺩﺪﻋ ﻦﻣ</style>"
                 }
               ]
             }
@@ -3214,15 +3214,15 @@
           "level": 1,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﻖﻠ ﻼﻓ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺭﺮﺿ ﻱﺃ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ",
+          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﻼﻓ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺭﺮﺿ ﻱﺃ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻖﻠ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttackHead]\n%5 ﺭﺍﺪﻘﻤﺑ ﻪﺘﺻ ﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\nﻡﺪﺨﺘﺴﻟﺍ ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ"
+                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttackHead]\nﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\nﻦﻣ %5 ﺭﺍﺪﻘﻤﺑ ﻪﺘﺻ\nﺔﺻ ﻰﺼﻗﺃ\nﻡﺪﺨﺘﺴﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 7 ﻖﻟ [OnSucceedAttackTail]\nﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇﻭ ؛[Combustion]\nﻲﻓ [Agility] ﻦﻣ 2 ﻪﺤﻨﻣﺎﻓ ،ﺎﻴﻠﺣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "7 ﻖﻟ [OnSucceedAttackTail]\nﻥﺎﻛ ﺍﺫﺇﻭ ؛[Combustion] ﻦﻣ\nﻪﺤﻨﻣﺎﻓ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\nﻲﻓ [Agility] ﻦﻣ 2\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
                 }
               ]
             }
@@ -3232,15 +3232,15 @@
           "level": 3,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﻖﻠ ﻼﻓ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺭﺮﺿ ﻱﺃ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ",
+          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﻼﻓ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺭﺮﺿ ﻱﺃ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻖﻠ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttackHead]\nﺭﺍﺪﻘﻤﺑ ﻪﺘﺻ ﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\nﻡﺪﺨﺘﺴﻟﺍ ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ 10%"
+                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttackHead]\nﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\nﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ ﻪﺘﺻ\nﺔﺻ ﻰﺼﻗﺃ\nﻡﺪﺨﺘﺴﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 7 ﻖﻟ [OnSucceedAttackTail]\nﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇﻭ ؛[Combustion]\n1ﻭ [Agility] ﻦﻣ 2 ﻪﺤﻨﻣﺎﻓ ،ﺎﻴﻠﺣ\nﻲﻓ <u><link=\"GainSinStockAdder\"><color=#f8c200>E.G.O ﺩﺭﺍﻮﻣ ﻢﻴﺨﻀﺗ</link></u></color><sprite name=\"GainSinStockAdder\"> ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "7 ﻖﻟ [OnSucceedAttackTail]\nﻥﺎﻛ ﺍﺫﺇﻭ ؛[Combustion] ﻦﻣ\nﻪﺤﻨﻣﺎﻓ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\n1ﻭ [Agility] ﻦﻣ 2\n<color=#f8c200><u><link=\"GainSinStockAdder\">ﺩﺭﺍﻮﻣ ﻢﻴﺨﻀﺗ</link></u></color><sprite name=\"GainSinStockAdder\"> ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ <u><link=\"GainSinStockAdder\"><color=#f8c200>E.G.O</link></u></color>"
                 }
               ]
             }
@@ -3250,15 +3250,15 @@
           "level": 4,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﻖﻠ ﻼﻓ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺭﺮﺿ ﻱﺃ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ",
+          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﻼﻓ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﺭﺮﺿ ﻱﺃ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻖﻠ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttackHead]\nﺭﺍﺪﻘﻤﺑ ﻪﺘﺻ ﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\nﻡﺪﺨﺘﺴﻟﺍ ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ 10%"
+                  "desc": "ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttackHead]\nﺪﻌﺘﺳﺍ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\nﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ ﻪﺘﺻ\nﺔﺻ ﻰﺼﻗﺃ\nﻡﺪﺨﺘﺴﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 7 ﻖﻟ [OnSucceedAttackTail]\nﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇﻭ ؛[Combustion]\n1ﻭ [Agility] ﻦﻣ 2 ﻪﺤﻨﻣﺎﻓ ،ﺎﻴﻠﺣ\nﻲﻓ <u><link=\"GainSinStockAdder\"><color=#f8c200>E.G.O ﺩﺭﺍﻮﻣ ﻢﻴﺨﻀﺗ</link></u></color><sprite name=\"GainSinStockAdder\"> ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "7 ﻖﻟ [OnSucceedAttackTail]\nﻥﺎﻛ ﺍﺫﺇﻭ ؛[Combustion] ﻦﻣ\nﻪﺤﻨﻣﺎﻓ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ\n1ﻭ [Agility] ﻦﻣ 2\n<color=#f8c200><u><link=\"GainSinStockAdder\">ﺩﺭﺍﻮﻣ ﻢﻴﺨﻀﺗ</link></u></color><sprite name=\"GainSinStockAdder\"> ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ <u><link=\"GainSinStockAdder\"><color=#f8c200>E.G.O</link></u></color>"
                 }
               ]
             }
@@ -3268,7 +3268,7 @@
           "level": 5,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n<style=\"highlight\">ﺏﻮﻠﻄﻤﻟﺍ ﺔﻫﺍﺮﺸﻠﻟ E.G.O ﺩﺭﻮﻣ ﺾﺨ</style>\n<style=\"highlight\">0 ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﻻ</style>\nﻖﻠ ﻼﻓ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﻞﻔ ﻻﻭ ﺭﺮﺿ ﻱﺃ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\nﺕﺍﺭﺎﻬﻣ ﺎﻬﻴﻓ ﺎﻤﺑ) ﻉﺎﻓﺪﻟﺍ ﺕﺍﺭﺎﻬﻣ\n(ﻙﺎﺒﺘﺷﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ ﻉﺎﻓﺪﻟﺍ\n8- ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [DefeatDuel]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺖﺑﺎﺻﺃ ﺍﺫﺇ [EndSkill]\nﻞﻘﻌﻟﺍ ﻦﻣ ﻡﺪﺨﺘﺴﻟﺍ ﺪﻴﻌﺘﺴﻳ ،ﺎﻴﻠﺣ\nﻩﺬﻬﺑ ﻦﻴﻓﺪﻬﺘﺴﻟﺍ ﺀﺎﻔﻠﻟﺍ ﺩﺪﻌﺑ\nﺓﺭﺎﻬﻤﻟﺍ\nﻡﺪﺨﺘﺴﻟﺍ ﺔﺻ ﺪﻌﺘﺳﺍ [EndSkill]\nﻦﻴﻓﺪﻬﺘﺴﻟﺍ ﺀﺎﻔﻠﻟﺍ ﺩﺪﻋ x 5) ﺭﺍﺪﻘﻤﺑ\nﺤﺑ) ﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ\n(%20 ﻰﺼﻗﺃ ﺪﺣﻭ %5 ﻰﻧﺩﺃ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻦﻣ 2ﻭ [GainSinStockAdder]\n</style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]",
+          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n<style=\"highlight\">ﺔﻫﺍﺮﺸﻠﻟ E.G.O ﺩﺭﻮﻣ ﺾﺨ</style>\n<style=\"highlight\">ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﻻ ﺏﻮﻠﻄﻤﻟﺍ</style>\n<style=\"highlight\">0 ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ</style>\nﻼﻓ ،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ\nﻖﻠ\nﻞﻔ ﻻﻭ ﺭﺮﺿ ﻱﺃ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\nﺎﻬﻴﻓ ﺎﻤﺑ) ﻉﺎﻓﺪﻟﺍ ﺕﺍﺭﺎﻬﻣ\nﺔﻠﺑﺎﻘﻟﺍ ﻉﺎﻓﺪﻟﺍ ﺕﺍﺭﺎﻬﻣ\n(ﻙﺎﺒﺘﺷﻼﻟ\nﺓﻘﻟﺍ [DefeatDuel]\n8- ﺔﺳﺎﺳﻷﺍ\nﺖﺑﺎﺻﺃ ﺍﺫﺇ [EndSkill]\nﺪﻴﻌﺘﺴﻳ ،ﺎﻴﻠﺣ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\nﺩﺪﻌﺑ ﻞﻘﻌﻟﺍ ﻦﻣ ﻡﺪﺨﺘﺴﻟﺍ\nﻩﺬﻬﺑ ﻦﻴﻓﺪﻬﺘﺴﻟﺍ ﺀﺎﻔﻠﻟﺍ\nﺓﺭﺎﻬﻤﻟﺍ\nﺔﺻ ﺪﻌﺘﺳﺍ [EndSkill]\nﺩﺪﻋ x 5) ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ\nﻩﺬﻬﺑ ﻦﻴﻓﺪﻬﺘﺴﻟﺍ ﺀﺎﻔﻠﻟﺍ\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ\nﻰﺼﻗﺃ ﺪﺣﻭ %5 ﻰﻧﺩﺃ ﺤﺑ)\n(20%\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻦﻣ 1\n[GainSinStockAdder]\nﻦﻣ 2ﻭ\n</style>ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]",
           "coinlist": [
             {
               "coindescs": [
@@ -3276,16 +3276,16 @@
                   "desc": "<style=\"highlight\">[SuperCoin]</style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﻑﺪﻬﻟﺍ ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]</style>\n<style=\"highlight\">،ﺎﻴﻠﺣ</style>"
+                  "desc": "<style=\"highlight\">ﻥﺎﻛ ﺍﺫﺇ [OnSucceedAttack]</style>\n<style=\"highlight\">،ﺎﻴﻠﺣ ﻑﺪﻬﻟﺍ</style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﺩﺪﻋ x 5) ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﺔﺻ ﺪﻌﺘﺳﺍ -</style>\n<style=\"highlight\">%(ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻦﻴﻓﺪﻬﺘﺴﻟﺍ ﺀﺎﻔﻠﻟﺍ</style>\n<style=\"highlight\">ﺤﺑ) ﻡﺪﺨﺘﺴﻟﺍ ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ</style>\n<style=\"highlight\">(%20 ﻰﺼﻗﺃ</style>"
+                  "desc": "<style=\"highlight\">ﻑﺪﻬﻟﺍ ﺔﺻ ﺪﻌﺘﺳﺍ -</style>\n<style=\"highlight\">ﺩﺪﻋ x 5) ﺭﺍﺪﻘﻤﺑ</style>\n<style=\"highlight\">ﻦﻴﻓﺪﻬﺘﺴﻟﺍ ﺀﺎﻔﻠﻟﺍ</style>\n<style=\"highlight\">ﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ</style>\n<style=\"highlight\">ﺔﺻ ﻰﺼﻗﺃ</style>\n<style=\"highlight\">ﻰﺼﻗﺃ ﺤﺑ) ﻡﺪﺨﺘﺴﻟﺍ</style>\n<style=\"highlight\">(20%</style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[GainSinStockAdder] ﻦﻣ 1 ﻪﺤﻨﻣﺍ -</style>\n<style=\"highlight\">ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ 2ﻭ</style>"
+                  "desc": "<style=\"highlight\">ﻦﻣ 1 ﻪﺤﻨﻣﺍ -</style>\n<style=\"highlight\">[GainSinStockAdder]</style>\n<style=\"highlight\">ﻲﻓ [Agility] ﻦﻣ 2ﻭ</style>\n<style=\"highlight\">ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ</style>"
                 },
                 {
-                  "desc": "ﻦﻣ 7 ﻖﻟ [OnSucceedAttackTail]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "7 ﻖﻟ [OnSucceedAttackTail]\n<style=\"highlight\"></style>[Combustion] ﻦﻣ"
                 }
               ]
             }
@@ -3300,12 +3300,12 @@
           "level": 1,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺰﻟ ﺔﺋﺍﻮﺸﻌﻟﺍ E.G.O\n%10 ﺔﺒﺴﻨﺑ",
+          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺓﺩﺎﻳﺰﻟ ﺔﺋﺍﻮﺸﻌﻟﺍ E.G.O ﺩﺭﺍﻮﻣ\n%10 ﺔﺒﺴﻨﺑ ﺭﺮﻀﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "2+ ﻖﻟ [OnSucceedAttack]\n[Combustion] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -3315,12 +3315,12 @@
           "level": 3,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺰﻟ ﺔﺋﺍﻮﺸﻌﻟﺍ E.G.O\n%20 ﺔﺒﺴﻨﺑ",
+          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺓﺩﺎﻳﺰﻟ ﺔﺋﺍﻮﺸﻌﻟﺍ E.G.O ﺩﺭﺍﻮﻣ\n%20 ﺔﺒﺴﻨﺑ ﺭﺮﻀﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "2+ ﻖﻟ [OnSucceedAttack]\n[Combustion] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -3330,12 +3330,12 @@
           "level": 4,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﺩﺭﺍﻮﻣ ﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺭﺮﻀﻟﺍ ﺓﺩﺎﻳﺰﻟ ﺔﺋﺍﻮﺸﻌﻟﺍ E.G.O\n%30 ﺔﺒﺴﻨﺑ",
+          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺓﺩﺎﻳﺰﻟ ﺔﺋﺍﻮﺸﻌﻟﺍ E.G.O ﺩﺭﺍﻮﻣ\n%30 ﺔﺒﺴﻨﺑ ﺭﺮﻀﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "2+ ﻖﻟ [OnSucceedAttack]\n[Combustion] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -3345,7 +3345,7 @@
           "level": 5,
           "name": "<nobr>ﺮﻤﻌﻟﺍ ﺀﺎﺴﺣ</nobr>",
           "abName": "<nobr>ﻚﺴﻴﻠﻴﺳﺎﺒﻟﺍ ﺀﺎﺴﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n<style=\"highlight\">ﺏﻮﻠﻄﻤﻟﺍ ﺔﻫﺍﺮﺸﻠﻟ E.G.O ﺩﺭﻮﻣ ﺾﺨ</style>\n<style=\"highlight\">0 ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﻻ</style>\n12- ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [DefeatDuel]\nﺍﺮﺿ ﻖﻟ [BeforeAttack]\nﺓﺷ) ﻦﻣ 4 ﻜﻟ %15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\n(ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [Combustion]\n(%60 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ 3 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﻖﻟﻭ ،ﺎﻼﺘﻣﺍ E.G.O ﺩﺭﺍﻮﻣ ﺮﺜﻛﺃ\nﻦﻣ 1 ﻜﻟ %10+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n</style>(%30 ﻰﺼﻗﺃ ﺤﺑ) ﻚﻠﻬﺘﺴﻟﺍ ﺩﺭﻮﻤﻟﺍ ﺍﺬﻫ",
+          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n<style=\"highlight\">ﺔﻫﺍﺮﺸﻠﻟ E.G.O ﺩﺭﻮﻣ ﺾﺨ</style>\n<style=\"highlight\">ﻩﺬﻫ ﻡﺍﺪﺨﺘﺳﻻ ﺏﻮﻠﻄﻤﻟﺍ</style>\n<style=\"highlight\">0 ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ</style>\nﺓﻘﻟﺍ [DefeatDuel]\n12- ﺔﺳﺎﺳﻷﺍ\nﺍﺮﺿ ﻖﻟ [BeforeAttack]\n4 ﻜﻟ %15+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﺓﺷ) ﻦﻣ\n(ﻑﺍﺪﻫﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ [Combustion]\n(%60 ﻰﺼﻗﺃ ﺤﺑ)\nﻰﺣ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﻦﻣ 3\n،ﺎﻼﺘﻣﺍ E.G.O ﺩﺭﺍﻮﻣ ﺮﺜﻛﺃ\nﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟﻭ\nﺩﺭﻮﻤﻟﺍ ﺍﺬﻫ ﻦﻣ 1 ﻜﻟ 10%+\nﻰﺼﻗﺃ ﺤﺑ) ﻚﻠﻬﺘﺴﻟﺍ\n</style>(30%",
           "coinlist": [
             {
               "coindescs": [
@@ -3353,13 +3353,13 @@
                   "desc": "<style=\"highlight\">[SuperCoin]</style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">[Combustion]</style>"
+                  "desc": "<style=\"highlight\">2 ﻖﻟ [OnSucceedAttack]</style>\n<style=\"highlight\">[Combustion] ﻦﻣ</style>"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion]"
+                  "desc": "2+ ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Combustion] ﺩﺪﻋ ﻦﻣ"
                 },
                 {
-                  "desc": "<style=\"highlight\">ﺍﺫﺇ [UnBrokenCoinOnSucceedAttack]</style>\n<style=\"highlight\">ﻩﺬﻫ ﺮﻴﺛﺄﺗ ﺐﺒﺴﺑ E.G.O ﺩﺭﻮﻣ ﻚﻠﻬﺳﺍ</style>\n<style=\"highlight\">ﺓﻮﻬﺸﻟﺍ ﻦﻣ ﺍﺮﺿ ﻖﻟ ،ﺓﺭﺎﻬﻤﻟﺍ</style>\n<style=\"highlight\">ﻲﺋﺎﻬﻨﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ %50 ﻝﺩﺎﻌﻳ</style>\n<style=\"highlight\">ﺔﻠﻤﻟﺍ ﻩﺬﻬﻟ</style>"
+                  "desc": "<style=\"highlight\">[UnBrokenCoinOnSucceedAttack]</style>\n<style=\"highlight\">ﺩﺭﻮﻣ ﻚﻠﻬﺳﺍ ﺍﺫﺇ</style>\n<style=\"highlight\">ﻩﺬﻫ ﺮﻴﺛﺄﺗ ﺐﺒﺴﺑ E.G.O</style>\n<style=\"highlight\">ﻦﻣ ﺍﺮﺿ ﻖﻟ ،ﺓﺭﺎﻬﻤﻟﺍ</style>\n<style=\"highlight\">%50 ﻝﺩﺎﻌﻳ ﺓﻮﻬﺸﻟﺍ</style>\n<style=\"highlight\">ﻩﺬﻬﻟ ﻲﺋﺎﻬﻨﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ</style>\n<style=\"highlight\">ﺔﻠﻤﻟﺍ</style>"
                 }
               ]
             }
@@ -3374,12 +3374,12 @@
           "level": 1,
           "name": "<nobr>ﺩﺎﻌﺑﻷﺍ ﻕﻤﻣ</nobr>",
           "abName": "<nobr>ﺎﻀﻟﺍ ﺐﻛﺍﺮﻟﺍ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)\n\n[Charge] ﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\n(%50 ﻰﺼﻗﺃ ﺤﺑ) ﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ\n\nﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ [Charge]\n(%50 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ ﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ\nﺭﺮﻀﻟﺍ ﻦﻣ %(7.5 × ﻑﺪﻬﻟﺍ [Burst])\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ ﻞﻗﻭ ،ﻖﺤﻠﻟﺍ\n(%75 ﻰﺼﻗﺃ ﺤﺑ) 5"
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n[Burst]) ﺭﺍﺪﻘﻤﺑ\nﻦﻣ %(7.5 × ﻑﺪﻬﻟﺍ\nﻞﻗﻭ ،ﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ\n(%75 ﻰﺼﻗﺃ ﺤﺑ) 5"
                 }
               ]
             }
@@ -3389,15 +3389,15 @@
           "level": 3,
           "name": "<nobr>ﺩﺎﻌﺑﻷﺍ ﻕﻤﻣ</nobr>",
           "abName": "<nobr>ﺎﻀﻟﺍ ﺐﻛﺍﺮﻟﺍ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)\n\n[Charge] ﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\n(%<style=\"highlight\">75</style> ﻰﺼﻗﺃ ﺤﺑ) ﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ\n\nﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ [Charge]\n(%<style=\"highlight\">75</style> ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">ﺩﺪﻋ ﻚﻠﻬﺳﺍ ﺍﺫﺇ</style> [OnSucceedAttack]\n<style=\"highlight\">ﻦﻣ 3 ﻖﻟ ،[Charge]</style>\n<style=\"highlight\">[DimensionRift]</style>"
+                  "desc": "<style=\"highlight\">ﺍﺫﺇ</style> [OnSucceedAttack]\n<style=\"highlight\">ﺩﺪﻋ ﻚﻠﻬﺳﺍ</style>\n<style=\"highlight\">ﻦﻣ 3 ﻖﻟ ،[Charge]</style>\n<style=\"highlight\">[DimensionRift]</style>"
                 },
                 {
-                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ ﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ\nﺭﺮﻀﻟﺍ ﻦﻣ %(<style=\"highlight\">10</style> × ﻑﺪﻬﻟﺍ [Burst])\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ ﻞﻗﻭ ،ﻖﻠﻟﺍ\n(%<style=\"highlight\">100</style> ﻰﺼﻗﺃ ﺤﺑ) 5"
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n[Burst]) ﺭﺍﺪﻘﻤﺑ\nﻦﻣ %(<style=\"highlight\">10</style> × ﻑﺪﻬﻟﺍ\nﻞﻗﻭ ،ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ\n(%<style=\"highlight\">100</style> ﻰﺼﻗﺃ ﺤﺑ) 5"
                 }
               ]
             }
@@ -3407,15 +3407,15 @@
           "level": 4,
           "name": "<nobr>ﺩﺎﻌﺑﻷﺍ ﻕﻤﻣ</nobr>",
           "abName": "<nobr>ﺎﻀﻟﺍ ﺐﻛﺍﺮﻟﺍ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)\n\n[Charge] ﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\n<style=\"highlight\"></style>(%75 ﻰﺼﻗﺃ ﺤﺑ) ﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ\n\nﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ [Charge]\n<style=\"highlight\"></style>(%75 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻚﻠﻬﺳﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ <style=\"highlight\">5</style> ﻖﻟ ،[Charge]\n[DimensionRift]"
+                  "desc": "ﺍﺫﺇ [OnSucceedAttack]\nﺩﺪﻋ ﻚﻠﻬﺳﺍ\nﻦﻣ <style=\"highlight\">5</style> ﻖﻟ ،[Charge]\n[DimensionRift]"
                 },
                 {
-                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ ﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ\nﺭﺮﻀﻟﺍ ﻦﻣ %(10 × ﻑﺪﻬﻟﺍ [Burst])\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ ﻞﻗﻭ ،ﻖﻠﻟﺍ\n<style=\"highlight\"></style>(100 ﻰﺼﻗﺃ ﺤﺑ) 5"
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n[Burst]) ﺭﺍﺪﻘﻤﺑ\nﻦﻣ %(10 × ﻑﺪﻬﻟﺍ\nﻞﻗﻭ ،ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ\n<style=\"highlight\"></style>(100 ﻰﺼﻗﺃ ﺤﺑ) 5"
                 }
               ]
             }
@@ -3430,15 +3430,15 @@
           "level": 1,
           "name": "<nobr>ﺩﺎﻌﺑﻷﺍ ﻕﻤﻣ</nobr>",
           "abName": "<nobr>ﺎﻀﻟﺍ ﺐﻛﺍﺮﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺔﺋﺍﻮﺸﻋ ﺓﺪﺣﻭ ﻑﺪﻬﺘﺴﻳ\n\n[Charge] ﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\n(%50 ﻰﺼﻗﺃ ﺤﺑ) ﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ",
+          "desc": "[CantIdentify]\nﺔﺋﺍﻮﺸﻋ ﺓﺪﺣﻭ ﻑﺪﻬﺘﺴﻳ\n\nﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ [Charge]\n(%50 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ"
                 },
                 {
-                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ ﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ\nﺭﺮﻀﻟﺍ ﻦﻣ %(7.5 × ﻑﺪﻬﻟﺍ [Burst])\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ ﻞﻗﻭ ،ﻖﺤﻠﻟﺍ\n(%75 ﻰﺼﻗﺃ ﺤﺑ) 5"
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n[Burst]) ﺭﺍﺪﻘﻤﺑ\nﻦﻣ %(7.5 × ﻑﺪﻬﻟﺍ\nﻞﻗﻭ ،ﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ\n(%75 ﻰﺼﻗﺃ ﺤﺑ) 5"
                 }
               ]
             }
@@ -3448,18 +3448,18 @@
           "level": 3,
           "name": "<nobr>ﺩﺎﻌﺑﻷﺍ ﻕﻤﻣ</nobr>",
           "abName": "<nobr>ﺎﻀﻟﺍ ﺐﻛﺍﺮﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺔﺋﺍﻮﺸﻋ ﺓﺪﺣﻭ ﻑﺪﻬﺘﺴﻳ\n\n[Charge] ﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\n(%<style=\"highlight\">75</style> ﻰﺼﻗﺃ ﺤﺑ) ﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ",
+          "desc": "[CantIdentify]\nﺔﺋﺍﻮﺸﻋ ﺓﺪﺣﻭ ﻑﺪﻬﺘﺴﻳ\n\nﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ [Charge]\n(%<style=\"highlight\">75</style> ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">ﺩﺪﻋ ﻚﻠﻬﺳﺍ ﺍﺫﺇ [OnSucceedAttack]</style>\n<style=\"highlight\">ﻦﻣ 3 ﻖﻟ ،[Charge]</style>\n<style=\"highlight\">[DimensionRift]</style>"
+                  "desc": "<style=\"highlight\">ﺍﺫﺇ [OnSucceedAttack]</style>\n<style=\"highlight\">ﺩﺪﻋ ﻚﻠﻬﺳﺍ</style>\n<style=\"highlight\">ﻦﻣ 3 ﻖﻟ ،[Charge]</style>\n<style=\"highlight\">[DimensionRift]</style>"
                 },
                 {
-                  "desc": "ﻦﻣ <style=\"highlight\">6</style> ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "<style=\"highlight\">6</style> ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ"
                 },
                 {
-                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ ﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ\nﺭﺮﻀﻟﺍ ﻦﻣ %(<style=\"highlight\">10</style> × ﻑﺪﻬﻟﺍ [Burst])\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ ﻞﻗﻭ ،ﻖﻠﻟﺍ\n(%<style=\"highlight\">100</style> ﻰﺼﻗﺃ ﺤﺑ) 5"
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n[Burst]) ﺭﺍﺪﻘﻤﺑ\nﻦﻣ %(<style=\"highlight\">10</style> × ﻑﺪﻬﻟﺍ\nﻞﻗﻭ ،ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ\n(%<style=\"highlight\">100</style> ﻰﺼﻗﺃ ﺤﺑ) 5"
                 }
               ]
             }
@@ -3469,18 +3469,18 @@
           "level": 4,
           "name": "<nobr>ﺩﺎﻌﺑﻷﺍ ﻕﻤﻣ</nobr>",
           "abName": "<nobr>ﺎﻀﻟﺍ ﺐﻛﺍﺮﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺔﺋﺍﻮﺸﻋ ﺓﺪﺣﻭ ﻑﺪﻬﺘﺴﻳ\n\n[Charge] ﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\n<style=\"highlight\"></style>(%75 ﻰﺼﻗﺃ ﺤﺑ) ﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ",
+          "desc": "[CantIdentify]\nﺔﺋﺍﻮﺸﻋ ﺓﺪﺣﻭ ﻑﺪﻬﺘﺴﻳ\n\nﺩﺪﻋ ﻚﻠﻬﺘﺳﺍ [BeforeAttack]\nﺮﺒﻛﺃ ﺭﺮﺿ ﻕﺎﺤﻟﻹ [Charge]\n<style=\"highlight\"></style>(%75 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻚﻠﻬﺳﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ <style=\"highlight\">5</style> ﻖﻟ ،[Charge]\n[DimensionRift]"
+                  "desc": "ﺍﺫﺇ [OnSucceedAttack]\nﺩﺪﻋ ﻚﻠﻬﺳﺍ\nﻦﻣ <style=\"highlight\">5</style> ﻖﻟ ،[Charge]\n[DimensionRift]"
                 },
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Burst]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n<style=\"highlight\"></style>[Burst] ﻦﻣ"
                 },
                 {
-                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ ﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ\nﺭﺮﻀﻟﺍ ﻦﻣ %(10 × ﻑﺪﻬﻟﺍ [Burst])\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ ﻞﻗﻭ ،ﻖﻠﻟﺍ\n<style=\"highlight\"></style>(100 ﻰﺼﻗﺃ ﺤﺑ) 5"
+                  "desc": "ﻖﻟ [OnSucceedAttack]\nﺀﺎﻳﺮﺒﻜﻟﺍ ﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ\n[Burst]) ﺭﺍﺪﻘﻤﺑ\nﻦﻣ %(10 × ﻑﺪﻬﻟﺍ\nﻞﻗﻭ ،ﻖﻠﻟﺍ ﺭﺮﻀﻟﺍ\nﺭﺍﺪﻘﻤﺑ [Burst] ﺩﺪﻋ\n<style=\"highlight\"></style>(100 ﻰﺼﻗﺃ ﺤﺑ) 5"
                 }
               ]
             }
@@ -3495,12 +3495,12 @@
           "level": 1,
           "name": "<nobr>ﺩﺎﻌﺑﻷﺍ ﻕﻤﻣ</nobr>",
           "abName": "<nobr>ﺎﻀﻟﺍ ﺐﻛﺍﺮﻟﺍ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)\n\nﺩﺪﻋ ﻦﻣ 3+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ ؛[Charge]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ\n\n3+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻞﺼﺣﺍﻭ ؛[Charge] ﺩﺪﻋ ﻦﻣ\nﻲﻓ [Agility] ﻦﻣ 2 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[DimensionRift] ﻦﻣ 2ﻭ [Vulnerable]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ 2ﻭ [Vulnerable] ﻦﻣ\n[DimensionRift]"
                 }
               ]
             }
@@ -3510,12 +3510,12 @@
           "level": 3,
           "name": "<nobr>ﺩﺎﻌﺑﻷﺍ ﻕﻤﻣ</nobr>",
           "abName": "<nobr>ﺎﻀﻟﺍ ﺐﻛﺍﺮﻟﺍ</nobr>",
-          "desc": "ﺓﺮﺆﻟﺍ ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n(ﺔﺩﺎﻌﻟﺍ ﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ)\n\nﺩﺪﻋ ﻦﻣ 5+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ ؛[Charge]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "desc": "ﻲﻓ ﺪﻌﺑﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﺕﺎﻬﺟﺍﻮﻟﺍ ﻲﻓ) ﺓﺮﺆﻟﺍ\n(ﺔﺩﺎﻌﻟﺍ\n\n5+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻞﺼﺣﺍﻭ ؛[Charge] ﺩﺪﻋ ﻦﻣ\nﻲﻓ [Agility] ﻦﻣ 2 ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[DimensionRift] ﻦﻣ 4ﻭ [Vulnerable]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ 4ﻭ [Vulnerable] ﻦﻣ\n[DimensionRift]"
                 }
               ]
             }
@@ -3530,12 +3530,12 @@
           "level": 1,
           "name": "<nobr>ﺩﺎﻌﺑﻷﺍ ﻕﻤﻣ</nobr>",
           "abName": "<nobr>ﺎﻀﻟﺍ ﺐﻛﺍﺮﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]\nﻖﻠﻟ [Charge] ﺩﺪﻋ ﻦﻣ 10 ﻚﻠﻬﺘﺳﺍ\n[Vulnerable] ﻦﻣ ﺎﻓﺎﺿﺇ 1+\nﻑﺪﻬﻟﺍ ﺔﺑﺎﺻﺇ ﺪﻨﻋ [DimensionRift]ﻭ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ",
+          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\n2 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ\nﺩﺪﻋ ﻦﻣ 10 ﻚﻠﻬﺘﺳﺍ\nﺎﻓﺎﺿﺇ 1+ ﻖﻠﻟ [Charge]\n[Vulnerable] ﻦﻣ\nﺔﺑﺎﺻﺇ ﺪﻨﻋ [DimensionRift]ﻭ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻑﺪﻬﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[DimensionRift] ﻦﻣ 3ﻭ [Vulnerable]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ 3ﻭ [Vulnerable] ﻦﻣ\n[DimensionRift]"
                 }
               ]
             }
@@ -3545,12 +3545,12 @@
           "level": 3,
           "name": "<nobr>ﺩﺎﻌﺑﻷﺍ ﻕﻤﻣ</nobr>",
           "abName": "<nobr>ﺎﻀﻟﺍ ﺐﻛﺍﺮﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\nﻦﻣ <style=\"highlight\">3</style> ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility]\nﻖﻠﻟ [Charge] ﺩﺪﻋ ﻦﻣ 10 ﻚﻠﻬﺘﺳﺍ\n[Vulnerable] ﻦﻣ ﻦﻴﻴﻓﺎﺿﺇ <style=\"highlight\">2+</style>\nﻑﺪﻬﻟﺍ ﺔﺑﺎﺻﺇ ﺪﻨﻋ [DimensionRift]ﻭ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ",
+          "desc": "[CantIdentify]\nﺻ ﺮﺜﻛﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n\n<style=\"highlight\">3</style> ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ\nﺩﺪﻋ ﻦﻣ 10 ﻚﻠﻬﺘﺳﺍ\n<style=\"highlight\">2+</style> ﻖﻠﻟ [Charge]\n[Vulnerable] ﻦﻣ ﻦﻴﻴﻓﺎﺿﺇ\nﺔﺑﺎﺻﺇ ﺪﻨﻋ [DimensionRift]ﻭ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻑﺪﻬﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[DimensionRift] ﻦﻣ 4ﻭ [Vulnerable]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ 4ﻭ [Vulnerable] ﻦﻣ\n[DimensionRift]"
                 }
               ]
             }
@@ -3565,18 +3565,18 @@
           "level": 1,
           "name": "ﻲﺗﻮﺑﺎﻛ",
           "abName": "<nobr>ﻲﺳﺎﺤﻨﻟﺍ ﺭﻮﺜﻟﺍ</nobr>",
-          "desc": "[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ ﺓﻗ",
+          "desc": "1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ [Agility] ﻦﻣ\nﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
                   "desc": "ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ [Vibration]\nﻑﺪﻬﻟﺍ [Combustion]"
                 },
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ،[VibrationExplosion]\nﻯﺩﺃ ﺍﺫﺇﻭ ؛3 ﺭﺍﺪﻘﻤﺑ [Vibration]\nﺢﺮﺗ ﻰﻟﺇ [VibrationExplosion]\nﺩﺪﻋ ﻦﻣ 1+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 5 ﻰﻠﻋ [Combustion]"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺛ ،[VibrationExplosion]\n[Vibration] ﺩﺪﻋ ﻞﻗ\nﻯﺩﺃ ﺍﺫﺇﻭ ؛3 ﺭﺍﺪﻘﻤﺑ\nﻰﻟﺇ [VibrationExplosion]\n1+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ ﺢﺮﺗ\nﻰﻠﻋ [Combustion] ﺩﺪﻋ ﻦﻣ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 5"
                 }
               ]
             }
@@ -3586,21 +3586,21 @@
           "level": 3,
           "name": "ﻲﺗﻮﺑﺎﻛ",
           "abName": "<nobr>ﻲﺳﺎﺤﻨﻟﺍ ﺭﻮﺜﻟﺍ</nobr>",
-          "desc": "[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ ﺓﻗ",
+          "desc": "2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ [Agility] ﻦﻣ\nﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 7 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "7 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
                   "desc": "ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ [Vibration]\nﻑﺪﻬﻟﺍ [Combustion]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 5 ﻰﻠﻋ [Combustion]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n5 ﻰﻠﻋ [Combustion] ﻦﻣ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ"
                 },
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ،[VibrationExplosion]\nﻯﺩﺃ ﺍﺫﺇﻭ ؛2 ﺭﺍﺪﻘﻤﺑ [Vibration]\nﺢﺮﺗ ﻰﻟﺇ [VibrationExplosion]\nﺩﺪﻋ ﻦﻣ 2+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 5 ﻰﻠﻋ [Combustion]"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺛ ،[VibrationExplosion]\n[Vibration] ﺩﺪﻋ ﻞﻗ\nﻯﺩﺃ ﺍﺫﺇﻭ ؛2 ﺭﺍﺪﻘﻤﺑ\nﻰﻟﺇ [VibrationExplosion]\n2+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ ﺢﺮﺗ\nﻰﻠﻋ [Combustion] ﺩﺪﻋ ﻦﻣ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 5"
                 }
               ]
             }
@@ -3610,21 +3610,21 @@
           "level": 4,
           "name": "ﻲﺗﻮﺑﺎﻛ",
           "abName": "<nobr>ﻲﺳﺎﺤﻨﻟﺍ ﺭﻮﺜﻟﺍ</nobr>",
-          "desc": "[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ ﺓﻗ",
+          "desc": "2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ [Agility] ﻦﻣ\nﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
                   "desc": "ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ [Vibration]\nﻑﺪﻬﻟﺍ [Combustion]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 5 ﻰﻠﻋ [Combustion]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n5 ﻰﻠﻋ [Combustion] ﻦﻣ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ"
                 },
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ،[VibrationExplosion]\nﻯﺩﺃ ﺍﺫﺇﻭ ؛2 ﺭﺍﺪﻘﻤﺑ [Vibration]\nﺢﺮﺗ ﻰﻟﺇ [VibrationExplosion]\nﺩﺪﻋ ﻦﻣ 3+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 5 ﻰﻠﻋ [Combustion]"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺛ ،[VibrationExplosion]\n[Vibration] ﺩﺪﻋ ﻞﻗ\nﻯﺩﺃ ﺍﺫﺇﻭ ؛2 ﺭﺍﺪﻘﻤﺑ\nﻰﻟﺇ [VibrationExplosion]\n3+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ ﺢﺮﺗ\nﻰﻠﻋ [Combustion] ﺩﺪﻋ ﻦﻣ\nﻦﻴﻴﺋﺍﻮﺸﻋ ﺀﺍﺪﻋﺃ 5"
                 }
               ]
             }
@@ -3639,18 +3639,18 @@
           "level": 1,
           "name": "ﻲﺗﻮﺑﺎﻛ",
           "abName": "<nobr>ﻲﺳﺎﺤﻨﻟﺍ ﺭﻮﺜﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n[Agility] ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ ﺓﻗ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n1 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ [Agility] ﻦﻣ\nﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
                   "desc": "ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ [Vibration]\nﻑﺪﻬﻟﺍ [Combustion]"
                 },
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ،[VibrationExplosion]\nﻯﺩﺃ ﺍﺫﺇﻭ ؛3 ﺭﺍﺪﻘﻤﺑ [Vibration]\nﺢﺮﺗ ﻰﻟﺇ [VibrationExplosion]\nﺩﺪﻋ ﻦﻣ 2+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ 5 ﻰﻠﻋ [Combustion]"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺛ ،[VibrationExplosion]\n[Vibration] ﺩﺪﻋ ﻞﻗ\nﻯﺩﺃ ﺍﺫﺇﻭ ؛3 ﺭﺍﺪﻘﻤﺑ\nﻰﻟﺇ [VibrationExplosion]\n2+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ ﺢﺮﺗ\nﻰﻠﻋ [Combustion] ﺩﺪﻋ ﻦﻣ\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ 5"
                 }
               ]
             }
@@ -3660,21 +3660,21 @@
           "level": 3,
           "name": "ﻲﺗﻮﺑﺎﻛ",
           "abName": "<nobr>ﻲﺳﺎﺤﻨﻟﺍ ﺭﻮﺜﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ ﺓﻗ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ [Agility] ﻦﻣ\nﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
                   "desc": "ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ [Vibration]\nﻑﺪﻬﻟﺍ [Combustion]"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ 5 ﻰﻠﻋ [Combustion]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\n5 ﻰﻠﻋ [Combustion] ﻦﻣ\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ"
                 },
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ،[VibrationExplosion]\nﻯﺩﺃ ﺍﺫﺇﻭ ؛2 ﺭﺍﺪﻘﻤﺑ [Vibration]\nﺢﺮﺗ ﻰﻟﺇ [VibrationExplosion]\nﺩﺪﻋ ﻦﻣ 3+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ 5 ﻰﻠﻋ [Combustion]"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺛ ،[VibrationExplosion]\n[Vibration] ﺩﺪﻋ ﻞﻗ\nﻯﺩﺃ ﺍﺫﺇﻭ ؛2 ﺭﺍﺪﻘﻤﺑ\nﻰﻟﺇ [VibrationExplosion]\n3+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ ﺢﺮﺗ\nﻰﻠﻋ [Combustion] ﺩﺪﻋ ﻦﻣ\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ 5"
                 }
               ]
             }
@@ -3684,21 +3684,21 @@
           "level": 4,
           "name": "ﻲﺗﻮﺑﺎﻛ",
           "abName": "<nobr>ﻲﺳﺎﺤﻨﻟﺍ ﺭﻮﺜﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ ﺓﻗ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n2 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ [Agility] ﻦﻣ\nﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﺓﻗ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﻖﺤﺴﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 12 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "12 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
                   "desc": "ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ [Vibration]\nﻑﺪﻬﻟﺍ [Combustion]"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ 5 ﻰﻠﻋ [Combustion]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n5 ﻰﻠﻋ [Combustion] ﻦﻣ\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ"
                 },
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ،[VibrationExplosion]\nﻯﺩﺃ ﺍﺫﺇﻭ ؛2 ﺭﺍﺪﻘﻤﺑ [Vibration]\nﺢﺮﺗ ﻰﻟﺇ [VibrationExplosion]\nﺩﺪﻋ ﻦﻣ 4+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ 5 ﻰﻠﻋ [Combustion]"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺛ ،[VibrationExplosion]\n[Vibration] ﺩﺪﻋ ﻞﻗ\nﻯﺩﺃ ﺍﺫﺇﻭ ؛2 ﺭﺍﺪﻘﻤﺑ\nﻰﻟﺇ [VibrationExplosion]\n4+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ ﺢﺮﺗ\nﻰﻠﻋ [Combustion] ﺩﺪﻋ ﻦﻣ\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ 5"
                 }
               ]
             }
@@ -3713,15 +3713,15 @@
           "level": 1,
           "name": "ﻲﺗﻮﺑﺎﻛ",
           "abName": "<nobr>ﻲﺳﺎﺤﻨﻟﺍ ﺭﻮﺜﻟﺍ</nobr>",
-          "desc": "ﻦﻣ 1 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ [EndSkill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ ﺭﺮﺿ ﺓﺩﺎﻳﺯ",
+          "desc": "ﻊﻴﻤﺟ ﺢﻨﻣﺍ [EndSkill]\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﺀﺎﻔﻠﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 7 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ"
+                  "desc": "7 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ"
                 }
               ]
             }
@@ -3731,15 +3731,15 @@
           "level": 3,
           "name": "ﻲﺗﻮﺑﺎﻛ",
           "abName": "<nobr>ﻲﺳﺎﺤﻨﻟﺍ ﺭﻮﺜﻟﺍ</nobr>",
-          "desc": "ﻦﻣ 1 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ [EndSkill]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ ﺭﺮﺿ ﺓﺩﺎﻳﺯ",
+          "desc": "ﻊﻴﻤﺟ ﺢﻨﻣﺍ [EndSkill]\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﺀﺎﻔﻠﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 15 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ"
+                  "desc": "15 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ"
                 }
               ]
             }
@@ -3754,18 +3754,18 @@
           "level": 1,
           "name": "ﻲﺗﻮﺑﺎﻛ",
           "abName": "<nobr>ﻲﺳﺎﺤﻨﻟﺍ ﺭﻮﺜﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ 1 ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ [EndSkill]\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻊﻴﻤﺟ ﺢﻨﻣﺍ [EndSkill]\nﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 1 ﺕﺍﺪﺣﻮﻟﺍ\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 7 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ"
+                  "desc": "7 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ"
                 },
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ،[VibrationExplosion]\n2 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ [Vibration]"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺛ ،[VibrationExplosion]\n[Vibration] ﺩﺪﻋ ﻞﻗ\n2 ﺭﺍﺪﻘﻤﺑ ﻑﺪﻬﻟﺍ ﻯﺪﻟ"
                 }
               ]
             }
@@ -3775,18 +3775,18 @@
           "level": 3,
           "name": "ﻲﺗﻮﺑﺎﻛ",
           "abName": "<nobr>ﻲﺳﺎﺤﻨﻟﺍ ﺭﻮﺜﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻦﻣ 1 ﺕﺍﺪﺣﻮﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ [EndSkill]\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻊﻴﻤﺟ ﺢﻨﻣﺍ [EndSkill]\nﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 1 ﺕﺍﺪﺣﻮﻟﺍ\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﺐﻀﻐﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺐﻀﻐﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Combustion]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[Combustion] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 15 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ"
+                  "desc": "15 ﻖﻟ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ"
                 },
                 {
-                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺩﺪﻋ ﻞﻗ ﺛ ،[VibrationExplosion]\nﻯﺩﺃ ﺍﺫﺇﻭ ؛2 ﺭﺍﺪﻘﻤﺑ [Vibration]\nﺢﺮﺗ ﻰﻟﺇ [VibrationExplosion]\nﺩﺪﻋ ﻦﻣ 2+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ 3 ﻰﻠﻋ [Combustion]"
+                  "desc": "ﻞﻓ [OnSucceedAttack]\nﺛ ،[VibrationExplosion]\n[Vibration] ﺩﺪﻋ ﻞﻗ\nﻯﺩﺃ ﺍﺫﺇﻭ ؛2 ﺭﺍﺪﻘﻤﺑ\nﻰﻟﺇ [VibrationExplosion]\n2+ ﻖﻟﻓ ،ﻑﺪﻬﻟﺍ ﺢﺮﺗ\nﻰﻠﻋ [Combustion] ﺩﺪﻋ ﻦﻣ\nﺔﺋﺍﻮﺸﻋ ﺕﺍﺪﺣﻭ 3"
                 }
               ]
             }
@@ -3801,15 +3801,15 @@
           "level": 1,
           "name": "<nobr>ﺲﻤﺸﻣ ﺮﻄﻣ</nobr>",
           "abName": "<nobr>ﻢﺋﺎﻬﻟﺍ ﺐﻠﻌﺜﻟﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 4+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath]",
+          "desc": "4+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\n[VibrationExplosion]"
+                  "desc": "[CriticalOnSucceedAttack]\n[VibrationExplosion] ﻞﻓ"
                 }
               ]
             }
@@ -3819,18 +3819,18 @@
           "level": 3,
           "name": "<nobr>ﺲﻤﺸﻣ ﺮﻄﻣ</nobr>",
           "abName": "<nobr>ﻢﺋﺎﻬﻟﺍ ﺐﻠﻌﺜﻟﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 6+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath]",
+          "desc": "6+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\n2+ ﻖﻟﻭ ؛[VibrationExplosion]\n[Sinking] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "[CriticalOnSucceedAttack]\nﻞﻓ\n؛[VibrationExplosion]\nﺩﺪﻋ ﻦﻣ 2+ ﻖﻟﻭ\n[Sinking]"
                 }
               ]
             }
@@ -3840,18 +3840,18 @@
           "level": 4,
           "name": "<nobr>ﺲﻤﺸﻣ ﺮﻄﻣ</nobr>",
           "abName": "<nobr>ﻢﺋﺎﻬﻟﺍ ﺐﻠﻌﺜﻟﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 7+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath]",
+          "desc": "7+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\n3+ ﻖﻟﻭ ؛[VibrationExplosion]\n[Sinking] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "[CriticalOnSucceedAttack]\nﻞﻓ\n؛[VibrationExplosion]\nﺩﺪﻋ ﻦﻣ 3+ ﻖﻟﻭ\n[Sinking]"
                 }
               ]
             }
@@ -3866,15 +3866,15 @@
           "level": 1,
           "name": "<nobr>ﺲﻤﺸﻣ ﺮﻄﻣ</nobr>",
           "abName": "<nobr>ﻢﺋﺎﻬﻟﺍ ﺐﻠﻌﺜﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﺩﺪﻋ ﻦﻣ 5+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath]",
+          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n5+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\n[VibrationExplosion]"
+                  "desc": "[CriticalOnSucceedAttack]\n[VibrationExplosion] ﻞﻓ"
                 }
               ]
             }
@@ -3884,21 +3884,21 @@
           "level": 3,
           "name": "<nobr>ﺲﻤﺸﻣ ﺮﻄﻣ</nobr>",
           "abName": "<nobr>ﻢﺋﺎﻬﻟﺍ ﺐﻠﻌﺜﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﺩﺪﻋ ﻦﻣ 7+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath]",
+          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n7+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "4 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\n2+ ﻖﻟﻭ ؛[VibrationExplosion]\n[Burst] ﺩﺪﻋﻭ [Sinking] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "[CriticalOnSucceedAttack]\nﻞﻓ\n؛[VibrationExplosion]\nﺩﺪﻋ ﻦﻣ 2+ ﻖﻟﻭ\nﺩﺪﻋﻭ [Sinking]\n[Burst]"
                 }
               ]
             }
@@ -3908,21 +3908,21 @@
           "level": 4,
           "name": "<nobr>ﺲﻤﺸﻣ ﺮﻄﻣ</nobr>",
           "abName": "<nobr>ﻢﺋﺎﻬﻟﺍ ﺐﻠﻌﺜﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\nﺩﺪﻋ ﻦﻣ 7+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath]",
+          "desc": "[CantIdentify]\nﺻ ﻗﻷﺍ ﺓﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﻳ\n7+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Breath] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n[Sinking] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[Burst]"
+                  "desc": "6 ﻖﻟ [OnSucceedAttack]\n[Burst] ﻦﻣ"
                 },
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻞﻓ [CriticalOnSucceedAttack]\n3+ ﻖﻟﻭ ؛[VibrationExplosion]\n[Burst] ﺩﺪﻋﻭ [Sinking] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "[CriticalOnSucceedAttack]\nﻞﻓ\n؛[VibrationExplosion]\nﺩﺪﻋ ﻦﻣ 3+ ﻖﻟﻭ\nﺩﺪﻋﻭ [Sinking]\n[Burst]"
                 }
               ]
             }
@@ -3937,12 +3937,12 @@
           "level": 1,
           "name": "AEDD",
           "abName": "<nobr>ﺔﻣﺪﺼﻟﺍ ﺔﺸﻳﺮﺣ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 5+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge]",
+          "desc": "5+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[EmittedCurrent]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[EmittedCurrent] ﻦﻣ"
                 }
               ]
             }
@@ -3952,12 +3952,12 @@
           "level": 3,
           "name": "AEDD",
           "abName": "<nobr>ﺔﻣﺪﺼﻟﺍ ﺔﺸﻳﺮﺣ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 7+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge]",
+          "desc": "7+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\n[EmittedCurrent]"
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\n[EmittedCurrent] ﻦﻣ"
                 }
               ]
             }
@@ -3967,12 +3967,12 @@
           "level": 4,
           "name": "AEDD",
           "abName": "<nobr>ﺔﻣﺪﺼﻟﺍ ﺔﺸﻳﺮﺣ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge] ﺩﺪﻋ ﻦﻣ 10+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 15 ﻖﻟ [OnSucceedAttack]\n[EmittedCurrent]"
+                  "desc": "15 ﻖﻟ [OnSucceedAttack]\n[EmittedCurrent] ﻦﻣ"
                 }
               ]
             }
@@ -3987,12 +3987,12 @@
           "level": 1,
           "name": "AEDD",
           "abName": "<nobr>ﺔﻣﺪﺼﻟﺍ ﺔﺸﻳﺮﺣ</nobr>",
-          "desc": "[CantIdentify]\nﻚﻠﺘﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻭﺃ [Charge]\nﺩﺪﻋ ﻦﻣ 5+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge]",
+          "desc": "[CantIdentify]\nﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻭﺃ [Charge] ﻚﻠﺘﻤﺗ\n5+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 5+ﻭ [EmittedCurrent]\n[Charge]"
+                  "desc": "5 ﻖﻟ [OnSucceedAttack]\n[EmittedCurrent] ﻦﻣ\nﺩﺪﻋ ﻦﻣ 5+ﻭ\n[Charge]"
                 }
               ]
             }
@@ -4002,12 +4002,12 @@
           "level": 3,
           "name": "AEDD",
           "abName": "<nobr>ﺔﻣﺪﺼﻟﺍ ﺔﺸﻳﺮﺣ</nobr>",
-          "desc": "[CantIdentify]\nﻚﻠﺘﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻭﺃ [Charge]\nﺩﺪﻋ ﻦﻣ 7+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge]",
+          "desc": "[CantIdentify]\nﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻭﺃ [Charge] ﻚﻠﺘﻤﺗ\n7+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge] ﺩﺪﻋ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 10 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 5+ﻭ [EmittedCurrent]\n[Charge]"
+                  "desc": "10 ﻖﻟ [OnSucceedAttack]\n[EmittedCurrent] ﻦﻣ\nﺩﺪﻋ ﻦﻣ 5+ﻭ\n[Charge]"
                 }
               ]
             }
@@ -4017,12 +4017,12 @@
           "level": 4,
           "name": "AEDD",
           "abName": "<nobr>ﺔﻣﺪﺼﻟﺍ ﺔﺸﻳﺮﺣ</nobr>",
-          "desc": "[CantIdentify]\nﻚﻠﺘﻤﺗ ﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻭﺃ [Charge]\nﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge]",
+          "desc": "[CantIdentify]\nﻲﺘﻟﺍ ﺕﺍﺪﺣﻮﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﻭﺃ [Charge] ﻚﻠﺘﻤﺗ\nﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n[Charge] ﺩﺪﻋ ﻦﻣ 10+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 15 ﻖﻟ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 7+ﻭ [EmittedCurrent]\n[Charge]"
+                  "desc": "15 ﻖﻟ [OnSucceedAttack]\n[EmittedCurrent] ﻦﻣ\nﺩﺪﻋ ﻦﻣ 7+ﻭ\n[Charge]"
                 }
               ]
             }
@@ -4037,12 +4037,12 @@
           "level": 1,
           "name": "AEDD",
           "abName": "<nobr>ﺔﻣﺪﺼﻟﺍ ﺔﺸﻳﺮﺣ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %10 ﻜﻟ [Charge]\n(5 ﻰﺼﻗﺃ ﺤﺑ)\nﻲﻓ [Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "desc": "1+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n%10 ﻜﻟ [Charge] ﺩﺪﻋ ﻦﻣ\nﺤﺑ) ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﻦﻣ\n(5 ﻰﺼﻗﺃ\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Paralysis]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\n[Paralysis] ﻦﻣ"
                 }
               ]
             }
@@ -4052,12 +4052,12 @@
           "level": 3,
           "name": "AEDD",
           "abName": "<nobr>ﺔﻣﺪﺼﻟﺍ ﺔﺸﻳﺮﺣ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %10 ﻜﻟ [Charge]\n(7 ﻰﺼﻗﺃ ﺤﺑ)\nﻲﻓ [Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "desc": "1+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n%10 ﻜﻟ [Charge] ﺩﺪﻋ ﻦﻣ\nﺤﺑ) ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﻦﻣ\n(7 ﻰﺼﻗﺃ\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 1ﻭ [Paralysis]\nﺔﺑﺂﻜﻟﺍ ﻡﺎﻣﺃ"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻦﻣ 1ﻭ [Paralysis] ﻦﻣ\nﺔﺑﺂﻜﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ"
                 }
               ]
             }
@@ -4072,15 +4072,15 @@
           "level": 1,
           "name": "AEDD",
           "abName": "<nobr>ﺔﻣﺪﺼﻟﺍ ﺔﺸﻳﺮﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %10 ﻜﻟ [Charge]\n(5 ﻰﺼﻗﺃ ﺤﺑ)\nﻲﻓ [Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n1+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n%10 ﻜﻟ [Charge] ﺩﺪﻋ ﻦﻣ\nﺤﺑ) ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﻦﻣ\n(5 ﻰﺼﻗﺃ\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻟ [Charge]\n* [Charge] ﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ ﺔﺑﺂﻜﻟﺍ\nﺤﺑ) ﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ %(1.5\n(%30 ﻰﺼﻗﺃ"
+                  "desc": "ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\n[Charge] ﺩﺪﻋ ﻛ\nﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻟ\nﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ ﺔﺑﺂﻜﻟﺍ\n%(1.5 * [Charge]\nﺤﺑ) ﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ\n(%30 ﻰﺼﻗﺃ"
                 },
                 {
-                  "desc": "،ﻡﻮﺠﻬﻟﺍ ﺪﻌﺑ [OnSucceedAttackTail]\n7+ ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﻚﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺮﺴﺧﺍ\n[Charge] ﺩﺪﻋ ﻦﻣ"
+                  "desc": "ﺪﻌﺑ [OnSucceedAttackTail]\n%10 ﺮﺴﺧﺍ ،ﻡﻮﺠﻬﻟﺍ\nﻚﺘﺻ ﻰﺼﻗﺃ ﻦﻣ\nﻦﻣ 7+ ﻰﻠﻋ ﻞﺼﺤﺘﻟ\n[Charge] ﺩﺪﻋ"
                 }
               ]
             }
@@ -4090,15 +4090,15 @@
           "level": 3,
           "name": "AEDD",
           "abName": "<nobr>ﺔﻣﺪﺼﻟﺍ ﺔﺸﻳﺮﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %10 ﻜﻟ [Charge]\n(7 ﻰﺼﻗﺃ ﺤﺑ)\nﻲﻓ [Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n1+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n%10 ﻜﻟ [Charge] ﺩﺪﻋ ﻦﻣ\nﺤﺑ) ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﻦﻣ\n(7 ﻰﺼﻗﺃ\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻟ [Charge]\n* [Charge] ﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ ﺔﺑﺂﻜﻟﺍ\nﺤﺑ) ﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ %(2.5\n(%50 ﻰﺼﻗﺃ"
+                  "desc": "ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\n[Charge] ﺩﺪﻋ ﻛ\nﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻟ\nﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ ﺔﺑﺂﻜﻟﺍ\n%(2.5 * [Charge]\nﺤﺑ) ﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ\n(%50 ﻰﺼﻗﺃ"
                 },
                 {
-                  "desc": "،ﻡﻮﺠﻬﻟﺍ ﺪﻌﺑ [OnSucceedAttackTail]\nﻰﻠﻋ ﻞﺼﺤﺘﻟ ﻚﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺮﺴﺧﺍ\n[Charge] ﺩﺪﻋ ﻦﻣ 10+"
+                  "desc": "ﺪﻌﺑ [OnSucceedAttackTail]\n%10 ﺮﺴﺧﺍ ،ﻡﻮﺠﻬﻟﺍ\nﻚﺘﺻ ﻰﺼﻗﺃ ﻦﻣ\nﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺤﺘﻟ\n[Charge] ﺩﺪﻋ"
                 }
               ]
             }
@@ -4108,18 +4108,18 @@
           "level": 4,
           "name": "AEDD",
           "abName": "<nobr>ﺔﻣﺪﺼﻟﺍ ﺔﺸﻳﺮﺣ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %10 ﻜﻟ [Charge]\n(7 ﻰﺼﻗﺃ ﺤﺑ)\nﻲﻓ [Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n1+ ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\n%10 ﻜﻟ [Charge] ﺩﺪﻋ ﻦﻣ\nﺤﺑ) ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﺼﻟﺍ ﻦﻣ\n(7 ﻰﺼﻗﺃ\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍﻭ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\nﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻟ [Charge]\n* [Charge] ﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ ﺔﺑﺂﻜﻟﺍ\nﺤﺑ) ﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ %(2.5\n(%50 ﻰﺼﻗﺃ"
+                  "desc": "ﻚﻠﻬﺘﺳﺍ [OnSucceedAttack]\n[Charge] ﺩﺪﻋ ﻛ\nﻦﻣ ﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻠﻟ\nﺩﺪﻋ) ﺭﺍﺪﻘﻤﺑ ﺔﺑﺂﻜﻟﺍ\n%(2.5 * [Charge]\nﺤﺑ) ﻖﺤﻠﻟﺍ ﺭﺮﻀﻟﺍ ﻦﻣ\n(%50 ﻰﺼﻗﺃ"
                 },
                 {
-                  "desc": "[Charge] ﺩﺪﻋ ﻛ ﻚﻠﻬﺘﺳﺍ [EndSkill]"
+                  "desc": "ﻚﻠﻬﺘﺳﺍ [EndSkill]\n[Charge] ﺩﺪﻋ ﻛ"
                 },
                 {
-                  "desc": "%10 ﺭﺍﺪﻘﻤﺑ ﺔﺻ ﺮﺴﺧﺍ [EndSkillTail]\nﺩﺪﻋ ﻦﻣ 10+ ﻰﻠﻋ ﻞﺼﺤﺘﻟ ﻚﺘﺻ ﻰﺼﻗﺃ ﻦﻣ\n[Charge]"
+                  "desc": "[EndSkillTail]\nﺭﺍﺪﻘﻤﺑ ﺔﺻ ﺮﺴﺧﺍ\nﻰﺼﻗﺃ ﻦﻣ 10%\nﻰﻠﻋ ﻞﺼﺤﺘﻟ ﻚﺘﺻ\nﺩﺪﻋ ﻦﻣ 10+\n[Charge]"
                 }
               ]
             }
@@ -4134,7 +4134,7 @@
           "level": 1,
           "name": "<nobr>ﺲﻤﺸﻣ ﺮﻄﻣ</nobr>",
           "abName": "<nobr>ﻢﺋﺎﻬﻟﺍ ﺐﻠﻌﺜﻟﺍ</nobr>",
-          "desc": "1 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ [BeforeAttack]\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﻞﺴﻜﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 2ﻭ ﻞﺴﻜﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ",
+          "desc": "ﻊﻴﻤﺟ ﺢﻨﻣﺍ [BeforeAttack]\nﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﺀﺎﻔﻠﻟﺍ\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﻞﺴﻜﻟﺍ\nﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 2ﻭ ﻞﺴﻜﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ",
           "coinlist": [
             {}
           ]
@@ -4143,12 +4143,12 @@
           "level": 3,
           "name": "<nobr>ﺲﻤﺸﻣ ﺮﻄﻣ</nobr>",
           "abName": "<nobr>ﻢﺋﺎﻬﻟﺍ ﺐﻠﻌﺜﻟﺍ</nobr>",
-          "desc": "1 ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ [BeforeAttack]\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 2ﻭ ﻞﺴﻜﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 3ﻭ ﻞﺴﻜﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ",
+          "desc": "ﻊﻴﻤﺟ ﺢﻨﻣﺍ [BeforeAttack]\nﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ 1 ﺀﺎﻔﻠﻟﺍ\nﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 2ﻭ ﻞﺴﻜﻟﺍ\nﻲﻓ ﺔﻳﺎﻤﺤﻟﺍ ﻦﻣ 3ﻭ ﻞﺴﻜﻟﺍ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "15 ﺪﻌﺘﺳﺍ [OnSucceedAttackHead]\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﺪﻌﺘﺳﺍ [OnSucceedAttackHead]\nﻞﻘﻌﻟﺍ ﻦﻣ 15"
                 }
               ]
             }
@@ -4163,12 +4163,12 @@
           "level": 1,
           "name": "<nobr>ﺲﻤﺸﻣ ﺮﻄﻣ</nobr>",
           "abName": "<nobr>ﻢﺋﺎﻬﻟﺍ ﺐﻠﻌﺜﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺓﺩﺎﻳﺯ ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻲﻓ ﻞﺴﻜﻟﺍ ﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 1ﻭ ﻞﺴﻜﻟﺍ ﺓﻗ\nﻦﻴﻴﻟﺎﺘﻟﺍ ﻦﻳﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n1 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻦﻣ 1ﻭ ﻞﺴﻜﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ\nﺍﺬﻫ ﻲﻓ ﻞﺴﻜﻟﺍ ﺭﺮﺿ ﺓﺩﺎﻳﺯ\nﻦﻴﻴﻟﺎﺘﻟﺍ ﻦﻳﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ 1ﻭ [AmberTakeDamageUp]\nﺍﺬﻫ ﻲﻓ [PenetrateTakeDamageUp]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[AmberTakeDamageUp]\nﻦﻣ 1ﻭ\n[PenetrateTakeDamageUp]\nﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -4178,12 +4178,12 @@
           "level": 3,
           "name": "<nobr>ﺲﻤﺸﻣ ﺮﻄﻣ</nobr>",
           "abName": "<nobr>ﻢﺋﺎﻬﻟﺍ ﺐﻠﻌﺜﻟﺍ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺓﺩﺎﻳﺯ ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻲﻓ ﻞﺴﻜﻟﺍ ﺭﺮﺿ ﺓﺩﺎﻳﺯ ﻦﻣ 2ﻭ ﻞﺴﻜﻟﺍ ﺓﻗ\nﻦﻴﻴﻟﺎﺘﻟﺍ ﻦﻳﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n2 ﻰﻠﻋ ﻞﺼﺣﺍ [BeforeAttack]\nﻦﻣ 2ﻭ ﻞﺴﻜﻟﺍ ﺓﻗ ﺓﺩﺎﻳﺯ ﻦﻣ\nﺍﺬﻫ ﻲﻓ ﻞﺴﻜﻟﺍ ﺭﺮﺿ ﺓﺩﺎﻳﺯ\nﻦﻴﻴﻟﺎﺘﻟﺍ ﻦﻳﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ 2ﻭ [AmberTakeDamageUp]\nﺍﺬﻫ ﻲﻓ [PenetrateTakeDamageUp]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[AmberTakeDamageUp]\nﻦﻣ 2ﻭ\n[PenetrateTakeDamageUp]\nﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -4203,10 +4203,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻑﺎﻌﺿﺇ ﻦﻣ 1 ﻖﻟ ،[Binding] ﻦﻣ +3\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\nﻦﻣ 1 ﻖﻟ ،[Binding]\nﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ ﻑﺎﻌﺿﺇ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -4221,13 +4221,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻑﺎﻌﺿﺇ ﻦﻣ 1 ﻖﻟ ،[Binding] ﻦﻣ +3\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\nﻦﻣ 1 ﻖﻟ ،[Binding]\nﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ ﻑﺎﻌﺿﺇ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\n،ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ ﻦﻣ ﺄﻄﺑﺃ ﻑﺪﻬﻟﺍ\nﻲﻓ ﻊﻄﻘﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 2 ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "ﺖﻧﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ ﺄﻄﺑﺃ ﻑﺪﻬﻟﺍ ﺔﻋﺮ\n،ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ\nﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 2 ﻖﻟ\nﺭﻭﺪﻟﺍ ﻲﻓ ﻊﻄﻘﻟﺍ ﻡﺎﻣﺃ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -4242,13 +4242,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻑﺎﻌﺿﺇ ﻦﻣ 1 ﻖﻟ ،[Binding] ﻦﻣ +3\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\nﻦﻣ 1 ﻖﻟ ،[Binding]\nﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ ﻑﺎﻌﺿﺇ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\n،ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ ﻦﻣ ﺄﻄﺑﺃ ﻑﺪﻬﻟﺍ\nﻲﻓ ﻊﻄﻘﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 2 ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ"
+                  "desc": "ﺖﻧﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ ﺄﻄﺑﺃ ﻑﺪﻬﻟﺍ ﺔﻋﺮ\n،ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ\nﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 2 ﻖﻟ\nﺭﻭﺪﻟﺍ ﻲﻓ ﻊﻄﻘﻟﺍ ﻡﺎﻣﺃ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -4268,10 +4268,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻑﺎﻌﺿﺇ ﻦﻣ 2 ﻖﻟ ،[Binding] ﻦﻣ +3\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\nﻦﻣ 2 ﻖﻟ ،[Binding]\nﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ ﻑﺎﻌﺿﺇ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -4286,13 +4286,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Binding]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﺭﻭﺪﻟﺍ ﻲﻓ [Binding] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻑﺎﻌﺿﺇ ﻦﻣ 2 ﻖﻟ ،[Binding] ﻦﻣ +3\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ ﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\nﻦﻣ 2 ﻖﻟ ،[Binding]\nﺔﺒﺟﻮﻤﻟﺍ ﺔﻠﻤﻟﺍ ﻑﺎﻌﺿﺇ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\n،ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ ﻦﻣ ﺄﻄﺑﺃ ﻑﺪﻬﻟﺍ\nﻊﻄﻘﻟﺍ ﻡﺎﻣﺃ ﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 3-1 ﻖﻟ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
+                  "desc": "ﺖﻧﺎﻛ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ ﺄﻄﺑﺃ ﻑﺪﻬﻟﺍ ﺔﻋﺮ\n،ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ\nﺔﺷﺎﺸﻬﻟﺍ ﻦﻣ 3-1 ﻖﻟ\nﺭﻭﺪﻟﺍ ﻲﻓ ﻊﻄﻘﻟﺍ ﻡﺎﻣﺃ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -4307,12 +4307,12 @@
           "level": 1,
           "name": "<nobr>(ﺔﺣﻮﺘﻔﻣ) ﺀﺍﺮﻤﺤﻟﺍ ﻥﻮﻴﻌﻟﺍ</nobr>",
           "abName": "<nobr>ﺕﻮﺒﻜﻨﻌﻟﺍ ﻢﻋﺮ</nobr>",
-          "desc": "ﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ ﻦﻣ\n4+ ﺔﻠﻤﻟﺍ ﺓﻗ",
+          "desc": "ﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺔﻋﺮ ﻦﻣ ﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ\n4+ ﺔﻠﻤﻟﺍ ﺓﻗ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺍﺮﺿ ﻖﻟ ،[Binding] ﻦﻣ +3\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\nﺍﺮﺿ ﻖﻟ ،[Binding]\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
                 }
               ]
             }
@@ -4322,15 +4322,15 @@
           "level": 3,
           "name": "<nobr>(ﺔﺣﻮﺘﻔﻣ) ﺀﺍﺮﻤﺤﻟﺍ ﻥﻮﻴﻌﻟﺍ</nobr>",
           "abName": "<nobr>ﺕﻮﺒﻜﻨﻌﻟﺍ ﻢﻋﺮ</nobr>",
-          "desc": "ﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ ﻦﻣ\n4+ ﺔﻠﻤﻟﺍ ﺓﻗ",
+          "desc": "ﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺔﻋﺮ ﻦﻣ ﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ\n4+ ﺔﻠﻤﻟﺍ ﺓﻗ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺍﺮﺿ ﻖﻟ ،[Binding] ﻦﻣ +3\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\nﺍﺮﺿ ﻖﻟ ،[Binding]\n%20+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
                 },
                 {
-                  "desc": "ﻩﺬﻫ ﺕﺩﺃ ﺍﺫﺇ [OnSucceedAttack]\n،ﻪﺘﻤﻳﺰﻫ ﻭﺃ ﻑﺪﻬﻟﺍ ﺢﺮﺗ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ\nﻗﻷﺍ ﻒﻴﻠﺤﻟﺍﻭ ﻡﺪﺨﺘﺴﻟﺍ ﺔﺻ ﺪﻌﺘﺳﺍ\nﺎﻤﻬﺘﺤﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ ﺻ"
+                  "desc": "ﺕﺩﺃ ﺍﺫﺇ [OnSucceedAttack]\nﺢﺮﺗ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\n،ﻪﺘﻤﻳﺰﻫ ﻭﺃ ﻑﺪﻬﻟﺍ\nﺔﺻ ﺪﻌﺘﺳﺍ\nﻒﻴﻠﺤﻟﺍﻭ ﻡﺪﺨﺘﺴﻟﺍ\nﺭﺍﺪﻘﻤﺑ ﺻ ﻗﻷﺍ\nﻰﺼﻗﺃ ﻦﻣ 10%\nﺎﻤﻬﺘﺤﺻ"
                 }
               ]
             }
@@ -4340,15 +4340,15 @@
           "level": 4,
           "name": "<nobr>(ﺔﺣﻮﺘﻔﻣ) ﺀﺍﺮﻤﺤﻟﺍ ﻥﻮﻴﻌﻟﺍ</nobr>",
           "abName": "<nobr>ﺕﻮﺒﻜﻨﻌﻟﺍ ﻢﻋﺮ</nobr>",
-          "desc": "ﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ ﻦﻣ\n7+ ﺔﻠﻤﻟﺍ ﺓﻗ",
+          "desc": "ﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺔﻋﺮ ﻦﻣ ﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ\n7+ ﺔﻠﻤﻟﺍ ﺓﻗ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺍﺮﺿ ﻖﻟ ،[Binding] ﻦﻣ +3\n%40+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\nﺍﺮﺿ ﻖﻟ ،[Binding]\n%40+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
                 },
                 {
-                  "desc": "ﻩﺬﻫ ﺕﺩﺃ ﺍﺫﺇ [OnSucceedAttack]\n،ﻪﺘﻤﻳﺰﻫ ﻭﺃ ﻑﺪﻬﻟﺍ ﺢﺮﺗ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ\nﻗﻷﺍ ﻒﻴﻠﺤﻟﺍﻭ ﻡﺪﺨﺘﺴﻟﺍ ﺔﺻ ﺪﻌﺘﺳﺍ\nﺎﻤﻬﺘﺤﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ ﺻ"
+                  "desc": "ﺕﺩﺃ ﺍﺫﺇ [OnSucceedAttack]\nﺢﺮﺗ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\n،ﻪﺘﻤﻳﺰﻫ ﻭﺃ ﻑﺪﻬﻟﺍ\nﺔﺻ ﺪﻌﺘﺳﺍ\nﻒﻴﻠﺤﻟﺍﻭ ﻡﺪﺨﺘﺴﻟﺍ\nﺭﺍﺪﻘﻤﺑ ﺻ ﻗﻷﺍ\nﻰﺼﻗﺃ ﻦﻣ 10%\nﺎﻤﻬﺘﺤﺻ"
                 }
               ]
             }
@@ -4363,12 +4363,12 @@
           "level": 1,
           "name": "<nobr>(ﺔﺣﻮﺘﻔﻣ) ﺀﺍﺮﻤﺤﻟﺍ ﻥﻮﻴﻌﻟﺍ</nobr>",
           "abName": "<nobr>ﺕﻮﺒﻜﻨﻌﻟﺍ ﻢﻋﺮ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ ﻦﻣ\n7+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺔﻋﺮ ﻦﻣ ﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ\n7+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺍﺮﺿ ﻖﻟ ،[Binding] ﻦﻣ +3\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\nﺍﺮﺿ ﻖﻟ ،[Binding]\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
                 }
               ]
             }
@@ -4378,15 +4378,15 @@
           "level": 3,
           "name": "<nobr>(ﺔﺣﻮﺘﻔﻣ) ﺀﺍﺮﻤﺤﻟﺍ ﻥﻮﻴﻌﻟﺍ</nobr>",
           "abName": "<nobr>ﺕﻮﺒﻜﻨﻌﻟﺍ ﻢﻋﺮ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ ﻦﻣ\n7+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺔﻋﺮ ﻦﻣ ﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ\n7+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺍﺮﺿ ﻖﻟ ،[Binding] ﻦﻣ +3\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\nﺍﺮﺿ ﻖﻟ ،[Binding]\n%30+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
                 },
                 {
-                  "desc": "ﻩﺬﻫ ﺕﺩﺃ ﺍﺫﺇ [OnSucceedAttack]\n،ﻪﺘﻤﻳﺰﻫ ﻭﺃ ﻑﺪﻬﻟﺍ ﺢﺮﺗ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ\nﻗﻷﺍ ﻒﻴﻠﺤﻟﺍﻭ ﻡﺪﺨﺘﺴﻟﺍ ﺔﺻ ﺪﻌﺘﺳﺍ\nﺎﻤﻬﺘﺤﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ ﺻ"
+                  "desc": "ﺕﺩﺃ ﺍﺫﺇ [OnSucceedAttack]\nﺢﺮﺗ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\n،ﻪﺘﻤﻳﺰﻫ ﻭﺃ ﻑﺪﻬﻟﺍ\nﺔﺻ ﺪﻌﺘﺳﺍ\nﻒﻴﻠﺤﻟﺍﻭ ﻡﺪﺨﺘﺴﻟﺍ\nﺭﺍﺪﻘﻤﺑ ﺻ ﻗﻷﺍ\nﻰﺼﻗﺃ ﻦﻣ 10%\nﺎﻤﻬﺘﺤﺻ"
                 }
               ]
             }
@@ -4396,15 +4396,15 @@
           "level": 4,
           "name": "<nobr>(ﺔﺣﻮﺘﻔﻣ) ﺀﺍﺮﻤﺤﻟﺍ ﻥﻮﻴﻌﻟﺍ</nobr>",
           "abName": "<nobr>ﺕﻮﺒﻜﻨﻌﻟﺍ ﻢﻋﺮ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ ﺔﻋﺮ ﻦﻣ\n10+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻑﺪﻬﻟﺍ ﺔﻋﺮ ﺖﻧﺎﻛ ﺍﺫﺇ\nﺔﻋﺮ ﻦﻣ ﺄﻄﺑﺃ ﻲﺴﻴﺋﺮﻟﺍ\n،ﺮﺜﻛﺃ ﻭﺃ 3 ﺭﺍﺪﻘﻤﺑ ﻡﺪﺨﺘﺴﻟﺍ\n10+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﺍﺮﺿ ﻖﻟ ،[Binding] ﻦﻣ +3\n%50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\nﺍﺮﺿ ﻖﻟ ،[Binding]\n%50+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ"
                 },
                 {
-                  "desc": "ﻩﺬﻫ ﺕﺩﺃ ﺍﺫﺇ [OnSucceedAttack]\n،ﻪﺘﻤﻳﺰﻫ ﻭﺃ ﻑﺪﻬﻟﺍ ﺢﺮﺗ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ\nﻗﻷﺍ ﻒﻴﻠﺤﻟﺍﻭ ﻡﺪﺨﺘﺴﻟﺍ ﺔﺻ ﺪﻌﺘﺳﺍ\nﺎﻤﻬﺘﺤﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺭﺍﺪﻘﻤﺑ ﺻ"
+                  "desc": "ﺕﺩﺃ ﺍﺫﺇ [OnSucceedAttack]\nﺢﺮﺗ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\n،ﻪﺘﻤﻳﺰﻫ ﻭﺃ ﻑﺪﻬﻟﺍ\nﺔﺻ ﺪﻌﺘﺳﺍ\nﻒﻴﻠﺤﻟﺍﻭ ﻡﺪﺨﺘﺴﻟﺍ\nﺭﺍﺪﻘﻤﺑ ﺻ ﻗﻷﺍ\nﻰﺼﻗﺃ ﻦﻣ 10%\nﺎﻤﻬﺘﺤﺻ"
                 }
               ]
             }
@@ -4424,10 +4424,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "4ـﻟ ﻞﻘﻌﻟﺍ ﻦﻣ 12 ﺪﻌﺘﺳﺍ [EndSkill]\nﻘﻋ ﻗﻷﺍ ﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ ﻦﻣ"
+                  "desc": "ﺪﻌﺘﺳﺍ [EndSkill]\nﻦﻣ 4ـﻟ ﻞﻘﻌﻟﺍ ﻦﻣ 12\nﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ\nﻘﻋ ﻗﻷﺍ"
                 }
               ]
             }
@@ -4437,15 +4437,15 @@
           "level": 3,
           "name": "<nobr>ﻡﺎﺑﻭﺭ ﺩﺎﺗ ﺎﺗﺎﻴﻧﻮﺷ ﺎﻳ</nobr>",
           "abName": "<nobr>ﻍﺮﻔﺗ ﻲﺘﺌﻴﻫ</nobr>",
-          "desc": "ﻦﻣ +15 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻞﻘﻌﻟﺍ",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻰﻠﻋ ﻞﺼﺣﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ +15\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 1+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "4ـﻟ ﻞﻘﻌﻟﺍ ﻦﻣ 17 ﺪﻌﺘﺳﺍ [EndSkill]\nﻘﻋ ﻗﻷﺍ ﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ ﻦﻣ"
+                  "desc": "ﺪﻌﺘﺳﺍ [EndSkill]\nﻦﻣ 4ـﻟ ﻞﻘﻌﻟﺍ ﻦﻣ 17\nﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ\nﻘﻋ ﻗﻷﺍ"
                 }
               ]
             }
@@ -4455,15 +4455,15 @@
           "level": 4,
           "name": "<nobr>ﻡﺎﺑﻭﺭ ﺩﺎﺗ ﺎﺗﺎﻴﻧﻮﺷ ﺎﻳ</nobr>",
           "abName": "<nobr>ﻍﺮﻔﺗ ﻲﺘﺌﻴﻫ</nobr>",
-          "desc": "ﻦﻣ +15 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻞﻘﻌﻟﺍ",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [BeforeAttack]\nﻰﻠﻋ ﻞﺼﺣﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ +15\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Reduction]"
+                  "desc": "2 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[Reduction]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "4ـﻟ ﻞﻘﻌﻟﺍ ﻦﻣ 25 ﺪﻌﺘﺳﺍ [EndSkill]\nﻘﻋ ﻗﻷﺍ ﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ ﻦﻣ"
+                  "desc": "ﺪﻌﺘﺳﺍ [EndSkill]\nﻦﻣ 4ـﻟ ﻞﻘﻌﻟﺍ ﻦﻣ 25\nﻦﻳﺮﺧﻵﺍ ﺀﺎﻔﻠﻟﺍ\nﻘﻋ ﻗﻷﺍ"
                 }
               ]
             }
@@ -4483,13 +4483,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﺋﺍﻮﺸﻋ ﺮﺧﺁ ﻒﻴﻠﺤﺑ [DefenseDown]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[DefenseDown]\nﻲﺋﺍﻮﺸﻋ ﺮﺧﺁ ﻒﻴﻠﺤﺑ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseUp]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 2 ﻰﻠﻋ\n[DefenseUp]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ\nﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]\n.ﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -4499,21 +4499,21 @@
           "level": 3,
           "name": "<nobr>ﻡﺎﺑﻭﺭ ﺩﺎﺗ ﺎﺗﺎﻴﻧﻮﺷ ﺎﻳ</nobr>",
           "abName": "<nobr>ﻍﺮﻔﺗ ﻲﺘﺌﻴﻫ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n15- ﻞﻘﻌﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ [BeforeAttack]\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻞﻗﺃ ﻭﺃ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻞﻘﻌﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ [BeforeAttack]\n1+ ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻞﻗﺃ ﻭﺃ 15-\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﺋﺍﻮﺸﻋ ﺮﺧﺁ ﻒﻴﻠﺤﺑ [DefenseDown]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[DefenseDown]\nﻲﺋﺍﻮﺸﻋ ﺮﺧﺁ ﻒﻴﻠﺤﺑ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseUp]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 2 ﻰﻠﻋ\n[DefenseUp]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ\nﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]\n.ﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttackTail]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻬﻟ ﻞﻘﻌﻟﺍ"
+                  "desc": "ﺪﻌﺘﺳﺍ [OnSucceedAttackTail]\nﻩﺬﻬﻟ ﻞﻘﻌﻟﺍ ﻦﻣ 4\nﺓﺪﺣﻮﻟﺍ"
                 }
               ]
             }
@@ -4523,24 +4523,24 @@
           "level": 4,
           "name": "<nobr>ﻡﺎﺑﻭﺭ ﺩﺎﺗ ﺎﺗﺎﻴﻧﻮﺷ ﺎﻳ</nobr>",
           "abName": "<nobr>ﻍﺮﻔﺗ ﻲﺘﺌﻴﻫ</nobr>",
-          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\n15- ﻞﻘﻌﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ [BeforeAttack]\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻞﻗﺃ ﻭﺃ",
+          "desc": "[CantIdentify]\nﺎﺋﺍﻮﺸﻋ ﻑﺪﻬﺘﺴﻳ\nﻞﻘﻌﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ [BeforeAttack]\n2+ ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻞﻗﺃ ﻭﺃ 15-\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\nﻲﺋﺍﻮﺸﻋ ﺮﺧﺁ ﻒﻴﻠﺤﺑ [DefenseDown]"
+                  "desc": "3 ﻖﻟ [OnSucceedAttack]\nﻦﻣ\n[DefenseDown]\nﻲﺋﺍﻮﺸﻋ ﺮﺧﺁ ﻒﻴﻠﺤﺑ"
                 },
                 {
-                  "desc": "ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseUp]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 2 ﻰﻠﻋ\n[DefenseUp]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttack]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]"
+                  "desc": "ﻞﺼﺣﺍ [OnSucceedAttack]\nﻦﻣ 1 ﻰﻠﻋ\nﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]\n.ﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 4 ﺪﻌﺘﺳﺍ [OnSucceedAttackTail]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻬﻟ ﻞﻘﻌﻟﺍ"
+                  "desc": "ﺪﻌﺘﺳﺍ [OnSucceedAttackTail]\nﻩﺬﻬﻟ ﻞﻘﻌﻟﺍ ﻦﻣ 4\nﺓﺪﺣﻮﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttackTail]\n[Vulnerable]"
+                  "desc": "1 ﻖﻟ [OnSucceedAttackTail]\n[Vulnerable] ﻦﻣ"
                 }
               ]
             }

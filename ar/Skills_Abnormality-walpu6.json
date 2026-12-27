@@ -6,7 +6,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻖﺪﺘﻣ ﺱﺄﻳ</nobr>",
-          "desc": "ﻦﻣ +4 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Sinking]\n[ColdBlackTear] ﻖﻟ [WinDuel]\nﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ ﺭﺪﻘﺑ",
+          "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،[Sinking] ﻦﻣ +4 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ\nﻖﻟ [WinDuel]\nﺩﺪﻋ ﺭﺪﻘﺑ [ColdBlackTear]\nﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -18,7 +18,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -39,7 +39,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺓﺎﺣ ﻉﻮﻣ</nobr>",
-          "desc": "ﻦﻣ +4 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Sinking]\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\n[ColdBlackTear] ﻖﻟ [WinDuel]\nﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ ﺩﺪﻋ ﺭﺪﻘﺑ",
+          "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،[Sinking] ﻦﻣ +4 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻖﻟ [WinDuel] 1+\nﺩﺪﻋ ﺭﺪﻘﺑ [ColdBlackTear]\nﺔﻴﺒﺘﻟﺍ ﺕﻼﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -47,7 +47,7 @@
                   "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -57,7 +57,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -67,7 +67,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -81,7 +81,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﺴﺋﺎﻴﻟﺍ ﻉﻮﻣﻟﺍ ﺮﻬﻧ</nobr>",
-          "desc": "4 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking] ﻦﻣ\n(2 ﻰﺼﻗﺃ\nﻦﻣ +1 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[ColdBlackTear]\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻﻭ ،%80 ﺔﺒﺴﻨﺑ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﺓﻘﻟﺍ [WhenUse]\nﻦﻣ 4 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻦﻣ +1 ﻑﺪﻬﻟﺍ\nﺓﻗ ،[ColdBlackTear]\n[DefeatDuel] 1+ ﺔﻠﻤﻟﺍ\n،%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﻖﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻﻭ\nﻑﺪﻬﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -89,7 +89,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[ColdBlackTear] ﻦﻣ 1 ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 1 ﻖﻟ\n[ColdBlackTear]"
                 }
               ]
             },
@@ -99,7 +99,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[ColdBlackTear] ﻦﻣ 1 ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 1 ﻖﻟ\n[ColdBlackTear]"
                 }
               ]
             },
@@ -109,7 +109,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[ColdBlackTear] ﻦﻣ 1 ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 1 ﻖﻟ\n[ColdBlackTear]"
                 }
               ]
             },
@@ -119,7 +119,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[ColdBlackTear] ﻦﻣ 1 ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 1 ﻖﻟ\n[ColdBlackTear]"
                 }
               ]
             },
@@ -129,7 +129,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[ColdBlackTear] ﻦﻣ 1 ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 1 ﻖﻟ\n[ColdBlackTear]"
                 }
               ]
             }
@@ -148,7 +148,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\n1 ﻖﻟﻓ ،[ColdBlackTear] ﻦﻣ +3\n[Vulnerable] ﻦﻣ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ +3 ﻑﺪﻬﻟﺍ\n،[ColdBlackTear]\n[Vulnerable] ﻦﻣ 1 ﻖﻟﻓ"
                 }
               ]
             }
@@ -162,7 +162,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻑﻮﺟﻷﺍ ﺱﺄﻴﻟﺍ ﻦﻣ ﻒﻴﻨﻋ ﻞﻴﺳ</nobr>",
-          "desc": "ﺭﺪﻗ ﺮﺒﻛﺃ ﺕﺍﺫ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[ColdBlackTear] ﻦﻣ\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،[ColdBlackTear] ﻦﻣ +5\n5+ ﺔﻠﻤﻟﺍ",
+          "desc": "ﺕﺍﺫ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\nﻦﻣ ﺭﺪﻗ ﺮﺒﻛﺃ\n[ColdBlackTear]\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻦﻣ +5 ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ\nﺓﻗ ،[ColdBlackTear]\n5+ ﺔﻠﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -170,7 +170,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ ﺍﺮﺿ ﻖﻟ\nﻰﻠﻋ ﻢﻛﺍﺮﺘﻟﺍ [ColdBlackTear])\nﻝﺯﺃ ﺛ ،ﻯﻮﺼﻟﺍ ﻪﺘﺻ ﻦﻣ %(6 × ﻑﺪﻬﻟﺍ\nﻑﺪﻬﻟﺍ ﻦﻋ [ColdBlackTear] ﻛ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ ﺍﺮﺿ ﻖﻟ\n[ColdBlackTear])\n× ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻢﻛﺍﺮﺘﻟﺍ\n،ﻯﻮﺼﻟﺍ ﻪﺘﺻ ﻦﻣ %(6\nﻛ ﻝﺯﺃ ﺛ\nﻦﻋ [ColdBlackTear]\nﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -184,7 +184,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻕﺮﺘﺧﺍﻭ ﻕﻣ :ﺭﺍﺮﺳﻷﺍ</nobr>",
-          "desc": "ﻡﺪﺨﺘﺴﻳ ﺎﻣﺪﻨﻋ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻡﺪﺨﺘﺴ\n،[TabExplain]ﺓﺪﺒﻋ ﺎﻧﺎﻛﺭﺃ ﺪﻌﻟﺍ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻚﻠﻤﺗ ﻻ ﺎﻣﺪﻨﻋﻭ\n[CollapsedPride]\nﻂﻘﻓ ﺎﻧﺎﻛﺭﻷﺍ ﺓﺪﺒﻋ ﻰﻠﻋ ﻡﻮﺠﻬﻟﺍ ﺮﺗ",
+          "desc": "ﺎﻣﺪﻨﻋ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻡﺪﺨﺘﺴ\n،[TabExplain]ﺓﺪﺒﻋ ﺎﻧﺎﻛﺭﺃ ﺪﻌﻟﺍ ﻡﺪﺨﺘﺴﻳ\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻚﻠﻤﺗ ﻻ ﺎﻣﺪﻨﻋﻭ\n[CollapsedPride]\nﺓﺪﺒﻋ ﻰﻠﻋ ﻡﻮﺠﻬﻟﺍ ﺮﺗ\nﻂﻘﻓ ﺎﻧﺎﻛﺭﻷﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -232,7 +232,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\n[ColdBlackTear]) ﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ\nﻪﺘﺻ ﻦﻣ %(6 × ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻢﻛﺍﺮﺘﻟﺍ\n[ColdBlackTear] ﻛ ﻝﺯﺃ ﺛ ،ﻯﻮﺼﻟﺍ\n(ﺕﺎﻣﻭﺎﻘﻟﺍ ﻞﻫﺎﺠﺘﻳ) ﻑﺪﻬﻟﺍ ﻦﻋ"
+                  "desc": "ﺍﺮﺿ ﻖﻟ [OnSucceedAttack]\nﻝﺩﺎﻌﻳ ﺎﺑﺎﺛ\n[ColdBlackTear])\n× ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻢﻛﺍﺮﺘﻟﺍ\n،ﻯﻮﺼﻟﺍ ﻪﺘﺻ ﻦﻣ %(6\nﻛ ﻝﺯﺃ ﺛ\nﻦﻋ [ColdBlackTear]\nﻞﻫﺎﺠﺘﻳ) ﻑﺪﻬﻟﺍ\n(ﺕﺎﻣﻭﺎﻘﻟﺍ"
                 }
               ]
             }
@@ -246,7 +246,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺖﻫﺎﺑ ﻥﺎﻤﻳﺇ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -272,7 +272,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻚﻨﻣ ﺎﻳﺮﺒﻛ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -287,7 +287,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -301,7 +301,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﻬﺘﻨﻳ ﻻ ﺱﺄﻳ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -309,7 +309,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -319,7 +319,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -333,12 +333,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻉﻮﻣﻟﺎﺑ ﺤ ﻴﺳ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 5+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[ColdBlackTear]",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 6 ﻜﻟ 5+\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻑﺪﻬﻟﺍ\nﺓﻘﻟﺍ ،[ColdBlackTear]\n1+ ﺔﺋﺎﻬﻨﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟﻓ ،[Sinking] ﻦﻣ +6\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking])\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\n،[Sinking] ﻦﻣ +6 ﻑﺪﻬﻟﺍ\nﻰﻠﻋ [Sinking]) ﻖﻟﻓ\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ\n[DefenseDown]\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
                 }
               ]
             }
@@ -352,7 +352,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻰﺳﻷﺎﺑ ﻊﺒﺸ ﻒﻴﺳ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 3+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdBlackTear] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 6 ﻜﻟ 3+\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﺓﻘﻟﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﻰﻠﻋ [ColdBlackTear]\nﻑﺪﻬﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
@@ -360,7 +360,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺓﻗ) ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\nﺭﺮﺿ ﻖﻟﻓ ،[ColdBlackTear]\nﻯﺮﺧﺃ ﺓﻣ ﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ) ﻝﺩﺎﻌﻳ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\n،[ColdBlackTear]\nﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ ﺭﺮﺿ ﻖﻟﻓ\nﻯﺮﺧﺃ ﺓﻣ"
                 }
               ]
             }
@@ -374,7 +374,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺖﻫﺎﺑ ﻥﺎﻤﻳﺇ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -400,7 +400,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻚﻨﻣ ﺎﻳﺮﺒﻛ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -415,7 +415,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -429,7 +429,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﻬﺘﻨﻳ ﻻ ﺱﺄﻳ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -437,7 +437,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -447,7 +447,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -461,12 +461,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻉﻮﻣﻟﺎﺑ ﺤ ﻴﺳ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 5+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[ColdBlackTear]",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 6 ﻜﻟ 5+\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻑﺪﻬﻟﺍ\nﺓﻘﻟﺍ ،[ColdBlackTear]\n1+ ﺔﺋﺎﻬﻨﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟﻓ ،[Sinking] ﻦﻣ +6\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking])\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\n،[Sinking] ﻦﻣ +6 ﻑﺪﻬﻟﺍ\nﻰﻠﻋ [Sinking]) ﻖﻟﻓ\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ\n[DefenseDown]\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
                 }
               ]
             }
@@ -480,7 +480,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻰﺳﻷﺎﺑ ﻊﺒﺸ ﻒﻴﺳ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 3+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdBlackTear] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 6 ﻜﻟ 3+\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﺓﻘﻟﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﻰﻠﻋ [ColdBlackTear]\nﻑﺪﻬﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
@@ -488,7 +488,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺓﻗ) ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\nﺭﺮﺿ ﻖﻟﻓ ،[ColdBlackTear]\nﻯﺮﺧﺃ ﺓﻣ ﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ) ﻝﺩﺎﻌﻳ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\n،[ColdBlackTear]\nﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ ﺭﺮﺿ ﻖﻟﻓ\nﻯﺮﺧﺃ ﺓﻣ"
                 }
               ]
             }
@@ -502,7 +502,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺖﻫﺎﺑ ﻥﺎﻤﻳﺇ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -528,7 +528,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻚﻨﻣ ﺎﻳﺮﺒﻛ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -543,7 +543,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -557,7 +557,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﻬﺘﻨﻳ ﻻ ﺱﺄﻳ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -565,7 +565,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -575,7 +575,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -589,12 +589,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻉﻮﻣﻟﺎﺑ ﺤ ﻴﺳ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 5+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[ColdBlackTear]",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 6 ﻜﻟ 5+\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻑﺪﻬﻟﺍ\nﺓﻘﻟﺍ ،[ColdBlackTear]\n1+ ﺔﺋﺎﻬﻨﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟﻓ ،[Sinking] ﻦﻣ +6\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking])\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\n،[Sinking] ﻦﻣ +6 ﻑﺪﻬﻟﺍ\nﻰﻠﻋ [Sinking]) ﻖﻟﻓ\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ\n[DefenseDown]\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
                 }
               ]
             }
@@ -608,7 +608,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻰﺳﻷﺎﺑ ﻊﺒﺸ ﻒﻴﺳ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 3+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdBlackTear] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 6 ﻜﻟ 3+\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﺓﻘﻟﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﻰﻠﻋ [ColdBlackTear]\nﻑﺪﻬﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
@@ -616,7 +616,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺓﻗ) ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\nﺭﺮﺿ ﻖﻟﻓ ،[ColdBlackTear]\nﻯﺮﺧﺃ ﺓﻣ ﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ) ﻝﺩﺎﻌﻳ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\n،[ColdBlackTear]\nﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ ﺭﺮﺿ ﻖﻟﻓ\nﻯﺮﺧﺃ ﺓﻣ"
                 }
               ]
             }
@@ -630,7 +630,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺖﻫﺎﺑ ﻥﺎﻤﻳﺇ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -656,7 +656,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻚﻨﻣ ﺎﻳﺮﺒﻛ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -671,7 +671,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -685,7 +685,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﻬﺘﻨﻳ ﻻ ﺱﺄﻳ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻭﺃ 20 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 4 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻭﺃ 10 ﻑﺪﻬﻟﺍ\nﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse] 1+\nﻭﺃ 20 ﻑﺪﻬﻟﺍ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،ﻞﻘﻌﻟﺍ ﻦﻣ ﺮﺜﻛﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -693,7 +693,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -703,7 +703,7 @@
                   "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -717,12 +717,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻉﻮﻣﻟﺎﺑ ﺤ ﻴﺳ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 5+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[ColdBlackTear]",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 6 ﻜﻟ 5+\n(10 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﻑﺪﻬﻟﺍ\nﺓﻘﻟﺍ ،[ColdBlackTear]\n1+ ﺔﺋﺎﻬﻨﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻖﻟﻓ ،[Sinking] ﻦﻣ +6\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking])\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\n،[Sinking] ﻦﻣ +6 ﻑﺪﻬﻟﺍ\nﻰﻠﻋ [Sinking]) ﻖﻟﻓ\nﻦﻣ (10 / ﻑﺪﻬﻟﺍ\n[DefenseDown]\nﻊﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\n(ﻰﻧﺩﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ"
                 }
               ]
             }
@@ -736,7 +736,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻰﺳﻷﺎﺑ ﻊﺒﺸ ﻒﻴﺳ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 3+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdBlackTear] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 6 ﻜﻟ 3+\n(6 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ\nﺓﻘﻟﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 1 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\nﻰﻠﻋ [ColdBlackTear]\nﻑﺪﻬﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
@@ -744,7 +744,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺓﻗ) ﻝﺩﺎﻌﻳ ﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ ﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\nﺭﺮﺿ ﻖﻟﻓ ،[ColdBlackTear]\nﻯﺮﺧﺃ ﺓﻣ ﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺎﻓﺎﺿﺇ ﺔﺑﺂﻛ ﺭﺮﺿ ﻖﻟ\nﻦﻣ %(ﺓﺭﺎﻬﻤﻟﺍ ﺓﻗ) ﻝﺩﺎﻌﻳ\nﻑﺪﻬﻠﻟ ﻯﻮﺼﻟﺍ ﺔﺼﻟﺍ\n(30 ﻰﺼﻗﺃ ﺤﺑ)\nﻦﻣ +2 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ -\n،[ColdBlackTear]\nﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ ﺭﺮﺿ ﻖﻟﻓ\nﻯﺮﺧﺃ ﺓﻣ"
                 }
               ]
             }

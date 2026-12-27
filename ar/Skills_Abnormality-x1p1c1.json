@@ -145,7 +145,7 @@
         {
           "level": 1,
           "name": "!ﻮﻜﻛﺎﻜﻛﺎﻜﻛﺎﺑ",
-          "desc": "ﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻﻭ ،%50 ﺔﺒﺴﻨﺑ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﺭﺮﺿ ﺢﺮ ﻻﻭ ،%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ",
           "coinlist": [
             {
               "coindescs": [
@@ -196,7 +196,7 @@
         {
           "level": 1,
           "name": "!ﻙﺎﻜﺨﺧ",
-          "desc": "[CanDuelGuard]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ ﻦﻣ 5 ﻖﻟ [WinDuel]",
+          "desc": "[CanDuelGuard]\nﻦﻣ 5 ﻖﻟ [WinDuel]\nﻞﻘﻌﻟﺍ ﺭﺮﺿ",
           "coinlist": [
             {
               "coindescs": [
@@ -215,12 +215,12 @@
         {
           "level": 1,
           "name": "!ﻎﻛ",
-          "desc": "ﻞﻘﻌﻟﺍ ﻦﻣ 5 ﻑﺪﻬﻟﺍ ﺪﻴﻌﺘﺴﻳ [WhenUse]",
+          "desc": "ﺪﻴﻌﺘﺴﻳ [WhenUse]\nﻞﻘﻌﻟﺍ ﻦﻣ 5 ﻑﺪﻬﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "5 ﻑﺪﻬﻟﺍ ﺪﻴﻌﺘﺴﻳ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﻦﻣ"
+                  "desc": "ﺪﻴﻌﺘﺴﻳ [OnSucceedAttack]\nﻞﻘﻌﻟﺍ ﻦﻣ 5 ﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -272,14 +272,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Vibration] ﺩﺪﻋ"
                 }
               ]
             }
@@ -345,7 +345,7 @@
         {
           "level": 1,
           "name": "ﻎﻐﻐﻛ",
-          "desc": "[CanDuelGuard]\nﻞﻘﻌﻟﺍ ﻦﻣ 5 ﻑﺪﻬﻟﺍ ﺪﻴﻌﺘﺴﻳ [WinDuel]",
+          "desc": "[CanDuelGuard]\nﺪﻴﻌﺘﺴﻳ [WinDuel]\nﻞﻘﻌﻟﺍ ﻦﻣ 5 ﻑﺪﻬﻟﺍ",
           "coinlist": [
             {
               "coindescs": [

@@ -6,12 +6,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻤﻟﺍ ﻕﺭﺎﺧ ﺢﻣﺭ</nobr>",
-          "desc": "ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﺤﺑ) [ColdAirDOQ] ﺎﻤﻬﻴﻠﻋ ﻦﻳﺪﻋ\n(2 ﻰﺼﻗﺃ\nﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdAirDOQ]\n(2 ﻰﺼﻗﺃ",
+          "desc": "ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n[ColdAirDOQ] ﺎﻤﻬﻴﻠﻋ ﻦﻳﺪﻋ ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ)\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdAirDOQ] ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -25,12 +25,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻤﻟﺍ ﺮﺳﺎﻛ ﺢﻣﺭ</nobr>",
-          "desc": "ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ [WhenUse]\nﺤﺑ) [ColdAirDOQ] ﺎﻤﻬﻴﻠﻋ ﻦﻳﺪﻋ\n(2 ﻰﺼﻗﺃ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\n1+ ﻰﻠﻋ ﻞﺼﺣﺍ ،[ColdAirDOQ] ﻲﺴﻴﺋﺮﻟﺍ\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ\nﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdAirDOQ]\n(2 ﻰﺼﻗﺃ ﺤﺑ)\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻﻭ ،%50 ﺔﺒﺴﻨﺑ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﺓﻘﻟﺍ [WhenUse]\nﻦﻳﺪﻋ ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) [ColdAirDOQ] ﺎﻤﻬﻴﻠﻋ\nﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﻞﺼﺣﺍ ،[ColdAirDOQ] ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ ﻦﻣ 1+ ﻰﻠﻋ\nﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdAirDOQ] ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ\nﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﺭﺮﺿ ﺢﺮ ﻻﻭ ،%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]\n،[ColdAirDOQ] ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ -\n[Sinking] ﻦﻣ 1 ﻖﻟ"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ -\nﻦﻣ 1 ﻖﻟ ،[ColdAirDOQ]\n[Sinking]"
                 }
               ]
             },
@@ -54,7 +54,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻤﻟﺍ ﺪﻴﺻ</nobr>",
-          "desc": "ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[FreezingDOQ]\nﻐﺑ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ\nﺎﻬﻴﻠﻋ ﻑﺍﺪﻫﺃ ﺔﻤﺟﺎﻬ ﺪﻨﻋ [WhenUse]\nﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ ،[FreezingDOQ]\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ\nﻦﻳﺪﻋ ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) [ColdAirDOQ] ﺎﻤﻬﻴﻠﻋ\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻﻭ ،%50 ﺔﺒﺴﻨﺑ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[FreezingDOQ] ﺎﻬﻳﺪﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ ﻐﺑ\nﺔﻤﺟﺎﻬ ﺪﻨﻋ [WhenUse]\n،[FreezingDOQ] ﺎﻬﻴﻠﻋ ﻑﺍﺪﻫﺃ\nﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ\nﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[ColdAirDOQ] ﺎﻤﻬﻴﻠﻋ ﻦﻳﺪﻋ ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ)\nﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﺭﺮﺿ ﺢﺮ ﻻﻭ ،%50 ﺔﺒﺴﻨﺑ ﻞﻗﺃ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ",
           "coinlist": [
             {
               "coindescs": [
@@ -66,7 +66,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) [AttackUp] ﻦﻣ\n(ﺭﻭﺩ ﻛ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻦﻣ 3\n[AttackUp]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)"
                 }
               ]
             },
@@ -76,7 +76,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [EnemyKill]\nﻞﻘﻌﻟﺍ ﻦﻣ 20 ﺪﻌﺘﺳﺍ ،[FreezingDOQ]"
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [EnemyKill]\nﺪﻌﺘﺳﺍ ،[FreezingDOQ] ﻑﺪﻬﻟﺍ\nﻞﻘﻌﻟﺍ ﻦﻣ 20"
                 }
               ]
             }
@@ -90,7 +90,7 @@
         {
           "level": 1,
           "name": "<nobr>!!ﻂﻴﺤﻟﺍ ﺢﺑﺫﺍ ،ﻂﻴﺤﻟﺍ ﺢﺑﺫﺍ</nobr>",
-          "desc": "[CantDuel]\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [WhenUse]\nﻪﻴﻠﻋ ﺪﻋ ﻜﻟ %5+ ﺔﺒﺴﻨﺑ\n(%30 ﻰﺼﻗﺃ ﺤﺑ) [ColdAirDOQ]",
+          "desc": "[CantDuel]\nﺍﺮﺿ ﻖﻟ [WhenUse]\nﺪﻋ ﻜﻟ %5+ ﺔﺒﺴﻨﺑ ﺎﻓﺎﺿﺇ\nﻰﺼﻗﺃ ﺤﺑ) [ColdAirDOQ] ﻪﻴﻠﻋ\n(30%",
           "coinlist": [
             {
               "coindescs": [
@@ -102,20 +102,20 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 },
                 {
-                  "desc": "3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) [AttackUp] ﻦﻣ\n(ﺭﻭﺩ ﻛ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻦﻣ 3\n[AttackUp]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "+ 1)10 ﻖﻟ [OnSucceedAttack]\nﺭﺮﺿ ﻦﻣ (ﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdAirDOQ]\nﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ"
+                  "desc": "1)10 ﻖﻟ [OnSucceedAttack]\nﻦﻣ (ﻑﺪﻬﻟﺍ ﻰﻠﻋ [ColdAirDOQ] +\nﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ ﺭﺮﺿ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [EnemyKill]\nﻞﻘﻌﻟﺍ ﻦﻣ 20 ﺪﻌﺘﺳﺍ ،[FreezingDOQ]"
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [EnemyKill]\nﺪﻌﺘﺳﺍ ،[FreezingDOQ] ﻑﺪﻬﻟﺍ\nﻞﻘﻌﻟﺍ ﻦﻣ 20"
                 }
               ]
             }
@@ -129,7 +129,7 @@
         {
           "level": 1,
           "name": "<nobr>!!ﻂﻴﺤﻟﺍ ﺢﺑﺫﺍ ،ﻂﻴﺤﻟﺍ ﺢﺑﺫﺍ</nobr>",
-          "desc": "ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[FreezingDOQ]\nﻐﺑ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ\nﺎﻓﺎﺿﺇ ﺍﺮﺿ ﻖﻟ [WhenUse]\nﻪﻴﻠﻋ ﺪﻋ ﻜﻟ %5+ ﺔﺒﺴﻨﺑ\n(%30 ﻰﺼﻗﺃ ﺤﺑ) [ColdAirDOQ]\nﻦﻳﺪﻋ ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(3 ﻰﺼﻗﺃ ﺤﺑ) [ColdAirDOQ] ﺎﻤﻬﻴﻠﻋ\nﻞﻗﺃ ﺍﺮﺿ ﻖﻟ [DefeatDuel]\nﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻﻭ ،%80 ﺔﺒﺴﻨﺑ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ",
+          "desc": "ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[FreezingDOQ] ﺎﻬﻳﺪﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ ﻐﺑ\nﺍﺮﺿ ﻖﻟ [WhenUse]\nﺎﻓﺎﺿﺇ\nﻪﻴﻠﻋ ﺪﻋ ﻜﻟ %5+ ﺔﺒﺴﻨﺑ\n(%30 ﻰﺼﻗﺃ ﺤﺑ) [ColdAirDOQ]\nﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n[ColdAirDOQ] ﺎﻤﻬﻴﻠﻋ ﻦﻳﺪﻋ ﻜﻟ 1+\n(3 ﻰﺼﻗﺃ ﺤﺑ)\nﻖﻟ [DefeatDuel]\nﻞﻗﺃ ﺍﺮﺿ\nﻩﺬﻫ ﺭﺮﺿ ﺢﺮ ﻻﻭ ،%80 ﺔﺒﺴﻨﺑ\nﻑﺪﻬﻟﺍ ﺓﺭﺎﻬﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -150,7 +150,7 @@
                   "desc": "[UnBrokenCoinOnSucceedAttack]\n[Sinking] ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ"
                 },
                 {
-                  "desc": "3 ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) [AttackUp] ﻦﻣ\n(ﺭﻭﺩ ﻛ"
+                  "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [OnSucceedAttackHead]\nﻦﻣ 3\n[AttackUp]\n(ﺭﻭﺩ ﻛ ﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)"
                 }
               ]
             },
@@ -160,10 +160,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻰﻠﻋ [ColdAirDOQ] + 1)10 ﻖﻟ\nﻲﻓﺎﺿﻹﺍ ﺔﺑﺂﻜﻟﺍ ﺭﺮﺿ ﻦﻣ (ﻑﺪﻬﻟﺍ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻰﻠﻋ [ColdAirDOQ] + 1)10 ﻖﻟ\nﺔﺑﺂﻜﻟﺍ ﺭﺮﺿ ﻦﻣ (ﻑﺪﻬﻟﺍ\nﻲﻓﺎﺿﻹﺍ"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [EnemyKill]\nﻞﻘﻌﻟﺍ ﻦﻣ 20 ﺪﻌﺘﺳﺍ ،[FreezingDOQ]"
+                  "desc": "ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [EnemyKill]\nﺪﻌﺘﺳﺍ ،[FreezingDOQ] ﻑﺪﻬﻟﺍ\nﻞﻘﻌﻟﺍ ﻦﻣ 20"
                 }
               ]
             }
@@ -177,7 +177,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺮﻘ ﻻ ﻱﺬﻟﺍ ﺱﺭﺎﻔﻟﺍ</nobr>",
-          "desc": "[CanDuelGuard]\n[Agility] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\n(ﺭﻭﺩ ﻛ\nﻞﻘﻌﻟﺍ ﻦﻣ 15 ﺪﻌﺘﺳﺍ [WinDuel]\nﻞﻘﻌﻟﺍ ﻦﻣ 10 ﺮﺴﺧﺍ [DefeatDuel]",
+          "desc": "[CanDuelGuard]\n2 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Agility] ﻦﻣ\nﻲﻓ ﺓﺪﺣﺍﻭ ﺓﻣ)\n(ﺭﻭﺩ ﻛ\nﻦﻣ 15 ﺪﻌﺘﺳﺍ [WinDuel]\nﺮﺴﺧﺍ [DefeatDuel] ﻞﻘﻌﻟﺍ\nﻞﻘﻌﻟﺍ ﻦﻣ 10",
           "coinlist": [
             {
               "coindescs": [
@@ -196,7 +196,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺎﻳﻼﺨﻟﺍ ﻦﻘﺣ</nobr>",
-          "desc": "2+ ﺔﻠﻤﻟﺍ ﺓﻗ [OnDirectAttack]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﻟ",
+          "desc": "ﺓﻗ [OnDirectAttack]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﻟ 2+ ﺔﻠﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -204,10 +204,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[NervousImpairment] ﻦﻣ 5 ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 5 ﻖﻟ\n[NervousImpairment]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[SeaTerrorCell] ﻦﻣ 1 ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 1 ﻖﻟ\n[SeaTerrorCell]"
                 }
               ]
             }
@@ -221,12 +221,12 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﻗﻤﻣ ﺔﺤﻳﺮﺷ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 1+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -247,12 +247,12 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﺤﺟﺭﺄﺘﻣ ﺔﺤﻳﺮﺷ</nobr>",
-          "desc": "ﻦﻣ 1 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Binding]",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Binding] ﻦﻣ 1 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -280,7 +280,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺓﺩﻌﺘ ﺕﺍﺰﺧﻭ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -292,7 +292,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\n[NervousImpairment] ﺭﺍﺪﻘﻤﺑ ﺔﺑﺂﻜﻟﺍ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ"
+                  "desc": "ﺭﺮﺿ ﻖﻟ [OnSucceedAttack]\nﺭﺍﺪﻘﻤﺑ ﺔﺑﺂﻜﻟﺍ\nﻰﻠﻋ [NervousImpairment]\nﻑﺪﻬﻟﺍ"
                 }
               ]
             }
@@ -306,7 +306,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺓﺪﺤﻤﻟﺍ ﺓﺩﺍﺭﻹﺍ</nobr>",
-          "desc": "[Sinking] ﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ\n[Agility] ﻦﻣ 2 ﺢﻨﻣﺍ [StartBattle]\nﻕﺎﻤﻋﻷﺍ ﺔﻔﺋﺎﻃ ﻮﻀﻌﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\nﺔﻋﺮ ﺄﻄﺑﺃ ﺐﺣﺎﺻ ﻒﻴﻠﺤﻟﺍ",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n2 ﺢﻨﻣﺍ [StartBattle] (2 ﻰﺼﻗﺃ\n[Agility] ﻦﻣ\nﺔﻔﺋﺎﻃ ﻮﻀﻌﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ\nﺄﻄﺑﺃ ﺐﺣﺎﺻ ﻒﻴﻠﺤﻟﺍ ﻕﺎﻤﻋﻷﺍ\nﺔﻋﺮ",
           "coinlist": [
             {
               "coindescs": [
@@ -335,12 +335,12 @@
         {
           "level": 1,
           "name": "<nobr>ﺮﺛﺎﻜﺘﻤﻟﺍ ﻢﻴﻌﻨﻟﺍ</nobr>",
-          "desc": "[Sinking] ﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﻦﻣ 2 ﺢﻨﻣﺍ [StartBattle]\nﻮﻀﻌﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﺐﺣﺎﺻ ﻒﻴﻠﺤﻟﺍ ﻕﺎﻤﻋﻷﺍ ﺔﻔﺋﺎﻃ\nﺔﻋﺮ ﻉﺮﺳﺃ",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n2 ﺢﻨﻣﺍ [StartBattle] (2 ﻰﺼﻗﺃ\nﻲﻓ [Enhancement] ﻦﻣ\nﺔﻔﺋﺎﻃ ﻮﻀﻌﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺐﺣﺎﺻ ﻒﻴﻠﺤﻟﺍ ﻕﺎﻤﻋﻷﺍ\nﺔﻋﺮ ﻉﺮﺳﺃ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -361,7 +361,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺮﻳﺮﺤﺘﻟﺍ ﺲﻘﻃ</nobr>",
-          "desc": "[Sinking] ﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\n2+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[Binding]\n[Sinking] ﻦﻣ 6 ﻖﻟ [WinDuel]",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ\nﻰﻠﻋ ﻥﺎﻛ ﺍﺫﺇ [WhenUse]\nﻑﺪﻬﻟﺍ\n2+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ ،[Binding]\nﻦﻣ 6 ﻖﻟ [WinDuel]\n[Sinking]",
           "coinlist": [
             {
               "coindescs": [
@@ -385,7 +385,7 @@
                   "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[NervousImpairment] ﻦﻣ 2 ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 2 ﻖﻟ\n[NervousImpairment]"
                 }
               ]
             }
@@ -399,7 +399,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﺌﻴﺒﻟﺍ ﻒﻜﺘﻟﺍ</nobr>",
-          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\nﻉﺭﺪﻟﺍ ﻦﻣ 50 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻯﺪﻟ ﻲﻘﺑ ﺍﺫﺇ [EndBattle]\n[Enhancement] ﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻉﺭﺩ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ\n50 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻉﺭﺪﻟﺍ ﻦﻣ\nﻩﺬﻫ ﻯﺪﻟ ﻲﻘﺑ ﺍﺫﺇ [EndBattle]\nﻦﻣ 2 ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻉﺭﺩ ﺓﺪﺣﻮﻟﺍ\nﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻲﻟﺎﺘﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -425,7 +425,7 @@
         {
           "level": 1,
           "name": "ﺔﺴﺑﺎﻴﻟﺎﺑ ﻦﻳﺪﻘﻟﺍ ﺀﺎﺑﺮﻗﻷﺍ ﻞﺟﺃ ﻦﻣ",
-          "desc": "ﻞ ﺍﺫﺇ [WhenUse]\nﺓﻘﻟﺍ ،ﺎﻨﻫ [NetherseaBrandUnit]\n3+ ﺔﺋﺎﻬﻨﻟﺍ\nﺓﻘﻟﺍ ﻦﻣ ﻲﻓﺎﺿﺇ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ -\nﻦﻣ ﺔﻠﺣﺮﻣ ﻜﻟ ﺔﺋﺎﻬﻨﻟﺍ\n[NetherseaBrandUnit]\n\nﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ\n[NetherseaBrandUnit] ﻍﻮﻠﺑ ﺪﻨﻋ\nﻩﺬﻫ ﻖﻠ ،ﻰﻠﻋﺃ ﻭﺃ 2 ﺔﻠﺣﺮﻤﻟﺍ\nﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﺓﺭﺎﻬﻤﻟﺍ\n[NervousImpairment]",
+          "desc": "ﻞ ﺍﺫﺇ [WhenUse]\n،ﺎﻨﻫ [NetherseaBrandUnit]\n3+ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\nﻦﻣ ﻲﻓﺎﺿﺇ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ -\nﻦﻣ ﺔﻠﺣﺮﻣ ﻜﻟ ﺔﺋﺎﻬﻨﻟﺍ ﺓﻘﻟﺍ\n[NetherseaBrandUnit]\n\nﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻰﻠﻋ [Sinking] ﻦﻣ 6 ﻜﻟ 1+\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ ﻑﺪﻬﻟﺍ\n[NetherseaBrandUnit] ﻍﻮﻠﺑ ﺪﻨﻋ\nﻩﺬﻫ ﻖﻠ ،ﻰﻠﻋﺃ ﻭﺃ 2 ﺔﻠﺣﺮﻤﻟﺍ\nﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﺓﺭﺎﻬﻤﻟﺍ\n[NervousImpairment]",
           "coinlist": [
             {
               "coindescs": [
@@ -436,7 +436,7 @@
                   "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[SeaTerrorCell] ﻦﻣ 1 ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 1 ﻖﻟ\n[SeaTerrorCell]"
                 }
               ]
             },
@@ -449,7 +449,7 @@
                   "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[SeaTerrorCell] ﻦﻣ 1 ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 1 ﻖﻟ\n[SeaTerrorCell]"
                 }
               ]
             },
@@ -462,7 +462,7 @@
                   "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\n[SeaTerrorCell] ﻦﻣ 1 ﻖﻟ"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﻦﻣ 1 ﻖﻟ\n[SeaTerrorCell]"
                 }
               ]
             }
@@ -476,7 +476,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻞﺠﻌﺘﻤﻟﺍ ﻮﻘﻳﻺﻟ ﻲﺒﻧﺎﺠﻟﺍ ﺏﺭﺪﻟﺍ</nobr>",
-          "desc": "[CantDuel]\nﺍﺮﺿ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻖﻠ ﻻ\nﻑﺍﺪﻫﻷﺎﺑ\nﻦﻣ 100 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[AbyssalVitality]",
+          "desc": "[CantDuel]\nﺍﺮﺿ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻖﻠ ﻻ\nﻑﺍﺪﻫﻷﺎﺑ\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[AbyssalVitality] ﻦﻣ 100",
           "coinlist": [
             {}
           ]
@@ -489,15 +489,15 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﺣﺍﺮﻟﺍ ﺀﺍﺪﺻﺃ</nobr>",
-          "desc": "[CantIdentify]\nﺐﺣﺎﺻ ﻢﻬﻨﻣﻭ ؛ﺔﻮﻟﻭﺄﺑ ﺀﺎﻔﻠﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺔﻟﺎﺣ ﺔﺻ ﻞﻗﺃ\n0 ﺭﺮﻀﻟﺍ ﻥﻮﻜﻳ ،ﺀﺎﻔﻠﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n[Sinking] ﻦﻣ 3 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n(4 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ\n،ﺀﺎﻔﻠﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [StartBattle]\n(ﻑﺪﻬﻟﺍ ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ %20) ﺪﻌﺘﺳﺍ\nﺔﺼﻟﺍ ﻦﻣ",
+          "desc": "[CantIdentify]\n؛ﺔﻮﻟﻭﺄﺑ ﺀﺎﻔﻠﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺔﻟﺎﺣ ﺔﺻ ﻞﻗﺃ ﺐﺣﺎﺻ ﻢﻬﻨﻣﻭ\nﻥﻮﻜﻳ ،ﺀﺎﻔﻠﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ 0 ﺭﺮﻀﻟﺍ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking] ﻦﻣ 3\n(4 ﻰﺼﻗﺃ ﺤﺑ)\nﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [StartBattle]\nﻦﻣ %20) ﺪﻌﺘﺳﺍ ،ﺀﺎﻔﻠﻟﺍ\n(ﻑﺪﻬﻟﺍ ﺔﺻ ﻰﺼﻗﺃ\nﺔﺼﻟﺍ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻲﻓ [DefenseUp] ﻦﻣ 1 ﻪﺤﻨﻣﺍ ،ﻒﻴﻠﺣ\nﻦﻣ 4 ﻜﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ\nﺖﻜﻠﻬﺳﺍ [AbyssalVitality]\n(5 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﺀﺎﻋﺪﺘﺳﻻ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\n1 ﻪﺤﻨﻣﺍ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ\n[DefenseUp] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ\nﻦﻣ 4 ﻜﻟ\nﺖﻜﻠﻬﺳﺍ [AbyssalVitality]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﺀﺎﻋﺪﺘﺳﻻ\n(5 ﻰﺼﻗﺃ"
                 },
                 {
-                  "desc": "،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 2ﻭ [Sinking] ﻦﻣ 3 ﻖﻟ\n[NervousImpairment]"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 3 ﻖﻟ ،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ\nﻦﻣ 2ﻭ [Sinking]\n[NervousImpairment]"
                 }
               ]
             }
@@ -511,15 +511,15 @@
         {
           "level": 1,
           "name": "<nobr>ﺩﻮﻌﺼﻟﺍ ﺀﺍﺪﺻﺃ</nobr>",
-          "desc": "[CantIdentify]\nﻰﻠﻋﺃ ﺏﺎﺤﺻﺃ ﺀﺎﻔﻠﻟﺍ ﺔﻮﻟﻭﺄﺑ ﻑﺪﻬﺘﺴﺗ\nﺔﻟﺎﺣ ﺔﺻ\n0 ﺭﺮﻀﻟﺍ ﻥﻮﻜﻳ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n[Sinking] ﻦﻣ 3 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n(4 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ",
+          "desc": "[CantIdentify]\nﺀﺎﻔﻠﻟﺍ ﺔﻮﻟﻭﺄﺑ ﻑﺪﻬﺘﺴﺗ\nﺔﻟﺎﺣ ﺔﺻ ﻰﻠﻋﺃ ﺏﺎﺤﺻﺃ\nﻥﻮﻜﻳ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n0 ﺭﺮﻀﻟﺍ\nﻦﻣ 3 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(4 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﺍﺬﻫ ﻲﻓ [AttackUp] ﻦﻣ 1 ﻪﺤﻨﻣﺍ ،ﻒﻴﻠﺣ\nﻦﻣ 4 ﻜﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ\nﺖﻜﻠﻬﺳﺍ [AbyssalVitality]\n(5 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﺀﺎﻋﺪﺘﺳﻻ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\n1 ﻪﺤﻨﻣﺍ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ\nﻦﻣ\n[AttackUp]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ\nﻦﻣ 4 ﻜﻟ\nﺖﻜﻠﻬﺳﺍ [AbyssalVitality]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﺀﺎﻋﺪﺘﺳﻻ\n(5 ﻰﺼﻗﺃ"
                 },
                 {
-                  "desc": "،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 2ﻭ [Sinking] ﻦﻣ 3 ﻖﻟ\n[NervousImpairment]"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 3 ﻖﻟ ،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ\nﻦﻣ 2ﻭ [Sinking]\n[NervousImpairment]"
                 }
               ]
             }
@@ -533,7 +533,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻱﺭﻭﺪﻟﺍ ﻲﺌﻴﺒﻟﺍ ﻡﺎﻈﻨﻟﺍ</nobr>",
-          "desc": "[CanDuelGuard]\nﻚﻠﻬﺘﺳﺍ [EndBattle]\n؛ﺎﻧ ﻒﻴﻠﺣ ﻜﻟ [AbyssalVitality]\nﺩﺪﻋ) ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ ﻦﻜﻟﻭ\nﻦﻣ (ﻑﺪﻬﻟﺍ ﺎﻬﻴﻓ ﺎﺠﻧ ﻲﺘﻟﺍ ﺭﺍﻭﺩﻷﺍ\nﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]\n(3 ﻰﺼﻗﺃ\nﺢﻨﻤﺗ ﻻ [DefeatDuel] -\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]",
+          "desc": "[CanDuelGuard]\nﻚﻠﻬﺘﺳﺍ [EndBattle]\nﻒﻴﻠﺣ ﻜﻟ [AbyssalVitality]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ ﻦﻜﻟﻭ ؛ﺎﻧ\nﺎﻬﻴﻓ ﺎﺠﻧ ﻲﺘﻟﺍ ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ)\nﻲﻓ [AttackDmgUp] ﻦﻣ (ﻑﺪﻬﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺢﻨﻤﺗ ﻻ [DefeatDuel] -\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]",
           "coinlist": [
             {
               "coindescs": [
@@ -552,7 +552,7 @@
         {
           "level": 1,
           "name": "<nobr>.ﻖﻴﻤﻋ ﻕﺭﺯﺃ ﺎﺴﺣﺈﺑ</nobr>",
-          "desc": "[CantIdentify]\nﻦﻣ 3 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n(9 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ\n0 ﺭﺮﻀﻟﺍ ﻥﻮﻜﻳ ،ﺀﺎﻔﻠﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻐﺑ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ\n\n[DefeatDuel]\n[ResultReduction] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ -\n[Paralysis] ﻦﻣ 3ﻭ\nﻻﻭ ،%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﻖﻟ -\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻦﻋ ﺞﺗﺎﻨﻟﺍ ﺭﺮﻀﻠﻟ ﻦﻜﻤ\nﻑﺪﻬﻟﺍ ﺢﺮ ﻥﺃ\nﺭﺍﺪﻘﻣ ﺾﺨ -\nﻪﻘﻠ ﻱﺬﻟﺍ [NervousImpairment]\nﻖﻠ ﻻﻭ ،ﻒﺼﻨﻟﺍ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\n[Sinking] ﺩﺪﻋ ﻻﻭ [Sinking]\n[AbyssalVitality] ﺭﺍﺪﻘﻣ ﺾﺨ -\nﻒﺼﻨﻟﺍ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻦﻣ ﺐﺴﺘﻜﻟﺍ\nﻦﻣ 100 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[AbyssalVitality]\n،ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [EndBattle]\nﻲﺿﺍﺭﺃ ﻲﻓ [NetherseaBrandUnit] ﺊﺸﻧﺃ\nﺀﺎﻔﻠﻟﺍ",
+          "desc": "[CantIdentify]\nﻦﻣ 3 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n(9 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ\nﻥﻮﻜﻳ ،ﺀﺎﻔﻠﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ 0 ﺭﺮﻀﻟﺍ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ ﻐﺑ ﺓﺭﺎﻬﻤﻟﺍ\n\n[DefeatDuel]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ -\nﻦﻣ 3ﻭ [ResultReduction]\n[Paralysis]\n،%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﻖﻟ -\nﻩﺬﻫ ﻦﻋ ﺞﺗﺎﻨﻟﺍ ﺭﺮﻀﻠﻟ ﻦﻜﻤ ﻻﻭ\nﻑﺪﻬﻟﺍ ﺢﺮ ﻥﺃ ﺓﺭﺎﻬﻤﻟﺍ\nﺭﺍﺪﻘﻣ ﺾﺨ -\nﻪﻘﻠ ﻱﺬﻟﺍ [NervousImpairment]\nﻻﻭ ،ﻒﺼﻨﻟﺍ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\nﻖﻠ\n[Sinking] ﺩﺪﻋ ﻻﻭ [Sinking]\nﺭﺍﺪﻘﻣ ﺾﺨ -\nﻦﻣ ﺐﺴﺘﻜﻟﺍ [AbyssalVitality]\nﻒﺼﻨﻟﺍ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻦﻣ 100\n[AbyssalVitality]\nﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [EndBattle]\nﺊﺸﻧﺃ ،ﻲﻟﺎﺘﻟﺍ\nﻲﻓ [NetherseaBrandUnit]\nﺀﺎﻔﻠﻟﺍ ﻲﺿﺍﺭﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -560,10 +560,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ 10%"
                 },
                 {
-                  "desc": "،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\n[NervousImpairment] ﻦﻣ 2 ﻖﻟ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 2 ﻖﻟ ،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ\n[NervousImpairment]"
                 }
               ]
             },
@@ -573,10 +573,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ 10%"
                 },
                 {
-                  "desc": "،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\n[NervousImpairment] ﻦﻣ 2 ﻖﻟ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 2 ﻖﻟ ،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ\n[NervousImpairment]"
                 }
               ]
             },
@@ -586,10 +586,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ 10%"
                 },
                 {
-                  "desc": "،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 4+ﻭ [Sinking] ﻦﻣ 4 ﻖﻟ\nﻦﻣ 4ﻭ [Sinking]\n[NervousImpairment]"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 4 ﻖﻟ ،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ\nﺩﺪﻋ ﻦﻣ 4+ﻭ [Sinking]\nﻦﻣ 4ﻭ [Sinking]\n[NervousImpairment]"
                 }
               ]
             }
@@ -603,7 +603,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻤﻟﺍ ﺱﻮﻗ</nobr>",
-          "desc": "ﻦﻣ +50 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ ،[AbyssalVitality]\n2+ ﻖﻠﻟ [AbyssalVitality]\n[NervousImpairment] ﻦﻣ ﺎﻓﺎﺿﺇ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺕﺍﺮﻴﺛﺄﺘﺑ\nﻦﻣ 5 ﻜﻟ [WhenUse]\n،ﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n[AbyssalVitality] ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ\nﺤﺑ) 1+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ\n(5 ﻰﺼﻗﺃ",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n،[AbyssalVitality] ﻦﻣ +50\nﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ\n2+ ﻖﻠﻟ [AbyssalVitality]\n[NervousImpairment] ﻦﻣ ﺎﻓﺎﺿﺇ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺕﺍﺮﻴﺛﺄﺘﺑ\nﻦﻣ 5 ﻜﻟ [WhenUse]\nﻰﻠﻋ [NervousImpairment]\nﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ ،ﻑﺪﻬﻟﺍ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [AbyssalVitality]\n(5 ﻰﺼﻗﺃ ﺤﺑ) 1+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ",
           "coinlist": [
             {
               "coindescs": [
@@ -638,7 +638,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﻳﺭﺎﺿ ﺕﺍﺭﺎﻴﺗ</nobr>",
-          "desc": "ﻦﻣ +50 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻦﻣ 4 ﻚﻠﻬﺘﺳﺍ ،[AbyssalVitality]\nﺓﻗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ [AbyssalVitality]\n1+ ﺔﻠﻤ\nﻦﻣ 10 ﻜﻟ [WhenUse]\n،ﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n[AbyssalVitality] ﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) 1+ ﺔﻠﻤ ﺓﻗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n،[AbyssalVitality] ﻦﻣ +50\nﻦﻣ 4 ﻚﻠﻬﺘﺳﺍ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [AbyssalVitality]\n1+ ﺔﻠﻤ ﺓﻗ\nﻦﻣ 10 ﻜﻟ [WhenUse]\nﻰﻠﻋ [NervousImpairment]\nﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ ،ﻑﺪﻬﻟﺍ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [AbyssalVitality]\n(2 ﻰﺼﻗﺃ ﺤﺑ) 1+ ﺔﻠﻤ ﺓﻗ",
           "coinlist": [
             {
               "coindescs": [
@@ -673,7 +673,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﺟﻭﺎﻤﺘﻣ ﺝﺍﻮﻣﺃ</nobr>",
-          "desc": "ﻦﻣ 3 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n(9 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ\nﻦﻣ 10 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [EndBattle]\nﻒﺼﻧ ﻰﻠﻋ ﻞﺼﺣﺍﻭ [AbyssalVitality]\nﺔﺌﻴﻫ ﻰﻠﻋ ﻚﻠﻬﺘﺴﻟﺍ ﻢﻛﺍﺮﺘﻟﺍ\nﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackUp]\n(ﻰﻠﻋﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ،5 ﻰﺼﻗﺃ\nﻰﻠﻋ ﻞﺼﺤﺗ ﻻ [DefeatDuel] -\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackUp]",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻦﻣ 3 ﻜﻟ 1+\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n(9 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ\n10 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [EndBattle]\nﻞﺼﺣﺍﻭ [AbyssalVitality] ﻦﻣ\nﻚﻠﻬﺘﺴﻟﺍ ﻢﻛﺍﺮﺘﻟﺍ ﻒﺼﻧ ﻰﻠﻋ\nﺔﺌﻴﻫ ﻰﻠﻋ\nﻲﻓ [AttackUp]\nﻊﻣ ،5 ﻰﺼﻗﺃ ﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n(ﻰﻠﻋﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ\nﻞﺼﺤﺗ ﻻ [DefeatDuel] -\n[AttackUp] ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
           "coinlist": [
             {
               "coindescs": [
@@ -681,7 +681,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Sinking] ﻦﻣ 3 ﻖﻟ\n[Sinking]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n2+ﻭ [Sinking] ﻦﻣ 3 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 },
                 {
                   "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"
@@ -698,7 +698,7 @@
         {
           "level": 1,
           "name": "ﺎﻬﺑ ﻥﻮﻨﻣﺆﻳ ﻲﺘﻟﺍ ﺔﻤﺣﺮﻟﺍ ﺪﻘﻔﺗ ﻥﺃ ﻞﺒﻗ\n.ﺎﻬﺘﻤﻴﻗ",
-          "desc": "ﺮﺜﻛﺃ ﺐﺣﺎﺻ ﺔﻮﻟﻭﺄﺑ ﻑﺪﻬﺘﺴﺗ\n[NervousImpairment]\nﻦﻣ 3 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n(9 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ\nﻐﺑ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ\n\n[DefeatDuel]\n[ResultReduction] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ -\n[Paralysis] ﻦﻣ 3ﻭ\nﻻﻭ ،%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﻖﻟ -\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻦﻋ ﺞﺗﺎﻨﻟﺍ ﺭﺮﻀﻠﻟ ﻦﻜﻤ\nﻑﺪﻬﻟﺍ ﺢﺮ ﻥﺃ\nﺭﺍﺪﻘﻣ ﺾﺨ -\nﻪﻘﻠ ﻱﺬﻟﺍ [NervousImpairment]\nﻖﻠ ﻻﻭ ،ﻒﺼﻨﻟﺍ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\n[Sinking] ﺩﺪﻋ ﻻﻭ [Sinking]\n[AbyssalVitality] ﺭﺍﺪﻘﻣ ﺾﺨ -\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻦﻣ ﻦﻴﺴﺘﻜﻤﻟﺍ ﻉﺭﺪﻟﺍﻭ\nﻒﺼﻨﻟﺍ ﻰﻟﺇ\n[EndSkill]\nﻦﻣ 100 ﻰﻠﻋ ﻞﺼﺣﺍ -\n[AbyssalVitality]\nﻰﺼﻗﺃ ﻦﻣ %20 ﻱﻭﺎﺴﻳ ﻉﺭﺩ ﻰﻠﻋ ﻞﺼﺣﺍ -\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﺻ\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻬﺘﻨﻳ -\n،ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [EndBattle]\nﻲﺿﺍﺭﺃ ﻲﻓ [NetherseaBrandUnit] ﺊﺸﻧﺃ\nﺀﺎﻔﻠﻟﺍ",
+          "desc": "ﺮﺜﻛﺃ ﺐﺣﺎﺻ ﺔﻮﻟﻭﺄﺑ ﻑﺪﻬﺘﺴﺗ\n[NervousImpairment]\nﻦﻣ 3 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n(9 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ ﻐﺑ\n\n[DefeatDuel]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ -\nﻦﻣ 3ﻭ [ResultReduction]\n[Paralysis]\n،%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﻖﻟ -\nﻩﺬﻫ ﻦﻋ ﺞﺗﺎﻨﻟﺍ ﺭﺮﻀﻠﻟ ﻦﻜﻤ ﻻﻭ\nﻑﺪﻬﻟﺍ ﺢﺮ ﻥﺃ ﺓﺭﺎﻬﻤﻟﺍ\nﺭﺍﺪﻘﻣ ﺾﺨ -\nﻪﻘﻠ ﻱﺬﻟﺍ [NervousImpairment]\nﻻﻭ ،ﻒﺼﻨﻟﺍ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\nﺩﺪﻋ ﻻﻭ [Sinking] ﻖﻠ\n[Sinking]\nﺭﺍﺪﻘﻣ ﺾﺨ -\nﻉﺭﺪﻟﺍﻭ [AbyssalVitality]\nﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻦﻣ ﻦﻴﺴﺘﻜﻤﻟﺍ\nﻒﺼﻨﻟﺍ\n[EndSkill]\nﻦﻣ 100 ﻰﻠﻋ ﻞﺼﺣﺍ -\n[AbyssalVitality]\n%20 ﻱﻭﺎﺴﻳ ﻉﺭﺩ ﻰﻠﻋ ﻞﺼﺣﺍ -\nﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ\nﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻬﺘﻨﻳ -\nﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [EndBattle]\nﺊﺸﻧﺃ ،ﻲﻟﺎﺘﻟﺍ\nﻲﻓ [NetherseaBrandUnit]\nﺀﺎﻔﻠﻟﺍ ﻲﺿﺍﺭﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -732,7 +732,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 4+ﻭ [Sinking] ﻦﻣ 4 ﻖﻟ\n[Sinking]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n4+ﻭ [Sinking] ﻦﻣ 4 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 },
                 {
                   "desc": "ﻦﻣ 6 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"
@@ -749,7 +749,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻞﺠﻌﺘﻤﻟﺍ ﻮﻘﻳﻺﻟ ﻲﺒﻧﺎﺠﻟﺍ ﺏﺭﺪﻟﺍ</nobr>",
-          "desc": "[CantDuel]\nﺍﺮﺿ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻖﻠ ﻻ\nﻑﺍﺪﻫﻷﺎﺑ\nﻦﻣ 100 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[AbyssalVitality]",
+          "desc": "[CantDuel]\nﺍﺮﺿ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻖﻠ ﻻ\nﻑﺍﺪﻫﻷﺎﺑ\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[AbyssalVitality] ﻦﻣ 100",
           "coinlist": [
             {}
           ]
@@ -762,15 +762,15 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﺣﺍﺮﻟﺍ ﺀﺍﺪﺻﺃ</nobr>",
-          "desc": "[CantIdentify]\nﺐﺣﺎﺻ ﻢﻬﻨﻣﻭ ؛ﺔﻮﻟﻭﺄﺑ ﺀﺎﻔﻠﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺔﻟﺎﺣ ﺔﺻ ﻞﻗﺃ\n0 ﺭﺮﻀﻟﺍ ﻥﻮﻜﻳ ،ﺀﺎﻔﻠﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n[Sinking] ﻦﻣ 3 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n(4 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ\n،ﺀﺎﻔﻠﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [StartBattle]\n(ﻑﺪﻬﻟﺍ ﺔﺻ ﻰﺼﻗﺃ ﻦﻣ %20) ﺪﻌﺘﺳﺍ\nﺔﺼﻟﺍ ﻦﻣ",
+          "desc": "[CantIdentify]\n؛ﺔﻮﻟﻭﺄﺑ ﺀﺎﻔﻠﻟﺍ ﻑﺪﻬﺘﺴﺗ\nﺔﻟﺎﺣ ﺔﺻ ﻞﻗﺃ ﺐﺣﺎﺻ ﻢﻬﻨﻣﻭ\nﻥﻮﻜﻳ ،ﺀﺎﻔﻠﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ 0 ﺭﺮﻀﻟﺍ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking] ﻦﻣ 3\n(4 ﻰﺼﻗﺃ ﺤﺑ)\nﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [StartBattle]\nﻦﻣ %20) ﺪﻌﺘﺳﺍ ،ﺀﺎﻔﻠﻟﺍ\n(ﻑﺪﻬﻟﺍ ﺔﺻ ﻰﺼﻗﺃ\nﺔﺼﻟﺍ ﻦﻣ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻲﻓ [DefenseUp] ﻦﻣ 1 ﻪﺤﻨﻣﺍ ،ﻒﻴﻠﺣ\nﻦﻣ 4 ﻜﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ\nﺖﻜﻠﻬﺳﺍ [AbyssalVitality]\n(5 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﺀﺎﻋﺪﺘﺳﻻ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\n1 ﻪﺤﻨﻣﺍ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ\n[DefenseUp] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ\nﻦﻣ 4 ﻜﻟ\nﺖﻜﻠﻬﺳﺍ [AbyssalVitality]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﺀﺎﻋﺪﺘﺳﻻ\n(5 ﻰﺼﻗﺃ"
                 },
                 {
-                  "desc": "،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 2ﻭ [Sinking] ﻦﻣ 3 ﻖﻟ\n[NervousImpairment]"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 3 ﻖﻟ ،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ\nﻦﻣ 2ﻭ [Sinking]\n[NervousImpairment]"
                 }
               ]
             }
@@ -784,15 +784,15 @@
         {
           "level": 1,
           "name": "<nobr>ﺩﻮﻌﺼﻟﺍ ﺀﺍﺪﺻﺃ</nobr>",
-          "desc": "[CantIdentify]\nﻰﻠﻋﺃ ﺏﺎﺤﺻﺃ ﺀﺎﻔﻠﻟﺍ ﺔﻮﻟﻭﺄﺑ ﻑﺪﻬﺘﺴﺗ\nﺔﻟﺎﺣ ﺔﺻ\n0 ﺭﺮﻀﻟﺍ ﻥﻮﻜﻳ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n[Sinking] ﻦﻣ 3 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n(4 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ",
+          "desc": "[CantIdentify]\nﺀﺎﻔﻠﻟﺍ ﺔﻮﻟﻭﺄﺑ ﻑﺪﻬﺘﺴﺗ\nﺔﻟﺎﺣ ﺔﺻ ﻰﻠﻋﺃ ﺏﺎﺤﺻﺃ\nﻥﻮﻜﻳ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\n0 ﺭﺮﻀﻟﺍ\nﻦﻣ 3 ﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(4 ﻰﺼﻗﺃ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﺍﺬﻫ ﻲﻓ [AttackUp] ﻦﻣ 1 ﻪﺤﻨﻣﺍ ،ﻒﻴﻠﺣ\nﻦﻣ 4 ﻜﻟ ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ\nﺖﻜﻠﻬﺳﺍ [AbyssalVitality]\n(5 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﺀﺎﻋﺪﺘﺳﻻ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\n1 ﻪﺤﻨﻣﺍ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ\nﻦﻣ\n[AttackUp]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍﻭ ﺭﻭﺪﻟﺍ ﺍﺬﻫ ﻲﻓ\nﻦﻣ 4 ﻜﻟ\nﺖﻜﻠﻬﺳﺍ [AbyssalVitality]\nﺤﺑ) ﻑﺪﻬﻟﺍ ﺀﺎﻋﺪﺘﺳﻻ\n(5 ﻰﺼﻗﺃ"
                 },
                 {
-                  "desc": "،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 2ﻭ [Sinking] ﻦﻣ 3 ﻖﻟ\n[NervousImpairment]"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 3 ﻖﻟ ،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ\nﻦﻣ 2ﻭ [Sinking]\n[NervousImpairment]"
                 }
               ]
             }
@@ -806,7 +806,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻱﺭﻭﺪﻟﺍ ﻲﺌﻴﺒﻟﺍ ﻡﺎﻈﻨﻟﺍ</nobr>",
-          "desc": "[CanDuelGuard]\nﻚﻠﻬﺘﺳﺍ [EndBattle]\n؛ﺎﻧ ﻒﻴﻠﺣ ﻜﻟ [AbyssalVitality]\nﺩﺪﻋ) ﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ ﻦﻜﻟﻭ\nﻦﻣ (ﻑﺪﻬﻟﺍ ﺎﻬﻴﻓ ﺎﺠﻧ ﻲﺘﻟﺍ ﺭﺍﻭﺩﻷﺍ\nﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]\n(3 ﻰﺼﻗﺃ\nﺢﻨﻤﺗ ﻻ [DefeatDuel] -\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]",
+          "desc": "[CanDuelGuard]\nﻚﻠﻬﺘﺳﺍ [EndBattle]\nﻒﻴﻠﺣ ﻜﻟ [AbyssalVitality]\nﺀﺎﻔﻠﻟﺍ ﻊﻴﻤﺟ ﺢﻨﻣﺍ ﻦﻜﻟﻭ ؛ﺎﻧ\nﺎﻬﻴﻓ ﺎﺠﻧ ﻲﺘﻟﺍ ﺭﺍﻭﺩﻷﺍ ﺩﺪﻋ)\nﻲﻓ [AttackDmgUp] ﻦﻣ (ﻑﺪﻬﻟﺍ\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\nﺢﻨﻤﺗ ﻻ [DefeatDuel] -\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDmgUp]",
           "coinlist": [
             {
               "coindescs": [
@@ -825,7 +825,7 @@
         {
           "level": 1,
           "name": "<nobr>.ﻖﻴﻤﻋ ﻕﺭﺯﺃ ﺎﺴﺣﺈﺑ</nobr>",
-          "desc": "[CantIdentify]\nﻦﻣ 3 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n(9 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ\n0 ﺭﺮﻀﻟﺍ ﻥﻮﻜﻳ ،ﺀﺎﻔﻠﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻐﺑ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ\n\n[DefeatDuel]\n[ResultReduction] ﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ -\n[Paralysis] ﻦﻣ 3ﻭ\nﻻﻭ ،%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﻖﻟ -\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻦﻋ ﺞﺗﺎﻨﻟﺍ ﺭﺮﻀﻠﻟ ﻦﻜﻤ\nﻑﺪﻬﻟﺍ ﺢﺮ ﻥﺃ\nﺭﺍﺪﻘﻣ ﺾﺨ -\nﻪﻘﻠ ﻱﺬﻟﺍ [NervousImpairment]\nﻖﻠ ﻻﻭ ،ﻒﺼﻨﻟﺍ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\n[Sinking] ﺩﺪﻋ ﻻﻭ [Sinking]\n[AbyssalVitality] ﺭﺍﺪﻘﻣ ﺾﺨ -\nﻒﺼﻨﻟﺍ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﻦﻣ ﺐﺴﺘﻜﻟﺍ\nﻦﻣ 100 ﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\n[AbyssalVitality]\n،ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [EndBattle]\nﻲﺿﺍﺭﺃ ﻲﻓ [NetherseaBrandUnit] ﺊﺸﻧﺃ\nﺀﺎﻔﻠﻟﺍ",
+          "desc": "[CantIdentify]\nﻦﻣ 3 ﻜﻟ 1+ ﺔﺳﺎﺳﻷﺍ ﺓﻘﻟﺍ\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n(9 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ\nﻥﻮﻜﻳ ،ﺀﺎﻔﻠﻟﺍ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ\nﻩﺬﻬﺑ ﻙﺎﺒﺘﺷﻻﺍ ﻦﻜﻤ 0 ﺭﺮﻀﻟﺍ\nﺔﻋﺮﻟﺍ ﻦﻋ ﺮﻈﻨﻟﺍ ﻐﺑ ﺓﺭﺎﻬﻤﻟﺍ\n\n[DefeatDuel]\nﻦﻣ 3 ﻰﻠﻋ ﻞﺼﺣﺍ -\nﻦﻣ 3ﻭ [ResultReduction]\n[Paralysis]\n،%80 ﺔﺒﺴﻨﺑ ﻞﻗﺃ ﺍﺮﺿ ﻖﻟ -\nﻩﺬﻫ ﻦﻋ ﺞﺗﺎﻨﻟﺍ ﺭﺮﻀﻠﻟ ﻦﻜﻤ ﻻﻭ\nﻑﺪﻬﻟﺍ ﺢﺮ ﻥﺃ ﺓﺭﺎﻬﻤﻟﺍ\nﺭﺍﺪﻘﻣ ﺾﺨ -\nﻪﻘﻠ ﻱﺬﻟﺍ [NervousImpairment]\nﻻﻭ ،ﻒﺼﻨﻟﺍ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\nﻖﻠ\n[Sinking] ﺩﺪﻋ ﻻﻭ [Sinking]\nﺭﺍﺪﻘﻣ ﺾﺨ -\nﻦﻣ ﺐﺴﺘﻜﻟﺍ [AbyssalVitality]\nﻒﺼﻨﻟﺍ ﻰﻟﺇ ﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ\nﻰﻠﻋ ﻞﺼﺣﺍ [EndSkill]\nﻦﻣ 100\n[AbyssalVitality]\nﺭﻭﺪﻟﺍ ﺔﻳﺍﺪﺑ ﻲﻓ [EndBattle]\nﺊﺸﻧﺃ ،ﻲﻟﺎﺘﻟﺍ\nﻲﻓ [NetherseaBrandUnit]\nﺀﺎﻔﻠﻟﺍ ﻲﺿﺍﺭﺃ",
           "coinlist": [
             {
               "coindescs": [
@@ -833,10 +833,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ 10%"
                 },
                 {
-                  "desc": "،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\n[NervousImpairment] ﻦﻣ 2 ﻖﻟ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 2 ﻖﻟ ،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ\n[NervousImpairment]"
                 }
               ]
             },
@@ -846,10 +846,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ 10%"
                 },
                 {
-                  "desc": "،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\n[NervousImpairment] ﻦﻣ 2 ﻖﻟ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 2 ﻖﻟ ،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ\n[NervousImpairment]"
                 }
               ]
             },
@@ -859,10 +859,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ %10 ﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﺪﻌﺘﺳﺍ ،ﻒﻴﻠﺣ ﻑﺍﺪﻬﺘﺳﺍ\nﻪﺘﺻ ﻰﺼﻗﺃ ﻦﻣ 10%"
                 },
                 {
-                  "desc": "،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ ﺪﻨﻋ [OnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 4+ﻭ [Sinking] ﻦﻣ 4 ﻖﻟ\nﻦﻣ 4ﻭ [Sinking]\n[NervousImpairment]"
+                  "desc": "ﺪﻨﻋ [OnSucceedAttack]\nﻦﻣ 4 ﻖﻟ ،ﺪﻋ ﻑﺍﺪﻬﺘﺳﺍ\nﺩﺪﻋ ﻦﻣ 4+ﻭ [Sinking]\nﻦﻣ 4ﻭ [Sinking]\n[NervousImpairment]"
                 }
               ]
             }
@@ -876,7 +876,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻤﻟﺍ ﺱﻮﻗ</nobr>",
-          "desc": "ﻦﻣ +50 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ ،[AbyssalVitality]\n2+ ﻖﻠﻟ [AbyssalVitality]\n[NervousImpairment] ﻦﻣ ﺎﻓﺎﺿﺇ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺕﺍﺮﻴﺛﺄﺘﺑ\nﻦﻣ 10 ﻜﻟ [WhenUse]\n،ﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n[AbyssalVitality] ﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ\nﺤﺑ) 1+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ\n(2 ﻰﺼﻗﺃ",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n،[AbyssalVitality] ﻦﻣ +50\nﻦﻣ 5 ﻚﻠﻬﺘﺳﺍ\n2+ ﻖﻠﻟ [AbyssalVitality]\n[NervousImpairment] ﻦﻣ ﺎﻓﺎﺿﺇ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺕﺍﺮﻴﺛﺄﺘﺑ\nﻦﻣ 10 ﻜﻟ [WhenUse]\nﻰﻠﻋ [NervousImpairment]\nﻦﻣ 1 ﻚﻠﻬﺘﺳﺍ ،ﻑﺪﻬﻟﺍ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [AbyssalVitality]\n(2 ﻰﺼﻗﺃ ﺤﺑ) 1+ ﻙﺎﺒﺘﺷﺍ ﺓﻗ",
           "coinlist": [
             {
               "coindescs": [
@@ -908,7 +908,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﻳﺭﺎﺿ ﺕﺍﺭﺎﻴﺗ</nobr>",
-          "desc": "ﻦﻣ +50 ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\nﻦﻣ 4 ﻚﻠﻬﺘﺳﺍ ،[AbyssalVitality]\nﺓﻗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ [AbyssalVitality]\n1+ ﺔﻠﻤ\nﻦﻣ 10 ﻜﻟ [WhenUse]\n،ﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n[AbyssalVitality] ﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ\n(2 ﻰﺼﻗﺃ ﺤﺑ) 1+ ﺔﻠﻤ ﺓﻗ ﻰﻠﻋ ﻞﺼﺤﺘﻟ",
+          "desc": "ﻙﻼﺘﻣﺍ ﺪﻨﻋ [WhenUse]\n،[AbyssalVitality] ﻦﻣ +50\nﻦﻣ 4 ﻚﻠﻬﺘﺳﺍ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [AbyssalVitality]\n1+ ﺔﻠﻤ ﺓﻗ\nﻦﻣ 10 ﻜﻟ [WhenUse]\nﻰﻠﻋ [NervousImpairment]\nﻦﻣ 3 ﻚﻠﻬﺘﺳﺍ ،ﻑﺪﻬﻟﺍ\nﻰﻠﻋ ﻞﺼﺤﺘﻟ [AbyssalVitality]\n(2 ﻰﺼﻗﺃ ﺤﺑ) 1+ ﺔﻠﻤ ﺓﻗ",
           "coinlist": [
             {
               "coindescs": [
@@ -943,7 +943,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺔﺟﻭﺎﻤﺘﻣ ﺝﺍﻮﻣﺃ</nobr>",
-          "desc": "ﻦﻣ 5 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n(5 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ\nﻦﻣ 10 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [EndBattle]\nﻒﺼﻧ ﻰﻠﻋ ﻞﺼﺣﺍﻭ [AbyssalVitality]\nﺔﺌﻴﻫ ﻰﻠﻋ ﻚﻠﻬﺘﺴﻟﺍ ﻢﻛﺍﺮﺘﻟﺍ\nﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackUp]\n(ﻰﻠﻋﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ ﻊﻣ ،5 ﻰﺼﻗﺃ\nﻰﻠﻋ ﻞﺼﺤﺗ ﻻ [DefeatDuel] -\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackUp]",
+          "desc": "ﺔﻠﻤﻟﺍ ﺓﻗ [WhenUse]\nﻦﻣ 5 ﻜﻟ 1+\nﻑﺪﻬﻟﺍ ﻰﻠﻋ [NervousImpairment]\n(5 ﻰﺼﻗﺃ ﺤﺑ) ﻲﺴﻴﺋﺮﻟﺍ\n10 ﻰﺣ ﻚﻠﻬﺘﺳﺍ [EndBattle]\nﻞﺼﺣﺍﻭ [AbyssalVitality] ﻦﻣ\nﻚﻠﻬﺘﺴﻟﺍ ﻢﻛﺍﺮﺘﻟﺍ ﻒﺼﻧ ﻰﻠﻋ\nﺔﺌﻴﻫ ﻰﻠﻋ\nﻲﻓ [AttackUp]\nﻊﻣ ،5 ﻰﺼﻗﺃ ﺤﺑ) ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ\n(ﻰﻠﻋﻸﻟ ﺐﻳﺮﻘﺘﻟﺍ\nﻞﺼﺤﺗ ﻻ [DefeatDuel] -\n[AttackUp] ﻰﻠﻋ\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ",
           "coinlist": [
             {
               "coindescs": [
@@ -951,7 +951,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack]\nﺩﺪﻋ ﻦﻣ 2+ﻭ [Sinking] ﻦﻣ 3 ﻖﻟ\n[Sinking]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack]\n2+ﻭ [Sinking] ﻦﻣ 3 ﻖﻟ\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 },
                 {
                   "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[NervousImpairment]"

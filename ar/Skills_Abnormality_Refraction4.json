@@ -6,12 +6,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻥﺎﻜﻤﻟﺍ ﺍﺬﻫ ﺭﺩﺎﻏ</nobr>",
-          "desc": "ﻦﻣ +4 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Sinking]",
+          "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\nﺓﻗ ،[Sinking] ﻦﻣ +4 ﻑﺪﻬﻟﺍ\n1+ ﻙﺎﺒﺘﺷﻻﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -25,7 +25,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻪﺟﻮﻟﺍ ﺍﺬﻫ ﻊﻨﺼﺗ ﻻ</nobr>",
-          "desc": "ﻦﻣ +3 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ ،[Sinking] ﺩﺪﻋ",
+          "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [WhenUse]\n،[Sinking] ﺩﺪﻋ ﻦﻣ +3 ﻑﺪﻬﻟﺍ\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ",
           "coinlist": [
             {
               "coindescs": [
@@ -51,19 +51,19 @@
         {
           "level": 1,
           "name": "<nobr>؟ﻥﻮﻜﺗ ﻙﺎﺴﻋ ﻦﻣ</nobr>",
-          "desc": "[UninvitedGuest] ﻑﺍﺪﻬﺘﺳﺍ ﻞﻔ\n،[UninvitedGuest] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n[Sinking] ﺓﺷ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﻖﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻩﺩﺪﻋﻭ",
+          "desc": "[UninvitedGuest] ﻑﺍﺪﻬﺘﺳﺍ ﻞﻔ\n،[UninvitedGuest] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\nﺓﺷ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﻖﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻩﺩﺪﻋﻭ [Sinking]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -80,7 +80,7 @@
                   "desc": "ﻦﻣ 3 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 2 ﻖﻟ ،[UninvitedGuest]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\n2 ﻖﻟ ،[UninvitedGuest] ﻑﺪﻬﻟﺍ\nﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 }
               ]
             }
@@ -94,7 +94,7 @@
         {
           "level": 1,
           "name": "<nobr>؟ﺖﻧﺃ ﻞﻴﺧﺩﺃ</nobr>",
-          "desc": "[UninvitedGuest] ﻑﺍﺪﻬﺘﺳﺍ ﻞﻔ\n،[UninvitedGuest] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n[Sinking] ﺓﺷ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﻖﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻩﺩﺪﻋﻭ",
+          "desc": "[UninvitedGuest] ﻑﺍﺪﻬﺘﺳﺍ ﻞﻔ\n،[UninvitedGuest] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\nﺓﺷ ﻦﻣ ﺎﻓﺎﺿﺇ 1+ ﻖﻟ\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻬﺑ ﻩﺩﺪﻋﻭ [Sinking]",
           "coinlist": [
             {
               "coindescs": [
@@ -102,7 +102,7 @@
                   "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttackHead]\n[Sinking] ﺩﺪﻋ"
+                  "desc": "2+ ﻖﻟ [OnSucceedAttackHead]\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             },
@@ -112,10 +112,10 @@
                   "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\nﻦﻣ 2 ﻖﻟ ،[UninvitedGuest]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis]"
+                  "desc": "ﻚﻠﺘﻣﺍ ﺍﺫﺇ [OnSucceedAttack]\n2 ﻖﻟ ،[UninvitedGuest] ﻑﺪﻬﻟﺍ\nﺭﻭﺪﻟﺍ ﻲﻓ [Paralysis] ﻦﻣ\nﻲﻟﺎﺘﻟﺍ"
                 },
                 {
-                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttackHead]\n[Sinking] ﺩﺪﻋ"
+                  "desc": "2+ ﻖﻟ [OnSucceedAttackHead]\n[Sinking] ﺩﺪﻋ ﻦﻣ"
                 }
               ]
             }
@@ -129,7 +129,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻞﻴﺧﺪﻟﺍ ﺎﻬﺃ ﻞﺣﺭﺍ</nobr>",
-          "desc": "[UninvitedGuest] ﻑﺍﺪﻬﺘﺳﺍ ﻞﻔ\nﺩﺪﻋ ﻱﻭﺎﺴﻳ ﻡﻮﺠﻫ ﻥﺯﻭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﻥﻮﻜﻠﺘﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ\n[UninvitedGuest]\nﻙﺎﺒﺘﺷﺍ ﺓﻗ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﻥﻮﻜﻠﺘﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ ﺩﺪﻋ ﻱﻭﺎﺴﺗ\n[UninvitedGuest]",
+          "desc": "[UninvitedGuest] ﻑﺍﺪﻬﺘﺳﺍ ﻞﻔ\nﻡﻮﺠﻫ ﻥﺯﻭ ﻰﻠﻋ ﻞﺼﺣﺍ\nﺩﺪﻋ ﻱﻭﺎﺴﻳ\nﻥﻮﻜﻠﺘﻤﻳ ﻦﻳﺬﻟﺍ ﺀﺍﺪﻋﻷﺍ\n[UninvitedGuest]\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺀﺍﺪﻋﻷﺍ ﺩﺪﻋ ﻱﻭﺎﺴﺗ ﻙﺎﺒﺘﺷﺍ ﺓﻗ\n[UninvitedGuest] ﻥﻮﻜﻠﺘﻤﻳ ﻦﻳﺬﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -137,7 +137,7 @@
                   "desc": "ﻦﻣ 5 ﻖﻟ [OnSucceedAttack]\n[Sinking]"
                 },
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -158,12 +158,12 @@
         {
           "level": 1,
           "name": "ﻱﺪﺳ",
-          "desc": "ﺔﻄﺒﺗﺮﻟﺍ ﺓﺭﻮﺼﻟﺍ ﻒﺸﻜﻳ [DefeatDuel]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺔﻧﺎﺨﺑ",
+          "desc": "ﻒﺸﻜﻳ [DefeatDuel]\nﻩﺬﻫ ﺔﻧﺎﺨﺑ ﺔﻄﺒﺗﺮﻟﺍ ﺓﺭﻮﺼﻟﺍ\nﺓﺭﺎﻬﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 3+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             }
@@ -177,7 +177,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻱﻭﺎﺳﺄﻤﻟﺍ ﻱﺪﺳ</nobr>",
-          "desc": "ﺔﻄﺒﺗﺮﻟﺍ ﺓﺭﻮﺼﻟﺍ ﻒﺸﻜﻳ [DefeatDuel]\nﺓﺭﺎﻬﻤﻟﺍ ﻩﺬﻫ ﺔﻧﺎﺨﺑ",
+          "desc": "ﻒﺸﻜﻳ [DefeatDuel]\nﻩﺬﻫ ﺔﻧﺎﺨﺑ ﺔﻄﺒﺗﺮﻟﺍ ﺓﺭﻮﺼﻟﺍ\nﺓﺭﺎﻬﻤﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -234,12 +234,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻥﻭﺮﻟﺍ ﺔﺤﻄﻧ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge] ﺩﺪﻋ ﻦﻣ 1+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]"
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[DefenseDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -253,19 +253,19 @@
         {
           "level": 1,
           "name": "<nobr>ﺶﺒﻜﻟﺍ ﺔﺤﻄﻧ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge] ﺩﺪﻋ ﻦﻣ 1+",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDown]"
+                  "desc": "ﻦﻣ 1 ﻖﻟ [OnSucceedAttack]\n[AttackDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDown]"
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[AttackDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -279,7 +279,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻞﺤﻟﺍ ﺔﺧﺮﺻ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
@@ -298,7 +298,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻕﺮﺒﻟﺎﺑ ﻢﺤﺘﻟﺍ</nobr>",
-          "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge]",
+          "desc": "ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge] ﺩﺪﻋ ﻦﻣ 2+",
           "coinlist": [
             {
               "coindescs": [
@@ -310,7 +310,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDown]"
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[AttackDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -324,19 +324,19 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﺋﺎﺑﺮﻬﻛ ﺥﺍﺮﺻ</nobr>",
-          "desc": "ﻦﻣ 4 ﻜﻟ 1+ ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ [WhenUse]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Charge] ﺩﺪﻋ\n(5 ﻰﺼﻗﺃ\nﻦﻣ 5 ﻜﻟ 3+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Charge] ﺩﺪﻋ\n(4 ﻰﺼﻗﺃ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 6 ﻜﻟ [VioletDamageUp]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Charge]\n(3 ﻰﺼﻗﺃ\n[Charge] ﺩﺪﻋ ﻛ ﻲﻬﺘﻨﻳ [EndBattle]\nﺮﺴﺨﺗﻭ .ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n[ConnectedPlug]",
+          "desc": "ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ [WhenUse]\n[Charge] ﺩﺪﻋ ﻦﻣ 4 ﻜﻟ 1+\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(5 ﻰﺼﻗﺃ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n[Charge] ﺩﺪﻋ ﻦﻣ 5 ﻜﻟ 3+\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(4 ﻰﺼﻗﺃ\n1 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n6 ﻜﻟ [VioletDamageUp] ﻦﻣ\nﻩﺬﻫ ﻰﻠﻋ [Charge] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺪﺣﻮﻟﺍ\nﺩﺪﻋ ﻛ ﻲﻬﺘﻨﻳ [EndBattle]\n.ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Charge]\n[ConnectedPlug] ﺮﺴﺨﺗﻭ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]"
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[DefenseDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [AttackDown]"
+                  "desc": "ﻦﻣ 4 ﻖﻟ [OnSucceedAttack]\n[AttackDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             },
@@ -357,7 +357,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻲﺋﺎﺑﺮﻬﻛ ﺥﺍﺮﺻ</nobr>",
-          "desc": "[CantDuel]\nﻦﻣ 10 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Protection]\nﻦﻣ 4 ﻜﻟ 1+ ﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ [WhenUse]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Charge] ﺩﺪﻋ\n(5 ﻰﺼﻗﺃ\nﻦﻣ 5 ﻜﻟ 3+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Charge] ﺩﺪﻋ\n(4 ﻰﺼﻗﺃ\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 6 ﻜﻟ [VioletDamageUp]\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ [Charge]\n(3 ﻰﺼﻗﺃ",
+          "desc": "[CantDuel]\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Protection] ﻦﻣ 10\nﻡﻮﺠﻬﻟﺍ ﻥﺯﻭ [WhenUse]\n[Charge] ﺩﺪﻋ ﻦﻣ 4 ﻜﻟ 1+\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(5 ﻰﺼﻗﺃ\nﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ [WhenUse]\n[Charge] ﺩﺪﻋ ﻦﻣ 5 ﻜﻟ 3+\nﺤﺑ) ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ ﻰﻠﻋ\n(4 ﻰﺼﻗﺃ\n1 ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n6 ﻜﻟ [VioletDamageUp] ﻦﻣ\nﻩﺬﻫ ﻰﻠﻋ [Charge] ﺩﺪﻋ ﻦﻣ\n(3 ﻰﺼﻗﺃ ﺤﺑ) ﺓﺪﺣﻮﻟﺍ",
           "coinlist": [
             {
               "coindescs": [
@@ -376,7 +376,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺾﻳﺭﺄﺘﻟﺍ ﺾﻓﺭ</nobr>",
-          "desc": "ﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\n[AntiSheepGround]\nﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n[ConnectedPlug]\n- 3)2 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n[Protection] ﻦﻣ ([ConnectedPlug]\nﺩﺪﻋ ﻦﻣ 1+ ﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\n[Charge]\nﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ [DefeatDuel]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ ،[AntiSheepGround]\n[ConnectedPlug]",
+          "desc": "ﻑﺍﺪﻫﻸﻟ ﺔﻮﻟﻭﻷﺍ ﻲﻄﻌ\nﺎﻬﻳﺪﻟ ﻲﺘﻟﺍ\n[AntiSheepGround]\nﻜﻟ 1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\n[ConnectedPlug]\nﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\n- 3)2\n[Protection] ﻦﻣ ([ConnectedPlug]\nﻰﻠﻋ ﻞﺼﺣﺍ [WhenUse]\nﺩﺪﻋ ﻦﻣ 1+\n[Charge]\nﻚﻠﺘﻣﺍ ﺍﺫﺇ [DefeatDuel]\nﻑﺪﻬﻟﺍ\n،[AntiSheepGround]\nﻦﻣ 1 ﻰﻠﻋ ﻞﺼﺣﺍ\n[ConnectedPlug]",
           "coinlist": [
             {
               "coindescs": [
@@ -388,7 +388,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [DefenseDown]"
+                  "desc": "ﻦﻣ 2 ﻖﻟ [OnSucceedAttack]\n[DefenseDown]\nﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ"
                 }
               ]
             }
@@ -421,7 +421,7 @@
         {
           "level": 1,
           "name": "<nobr>ﻖﻄ ﻡﻼﺴﺘﺳﺍ</nobr>",
-          "desc": "،[Sinking] ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [WinDuel]\n[Sinking]",
+          "desc": "ﻦﻣ +6 ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﺔﻠﻤﻟﺍ ﺓﻗ ،[Sinking]\nﻦﻣ 3+ ﻖﻟ [WinDuel]\n[Sinking] ﺩﺪﻋ",
           "coinlist": [
             {
               "coindescs": [
@@ -447,12 +447,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻖﻧﺎﺧ ﺱﺄﻳ</nobr>",
-          "desc": "[Sinking] ﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ\nﺩﺪﻋ ﻦﻣ 3+ ﻖﻟ [WinDuel]\n[Sinking]\n[Sinking] ﺩﺪﻋ ﻞﻗ [DefeatDuel]\n1 ﺭﺍﺪﻘﻤﺑ",
+          "desc": "ﻦﻣ 6 ﻜﻟ 1+ ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ\nﻦﻣ 3+ ﻖﻟ [WinDuel]\n[Sinking] ﺩﺪﻋ\nﺩﺪﻋ ﻞﻗ [DefeatDuel]\n1 ﺭﺍﺪﻘﻤﺑ [Sinking]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking]"
+                  "desc": "ﻦﻣ 2+ ﻖﻟ [OnSucceedAttack]\n[Sinking] ﺩﺪﻋ"
                 }
               ]
             },
@@ -480,7 +480,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺩﻮﻴﻟﺍ ﺮﺳﺎﻛ</nobr>",
-          "desc": "ﺓﻗ ،[Binding] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻙﺎﺒﺘﺷﻻﺍ\nﺩﺪﻋ ﻦﻣ 4+ ﻖﻟ [WinDuel]\n[Sinking]\n[Sinking] ﺓﺷ ﻞﻗ [DefeatDuel]\n2 ﺭﺍﺪﻘﻤﺑ",
+          "desc": "،[Binding] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﻦﻣ 4+ ﻖﻟ [WinDuel]\n[Sinking] ﺩﺪﻋ\nﺓﺷ ﻞﻗ [DefeatDuel]\n2 ﺭﺍﺪﻘﻤﺑ [Sinking]",
           "coinlist": [
             {
               "coindescs": [
@@ -520,7 +520,7 @@
         {
           "level": 1,
           "name": "<nobr>ﺪﻴﻴﻘﺘﻟﺍ ﻞﺳﻼﺳ</nobr>",
-          "desc": "[Sinking] ﻦﻣ 6 ﻜﻟ + ﺔﻠﻤﻟﺍ ﺓﻗ\n(2 ﻰﺼﻗﺃ ﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ\n[Sinking] ﺩﺪﻋ ﻞﻗ [DefeatDuel]\n2 ﺭﺍﺪﻘﻤﺑ\nﻖﻃ [DefeatDuel]\n[BandageOfTheBoundKing]",
+          "desc": "ﻦﻣ 6 ﻜﻟ + ﺔﻠﻤﻟﺍ ﺓﻗ\nﺤﺑ) ﻑﺪﻬﻟﺍ ﻰﻠﻋ [Sinking]\n(2 ﻰﺼﻗﺃ\nﺩﺪﻋ ﻞﻗ [DefeatDuel]\n2 ﺭﺍﺪﻘﻤﺑ [Sinking]\nﻖﻃ [DefeatDuel]\n[BandageOfTheBoundKing]",
           "coinlist": [
             {
               "coindescs": [
@@ -546,7 +546,7 @@
         {
           "level": 1,
           "name": "ﻕﺮﻐﺘﺳ",
-          "desc": "ﺓﻗ ،[Binding] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻙﺎﺒﺘﺷﻻﺍ\nﺩﺪﻋ ﻦﻣ 2+ ﻖﻟ [WinDuel]\n[Sinking]\n[Sinking] ﺓﺷ ﻞﻗ [DefeatDuel]\n4 ﺭﺍﺪﻘﻤﺑ",
+          "desc": "،[Binding] ﻑﺪﻬﻟﺍ ﻚﻠﺘﻣﺍ ﺍﺫﺇ\n1+ ﻙﺎﺒﺘﺷﻻﺍ ﺓﻗ\nﻦﻣ 2+ ﻖﻟ [WinDuel]\n[Sinking] ﺩﺪﻋ\nﺓﺷ ﻞﻗ [DefeatDuel]\n4 ﺭﺍﺪﻘﻤﺑ [Sinking]",
           "coinlist": [
             {
               "coindescs": [
@@ -565,12 +565,12 @@
         {
           "level": 1,
           "name": "<nobr>ﻚﻠﻤﻟﺍ ﻱﺪﻳ ﻦﻴﺑ ﻞﻣﺍ</nobr>",
-          "desc": "[CantDuel]\nﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻦﻣ 1ﻭ [Binding]\nﻦﻣ 2ﻭ [ComeForwardToTheKing]\n.ﻲﻟﺎﺘﻟﺍ ﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﻉﺭﺪﻟﺍ ﻦﻣ 300 ﺢﻨﻣﺍ [WhenUse]\nﻚﻠﺘﻤﺗ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ\n[BandageOfTheBoundKing]",
+          "desc": "[CantDuel]\nﻦﻣ 5 ﻰﻠﻋ ﻞﺼﺣﺍ [StartBattle]\nﻦﻣ 1ﻭ [Binding]\nﻦﻣ 2ﻭ [ComeForwardToTheKing]\nﺭﻭﺪﻟﺍ ﻲﻓ [Enhancement]\nﺢﻨﻣﺍ [WhenUse] .ﻲﻟﺎﺘﻟﺍ\nﻉﺭﺪﻟﺍ ﻦﻣ 300\nﻚﻠﺘﻤﺗ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻸﻟ\n[BandageOfTheBoundKing]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "ﻩﺬﻫ ﺖﻘﺤﻟﺃ ﺍﺫﺇ [OnSucceedAttack]\nﻰﻠﻋ ﻖﻟ ،ﻑﺪﻬﻟﺎﺑ ﺍﺮﺿ ﺓﺪﺣﻮﻟﺍ\nﺎﻣ ﺭﺍﺪﻘﻤﺑ [Vibration] ﻦﻣ ﻑﺪﻬﻟﺍ\n[Sinking] ﻦﻣ ﻪﻳﺪﻟ"
+                  "desc": "ﺖﻘﺤﻟﺃ ﺍﺫﺇ [OnSucceedAttack]\n،ﻑﺪﻬﻟﺎﺑ ﺍﺮﺿ ﺓﺪﺣﻮﻟﺍ ﻩﺬﻫ\nﻦﻣ ﻑﺪﻬﻟﺍ ﻰﻠﻋ ﻖﻟ\nﻪﻳﺪﻟ ﺎﻣ ﺭﺍﺪﻘﻤﺑ [Vibration]\n[Sinking] ﻦﻣ"
                 },
                 {
                   "desc": "ﻞﻓ [OnSucceedAttack]\n[VibrationExplosion]"

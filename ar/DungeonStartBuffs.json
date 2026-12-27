@@ -2,11 +2,11 @@
   "dataList": [
     {
       "id": "ADDITIONAL_COST_RATE_ON_CLEAR_FLOOR",
-      "description": "<color=#5bffde>ﺪﻴﺻﺭ</color> ﺩﺯ ،ﻲﻟﺎﺘﻟﺍ ﻖﺑﺎﻄﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍ ﺪﻨﻋ\n(100 ﻰﺼﻗﺃ ﺤﺑ) %{0} ﺔﺒﺴﻨﺑ ﻲﻟﺎﺤﻟﺍ <color=#5bffde>ﺔﻔﻠﻜﺘﻟﺍ</color>"
+      "description": "ﻖﺑﺎﻄﻟﺍ ﻰﻟﺇ ﻝﺎﻘﺘﻧﻻﺍ ﺪﻨﻋ\n<color=#5bffde>ﺔﻔﻠﻜﺘﻟﺍ ﺪﻴﺻﺭ</color> ﺩﺯ ،ﻲﻟﺎﺘﻟﺍ\n%{0} ﺔﺒﺴﻨﺑ ﻲﻟﺎﺤﻟﺍ\n(100 ﻰﺼﻗﺃ ﺤﺑ)"
     },
     {
       "id": "ADDITIONAL_SHOP_SELL_EGO_GIFT_COST_RATE_ONCE",
-      "description": "ﺓﻣ) %{0} ﺔﺒﺴﻨﺑ <color=#5bffde>E.G.O</color> ﺎﻳﺍﺪﻫ ﻊﻴﺑ ﺮﻌﺳ ﺓﺩﺎﻳﺯ\n(ﺮﺠﺘﻣ ﻜﻟ ﺓﺪﺣﺍﻭ"
+      "description": "ﺎﻳﺍﺪﻫ ﻊﻴﺑ ﺮﻌﺳ ﺓﺩﺎﻳﺯ\n%{0} ﺔﺒﺴﻨﺑ <color=#5bffde>E.G.O</color>\n(ﺮﺠﺘﻣ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ)"
     },
     {
       "id": "ADDITIONAL_FLOOR_THEME_SLOT",
@@ -14,51 +14,51 @@
     },
     {
       "id": "ADDITIONAL_FLOOR_THEME_REFRESH",
-      "description": "{0}+ <color=#5bffde>ﺔﻤﺴﻟﺍ ﺔﻣﺰ ﺚﻳﺪﺤﺗ ﺕﻻﻭﺎﺤ</color>"
+      "description": "<color=#5bffde>ﺔﻣﺰ ﺚﻳﺪﺤﺗ ﺕﻻﻭﺎﺤ</color>\n{0}+ <color=#5bffde>ﺔﻤﺴﻟﺍ</color>"
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_SELECT_NEW_FLOOR_THEME",
-      "description": "ﺐﺴﺘﻜﺗ ،ﺓﻣ ﻝﻷ ﺓﺪﻳﺪﺟ ﺔﻤﺳ ﺔﻣﺰ ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ\n(9 ﻰﺼﻗﺃ ﺤﺑ) <color=#5bffde>ﻮﺘﺴ</color> {0}+ ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ"
+      "description": "ﺔﻤﺳ ﺔﻣﺰ ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ\n،ﺓﻣ ﻝﻷ ﺓﺪﻳﺪﺟ\nﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺐﺴﺘﻜﺗ\nﺤﺑ) <color=#5bffde>ﻮﺘﺴ</color> {0}+\n(9 ﻰﺼﻗﺃ"
     },
     {
       "id": "ADDITIONAL_SHOP_EGO_GIFT_SLOT",
-      "description": "{0}+ <color=#5bffde>ﺮﺠﺘﻤﻟﺍ ﻲﻓ E.G.O ﺎﻳﺍﺪﻫ ﺕﺍﺭﺎﻴﺧ</color>"
+      "description": "<color=#5bffde>ﻲﻓ E.G.O ﺎﻳﺍﺪﻫ ﺕﺍﺭﺎﻴﺧ</color>\n{0}+ <color=#5bffde>ﺮﺠﺘﻤﻟﺍ</color>"
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_ENTER_1ST_FLOOR",
-      "description": "<color=#5bffde>ﻯﻮﺘﺴ</color> {0} ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺐﺴﺘﻜﺗ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ"
+      "description": "ﺐﺴﺘﻜﺗ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\n{0} ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ\n<color=#5bffde>ﻯﻮﺘﺴ</color>"
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_CLEAR_FLOOR",
-      "description": "{0} ﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺐﺴﺘﻜﺗ ،ﻖﺑﺎﻄﻟﺍ ﺯﺎﻴﺘﺟﺍ ﺪﻨﻋ\n(5 ﻰﺼﻗﺃ ﺤﺑ) <color=#5bffde>ﻯﻮﺘﺴ</color>"
+      "description": "،ﻖﺑﺎﻄﻟﺍ ﺯﺎﻴﺘﺟﺍ ﺪﻨﻋ\nﺕﺎﻮﻟﺍ ﻊﻴﻤﺟ ﺐﺴﺘﻜﺗ\nﺤﺑ) <color=#5bffde>ﻯﻮﺘﺴ</color> {0}\n(5 ﻰﺼﻗﺃ"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_MATERIAL_EGO_GIFT_ON_ENTER_SHOP",
-      "description": "<color=#5bffde>E.G.O ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺮﺠﺘﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻭﺃ 3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﺎﺋﺍﻮﺸﻋ <color=#5bffde>ﻂﻘﻓ ﻊﻴﺒﻟﺍ ﻭﺃ ﺞﻣﺪﻠﻟ</color>\nﻰﻧﺩﺃ"
+      "description": "،ﺮﺠﺘﻤﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\n<color=#5bffde>ﻭﺃ ﺞﻣﺪﻠﻟ E.G.O ﺎﻳﺍﺪﻫ</color>\nﻦﻣ ﺎﺋﺍﻮﺸﻋ <color=#5bffde>ﻂﻘﻓ ﻊﻴﺒﻟﺍ</color>\nﻰﻧﺩﺃ ﻭﺃ 3 ﺔﺟﺭﺪﻟﺍ"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_EGO_GIFT_ON_ENTER_3RD_FLOOR",
-      "description": "<color=#5bffde>ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ ،3 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﺎﺋﺍﻮﺸﻋ <color=#5bffde>3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O</color>"
+      "description": "،3 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\n<color=#5bffde>ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ</color>\nﺎﺋﺍﻮﺸﻋ <color=#5bffde>3</color>"
     },
     {
       "id": "ACQUIRE_LOWER_TIER_RANDOM_EGO_GIFT_ON_COMBINE",
-      "description": "<color=#5bffde>ﺔﺋﺍﻮﺸﻋ ﺔﻓﺎﺿﺇ E.G.O ﺔﺪﻫ</color> ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺞﻣﺪﻟﺍ ﺪﻨﻋ\nﻦﻣ ﻥﻮﻜﺗ ﻥﺃ ﺐﺠﻳ) ﺞﻣﺪﻟﺍ ﺞﺗﺎﻧ ﻦﻣ ﻦﻴﺘﺟﺭﺪﺑ ﻰﻧﺩﺃ\n(ﺮﺠﺘﻣ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) (ﻰﻠﻋﺃ ﻭﺃ 3 ﺔﺟﺭﺪﻟﺍ"
+      "description": "ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺞﻣﺪﻟﺍ ﺪﻨﻋ\n<color=#5bffde>ﺔﻓﺎﺿﺇ E.G.O ﺔﺪﻫ</color>\nﻦﻴﺘﺟﺭﺪﺑ ﻰﻧﺩﺃ <color=#5bffde>ﺔﺋﺍﻮﺸﻋ</color>\nﻥﺃ ﺐﺠﻳ) ﺞﻣﺪﻟﺍ ﺞﺗﺎﻧ ﻦﻣ\nﻭﺃ 3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ ﻥﻮﻜﺗ\nﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ) (ﻰﻠﻋﺃ\n(ﺮﺠﺘﻣ"
     },
     {
       "id": "ADDITIONAL_START_EGO_GIFT_SELECT",
-      "description": "{0}+ <color=#5bffde>ﺔﺋﺍﺪﺘﺑﻻﺍ E.G.O ﺔﺪﻫ ﺭﺎﻴﺘﺧﺍ</color>"
+      "description": "<color=#5bffde>E.G.O ﺔﺪﻫ ﺭﺎﻴﺘﺧﺍ</color>\n{0}+ <color=#5bffde>ﺔﺋﺍﺪﺘﺑﻻﺍ</color>"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_KEYWORD_EGO_GIFT_ON_ENTER_1ST_FLOOR",
-      "description": "<color=#5bffde>ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\nﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ ﺔﺌﻓ ﻦﻣ <color=#5bffde>ﺎﻫﺭﺎﺘﺨﺗ ﻲﺘﻟﺍ 3 ﺔﺟﺭﺪﻟﺍ</color>\nﺓﺩﺤﻟﺍ"
+      "description": "ﻞﺼﺣﺍ ،ﻝﻮﺧﺪﻟﺍ ﺪﻨﻋ\n<color=#5bffde>ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0} ﻰﻠﻋ\n<color=#5bffde>3 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O</color>\nﺔﺌﻓ ﻦﻣ <color=#5bffde>ﺎﻫﺭﺎﺘﺨﺗ ﻲﺘﻟﺍ</color>\nﺔﺣﺎﺘﻔﻤﻟﺍ ﺔﻤﻠﻜﻟﺍ\nﺓﺩﺤﻟﺍ"
     },
     {
       "id": "REVIVE_ONCE_PER_FLOOR",
-      "description": "ﺀﺎﻔﻠﻟﺍ ﻦﻣ {0} ﺣﺃ :ﺔﻬﺟﺍﻮﻟﺍ ﺀﺎﻬﺘﻧﺍ ﺪﻨﻋ\n.(ﻖﺑﺎﻃ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ)"
+      "description": ":ﺔﻬﺟﺍﻮﻟﺍ ﺀﺎﻬﺘﻧﺍ ﺪﻨﻋ\nﺀﺎﻔﻠﻟﺍ ﻦﻣ {0} ﺣﺃ\n.(ﻖﺑﺎﻃ ﻜﻟ ﺓﺪﺣﺍﻭ ﺓﻣ)"
     },
     {
       "id": "FREE_SHOP_REFRESH_EGO_GIFT_ONCE",
-      "description": "ﺮﺟﺎﺘﻤﻠﻟ <color=#5bffde>ﻱﺩﺎﻋ</color> ﺪﺣﺍﻭ ﻲﻧﺎﻣ ﺚﻳﺪﺤﺗ"
+      "description": "ﺪﺣﺍﻭ ﻲﻧﺎﻣ ﺚﻳﺪﺤﺗ\nﺮﺟﺎﺘﻤﻠﻟ <color=#5bffde>ﻱﺩﺎﻋ</color>"
     },
     {
       "id": "ADDITIONAL_START_COST",
@@ -66,23 +66,23 @@
     },
     {
       "id": "ADDITIONAL_COST_AFTER_WIN_BATTLE",
-      "description": "%{0} + <color=#5bffde>ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ ﺔﻔﻠﻜﺗ</color>"
+      "description": "<color=#5bffde>ﺔﻬﺟﺍﻮﻟﺍ ﺓﺄﻓﺎﻜ ﺔﻔﻠﻜﺗ</color>\n{0}% +"
     },
     {
       "id": "ADDITIONAL_SHOP_HIGH_TIER_EGO_GIFT_CHANCE",
-      "description": "ﻲﻓ <color=#5bffde>ﺔﺟﺭﺪﻟﺍ ﺔﻴﻟﺎﻋ E.G.O ﺎﻳﺍﺪﻫ</color> ﺭﻮﻬﻇ ﺹﺮ ﺓﺩﺎﻳﺯ\nﺮﺟﺎﺘﻤﻟﺍ"
+      "description": "<color=#5bffde>ﺎﻳﺍﺪﻫ</color> ﺭﻮﻬﻇ ﺹﺮ ﺓﺩﺎﻳﺯ\nﻲﻓ <color=#5bffde>ﺔﺟﺭﺪﻟﺍ ﺔﻴﻟﺎﻋ E.G.O</color>\nﺮﺟﺎﺘﻤﻟﺍ"
     },
     {
       "id": "FREE_SHOP_KEYWORD_REFRESH_EGO_GIFT_ONCE",
-      "description": "ﺮﺟﺎﺘﻤﻟﺍ ﻲﻓ <color=#5bffde>ﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻠﻟ</color> ﺪﺣﺍﻭ ﻲﻧﺎﻣ ﺚﻳﺪﺤﺗ"
+      "description": "ﺪﺣﺍﻭ ﻲﻧﺎﻣ ﺚﻳﺪﺤﺗ\nﻲﻓ <color=#5bffde>ﺔﺣﺎﺘﻔﻤﻟﺍ ﺕﺎﻤﻠﻜﻠﻟ</color>\nﺮﺟﺎﺘﻤﻟﺍ"
     },
     {
       "id": "ACQUIRE_2_TIER_RANDOM_EGO_GIFT_ON_ENTER_2ND_FLOOR",
-      "description": "<color=#5bffde>ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ ،2 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﺎﺋﺍﻮﺸﻋ <color=#5bffde>2 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O</color>"
+      "description": "،2 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\n<color=#5bffde>ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ</color>\nﺎﺋﺍﻮﺸﻋ <color=#5bffde>2</color>"
     },
     {
       "id": "ACQUIRE_1_TIER_RANDOM_EGO_GIFT_ON_ENTER_1ST_FLOOR",
-      "description": "<color=#5bffde>ﺎﻳﺍﺪﻫ</color> ﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ ،1 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﺎﺋﺍﻮﺸﻋ <color=#5bffde>1 ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O</color>"
+      "description": "،1 ﻖﺑﺎﻄﻟﺍ ﻝﻮﺧﺩ ﺪﻨﻋ\nﻦﻣ {0} ﻰﻠﻋ ﻞﺼﺣﺍ\n<color=#5bffde>ﺔﺟﺭﺪﻟﺍ ﻦﻣ E.G.O ﺎﻳﺍﺪﻫ</color>\nﺎﺋﺍﻮﺸﻋ <color=#5bffde>1</color>"
     },
     {
       "id": "MaxSpeedUpAdder",
@@ -94,11 +94,11 @@
     },
     {
       "id": "GiveBuffOnRSOnNewFloorTheme",
-      "description": "ﻖﺑﺎﻄﻟﺍ ﻲﻓ) ﺓﻣ ﻝﻷ ﺓﺪﻳﺪﺟ ﺔﻤﺳ ﺔﻣﺰ ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ\nﻲﻓ <color=#5bffde>{1}</color> {2} ﻰﻠﻋ ﻞﺼﺣﺍ ،(ﻂﻘﻓ ﻰﻧﺩﺃ ﻭﺃ {4}\n.ﺔﻟﺎﺘﻘﻟﺍ ﺎﻬﺗﺎﻬﺟﺍﻮ"
+      "description": "ﺔﻤﺳ ﺔﻣﺰ ﺭﺎﻴﺘﺧﺍ ﺪﻨﻋ\nﻲﻓ) ﺓﻣ ﻝﻷ ﺓﺪﻳﺪﺟ\nﻰﻧﺩﺃ ﻭﺃ {4} ﻖﺑﺎﻄﻟﺍ\n{2} ﻰﻠﻋ ﻞﺼﺣﺍ ،(ﻂﻘﻓ\nﺎﻬﺗﺎﻬﺟﺍﻮ ﻲﻓ <color=#5bffde>{1}</color>\n.ﺔﻟﺎﺘﻘﻟﺍ"
     },
     {
       "id": "GiveBuffOnRSOnThemePackUnlockCount",
-      "description": "ﻡﺰﺣ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﺔﻤﺴﻟﺍ ﻡﺰﺣ ﻦﻣ +{4} ﺖﺤﺘ ﺍﺫﺇ\n<color=#5bffde>{1}</color> {2} ﻰﻠﻋ ﻞﺼﺣﺍ ،ﺔﻤﺴﻟﺍ"
+      "description": "ﻡﺰﺣ ﻦﻣ +{4} ﺖﺤﺘ ﺍﺫﺇ\nﻡﺰﺣ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﺔﻤﺴﻟﺍ\nﻰﻠﻋ ﻞﺼﺣﺍ ،ﺔﻤﺴﻟﺍ\n<color=#5bffde>{1}</color> {2}"
     }
   ]
 }
